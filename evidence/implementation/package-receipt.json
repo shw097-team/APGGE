@@ -6,16 +6,30 @@
       "kind": "playable-web-build",
       "path": "deliverables/apgge-0.1.0-web.zip",
       "bytes": 864749,
-      "sha256": "3f8fa6d265e3bc6fa0c0e45b09a0bfe8979f0cfc74a7c4be45ee996efc785ba9",
+      "sha256": "2059d1b162131925cd72dca4e481bb4e64e74dfb190c2a82f6a45273451e2ef5",
       "files": 20
     },
     {
       "kind": "reproducible-source",
       "path": "deliverables/apgge-0.1.0-source.zip",
-      "bytes": 145631,
-      "sha256": "3503be53e642d7d500778ddb35bc67241a20608a1c3b8305843320df5c259383",
-      "files": 55
+      "bytes": 153470,
+      "sha256": "12c236f2cab3b9515d8bb49101e81e2143aa13ce3ce9b44966212a3ab5740224",
+      "files": 60
+    },
+    {
+      "kind": "test-evidence-bundle",
+      "path": "deliverables/apgge-0.1.0-evidence.zip",
+      "bytes": 5288615,
+      "sha256": "ed2dad0a30f1696f42b12a01cb13a847e4a724295f14c646d74f93216aefb068",
+      "files": 38
+    },
+    {
+      "kind": "sha256-checksums",
+      "path": "deliverables/SHA256SUMS.txt",
+      "bytes": 269,
+      "sha256": "a8e3021bdf330beaea678df639933f90198fadf0013330141444590bc352fdc9",
+      "files": 1
     }
   ],
-  "notes": "Web package is directly servable; source package rebuilds with npm ci && npm run qa."
+  "notes": "Web package is directly servable; source package rebuilds with npm ci && npm run qa; evidence package carries QA, screenshots, receipts and closeout."
 }

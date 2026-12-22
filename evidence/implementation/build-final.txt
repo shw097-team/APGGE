@@ -25,4 +25,4 @@ dist/assets/hud-BWbT1ya6.js         585.29 kB │ gzip: 146.60 kB │ map: 3,001
 - Using dynamic import() to code-split the application
 - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
-✓ built in 208ms
+✓ built in 299ms

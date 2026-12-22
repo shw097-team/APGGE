@@ -52,6 +52,7 @@ def main() -> int:
         "vitest.config.ts", "index.html", "breakwater.html", "windforge.html",
         "holdout.html", "README.md", "AGENTS.md", "IMPLEMENTATION-GOAL.md",
         "IMPLEMENTATION-PLAN.md", "IMPLEMENTATION-TASKS.tsv", "IMPLEMENTATION-DAG.tsv",
+        "RELEASE-v0.1.0.md", "CLOSEOUT.md", "HANDOFF.md", "LICENSE-PENDING.md",
     ):
         p = ROOT / name
         if p.is_file():
@@ -72,10 +73,36 @@ def main() -> int:
         for p in source_items:
             zf.write(p, p.relative_to(ROOT).as_posix())
 
+    evidence_zip = OUT / "apgge-0.1.0-evidence.zip"
+    evidence_items: list[Path] = []
+    for name in ("RELEASE-v0.1.0.md", "CLOSEOUT.md", "HANDOFF.md"):
+        p = ROOT / name
+        if p.is_file():
+            evidence_items.append(p)
+    for folder in ("evidence/implementation", "AMBP/r1"):
+        base = ROOT / folder
+        if base.is_dir():
+            for p in sorted(base.rglob("*")):
+                if not p.is_file() or p.is_symlink():
+                    continue
+                if p.name == "package-receipt.json":
+                    continue
+                evidence_items.append(p)
+    for name in ("evidence/loop/verify-raw.json", "evidence/loop/bundle-info.txt",
+                 "evidence/secret-scan.json", "docs/IMPLEMENTATION-REPORT.md",
+                 "docs/releases/v0.1.0.md"):
+        p = ROOT / name
+        if p.is_file():
+            evidence_items.append(p)
+    with zipfile.ZipFile(evidence_zip, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
+        for p in evidence_items:
+            zf.write(p, p.relative_to(ROOT).as_posix())
+
     packages = []
     for p, kind, count in (
         (web_zip, "playable-web-build", web_files),
         (source_zip, "reproducible-source", len(source_items)),
+        (evidence_zip, "test-evidence-bundle", len(evidence_items)),
     ):
         packages.append({
             "kind": kind,
@@ -84,11 +111,23 @@ def main() -> int:
             "sha256": sha(p),
             "files": count,
         })
+    sums_path = OUT / "SHA256SUMS.txt"
+    sums_path.write_text(
+        "".join(f"{item['sha256']}  {Path(item['path']).name}\n" for item in packages),
+        encoding="utf-8",
+    )
+    packages.append({
+        "kind": "sha256-checksums",
+        "path": sums_path.relative_to(ROOT).as_posix(),
+        "bytes": sums_path.stat().st_size,
+        "sha256": sha(sums_path),
+        "files": 1,
+    })
     report = {
         "schema_version": 1,
         "version": "0.1.0",
         "packages": packages,
-        "notes": "Web package is directly servable; source package rebuilds with npm ci && npm run qa.",
+        "notes": "Web package is directly servable; source package rebuilds with npm ci && npm run qa; evidence package carries QA, screenshots, receipts and closeout.",
     }
     (EVIDENCE / "package-receipt.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report, ensure_ascii=False))

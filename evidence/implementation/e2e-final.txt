@@ -10,9 +10,9 @@
     "breakwater": {
       "status": "won",
       "metrics": {
-        "fps": 3.9,
-        "frames": 48,
-        "elapsed": 4.72,
+        "fps": 4.2,
+        "frames": 45,
+        "elapsed": 4.41,
         "triangles": 5726,
         "calls": 8,
         "points": 1200,
@@ -24,9 +24,9 @@
     "windforge": {
       "status": "won",
       "metrics": {
-        "fps": 2.7,
-        "frames": 94,
-        "elapsed": 8.13,
+        "fps": 1.4,
+        "frames": 97,
+        "elapsed": 8.36,
         "triangles": 4864,
         "calls": 41,
         "points": 800,
@@ -38,9 +38,9 @@
     "holdout": {
       "status": "won",
       "metrics": {
-        "fps": 4.3,
-        "frames": 44,
-        "elapsed": 4.06,
+        "fps": 3,
+        "frames": 45,
+        "elapsed": 4.04,
         "triangles": 6660,
         "calls": 59,
         "points": 900,

@@ -1,5 +1,8 @@
 # APGGE 0.1.0 — Full Implementation Report
 
+Promotion/release status: `MAIN_PRIMARY_RELEASED_V0_1_0` (see
+`RELEASE-v0.1.0.md` and `evidence/release/v0.1.0/`).
+
 ## 1. Delivered Product
 
 APGGE 0.1.0 is a working Three.js/TypeScript procedural game suite with a
@@ -88,7 +91,11 @@ remote API or runtime agent is required.
 - `evidence/implementation/e2e-final.txt` and `qa-report.json`: 62 assertions,
   9 screenshots with palette/luminance/edge metrics, three `won` states.
 - `evidence/implementation/screenshots/`: real Chrome/WebGL PNGs.
-- `evidence/implementation/package-receipt.json`: web/source ZIP SHA-256.
+- `evidence/implementation/history/`: archived intermediate repair logs, kept
+  for RCA traceability only.
+- `evidence/implementation/package-receipt.json`: web/source/evidence ZIP
+  SHA-256 and checksum receipt.
+- `deliverables/SHA256SUMS.txt`: release asset checksums.
 - `DELIVERY-MANIFEST.json`: whole-repository inventory.
 - `evidence/github/implementation-readback.json`: remote blob/tree check for
   commit `8c139cf2b63a0afc8062fbeffa519694ec957e22` (`REMOTE_MATCH`, including

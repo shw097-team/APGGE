@@ -417,7 +417,7 @@
       "expected_reason": "contract.evidence.schema.json.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "contract.evidence.schema.json.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{a2fecfac-9c33-4284-bef9-d9a770bb400e}\\Temp\\apgge-M26-gh0qj8u6\\repo\\AMBP\\contracts\\evidence.schema.json"
+        "contract.evidence.schema.json.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{c3e587a0-a81f-4737-9aa3-e47256c4b4f1}\\Temp\\apgge-M26-t7bst1we\\repo\\AMBP\\contracts\\evidence.schema.json"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -447,7 +447,7 @@
       "expected_reason": "openspec.specs/apgge/spec.md.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "openspec.specs/apgge/spec.md.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{a2fecfac-9c33-4284-bef9-d9a770bb400e}\\Temp\\apgge-M28-bjlbtm39\\repo\\AMBP\\openspec\\changes\\build-apgge\\specs\\apgge\\spec.md"
+        "openspec.specs/apgge/spec.md.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{c3e587a0-a81f-4737-9aa3-e47256c4b4f1}\\Temp\\apgge-M28-3ieuoxn7\\repo\\AMBP\\openspec\\changes\\build-apgge\\specs\\apgge\\spec.md"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -540,7 +540,7 @@
       "expected_reason": "ci.workflow.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "ci.workflow.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{a2fecfac-9c33-4284-bef9-d9a770bb400e}\\Temp\\apgge-M34-mjh4wdgq\\repo\\.github\\workflows\\validate.yml"
+        "ci.workflow.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{c3e587a0-a81f-4737-9aa3-e47256c4b4f1}\\Temp\\apgge-M34-21hfocvw\\repo\\.github\\workflows\\validate.yml"
       ],
       "observed_reason_match": true,
       "rejected": true,

@@ -7,6 +7,14 @@ material texture, sound effect, enemy, objective and state transition is
 generated from source and seed at runtime — there are no imported art assets,
 external asset packs, API calls or placeholder scenes.
 
+## Release status
+
+Owner-authorized promotion on 2026-12-23: **`MAIN_PRIMARY_RELEASED_V0_1_0`**.
+The tested implementation is merged on `main`, tagged `v0.1.0`, and published
+at `https://github.com/shw097-team/APGGE/releases/tag/v0.1.0`.
+Release notes: `RELEASE-v0.1.0.md`; closeout/handoff: `CLOSEOUT.md` and
+`HANDOFF.md`.
+
 ## Play now
 
 ```powershell
@@ -49,8 +57,8 @@ E2E tests.
   Chrome via Playwright Core, asserts 62 behaviours, completes all three
   games, captures 9 PNG screenshots and programmatic palette/edge/luminance
   visual metrics.
-- **Delivery** (`scripts/package_apgge.py`, `deliverables/`): servable web ZIP
-  and reproducible source ZIP with SHA-256 receipts.
+- **Delivery** (`scripts/package_apgge.py`, `deliverables/`): servable web ZIP,
+  reproducible source ZIP, QA/evidence ZIP and `SHA256SUMS.txt`.
 
 ## Verify
 
