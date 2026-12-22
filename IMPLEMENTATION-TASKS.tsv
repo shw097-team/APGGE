@@ -13,4 +13,4 @@ I10	I5	Unit tests full suite	I01,I02,I03,I04,I05	Main	tests/unit/	vitest exit 0	
 I11	I5	Chrome E2E, screenshots, runtime metrics and negative checks	I06,I07,I08,I09	QA1,Main	tests/qa/e2e.mjs,evidence/implementation/	e2e exit 0 and PNG/JSON evidence	DONE
 I12	I5	Build production bundle and package deliverables	I10,I11	Main	dist/,scripts/package_apgge.py,evidence/implementation/build/	npm build + package hashes	DONE
 I13	I6	Update docs, traceability, delivery manifest, secret scan	I12	Main	README.md,docs/IMPLEMENTATION-REPORT.md,evidence/implementation/,DELIVERY-MANIFEST.json	all verifier/manifest/secret gates pass	DONE
-I14	I6	Commit, push, remote readback and CI success	I13	Main	evidence/github/	remote match + CI success	PENDING
+I14	I6	Commit, push, remote readback and CI success	I13	Main	evidence/github/	remote match + CI success	DONE

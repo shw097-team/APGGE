@@ -12,8 +12,8 @@
     {
       "kind": "reproducible-source",
       "path": "deliverables/apgge-0.1.0-source.zip",
-      "bytes": 145148,
-      "sha256": "91c88d6e6441548c085a82342db741849a2c04d607cf0c8de0f0eae2b93f6243",
+      "bytes": 145631,
+      "sha256": "3503be53e642d7d500778ddb35bc67241a20608a1c3b8305843320df5c259383",
       "files": 55
     }
   ],

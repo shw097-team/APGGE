@@ -90,6 +90,12 @@ remote API or runtime agent is required.
 - `evidence/implementation/screenshots/`: real Chrome/WebGL PNGs.
 - `evidence/implementation/package-receipt.json`: web/source ZIP SHA-256.
 - `DELIVERY-MANIFEST.json`: whole-repository inventory.
+- `evidence/github/implementation-readback.json`: remote blob/tree check for
+  commit `8c139cf2b63a0afc8062fbeffa519694ec957e22` (`REMOTE_MATCH`, including
+  key HTML/JS/package/QA/readback blobs).
+- `evidence/github/implementation-ci.json`: GitHub Actions run `51124806660`,
+  `success`, including AMBP verify, 42 mutations, locked npm install,
+  TypeScript/Vite build, 24 unit tests and Chrome WebGL E2E.
 
 ## 5. RCA / Repair History
 

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "root_label": "APGGE",
-  "file_count": 194,
-  "total_bytes": 12537002,
+  "file_count": 196,
+  "total_bytes": 12540630,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
@@ -281,8 +281,8 @@
     },
     {
       "path": "deliverables/apgge-0.1.0-source.zip",
-      "bytes": 145148,
-      "sha256": "91c88d6e6441548c085a82342db741849a2c04d607cf0c8de0f0eae2b93f6243"
+      "bytes": 145631,
+      "sha256": "3503be53e642d7d500778ddb35bc67241a20608a1c3b8305843320df5c259383"
     },
     {
       "path": "deliverables/apgge-0.1.0-web.zip",
@@ -391,13 +391,23 @@
     },
     {
       "path": "docs/IMPLEMENTATION-REPORT.md",
-      "bytes": 8401,
-      "sha256": "badd5c1c254f84cb162011d533769d83f04d1bbb2dffdaba3b5545f0aa654ad8"
+      "bytes": 8808,
+      "sha256": "51688bfebbf73dc3d351554a8b63c024ede7e4589140c1e27ba6f404fc845a04"
     },
     {
       "path": "docs/reproduction.md",
       "bytes": 3735,
       "sha256": "ba4794b4902c1b0cb11c8f489c2056e926c89983bc79fc081d5f445c7d87bc5d"
+    },
+    {
+      "path": "evidence/github/implementation-ci.json",
+      "bytes": 561,
+      "sha256": "123c60f70702045a7bb8e047956c2538b22eed6359c2f7ed0e5c6d9c5adf46ec"
+    },
+    {
+      "path": "evidence/github/implementation-readback.json",
+      "bytes": 2180,
+      "sha256": "aadba2bd486074d20bc09c1468cabd69f2b752a99393e3d52c91efa6010ebde8"
     },
     {
       "path": "evidence/github/push-raw.txt",
@@ -452,7 +462,7 @@
     {
       "path": "evidence/implementation/package-receipt.json",
       "bytes": 640,
-      "sha256": "2fdfcc247289923ce788e2e954dc9cd47677a59ba12ce321657c6fe87194f2cc"
+      "sha256": "916b57c389e95c3fb522974a0759858a7ded772890060add255ee9f2b1a78df8"
     },
     {
       "path": "evidence/implementation/qa-report.json",
@@ -542,7 +552,7 @@
     {
       "path": "evidence/secret-scan.json",
       "bytes": 101,
-      "sha256": "9106c3e227ebfabb312301851eb3f4bfad20a871b8589a7f2338d2abff1f3c65"
+      "sha256": "a4abf492b69b4b7b631b3adcae61e040d0687b2cb9ca9dc5a03624beeda59b4d"
     },
     {
       "path": "evidence/source/source-inventory.json",
@@ -646,8 +656,8 @@
     },
     {
       "path": "IMPLEMENTATION-TASKS.tsv",
-      "bytes": 2632,
-      "sha256": "e27f0eeef3b8eafb89c04464362ef6cae5191d3fa94a292c2c850a424c69ad3e"
+      "bytes": 2629,
+      "sha256": "4654e4544441a6cf85afa4c9a69bfc0a7bbb112b3bf4f08cb41eff4f123e87f8"
     },
     {
       "path": "index.html",
@@ -975,5 +985,5 @@
       "sha256": "32e222b33e5ea623b773ceadd8fdb949198d88bc50a6d1546c24585645ae6709"
     }
   ],
-  "manifest_digest": "4e8fb4eb84a206ca5fabbe94229ce255db0f544c0f4ab8ce65d986f4d9b1e770"
+  "manifest_digest": "2955bbbda428a9546593e6e0a1ab2d671c200d2bd8a3ff765d592a09ba436f84"
 }

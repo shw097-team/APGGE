@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "run_id": 51124806660,
+  "head_sha": "8c139cf2b63a0afc8062fbeffa519694ec957e22",
+  "status": "completed",
+  "conclusion": "success",
+  "html_url": "https://github.com/shw097-team/APGGE/actions/runs/51124806660",
+  "steps": [
+    "Verify AMBP exact set: success",
+    "Reject every destructive mutation: success",
+    "Install locked dependencies: success",
+    "TypeScript and Vite production build: success",
+    "Unit tests: success",
+    "Chrome WebGL E2E: success",
+    "Upload structural, QA, and visual evidence: success"
+  ]
+}
