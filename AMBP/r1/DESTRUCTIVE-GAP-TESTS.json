@@ -417,7 +417,7 @@
       "expected_reason": "contract.evidence.schema.json.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "contract.evidence.schema.json.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{afc5091c-a92c-4917-9897-204d7c90942f}\\Temp\\apgge-M26-kn_kl9br\\repo\\AMBP\\contracts\\evidence.schema.json"
+        "contract.evidence.schema.json.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{a2fecfac-9c33-4284-bef9-d9a770bb400e}\\Temp\\apgge-M26-gh0qj8u6\\repo\\AMBP\\contracts\\evidence.schema.json"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -447,7 +447,7 @@
       "expected_reason": "openspec.specs/apgge/spec.md.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "openspec.specs/apgge/spec.md.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{afc5091c-a92c-4917-9897-204d7c90942f}\\Temp\\apgge-M28-s_hhawo9\\repo\\AMBP\\openspec\\changes\\build-apgge\\specs\\apgge\\spec.md"
+        "openspec.specs/apgge/spec.md.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{a2fecfac-9c33-4284-bef9-d9a770bb400e}\\Temp\\apgge-M28-bjlbtm39\\repo\\AMBP\\openspec\\changes\\build-apgge\\specs\\apgge\\spec.md"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -535,12 +535,12 @@
       "mutation_id": "M34",
       "name": "delete CI workflow",
       "target": ".github/workflows/validate.yml",
-      "before_sha256": "e611ae85c8d885dc8326d24eef68d25accaa350e451fb2756bebbdf0ed23a397",
+      "before_sha256": "62189a77f7f858bd47f8d4eb1d5a8ef3bee76a7b7bae86fdfa1069bb2ba33650",
       "after_sha256": "MISSING",
       "expected_reason": "ci.workflow.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "ci.workflow.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{afc5091c-a92c-4917-9897-204d7c90942f}\\Temp\\apgge-M34-kqfnbicl\\repo\\.github\\workflows\\validate.yml"
+        "ci.workflow.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{a2fecfac-9c33-4284-bef9-d9a770bb400e}\\Temp\\apgge-M34-mjh4wdgq\\repo\\.github\\workflows\\validate.yml"
       ],
       "observed_reason_match": true,
       "rejected": true,

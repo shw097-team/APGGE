@@ -1,0 +1,99 @@
+#!/usr/bin/env python3
+"""Package the built APGGE web deliverable and reproducible source archive."""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import zipfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "deliverables"
+EVIDENCE = ROOT / "evidence" / "implementation"
+
+
+def sha(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for chunk in iter(lambda: f.read(1024 * 1024), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def add_tree(zf: zipfile.ZipFile, base: Path, include: set[str] | None = None) -> int:
+    count = 0
+    for p in sorted(base.rglob("*")):
+        if not p.is_file() or p.is_symlink():
+            continue
+        rel = p.relative_to(base).as_posix()
+        if include is not None and rel not in include:
+            continue
+        zf.write(p, rel)
+        count += 1
+    return count
+
+
+def main() -> int:
+    dist = ROOT / "dist"
+    if not dist.is_dir() or not (dist / "index.html").is_file():
+        raise SystemExit("dist is missing; run npm run build first")
+    OUT.mkdir(parents=True, exist_ok=True)
+    EVIDENCE.mkdir(parents=True, exist_ok=True)
+
+    web_zip = OUT / "apgge-0.1.0-web.zip"
+    with zipfile.ZipFile(web_zip, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
+        web_files = add_tree(zf, dist)
+
+    source_zip = OUT / "apgge-0.1.0-source.zip"
+    source_items: list[Path] = []
+    for name in (
+        "package.json", "package-lock.json", "tsconfig.json", "vite.config.ts",
+        "vitest.config.ts", "index.html", "breakwater.html", "windforge.html",
+        "holdout.html", "README.md", "AGENTS.md", "IMPLEMENTATION-GOAL.md",
+        "IMPLEMENTATION-PLAN.md", "IMPLEMENTATION-TASKS.tsv", "IMPLEMENTATION-DAG.tsv",
+    ):
+        p = ROOT / name
+        if p.is_file():
+            source_items.append(p)
+    for folder, patterns in (
+        ("src", ("*",)),
+        ("public", ("*",)),
+        ("tests", ("*",)),
+        ("scripts", ("*.py",)),
+        ("docs", ("*.md",)),
+    ):
+        base = ROOT / folder
+        if base.is_dir():
+            for p in sorted(base.rglob("*")):
+                if p.is_file() and not p.is_symlink() and "/__pycache__/" not in p.as_posix():
+                    source_items.append(p)
+    with zipfile.ZipFile(source_zip, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
+        for p in source_items:
+            zf.write(p, p.relative_to(ROOT).as_posix())
+
+    packages = []
+    for p, kind, count in (
+        (web_zip, "playable-web-build", web_files),
+        (source_zip, "reproducible-source", len(source_items)),
+    ):
+        packages.append({
+            "kind": kind,
+            "path": p.relative_to(ROOT).as_posix(),
+            "bytes": p.stat().st_size,
+            "sha256": sha(p),
+            "files": count,
+        })
+    report = {
+        "schema_version": 1,
+        "version": "0.1.0",
+        "packages": packages,
+        "notes": "Web package is directly servable; source package rebuilds with npm ci && npm run qa.",
+    }
+    (EVIDENCE / "package-receipt.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps(report, ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

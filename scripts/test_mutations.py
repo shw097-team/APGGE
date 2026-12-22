@@ -293,7 +293,7 @@ def mutations() -> list[tuple[str, str, str, str, callable]]:
 
 def copy_repo(root: Path, dst: Path) -> None:
     def ignore(dirpath, names):
-        ignored = {".git", "__pycache__", ".pytest_cache"}
+        ignored = {".git", "__pycache__", ".pytest_cache", "node_modules", ".vite", "dist", "deliverables", "screenshots"}
         return [n for n in names if n in ignored]
 
     shutil.copytree(root, dst, ignore=ignore)

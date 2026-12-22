@@ -1,0 +1,16 @@
+task_id	stage	title	depends_on	owner	write_scope	expected	state
+I00	I0	Create full-implementation Goal/Plan/Task/DAG and dependency scaffold		Main	IMPLEMENTATION-*.md,IMPLEMENTATION-*.tsv,package.json,tsconfig.json,vite.config.ts,vitest.config.ts,src/ui/,*.html	npm install/build scaffold valid	DONE
+I01	I1	Implement engine core, materials, geometry, audio, input, runtime, HUD	I00	Main	src/engine/core.ts,src/engine/materials.ts,src/engine/geometry.ts,src/engine/audio.ts,src/engine/input.ts,src/engine/runtime.ts,src/ui/hud.ts,src/ui/styles.css	deterministic engine APIs compile	DONE
+I02	I1	Implement executable 60-PG recipe catalog	I00,E1	src/engine/recipes.ts,tests/unit/recipes.test.ts	60 capabilities with deterministic recipes	DONE
+I03	I2	Implement Breakwater pure state and unit tests	I00,G1	src/games/breakwater/state.ts,tests/unit/breakwater-state.test.ts	win/lose/retry/save tests green	DONE
+I04	I3	Implement Windforge pure state and unit tests	I00,G2	src/games/windforge/state.ts,tests/unit/windforge-state.test.ts	win/lose/retry/save tests green	DONE
+I05	I4	Implement Signal Vault pure state and unit tests	I00,G3	src/games/holdout/state.ts,tests/unit/holdout-state.test.ts	win/lose/retry/save tests green	DONE
+I06	I2	Breakwater 3D world, entry, procedural industrial scene, FPS/third-person loop	I01,I02,I03	Main	src/games/breakwater/world.ts,src/games/breakwater/main.ts	breakwater.html playable	DONE
+I07	I3	Windforge world, entry, distinct desert workshop and defense loop	I01,I02,I04	Main	src/games/windforge/world.ts,src/games/windforge/main.ts	windforge.html playable	DONE
+I08	I4	Signal Vault world, entry, distinct 2.5D tactics rendering	I01,I02,I05	Main	src/games/holdout/world.ts,src/games/holdout/main.ts	holdout.html playable	DONE
+I09	I5	Launcher menu, CSS, brand and navigation	I06,I07,I08	Main	index.html,src/main-menu.ts	all three games launch	DONE
+I10	I5	Unit tests full suite	I01,I02,I03,I04,I05	Main	tests/unit/	vitest exit 0	DONE
+I11	I5	Chrome E2E, screenshots, runtime metrics and negative checks	I06,I07,I08,I09	QA1,Main	tests/qa/e2e.mjs,evidence/implementation/	e2e exit 0 and PNG/JSON evidence	DONE
+I12	I5	Build production bundle and package deliverables	I10,I11	Main	dist/,scripts/package_apgge.py,evidence/implementation/build/	npm build + package hashes	DONE
+I13	I6	Update docs, traceability, delivery manifest, secret scan	I12	Main	README.md,docs/IMPLEMENTATION-REPORT.md,evidence/implementation/,DELIVERY-MANIFEST.json	all verifier/manifest/secret gates pass	DONE
+I14	I6	Commit, push, remote readback and CI success	I13	Main	evidence/github/	remote match + CI success	PENDING

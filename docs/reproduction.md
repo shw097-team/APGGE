@@ -2,6 +2,22 @@
 
 本指南重建 APGGE AMBP 的結構與證據；它不執行遊戲施工，也不宣告產品已驗收。
 
+## 0. APGGE 0.1.0 playable implementation
+
+```powershell
+npm ci
+npm run build
+npm run test:unit
+npm run test:e2e
+python -B scripts\package_apgge.py
+```
+
+Start `npm run preview` and open `http://127.0.0.1:4173/`. The three game
+routes are `/breakwater.html`, `/windforge.html` and `/holdout.html`. The E2E
+step requires Chrome/Chromium (`CHROME_PATH` may override the detected path)
+and writes screenshots, `qa-report.json`, runtime metrics and visual
+palette/edge/luminance checks under `evidence/implementation/`.
+
 ## 1. Environment
 
 - Owner-selected canonical control plane: `AES 0.11.0 / AMBP 2026.12.22-r12`

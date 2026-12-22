@@ -1,0 +1,11 @@
+
+> apgge@0.1.0 test:e2e
+> node tests/qa/e2e.mjs
+
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - `__dirname` (vite.config.ts:14:23). Use `import.meta.dirname` instead
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+Error: ASSERTION FAILED: W keyboard input moves the Breakwater player
+    at assert (file:///C:/Projects/Agent_Workspace/APGGE_Workspace/tests/qa/e2e.mjs:27:25)
+    at run (file:///C:/Projects/Agent_Workspace/APGGE_Workspace/tests/qa/e2e.mjs:126:5)
+    at async file:///C:/Projects/Agent_Workspace/APGGE_Workspace/tests/qa/e2e.mjs:352:3

@@ -16,25 +16,38 @@ jobs:
   verify:
     name: APGGE AMBP structural verification
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: "24"
+          cache: npm
       - name: Verify AMBP exact set
         run: |
           python3 -B scripts/verify_ambp.py --root . --out /tmp/apgge-verify.json
       - name: Reject every destructive mutation
         run: |
-          python3 -B scripts/test_mutations.py --root . --out /tmp/apgge-mutations.json
-      - name: Upload structural evidence
+          python3 -B scripts/test_mutations.py --root . --out AMBP/r1/DESTRUCTIVE-GAP-TESTS.json
+      - name: Install locked dependencies
+        run: npm ci --no-audit --no-fund
+      - name: TypeScript and Vite production build
+        run: npm run build
+      - name: Unit tests
+        run: npm run test:unit
+      - name: Chrome WebGL E2E
+        run: npm run test:e2e
+      - name: Upload structural, QA, and visual evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: apgge-structural-evidence
+          name: apgge-evidence
           path: |
             /tmp/apgge-verify.json
-            /tmp/apgge-mutations.json
+            AMBP/r1/DESTRUCTIVE-GAP-TESTS.json
+            evidence/implementation/
           if-no-files-found: error
           retention-days: 14
 

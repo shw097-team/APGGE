@@ -1,0 +1,30 @@
+{
+  "name": "apgge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "APGGE — Agentic Procedural Graphics Game Engine playable reference implementation",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test:unit": "vitest run",
+    "test:e2e": "node tests/qa/e2e.mjs",
+    "test": "npm run test:unit && npm run test:e2e",
+    "qa": "npm run build && npm run test:unit && npm run test:e2e"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@types/three": "0.188.0",
+    "playwright-core": "1.66.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.5",
+    "vitest": "5.1.2"
+  }
+}

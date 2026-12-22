@@ -8,7 +8,7 @@ import json
 import re
 from pathlib import Path
 
-EXCLUDE_DIRS = {".git", "__pycache__", ".pytest_cache"}
+EXCLUDE_DIRS = {".git", "__pycache__", ".pytest_cache", "node_modules", ".vite"}
 MAX_BYTES = 5 * 1024 * 1024
 TOKEN_PATTERNS = {
     "github_fine_grained_pat": re.compile(r"github_pat_[A-Za-z0-9_]{30,}"),

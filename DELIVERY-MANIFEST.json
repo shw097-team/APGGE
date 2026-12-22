@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "root_label": "APGGE",
-  "file_count": 106,
-  "total_bytes": 1982565,
+  "file_count": 194,
+  "total_bytes": 12537002,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
-      "bytes": 1382,
-      "sha256": "e611ae85c8d885dc8326d24eef68d25accaa350e451fb2756bebbdf0ed23a397"
+      "bytes": 1858,
+      "sha256": "62189a77f7f858bd47f8d4eb1d5a8ef3bee76a7b7bae86fdfa1069bb2ba33650"
     },
     {
       "path": ".gitignore",
-      "bytes": 47,
-      "sha256": "4775ddbb6cdf108218d2a45bedb026d75aee815cf7b55adcc77efdf679b78ca5"
+      "bytes": 68,
+      "sha256": "b9a933e6bb70394986ccd53bd25a6231e954e64f1694bfb36e4690d1cf3fcbfa"
     },
     {
       "path": "AGENTS.md",
@@ -232,7 +232,7 @@
     {
       "path": "AMBP/r1/DESTRUCTIVE-GAP-TESTS.json",
       "bytes": 28671,
-      "sha256": "c95cc0978cdf5d9fd84f98b3afc0beba3b04a5e80101ca5cad64e088b43958fd"
+      "sha256": "5fcd63646ebaa62a6ef62f4bbb79a9ca009ae22a27f0924dd807a274b044c4e6"
     },
     {
       "path": "AMBP/r1/DRIFT-AND-COVERAGE-AUDIT.md",
@@ -270,14 +270,134 @@
       "sha256": "da968509dad09eefc3263c6f6d9350999e3d9a977a317aab38d0d519f96f7323"
     },
     {
+      "path": "breakwater.html",
+      "bytes": 439,
+      "sha256": "0f3d81eccc264dbb139ce81f96fc11f1d3b971e1ad2a6307d160c76ab19fb875"
+    },
+    {
       "path": "DAG.tsv",
       "bytes": 1302,
       "sha256": "4e41188fe2aebec1b7be1210d1de81c97045dd119fc166a12a217972e6593d64"
     },
     {
+      "path": "deliverables/apgge-0.1.0-source.zip",
+      "bytes": 145148,
+      "sha256": "91c88d6e6441548c085a82342db741849a2c04d607cf0c8de0f0eae2b93f6243"
+    },
+    {
+      "path": "deliverables/apgge-0.1.0-web.zip",
+      "bytes": 864749,
+      "sha256": "3f8fa6d265e3bc6fa0c0e45b09a0bfe8979f0cfc74a7c4be45ee996efc785ba9"
+    },
+    {
+      "path": "dist/assets/breakwater-XM6KKiSN.js",
+      "bytes": 14276,
+      "sha256": "f924d1a453a88cb4c50b54b5f424cc7594393692fc9c01f213f531eff76d5ef9"
+    },
+    {
+      "path": "dist/assets/breakwater-XM6KKiSN.js.map",
+      "bytes": 54180,
+      "sha256": "22c1889892d43df9d0c84f0997dfb5c04b0d3e03b183413a449f23710b448145"
+    },
+    {
+      "path": "dist/assets/holdout-C6WGOsvh.js",
+      "bytes": 15895,
+      "sha256": "84a7a3ea6044ea662be36592e42e3933dfaae34fe4135f0ad65f4e2f076d0daa"
+    },
+    {
+      "path": "dist/assets/holdout-C6WGOsvh.js.map",
+      "bytes": 62313,
+      "sha256": "c51b3c24f4f5c9c7ff8188352df4ffba9f2dac4c94b4202ed0c690c2ab7dafb2"
+    },
+    {
+      "path": "dist/assets/hud-BWbT1ya6.js",
+      "bytes": 585299,
+      "sha256": "6e894cd0248bcae5dde81f743343361a696c028f24242ba8d080c66db4f4a142"
+    },
+    {
+      "path": "dist/assets/hud-BWbT1ya6.js.map",
+      "bytes": 3001341,
+      "sha256": "eb9ab82e742a3d9a143a4bd1e53fae34ccdba50704a6d94233a4c41af2109c96"
+    },
+    {
+      "path": "dist/assets/input-7RGIIwuX.js",
+      "bytes": 1420,
+      "sha256": "09c22ac7bd4ca62e9fdf003e06aa5ebcc30ec1e90172099fe8a75d30010a86db"
+    },
+    {
+      "path": "dist/assets/input-7RGIIwuX.js.map",
+      "bytes": 4807,
+      "sha256": "836d65b4b34017bbbd52ee36e042d92b19128d246f6414a429f96cfcd9a30238"
+    },
+    {
+      "path": "dist/assets/menu-DRSmLJYI.js",
+      "bytes": 27125,
+      "sha256": "270343aa7b9c5317188e03d68a7c26e411c8fb80537ce485d2998fe68da127f1"
+    },
+    {
+      "path": "dist/assets/menu-DRSmLJYI.js.map",
+      "bytes": 110600,
+      "sha256": "a603cb2fedc9dcb944e8d85667a3ca6e8562c0adebba751846e036477867ed57"
+    },
+    {
+      "path": "dist/assets/styles-Cdf2fijR.js",
+      "bytes": 648,
+      "sha256": "8240eef736600bab29785947ddd4fecac4dc02b550a440bd62df671bc959af42"
+    },
+    {
+      "path": "dist/assets/styles-CtvggMiF.css",
+      "bytes": 6664,
+      "sha256": "edd7a3de32b602952b935ac49f2e6ecf17ce92fa8e1fdbb7cd390c7e29be4ce0"
+    },
+    {
+      "path": "dist/assets/windforge-D8_h4KzX.js",
+      "bytes": 13468,
+      "sha256": "b932503bf6e0cafd114dfcad1808ef85e8f62d2ab1ccf0475a2bf29335d49968"
+    },
+    {
+      "path": "dist/assets/windforge-D8_h4KzX.js.map",
+      "bytes": 54204,
+      "sha256": "a7f20793a435cd1642cd87d564da8bb3c8218bc46b8b1f36ddcd22d59d6eca22"
+    },
+    {
+      "path": "dist/breakwater.html",
+      "bytes": 760,
+      "sha256": "a9e10dc05c369bf2e82e870f47b4435442ce02d5a25ee34ee41b873535ed4930"
+    },
+    {
+      "path": "dist/favicon.svg",
+      "bytes": 214,
+      "sha256": "6934ec9b79c7b0940aee89dda112831b3ddd35f1977a7400c89e5f8e5017aa17"
+    },
+    {
+      "path": "dist/holdout.html",
+      "bytes": 681,
+      "sha256": "5c782d9dfdb64f8cc9c9fb4abaf7cf8fe2555d98631167d99375e3ebd7f18774"
+    },
+    {
+      "path": "dist/index.html",
+      "bytes": 570,
+      "sha256": "611f19dd115e4545267a8d1e745ba365353a0551f26d6c94ca714770dcf958fa"
+    },
+    {
+      "path": "dist/PLAYABLE-README.txt",
+      "bytes": 705,
+      "sha256": "754f16341604f40fae5d934c0674ecedf4d089cac5d497dbc60bcabfc1777c77"
+    },
+    {
+      "path": "dist/windforge.html",
+      "bytes": 761,
+      "sha256": "59423160eaebf97754f0c92128096e3949965c1f3a58402d56271a11ec14d051"
+    },
+    {
+      "path": "docs/IMPLEMENTATION-REPORT.md",
+      "bytes": 8401,
+      "sha256": "badd5c1c254f84cb162011d533769d83f04d1bbb2dffdaba3b5545f0aa654ad8"
+    },
+    {
       "path": "docs/reproduction.md",
-      "bytes": 3219,
-      "sha256": "5b6d755480352bddc159ad06bd895fba4e38418c8d98d2c189b108795610d018"
+      "bytes": 3735,
+      "sha256": "ba4794b4902c1b0cb11c8f489c2056e926c89983bc79fc081d5f445c7d87bc5d"
     },
     {
       "path": "evidence/github/push-raw.txt",
@@ -288,6 +408,121 @@
       "path": "evidence/github/remote-readback.json",
       "bytes": 1434,
       "sha256": "18cc963559abfa621ca3e7d7d8b21db68abc8fa958b28b51fe220ac9e70de6f7"
+    },
+    {
+      "path": "evidence/implementation/build-final.txt",
+      "bytes": 1522,
+      "sha256": "c49f374b15d33c81fc9c48a29c5d7943efebf8abd159f8aa0b39360b8085cfca"
+    },
+    {
+      "path": "evidence/implementation/build-run-1.txt",
+      "bytes": 882,
+      "sha256": "c5363a58463780a717816c83ddf637ee00f6bff92cf15bcda77e5a8315e5ed12"
+    },
+    {
+      "path": "evidence/implementation/build-run-2.txt",
+      "bytes": 1829,
+      "sha256": "4b3ebbf2176e1382729e8c797afe7b16aaa533568a69ea8d55923f607e76013c"
+    },
+    {
+      "path": "evidence/implementation/build-run-3.txt",
+      "bytes": 1829,
+      "sha256": "1c6c107a3dbadd32b2ccf4801a67388881211c628534478a7215ab5e817e1e35"
+    },
+    {
+      "path": "evidence/implementation/build-run-4.txt",
+      "bytes": 1522,
+      "sha256": "f24086e456b94f712ddbd3d4ecb0113f888d442a297410300aadf68d62c26f58"
+    },
+    {
+      "path": "evidence/implementation/e2e-final.txt",
+      "bytes": 1019,
+      "sha256": "9059972a250c622b1670507c85038889214d08f60cec97bc912e93ce186e8353"
+    },
+    {
+      "path": "evidence/implementation/e2e-run-1.txt",
+      "bytes": 701,
+      "sha256": "e5782be3cea714c3a1027848a49c90a4e564622515d085e64d25df0797a7fa0e"
+    },
+    {
+      "path": "evidence/implementation/e2e-run-2.txt",
+      "bytes": 1017,
+      "sha256": "74aa7fed4432a8483c1629dd32b6d1e1fa4f8e7863aa29ef72b8c61a6c1d36f3"
+    },
+    {
+      "path": "evidence/implementation/package-receipt.json",
+      "bytes": 640,
+      "sha256": "2fdfcc247289923ce788e2e954dc9cd47677a59ba12ce321657c6fe87194f2cc"
+    },
+    {
+      "path": "evidence/implementation/qa-report.json",
+      "bytes": 16837,
+      "sha256": "b97ae5657e347302974be3ad611692a7a100611e7b7917b80f8d4dc03f43eba6"
+    },
+    {
+      "path": "evidence/implementation/red/unit-before-implementation.txt",
+      "bytes": 3077,
+      "sha256": "803a6c6ac5fae3567f6440247903cfb0a1017b865df0df89f9a17176dd9d5303"
+    },
+    {
+      "path": "evidence/implementation/review/reviewer-report.md",
+      "bytes": 3983,
+      "sha256": "926655d999e016d7cbe44c03ba4b3c9e15c6aad0a9d2f484571a1dd6c5a239ca"
+    },
+    {
+      "path": "evidence/implementation/screenshots/01-menu.png",
+      "bytes": 485281,
+      "sha256": "982d28d330f2aad32690376be38cbd7a1164dc7b902a1d0d93358d3180fdbede"
+    },
+    {
+      "path": "evidence/implementation/screenshots/02-breakwater-initial.png",
+      "bytes": 567532,
+      "sha256": "fe745f523fabc98ce21dcbcaae514ef6e7cfcfba0afdb49d0b4b4952eaf793cd"
+    },
+    {
+      "path": "evidence/implementation/screenshots/03-breakwater-mid.png",
+      "bytes": 249107,
+      "sha256": "dc250cae69946496c67260b07ea1d9877bc4d2b3ada9429c2b92df7127ab30ff"
+    },
+    {
+      "path": "evidence/implementation/screenshots/04-breakwater-win.png",
+      "bytes": 396548,
+      "sha256": "0f956db81161cbaf919028b116d18f67f469af06f7e1c2effadd2bf270b45b47"
+    },
+    {
+      "path": "evidence/implementation/screenshots/05-windforge-initial.png",
+      "bytes": 1003416,
+      "sha256": "9215256691c735141ee6743b3c0a02a964e2b150ca53b4a96c173d1290860aca"
+    },
+    {
+      "path": "evidence/implementation/screenshots/06-windforge-mid.png",
+      "bytes": 954234,
+      "sha256": "d4b43fcc09b42dc6696a9eb094498489a21318c62d0523cc74a2925c6e08f8a5"
+    },
+    {
+      "path": "evidence/implementation/screenshots/07-windforge-win.png",
+      "bytes": 545072,
+      "sha256": "439e54f7fb04fd20346257f1a72fef19e4c5269193aa9184d4b25493078d4f85"
+    },
+    {
+      "path": "evidence/implementation/screenshots/08-holdout-initial.png",
+      "bytes": 571685,
+      "sha256": "fdc13cfbc3d232621869019a125d4f150b17ac07df94d2d4a37752f4031981d6"
+    },
+    {
+      "path": "evidence/implementation/screenshots/09-holdout-win.png",
+      "bytes": 461364,
+      "sha256": "8edf8ba0f89f8f6679d344a831eaf87c67f2a3cf8aa05dc22d2999d0c30863d1"
+    },
+    {
+      "path": "evidence/implementation/unit-final.txt",
+      "bytes": 516,
+      "sha256": "6c78d2e1e0ad20d88428e524cafb8d94cac2b009e358a9130405a8f2fa877114"
+    },
+    {
+      "path": "evidence/implementation/unit-run-1.txt",
+      "bytes": 517,
+      "sha256": "e4fdb2e6a020e04104715e82bae1edc777c4f2c02a822ca3dfdc015f0595dd62"
     },
     {
       "path": "evidence/loop/bundle-info.txt",
@@ -307,7 +542,7 @@
     {
       "path": "evidence/secret-scan.json",
       "bytes": 101,
-      "sha256": "1c0900a7d84d126894ea2c48041002941e618139d89971b7ee5f12f11d9b08f2"
+      "sha256": "9106c3e227ebfabb312301851eb3f4bfad20a871b8589a7f2338d2abff1f3c65"
     },
     {
       "path": "evidence/source/source-inventory.json",
@@ -390,6 +625,36 @@
       "sha256": "f3d177d5c197cf00c461877b50e4ade3a2c2eddf5b1db964c84940b08733b841"
     },
     {
+      "path": "holdout.html",
+      "bytes": 437,
+      "sha256": "cc7ac3bfb1a20fa811108e87287c79f1f0b26ee271d793b3806d4865d63836d3"
+    },
+    {
+      "path": "IMPLEMENTATION-DAG.tsv",
+      "bytes": 200,
+      "sha256": "6c3bb914647eb406fdadcce8c456e97760e17bf2bd445ecdc1a71a2866d0f881"
+    },
+    {
+      "path": "IMPLEMENTATION-GOAL.md",
+      "bytes": 1341,
+      "sha256": "08a1c379463258f21c0431568f4fe22a94bdee969b3634aa0fe2140ed0e8c78a"
+    },
+    {
+      "path": "IMPLEMENTATION-PLAN.md",
+      "bytes": 1588,
+      "sha256": "844618a01c6c63f80364f53a6e25b0de26910e4cb690fac57b1edd8ca80d9a19"
+    },
+    {
+      "path": "IMPLEMENTATION-TASKS.tsv",
+      "bytes": 2632,
+      "sha256": "e27f0eeef3b8eafb89c04464362ef6cae5191d3fa94a292c2c850a424c69ad3e"
+    },
+    {
+      "path": "index.html",
+      "bytes": 395,
+      "sha256": "39505a68ba72ab12772d7e9cf438335e306e2d60bc042002c24eacff9f50468c"
+    },
+    {
       "path": "LICENSE-PENDING.md",
       "bytes": 819,
       "sha256": "e6c8cfabefe4f7b4305088bc82f5cb7f76e501203206b9a1d1d20a3c08387202"
@@ -435,14 +700,34 @@
       "sha256": "a5a1fab47d444b77b72f5d38dd8be4848d4652337c381a5d0704e8addf1daa17"
     },
     {
+      "path": "package-lock.json",
+      "bytes": 53475,
+      "sha256": "2eeb4a06f5df166efe1cf5ce1134a69bbb697c4065031f1dfb6922617325e712"
+    },
+    {
+      "path": "package.json",
+      "bytes": 822,
+      "sha256": "47101288a8aac1055da3cf8a6cb95d094768b4f3764e28b09e57c6e83ff85361"
+    },
+    {
       "path": "PLAN.md",
       "bytes": 3833,
       "sha256": "5448813ded7185d116bf460985246bed6b363aad6e53dc862ceddf85816631b7"
     },
     {
+      "path": "public/favicon.svg",
+      "bytes": 214,
+      "sha256": "6934ec9b79c7b0940aee89dda112831b3ddd35f1977a7400c89e5f8e5017aa17"
+    },
+    {
+      "path": "public/PLAYABLE-README.txt",
+      "bytes": 705,
+      "sha256": "754f16341604f40fae5d934c0674ecedf4d089cac5d497dbc60bcabfc1777c77"
+    },
+    {
       "path": "README.md",
-      "bytes": 2398,
-      "sha256": "0d00399fcc87a5e7182272b093d3ac7b4d5242e6cecba2f56e57ac1b06be57b5"
+      "bytes": 4560,
+      "sha256": "c1fc2c8b758dfa023143808b0317e27a0ba6bc2d3178779920cc83e5605523ff"
     },
     {
       "path": "scripts/build_ambp_artifacts.py",
@@ -451,8 +736,8 @@
     },
     {
       "path": "scripts/build_manifest.py",
-      "bytes": 3240,
-      "sha256": "f9a5016d333eafc42c9bd7594865f17e300ab0d77e4483a0339592e6c22a4901"
+      "bytes": 3265,
+      "sha256": "fd03ef6276fc79e6fca61f1ac25f9351cf40a083a34ec522165c11a6e4b1f6e8"
     },
     {
       "path": "scripts/build_openspec_spec.py",
@@ -471,18 +756,23 @@
     },
     {
       "path": "scripts/github_readback.py",
-      "bytes": 4805,
-      "sha256": "a9d83103b4bc906fb28564be2d15c6e29a065acdd183f9f2dac36c85ea77cd5f"
+      "bytes": 5881,
+      "sha256": "99ecc79b8a06b56ba2e7b9871bfe9445f6ad9fa85312203af0fc1f084c7f53aa"
+    },
+    {
+      "path": "scripts/package_apgge.py",
+      "bytes": 3326,
+      "sha256": "c89682df5f288296da85ca84376234b3bda907c5d1a3bd66e33d4fec67bad542"
     },
     {
       "path": "scripts/secret_scan.py",
-      "bytes": 2850,
-      "sha256": "f5da299639f99b85e6a5eb6898c1b677fd90ad2e30fc60ee3167ac6ef927334a"
+      "bytes": 2875,
+      "sha256": "144798ca549cd0ee43b73bfac0572477c89cb8fe1c1bee914796005cd643a210"
     },
     {
       "path": "scripts/test_mutations.py",
-      "bytes": 18666,
-      "sha256": "54c84e984f7603df950a0042ef13f411533750702efb95c8623ae07c444c1476"
+      "bytes": 18730,
+      "sha256": "0576e7df0d75b8fa136cb5b4ce70dd68e392244ee5cfa47dd31a4312181e66b3"
     },
     {
       "path": "scripts/verify_ambp.py",
@@ -505,9 +795,159 @@
       "sha256": "f726ee473565b0de230094754bf2047472dc1fb5030faf7cfe789d4e38ea802d"
     },
     {
+      "path": "src/engine/audio.ts",
+      "bytes": 4792,
+      "sha256": "8ba09ccb025561ae10c43e86fb60c4f27c69f7a9c33c32d04ec05355bbdf95c6"
+    },
+    {
+      "path": "src/engine/core.ts",
+      "bytes": 2054,
+      "sha256": "2e62541dfa93454f4869479f406e3fbc84e7666824e59b889cfb65f0ec2443fc"
+    },
+    {
+      "path": "src/engine/geometry.ts",
+      "bytes": 12727,
+      "sha256": "a6d2cd84f80de1e8e1fd002f08b6e933180301f36fc13ab8c1406038fbdad3f5"
+    },
+    {
+      "path": "src/engine/input.ts",
+      "bytes": 2843,
+      "sha256": "9ed42a326a7795dc176c6eb5b4981217901c010686a9541e895aaaf73730f5cc"
+    },
+    {
+      "path": "src/engine/materials.ts",
+      "bytes": 7175,
+      "sha256": "949fc2418285d515a12eca058ed24a8e64b2b2ed874ea20bab8bb917cf651a4c"
+    },
+    {
+      "path": "src/engine/recipes.ts",
+      "bytes": 61909,
+      "sha256": "bc7467acf5f157ac478ff74c868fe260c378023b2773fcd57ef87b37a8316f34"
+    },
+    {
+      "path": "src/engine/runtime.ts",
+      "bytes": 3286,
+      "sha256": "b2b27d7f0a420a96b4b2ec4a44f5697cf6cfccb35edacfb125009aa6c00bc139"
+    },
+    {
+      "path": "src/games/breakwater/main.ts",
+      "bytes": 247,
+      "sha256": "7e878eb2b8148d9661f29de3ebbf0f6d58ad5bf9930a061e234a67f17d810fba"
+    },
+    {
+      "path": "src/games/breakwater/state.ts",
+      "bytes": 7077,
+      "sha256": "5348f34a686838fcc25fa100baa13cc427991e34204d5aaca428c709eb66e928"
+    },
+    {
+      "path": "src/games/breakwater/world.ts",
+      "bytes": 22952,
+      "sha256": "4cdd7b3e8a9bd994101a4901c22d757a9475f8df788351576db403cd3d7e9e3f"
+    },
+    {
+      "path": "src/games/holdout/main.ts",
+      "bytes": 241,
+      "sha256": "2d30284370b8d9aa7d8ac14692fe8ce01ad172cd49d4e26b310cc521bd4bfa14"
+    },
+    {
+      "path": "src/games/holdout/state.ts",
+      "bytes": 15321,
+      "sha256": "fc931f8dde8a60032dca5a01c743106cf3d00f278f0040ab77bfe95edeb15211"
+    },
+    {
+      "path": "src/games/holdout/world.ts",
+      "bytes": 20333,
+      "sha256": "ba5dd929df9ba6cf812b92c3ba74206e85d6bac85594eb2a5bfedd95ab85ca96"
+    },
+    {
+      "path": "src/games/windforge/main.ts",
+      "bytes": 245,
+      "sha256": "889a7cfea9997eb853bc6137e65bb5eaebd060cc8fb7af4dcb0d2dd4ee7cdbea"
+    },
+    {
+      "path": "src/games/windforge/state.ts",
+      "bytes": 13261,
+      "sha256": "d7b37139b076e5e535250a4906f7196bfb7e828c50add56a2ba9e5aedcd24469"
+    },
+    {
+      "path": "src/games/windforge/world.ts",
+      "bytes": 17566,
+      "sha256": "986ff889005adc4147560d38b6c4c672134d3721a783e6a3c369d384108e68e2"
+    },
+    {
+      "path": "src/main-menu.ts",
+      "bytes": 3923,
+      "sha256": "e6faca751a84bf7d57c961e5c4360f99b90b06a9efe5f6195ec6a164ac44f33f"
+    },
+    {
+      "path": "src/ui/hud.ts",
+      "bytes": 4322,
+      "sha256": "987d460c3828d37a87ed16f365508d509fea9c935a66dd563f2e7021bb365550"
+    },
+    {
+      "path": "src/ui/styles.css",
+      "bytes": 8300,
+      "sha256": "3a8bcb029b641be78f9f15aa1e4e67599673dc446c7550b1bc23fd32a4af1943"
+    },
+    {
+      "path": "src/vite-env.d.ts",
+      "bytes": 63,
+      "sha256": "67ba1f5b1f143fc83aaae9454c491d181061a1e1feff96966887dc45c117d694"
+    },
+    {
       "path": "task-list.tsv",
       "bytes": 2724,
       "sha256": "88d9f0d67d47861df3136cc2d235cedb8d67c9235863104d06ff404d8d83989e"
+    },
+    {
+      "path": "tests/qa/e2e.mjs",
+      "bytes": 18241,
+      "sha256": "8cd1b3e64c8bd4fffdbf9f919ddf5bbe63672f3c55e9ed76ec1cb7a71dd79e99"
+    },
+    {
+      "path": "tests/unit/breakwater-state.test.ts",
+      "bytes": 2287,
+      "sha256": "58d804a9d11b37312ecb76110aff6f9751ad46c2449b5e3e25234153b598f7f9"
+    },
+    {
+      "path": "tests/unit/core.test.ts",
+      "bytes": 1139,
+      "sha256": "709108fea692dcfd1d801e50011288c25f668aaa947f02e035147e89247c2a23"
+    },
+    {
+      "path": "tests/unit/holdout-state.test.ts",
+      "bytes": 3022,
+      "sha256": "67646eaefd0b28ecddaeebda795e2797e24ce0475749252f7fc150ac9ead0b6e"
+    },
+    {
+      "path": "tests/unit/recipes.test.ts",
+      "bytes": 1600,
+      "sha256": "c44fea13c186f965308ed6de3474c1d8fc3ade7415ccd088e1e10181e3215943"
+    },
+    {
+      "path": "tests/unit/windforge-state.test.ts",
+      "bytes": 3362,
+      "sha256": "f47843dddafec8e7ac18ffb94a53f902e66e325c7fad8d5a3cb64e7ed577e0a8"
+    },
+    {
+      "path": "tsconfig.json",
+      "bytes": 528,
+      "sha256": "725cdf9a7d32e728d8ffa153e618541a59b060dfa0fccad4326ddf2968a40eec"
+    },
+    {
+      "path": "vite.config.ts",
+      "bytes": 670,
+      "sha256": "1432aaa0cd143619467577f59bee0658c2a29bb961867c6b8bf07a3dff95587d"
+    },
+    {
+      "path": "vitest.config.ts",
+      "bytes": 213,
+      "sha256": "dae4fe3ebef4f9e9a34dc03b0d659a4f34608e19ebe87c62723d52f2eb827c2c"
+    },
+    {
+      "path": "windforge.html",
+      "bytes": 440,
+      "sha256": "b7a12d879902b84f0e281cc4edbbcd0e876f317edc8960053b2989fef0bdfc6c"
     },
     {
       "path": "workstreams/A1-blueprint-extract.md",
@@ -535,5 +975,5 @@
       "sha256": "32e222b33e5ea623b773ceadd8fdb949198d88bc50a6d1546c24585645ae6709"
     }
   ],
-  "manifest_digest": "059860477872c582da3e1726e2b8f42b18d36750cbf6c2e08084717b8c0af4d2"
+  "manifest_digest": "4e8fb4eb84a206ca5fabbe94229ce255db0f544c0f4ab8ce65d986f4d9b1e770"
 }

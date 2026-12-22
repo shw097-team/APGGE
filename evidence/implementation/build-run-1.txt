@@ -1,0 +1,11 @@
+
+> apgge@0.1.0 build
+> tsc --noEmit && vite build
+
+src/games/breakwater/main.ts(1,8): error TS2882: Cannot find module or type declarations for side-effect import of '../../ui/styles.css'.
+src/games/breakwater/state.ts(255,7): error TS18046: 'candidate.breakers' is of type 'unknown'.
+src/games/breakwater/state.ts(256,7): error TS18046: 'candidate.breakers' is of type 'unknown'.
+src/games/breakwater/state.ts(257,7): error TS18046: 'candidate.breakers' is of type 'unknown'.
+src/games/holdout/main.ts(1,8): error TS2882: Cannot find module or type declarations for side-effect import of '../../ui/styles.css'.
+src/games/windforge/main.ts(1,8): error TS2882: Cannot find module or type declarations for side-effect import of '../../ui/styles.css'.
+src/main-menu.ts(1,8): error TS2882: Cannot find module or type declarations for side-effect import of './ui/styles.css'.

@@ -1,0 +1,53 @@
+
+> apgge@0.1.0 test:e2e
+> node tests/qa/e2e.mjs
+
+{
+  "verdict": "PASS",
+  "assertions": 62,
+  "screenshots": 9,
+  "games": {
+    "breakwater": {
+      "status": "won",
+      "metrics": {
+        "fps": 3.9,
+        "frames": 48,
+        "elapsed": 4.72,
+        "triangles": 5726,
+        "calls": 8,
+        "points": 1200,
+        "lines": 0,
+        "width": 1440,
+        "height": 900
+      }
+    },
+    "windforge": {
+      "status": "won",
+      "metrics": {
+        "fps": 2.7,
+        "frames": 94,
+        "elapsed": 8.13,
+        "triangles": 4864,
+        "calls": 41,
+        "points": 800,
+        "lines": 0,
+        "width": 1440,
+        "height": 900
+      }
+    },
+    "holdout": {
+      "status": "won",
+      "metrics": {
+        "fps": 4.3,
+        "frames": 44,
+        "elapsed": 4.06,
+        "triangles": 6660,
+        "calls": 59,
+        "points": 900,
+        "lines": 0,
+        "width": 1440,
+        "height": 900
+      }
+    }
+  }
+}

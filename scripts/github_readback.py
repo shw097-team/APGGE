@@ -31,6 +31,10 @@ def sha256(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
+def git_blob_sha(data: bytes) -> str:
+    return hashlib.sha1(f"blob {len(data)}\0".encode("utf-8") + data).hexdigest()
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--credential-file", type=Path, required=True)
@@ -67,6 +71,15 @@ def main() -> int:
         "AMBP/acceptance/cases.tsv",
         "evidence/loop/verify-raw.json",
         "scripts/verify_ambp.py",
+        "index.html",
+        "breakwater.html",
+        "windforge.html",
+        "holdout.html",
+        "dist/index.html",
+        "evidence/implementation/qa-report.json",
+        "deliverables/apgge-0.1.0-web.zip",
+        "package-lock.json",
+        "src/engine/recipes.ts",
     ]
     local_tracked = []
     git_index = root / ".git" / "index"
@@ -90,14 +103,28 @@ def main() -> int:
         "local_master_sha256": sha256(local_master.read_bytes()),
         "remote_master_sha256": sha256(remote_master_bytes),
         "master_byte_match": local_master.read_bytes() == remote_master_bytes,
+        "key_git_blob_matches": {},
         "note": "Readback performed after push; this evidence file may be committed in a later commit than verified_commit_sha.",
     }
+    key_files = [
+        "index.html", "breakwater.html", "windforge.html", "holdout.html",
+        "dist/index.html", "evidence/implementation/qa-report.json",
+        "deliverables/apgge-0.1.0-web.zip", "deliverables/apgge-0.1.0-source.zip",
+        "package-lock.json", "src/engine/recipes.ts", "docs/IMPLEMENTATION-REPORT.md",
+    ]
+    tree_sha = {x["path"]: x["sha"] for x in blobs}
+    for rel in key_files:
+        p = root / rel
+        report["key_git_blob_matches"][rel] = bool(
+            p.is_file() and tree_sha.get(rel) == git_blob_sha(p.read_bytes())
+        )
     all_ok = (
         report["private"] is False
         and all(report["required_paths_present"].values())
         and report["bundle_byte_match"]
         and report["bundle_digest_match"]
         and report["master_byte_match"]
+        and all(report["key_git_blob_matches"].values())
     )
     report["verdict"] = "REMOTE_MATCH" if all_ok else "REMOTE_MISMATCH"
     out = args.out if args.out.is_absolute() else root / args.out

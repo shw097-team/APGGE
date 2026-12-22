@@ -8,7 +8,7 @@ import hashlib
 import json
 from pathlib import Path
 
-EXCLUDE_DIRS = {".git", "__pycache__", ".pytest_cache", ".deps"}
+EXCLUDE_DIRS = {".git", "__pycache__", ".pytest_cache", ".deps", "node_modules", ".vite"}
 EXCLUDE_FILES = {"DELIVERY-MANIFEST.json"}
 
 

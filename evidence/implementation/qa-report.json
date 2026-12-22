@@ -1,0 +1,671 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-12-22T17:28:18.018Z",
+  "base_url": "http://127.0.0.1:4173",
+  "chrome_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "verdict": "PASS",
+  "assertions": [
+    {
+      "ok": true,
+      "message": "menu exposes three games"
+    },
+    {
+      "ok": true,
+      "message": "menu exposes 60 executable PG recipes"
+    },
+    {
+      "ok": true,
+      "message": "menu renders three cards"
+    },
+    {
+      "ok": true,
+      "message": "01-menu.png screenshot is non-empty (485281 bytes)"
+    },
+    {
+      "ok": true,
+      "message": "01-menu.png has real visual palette variety (252)"
+    },
+    {
+      "ok": true,
+      "message": "01-menu.png is not a blank/flat frame (std=42.3)"
+    },
+    {
+      "ok": true,
+      "message": "01-menu.png has visible geometry/UI edges (18.4)"
+    },
+    {
+      "ok": true,
+      "message": "breakwater entry active"
+    },
+    {
+      "ok": true,
+      "message": "02-breakwater-initial.png screenshot is non-empty (567532 bytes)"
+    },
+    {
+      "ok": true,
+      "message": "02-breakwater-initial.png has real visual palette variety (195)"
+    },
+    {
+      "ok": true,
+      "message": "02-breakwater-initial.png is not a blank/flat frame (std=33.5)"
+    },
+    {
+      "ok": true,
+      "message": "02-breakwater-initial.png has visible geometry/UI edges (9.09)"
+    },
+    {
+      "ok": true,
+      "message": "W keyboard input moves the Breakwater player"
+    },
+    {
+      "ok": true,
+      "message": "Breakwater save/load API is fail-closed"
+    },
+    {
+      "ok": true,
+      "message": "Breakwater hazard damages stability through live update loop"
+    },
+    {
+      "ok": true,
+      "message": "Breakwater collects first energy cell"
+    },
+    {
+      "ok": true,
+      "message": "Breakwater HUD save/load restores checkpoint"
+    },
+    {
+      "ok": true,
+      "message": "Breakwater repairs two grid breakers"
+    },
+    {
+      "ok": true,
+      "message": "03-breakwater-mid.png screenshot is non-empty (249107 bytes)"
+    },
+    {
+      "ok": true,
+      "message": "03-breakwater-mid.png has real visual palette variety (155)"
+    },
+    {
+      "ok": true,
+      "message": "03-breakwater-mid.png is not a blank/flat frame (std=93.6)"
+    },
+    {
+      "ok": true,
+      "message": "03-breakwater-mid.png has visible geometry/UI edges (8.09)"
+    },
+    {
+      "ok": true,
+      "message": "Breakwater reaches won state through real interactions"
+    },
+    {
+      "ok": true,
+      "message": "Breakwater all breakers repaired and gate opened"
+    },
+    {
+      "ok": true,
+      "message": "04-breakwater-win.png screenshot is non-empty (396548 bytes)"
+    },
+    {
+      "ok": true,
+      "message": "04-breakwater-win.png has real visual palette variety (64)"
+    },
+    {
+      "ok": true,
+      "message": "04-breakwater-win.png is not a blank/flat frame (std=18.7)"
+    },
+    {
+      "ok": true,
+      "message": "04-breakwater-win.png has visible geometry/UI edges (5)"
+    },
+    {
+      "ok": true,
+      "message": "Breakwater renders real Three.js geometry"
+    },
+    {
+      "ok": true,
+      "message": "windforge entry active"
+    },
+    {
+      "ok": true,
+      "message": "05-windforge-initial.png screenshot is non-empty (1003416 bytes)"
+    },
+    {
+      "ok": true,
+      "message": "05-windforge-initial.png has real visual palette variety (232)"
+    },
+    {
+      "ok": true,
+      "message": "05-windforge-initial.png is not a blank/flat frame (std=45.8)"
+    },
+    {
+      "ok": true,
+      "message": "05-windforge-initial.png has visible geometry/UI edges (13.52)"
+    },
+    {
+      "ok": true,
+      "message": "D keyboard input moves the Windforge mech"
+    },
+    {
+      "ok": true,
+      "message": "Windforge save/load API is fail-closed"
+    },
+    {
+      "ok": true,
+      "message": "06-windforge-mid.png screenshot is non-empty (954234 bytes)"
+    },
+    {
+      "ok": true,
+      "message": "06-windforge-mid.png has real visual palette variety (190)"
+    },
+    {
+      "ok": true,
+      "message": "06-windforge-mid.png is not a blank/flat frame (std=48.7)"
+    },
+    {
+      "ok": true,
+      "message": "06-windforge-mid.png has visible geometry/UI edges (11.53)"
+    },
+    {
+      "ok": true,
+      "message": "Windforge completes three waves (status=won, cleared=3)"
+    },
+    {
+      "ok": true,
+      "message": "07-windforge-win.png screenshot is non-empty (545072 bytes)"
+    },
+    {
+      "ok": true,
+      "message": "07-windforge-win.png has real visual palette variety (67)"
+    },
+    {
+      "ok": true,
+      "message": "07-windforge-win.png is not a blank/flat frame (std=19.7)"
+    },
+    {
+      "ok": true,
+      "message": "07-windforge-win.png has visible geometry/UI edges (5.56)"
+    },
+    {
+      "ok": true,
+      "message": "Windforge renders real Three.js geometry"
+    },
+    {
+      "ok": true,
+      "message": "holdout entry active"
+    },
+    {
+      "ok": true,
+      "message": "08-holdout-initial.png screenshot is non-empty (571685 bytes)"
+    },
+    {
+      "ok": true,
+      "message": "08-holdout-initial.png has real visual palette variety (158)"
+    },
+    {
+      "ok": true,
+      "message": "08-holdout-initial.png is not a blank/flat frame (std=21.7)"
+    },
+    {
+      "ok": true,
+      "message": "08-holdout-initial.png has visible geometry/UI edges (8.9)"
+    },
+    {
+      "ok": true,
+      "message": "Signal Vault save/load API is fail-closed"
+    },
+    {
+      "ok": true,
+      "message": "Signal Vault rejects non-adjacent move"
+    },
+    {
+      "ok": true,
+      "message": "Signal Vault adjacent move spends one AP"
+    },
+    {
+      "ok": true,
+      "message": "Signal Vault captures three relays (status=won, relays=3/3)"
+    },
+    {
+      "ok": true,
+      "message": "09-holdout-win.png screenshot is non-empty (461364 bytes)"
+    },
+    {
+      "ok": true,
+      "message": "09-holdout-win.png has real visual palette variety (56)"
+    },
+    {
+      "ok": true,
+      "message": "09-holdout-win.png is not a blank/flat frame (std=18.1)"
+    },
+    {
+      "ok": true,
+      "message": "09-holdout-win.png has visible geometry/UI edges (5.15)"
+    },
+    {
+      "ok": true,
+      "message": "Signal Vault renders real Three.js geometry"
+    },
+    {
+      "ok": true,
+      "message": "no uncaught page errors across all games"
+    },
+    {
+      "ok": true,
+      "message": "no browser console errors across all games"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "screenshots": [
+    {
+      "name": "01-menu.png",
+      "file": "evidence/implementation/screenshots/01-menu.png",
+      "bytes": 485281,
+      "visual": {
+        "distinct_colors_12bit": 252,
+        "mean_luma": 29.8,
+        "std_luma": 42.3,
+        "edge_energy": 18.4,
+        "bright_fraction": 0.032
+      }
+    },
+    {
+      "name": "02-breakwater-initial.png",
+      "file": "evidence/implementation/screenshots/02-breakwater-initial.png",
+      "bytes": 567532,
+      "visual": {
+        "distinct_colors_12bit": 195,
+        "mean_luma": 49.3,
+        "std_luma": 33.5,
+        "edge_energy": 9.09,
+        "bright_fraction": 0.006
+      }
+    },
+    {
+      "name": "03-breakwater-mid.png",
+      "file": "evidence/implementation/screenshots/03-breakwater-mid.png",
+      "bytes": 249107,
+      "visual": {
+        "distinct_colors_12bit": 155,
+        "mean_luma": 104.1,
+        "std_luma": 93.6,
+        "edge_energy": 8.09,
+        "bright_fraction": 0.334
+      }
+    },
+    {
+      "name": "04-breakwater-win.png",
+      "file": "evidence/implementation/screenshots/04-breakwater-win.png",
+      "bytes": 396548,
+      "visual": {
+        "distinct_colors_12bit": 64,
+        "mean_luma": 21.5,
+        "std_luma": 18.7,
+        "edge_energy": 5,
+        "bright_fraction": 0.004
+      }
+    },
+    {
+      "name": "05-windforge-initial.png",
+      "file": "evidence/implementation/screenshots/05-windforge-initial.png",
+      "bytes": 1003416,
+      "visual": {
+        "distinct_colors_12bit": 232,
+        "mean_luma": 101.4,
+        "std_luma": 45.8,
+        "edge_energy": 13.52,
+        "bright_fraction": 0.018
+      }
+    },
+    {
+      "name": "06-windforge-mid.png",
+      "file": "evidence/implementation/screenshots/06-windforge-mid.png",
+      "bytes": 954234,
+      "visual": {
+        "distinct_colors_12bit": 190,
+        "mean_luma": 98.2,
+        "std_luma": 48.7,
+        "edge_energy": 11.53,
+        "bright_fraction": 0.008
+      }
+    },
+    {
+      "name": "07-windforge-win.png",
+      "file": "evidence/implementation/screenshots/07-windforge-win.png",
+      "bytes": 545072,
+      "visual": {
+        "distinct_colors_12bit": 67,
+        "mean_luma": 37.1,
+        "std_luma": 19.7,
+        "edge_energy": 5.56,
+        "bright_fraction": 0.003
+      }
+    },
+    {
+      "name": "08-holdout-initial.png",
+      "file": "evidence/implementation/screenshots/08-holdout-initial.png",
+      "bytes": 571685,
+      "visual": {
+        "distinct_colors_12bit": 158,
+        "mean_luma": 15.3,
+        "std_luma": 21.7,
+        "edge_energy": 8.9,
+        "bright_fraction": 0.002
+      }
+    },
+    {
+      "name": "09-holdout-win.png",
+      "file": "evidence/implementation/screenshots/09-holdout-win.png",
+      "bytes": 461364,
+      "visual": {
+        "distinct_colors_12bit": 56,
+        "mean_luma": 13.6,
+        "std_luma": 18.1,
+        "edge_energy": 5.15,
+        "bright_fraction": 0.003
+      }
+    }
+  ],
+  "games": {
+    "breakwater": {
+      "state": {
+        "status": "won",
+        "stability": 88,
+        "timeRemaining": 297,
+        "cells": 0,
+        "breakers": [
+          true,
+          true,
+          true
+        ],
+        "gateOpen": true,
+        "score": 830,
+        "steps": 12,
+        "seed": 20261223,
+        "events": [
+          "ticked:1",
+          "ticked:1",
+          "damaged:6",
+          "damaged:6",
+          "cell-collected",
+          "breaker-repaired:0",
+          "cell-collected",
+          "breaker-repaired:1",
+          "ticked:1",
+          "cell-collected",
+          "breaker-repaired:2",
+          "gate-opened",
+          "extraction-reached"
+        ]
+      },
+      "metrics": {
+        "fps": 3.9,
+        "frames": 48,
+        "elapsed": 4.72,
+        "triangles": 5726,
+        "calls": 8,
+        "points": 1200,
+        "lines": 0,
+        "width": 1440,
+        "height": 900
+      }
+    },
+    "windforge": {
+      "state": {
+        "status": "won",
+        "seed": 40271,
+        "player": {
+          "x": -1.987798,
+          "z": 12.060543
+        },
+        "energy": 6,
+        "coreIntegrity": 100,
+        "wave": 3,
+        "wavesCleared": 3,
+        "maxWaves": 3,
+        "elapsed": 5.6328,
+        "spawnCooldown": 0,
+        "ore": [
+          {
+            "id": "ore-1",
+            "x": 5.618783,
+            "z": 1.725817,
+            "collected": true
+          },
+          {
+            "id": "ore-2",
+            "x": 3.962312,
+            "z": 2.843757,
+            "collected": true
+          },
+          {
+            "id": "ore-3",
+            "x": 1.518857,
+            "z": 6.162549,
+            "collected": true
+          },
+          {
+            "id": "ore-4",
+            "x": -0.11329,
+            "z": 5.167711,
+            "collected": true
+          },
+          {
+            "id": "ore-5",
+            "x": -2.546393,
+            "z": 4.343494,
+            "collected": true
+          },
+          {
+            "id": "ore-6",
+            "x": -4.548047,
+            "z": 2.228882,
+            "collected": true
+          },
+          {
+            "id": "ore-7",
+            "x": -4.349431,
+            "z": -0.768239,
+            "collected": true
+          },
+          {
+            "id": "ore-8",
+            "x": -4.101048,
+            "z": -3.893495,
+            "collected": true
+          },
+          {
+            "id": "ore-9",
+            "x": -1.844992,
+            "z": -5.834405,
+            "collected": true
+          },
+          {
+            "id": "ore-10",
+            "x": 0.333417,
+            "z": -4.727824,
+            "collected": true
+          },
+          {
+            "id": "ore-11",
+            "x": 2.751529,
+            "z": -4.347553,
+            "collected": true
+          },
+          {
+            "id": "ore-12",
+            "x": 5.272231,
+            "z": -1.383672,
+            "collected": true
+          }
+        ],
+        "enemies": [
+          {
+            "id": "enemy-1-1",
+            "x": 12.378864,
+            "z": -2.041683,
+            "hp": 0,
+            "active": false
+          },
+          {
+            "id": "enemy-2-2",
+            "x": -9.156403,
+            "z": -8.609981,
+            "hp": 0,
+            "active": false
+          },
+          {
+            "id": "enemy-3-3",
+            "x": -1.987798,
+            "z": 12.060543,
+            "hp": 0,
+            "active": false
+          }
+        ],
+        "score": 2620,
+        "events": [
+          "ore:ore-1:collected",
+          "ore:ore-2:collected",
+          "ore:ore-3:collected",
+          "ore:ore-4:collected",
+          "ore:ore-5:collected",
+          "ore:ore-6:collected",
+          "ore:ore-7:collected",
+          "ore:ore-8:collected",
+          "ore:ore-9:collected",
+          "ore:ore-10:collected",
+          "ore:ore-11:collected",
+          "ore:ore-12:collected",
+          "wave:1:spawned",
+          "pulse:hit:enemy-1-1",
+          "enemy:defeated:enemy-1-1",
+          "wave:1:cleared",
+          "wave:2:spawned",
+          "pulse:hit:enemy-2-2",
+          "pulse:hit:enemy-2-2",
+          "enemy:defeated:enemy-2-2",
+          "wave:2:cleared",
+          "wave:3:spawned",
+          "pulse:hit:enemy-3-3",
+          "pulse:hit:enemy-3-3",
+          "pulse:hit:enemy-3-3",
+          "enemy:defeated:enemy-3-3",
+          "wave:3:cleared",
+          "game:won"
+        ]
+      },
+      "metrics": {
+        "fps": 2.7,
+        "frames": 94,
+        "elapsed": 8.13,
+        "triangles": 4864,
+        "calls": 41,
+        "points": 800,
+        "lines": 0,
+        "width": 1440,
+        "height": 900
+      }
+    },
+    "holdout": {
+      "state": {
+        "status": "won",
+        "seed": 8089,
+        "turn": 7,
+        "maxTurns": 12,
+        "health": 88,
+        "actionPoints": 1,
+        "player": {
+          "x": 3,
+          "y": 4
+        },
+        "relays": [
+          {
+            "id": "relay-1",
+            "x": 3,
+            "y": 4,
+            "captured": true
+          },
+          {
+            "id": "relay-2",
+            "x": 0,
+            "y": 3,
+            "captured": true
+          },
+          {
+            "id": "relay-3",
+            "x": 1,
+            "y": 4,
+            "captured": true
+          }
+        ],
+        "enemies": [
+          {
+            "id": "enemy-1",
+            "x": 0,
+            "y": 4,
+            "hp": 0,
+            "active": false
+          },
+          {
+            "id": "enemy-2",
+            "x": 1,
+            "y": 4,
+            "hp": 0,
+            "active": false
+          },
+          {
+            "id": "enemy-3",
+            "x": 2,
+            "y": 3,
+            "hp": 0,
+            "active": false
+          }
+        ],
+        "score": 375,
+        "events": [
+          "Turn 1: moved to (1, 2).",
+          "Turn 1: moved to (0, 2).",
+          "Turn 1 ended.",
+          "Enemy enemy-1 advanced to (1, 4).",
+          "Enemy enemy-2 advanced to (3, 4).",
+          "Enemy enemy-3 advanced to (3, 1).",
+          "Turn 2: moved to (0, 3).",
+          "Turn 2: relay-2 captured (1/3).",
+          "Turn 2 ended.",
+          "Enemy enemy-1 advanced to (0, 4).",
+          "Enemy enemy-2 advanced to (2, 4).",
+          "Enemy enemy-3 advanced to (2, 1).",
+          "Turn 3: enemy-1 neutralized.",
+          "Turn 3: moved to (1, 3).",
+          "Turn 3 ended.",
+          "Enemy enemy-2 advanced to (1, 4).",
+          "Enemy enemy-3 advanced to (2, 2).",
+          "Turn 4: enemy-2 neutralized.",
+          "Turn 4: moved to (1, 4).",
+          "Turn 4 ended.",
+          "Enemy enemy-3 advanced to (2, 3).",
+          "Turn 5: relay-3 captured (2/3).",
+          "Turn 5: moved to (2, 4).",
+          "Turn 5 ended.",
+          "Enemy enemy-3 attacked for 12 damage.",
+          "Turn 6: enemy-3 neutralized.",
+          "Turn 6: moved to (3, 4).",
+          "Turn 6 ended.",
+          "Turn 7: relay-1 captured — all relays secured, Signal Vault won."
+        ]
+      },
+      "metrics": {
+        "fps": 4.3,
+        "frames": 44,
+        "elapsed": 4.06,
+        "triangles": 6660,
+        "calls": 59,
+        "points": 900,
+        "lines": 0,
+        "width": 1440,
+        "height": 900
+      }
+    }
+  },
+  "finished_at": "2026-12-22T17:29:01.743Z"
+}

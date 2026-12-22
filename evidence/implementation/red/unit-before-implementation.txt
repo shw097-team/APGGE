@@ -1,0 +1,76 @@
+
+> apgge@0.1.0 test:unit
+> vitest run
+
+
+ RUN  v5.1.2 C:/Projects/Agent_Workspace/APGGE_Workspace
+
+ ❯ tests/unit/holdout-state.test.ts (0 test)
+ ❯ tests/unit/breakwater-state.test.ts (0 test)
+ ❯ tests/unit/windforge-state.test.ts (0 test)
+ ❯ tests/unit/recipes.test.ts (0 test)
+ ❯ tests/unit/core.test.ts (0 test)
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 5 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/unit/breakwater-state.test.ts [ tests/unit/breakwater-state.test.ts ]
+Error: Cannot find module '../../src/games/breakwater/state' imported from C:/Projects/Agent_Workspace/APGGE_Workspace/tests/unit/breakwater-state.test.ts
+ ❯ tests/unit/breakwater-state.test.ts:2:1
+      1| import { describe, expect, it } from "vitest";
+      2| import {
+       | ^
+      3|   BREAKWATER_TOTAL_BREAKERS,
+      4|   applyBreakwaterAction,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/5]⎯
+
+ FAIL  tests/unit/core.test.ts [ tests/unit/core.test.ts ]
+Error: Cannot find module '../../src/engine/core' imported from C:/Projects/Agent_Workspace/APGGE_Workspace/tests/unit/core.test.ts
+ ❯ tests/unit/core.test.ts:2:1
+      1| import { describe, expect, it } from "vitest";
+      2| import { clamp, createSeededRandom, hashString } from "../../src/engin…
+       | ^
+      3|
+      4| describe("engine core", () => {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/5]⎯
+
+ FAIL  tests/unit/holdout-state.test.ts [ tests/unit/holdout-state.test.ts ]
+Error: Cannot find module '../../src/games/holdout/state' imported from C:/Projects/Agent_Workspace/APGGE_Workspace/tests/unit/holdout-state.test.ts
+ ❯ tests/unit/holdout-state.test.ts:2:1
+      1| import { describe, expect, it } from "vitest";
+      2| import {
+       | ^
+      3|   applyHoldoutAction,
+      4|   createHoldoutState,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/5]⎯
+
+ FAIL  tests/unit/recipes.test.ts [ tests/unit/recipes.test.ts ]
+Error: Cannot find module '../../src/engine/recipes' imported from C:/Projects/Agent_Workspace/APGGE_Workspace/tests/unit/recipes.test.ts
+ ❯ tests/unit/recipes.test.ts:2:1
+      1| import { describe, expect, it } from "vitest";
+      2| import {
+       | ^
+      3|   CATALOG_HASH,
+      4|   RECIPE_CATALOG,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/5]⎯
+
+ FAIL  tests/unit/windforge-state.test.ts [ tests/unit/windforge-state.test.ts ]
+Error: Cannot find module '../../src/games/windforge/state' imported from C:/Projects/Agent_Workspace/APGGE_Workspace/tests/unit/windforge-state.test.ts
+ ❯ tests/unit/windforge-state.test.ts:2:1
+      1| import { describe, expect, it } from "vitest";
+      2| import {
+       | ^
+      3|   applyWindforgeAction,
+      4|   createWindforgeState,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/5]⎯
+
+
+ Test Files  5 failed (5)
+      Tests  no tests
+   Start at  01:14:41
+   Duration  354ms (worker 97%, environment 3%)
+
