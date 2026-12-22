@@ -1,0 +1,26 @@
+[
+  {
+    "Path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\AES\\src\\aes\\__init__.py",
+    "Hash": "8B95FA2E62588818E70E1FAB590EFA45FD0DAC6B0E42A7048087AD4EF97ACFCC"
+  },
+  {
+    "Path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\AES\\AMBP\\bundle\\bundle.json",
+    "Hash": "E74297E32D03C7D0FB9278811A154CAC38742E94817CD9E3F6DC472EC00809FF"
+  },
+  {
+    "Path": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\AES\\core\\AES.lock.json",
+    "Hash": "D94DAFF1505205FE37D7DC8022D93D8E65F2B594F64DFE4A007C11F5EC388A16"
+  },
+  {
+    "Path": "C:\\Users\\user\\.codex\\plugins\\cache\\created-by-me-remote\\ckrs\\0.7.0\\plugin.json",
+    "Hash": "1E79187557D5F70A2BF40CCFD8F853AD7FF9D3093519C6A1DF97B3FB7BD8E93F"
+  },
+  {
+    "Path": "C:\\Users\\user\\.codex\\plugins\\cache\\created-by-me-remote\\pa-ases-blueprint-compiler\\0.5.0\\plugin.json",
+    "Hash": "2F6CDDA8AF52E8F8157978FCF1BD94E9A9696504573D3D9BC2DAABB304CAB1E0"
+  },
+  {
+    "Path": "C:\\Users\\user\\.codex\\plugins\\cache\\created-by-me-remote\\pa-ases-blueprint-compiler\\0.5.0\\references\\manifest.json",
+    "Hash": "151EAEA51F93525DCA2486C3A5F16E7A19C64AD4AE4C1E33C90E41046138C25C"
+  }
+]

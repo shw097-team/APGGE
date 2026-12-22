@@ -1,0 +1,123 @@
+case_id	gate	requirement_ids	task_id	capability_ids	oracle	expected	raw_requirement	state
+AC-REQ-001	HG01	REQ-APGGE-001	WP02		structural	Owner intent atoms MUST map to OIRP/GDD/active requirements and exact cases without omission or contradiction.	raw/AC-REQ-001.json	NOT_RUN
+AC-REQ-002	HG02	REQ-APGGE-002	WP09		structural	Deliver a complete playable original demo with start, progression, success, failure/retry, completion and replay.	raw/AC-REQ-002.json	NOT_RUN
+AC-REQ-003	HG14	REQ-APGGE-003	WP00		governance	AES is the sole engineering control plane; retain native Goal/Plan/subagent/worktree/resume; no fourth runtime, scheduler or mission state machine.	raw/AC-REQ-003.json	NOT_RUN
+AC-REQ-004	HG01	REQ-APGGE-004	WP01		structural	Create a Greenfield APGGE repository with no mandatory CNPGP runtime dependency; migrate only licensed, verified, actually consumed fragments.	raw/AC-REQ-004.json	NOT_RUN
+AC-REQ-005	HG14	REQ-APGGE-005	WP00		governance	Single Owner and single Main canonical writer; RACI separates maker, reviewer, publisher and controller; reviewer cannot self-sign acceptance.	raw/AC-REQ-005.json	NOT_RUN
+AC-REQ-006	HG07	REQ-APGGE-006	WP03		research	External-First discovery via CKRS/SBB-LI; material external claims require two independent supports or remain UNVERIFIED, with Build-Minimum and Reuse-with-Exit.	raw/AC-REQ-006.json	NOT_RUN
+AC-REQ-007	HG06	REQ-APGGE-007	WP03		toolchain	TRC is the single tool-status authority: every used tool is named, pinned, probed, consumed, evidenced and has rollback; Selected is never treated as Installed or Qualified.	raw/AC-REQ-007.json	NOT_RUN
+AC-REQ-008	HG02	REQ-APGGE-008	WP04	PG31,PG38,PG58	performance	Main web profile uses stock Three.js + TypeScript + Vite + WebGL2; WebGPU/TSL is conditional, not a mandatory simultaneous runtime.	raw/AC-REQ-008.json	NOT_RUN
+AC-REQ-009	HG03	REQ-APGGE-009	WP18	PG41,PG44	functional	Godot is an independent legacy profile only for authorized Windforge preservation; it is not a second concurrent main runtime.	raw/AC-REQ-009.json	NOT_RUN
+AC-REQ-010	HG05	REQ-APGGE-010	WP05	PG01,PG02,PG05,PG23,PG24	structural	Greenware is P0 candidate for agentic procedural assets; Blender/Geometry Nodes/Python bake+GLB is the qualified fallback path with the same oracle.	raw/AC-REQ-010.json	NOT_RUN
+AC-REQ-011	HG08	REQ-APGGE-011	WP06	PG11,PG12,PG13,PG14,PG15,PG16,PG17,PG20	visual	Material Maker/LYGIA/engine-native PBR and shader capabilities are qualified before use; material families must differentiate surfaces, not share one flat color shader.	raw/AC-REQ-011.json	NOT_RUN
+AC-REQ-012	HG05	REQ-APGGE-012	WP05	PG01,PG02,PG03,PG04,PG05,PG06,PG07,PG08,PG09,PG10,PG11,PG12,PG13,PG14,PG15,PG16,PG17,PG18,PG19,PG20,PG21,PG22,PG23,PG24,PG25,PG26,PG27,PG28,PG29,PG30,PG31,PG32,PG33,PG34,PG35,PG36,PG37,PG38,PG39,PG40,PG41,PG42,PG43,PG44,PG45,PG46,PG47,PG48,PG49,PG50,PG51,PG52,PG53,PG54,PG55,PG56,PG57,PG58,PG59,PG60	structural	All 60 PG capabilities are mapped; JIT marks required/not-applicable/deferred with justification before oracle freeze; no silently dropped or vacuous capability is allowed.	raw/AC-REQ-012.json	NOT_RUN
+AC-REQ-013	HG06	REQ-APGGE-013	WP05	PG55,PG56,PG57	structural	Strict Code-Native output is reproducible from source/recipe/seed/tool locks; hidden imported main geometry/texture is forbidden; hybrid assets are separately labeled and rights-gated.	raw/AC-REQ-013.json	NOT_RUN
+AC-REQ-014	HG10	REQ-APGGE-014	WP08a	PG57,PG59	visual	Reference Art, Target Art and Golden Art are distinct; Target/Oracle freeze occurs before candidate implementation; a candidate cannot create or mutate its own Golden/quality baseline.	raw/AC-REQ-014.json	NOT_RUN
+AC-REQ-015	HG01	REQ-APGGE-015	WP13		structural	Use six Oracles and 15 non-compensatory Hard Gates; weighted quality scores are diagnostic only and can never offset a failed Hard Gate.	raw/AC-REQ-015.json	NOT_RUN
+AC-REQ-016	HG08	REQ-APGGE-016	WP14	PG57,PG58,PG59	visual	Blind semantic recognition and adversarial negative cases are mandatory; colorful primitive blocks, empty sets and proxy metrics must fail visual/placeholder gates.	raw/AC-REQ-016.json	NOT_RUN
+AC-REQ-017	HG09	REQ-APGGE-017	WP14		structural	Maker and reviewer operate in isolated contexts; same-model repeated scoring is not independent truth; visual judge calibration covers blindness, order swap, A/A and severe-defect recall.	raw/AC-REQ-017.json	NOT_RUN
+AC-REQ-018	HG02	REQ-APGGE-018	WP09	PG44,PG47,PG50	structural	Actual input, controls, HUD/UI, audio, animation and feedback are synchronized and verified through a complete observed game journey, not decorative strings or static screenshots.	raw/AC-REQ-018.json	NOT_RUN
+AC-REQ-019	HG12	REQ-APGGE-019	WP13a	PG53,PG60	performance	Performance is measured on an Owner-aligned target hardware/browser/renderer profile with cold/hot load, memory and p50/p95/p99; software capture cannot substitute for target GPU.	raw/AC-REQ-019.json	NOT_RUN
+AC-REQ-020	HG03	REQ-APGGE-020	WP09		structural	Save/load/schema compatibility and required legacy active behavior are regression-tested; added and removed requirements use exact updated suites and an immutable oracle.	raw/AC-REQ-020.json	NOT_RUN
+AC-REQ-021	HG13	REQ-APGGE-021	WP15		governance	Double LOOP uses AES EDL: preserve red evidence, isolate a scoped patch, rerun the same Oracle, reject regression, reconcile UNKNOWN effects, and retain LKG rollback.	raw/AC-REQ-021.json	NOT_RUN
+AC-REQ-022	HG01	REQ-APGGE-022	WP17		structural	A/B/C benchmarks: original industrial demo, authorized Windforge art remake, and sealed unseen original game revealed after freeze; cross-game reuse requires at least two real consumers.	raw/AC-REQ-022.json	NOT_RUN
+AC-REQ-023	HG07	REQ-APGGE-023	WP00	PG56	rights	Every used dependency, asset and model has verified rights/attribution/distribution terms; SBOM and asset manifests are exact-set; unknown rights are quarantined.	raw/AC-REQ-023.json	NOT_RUN
+AC-REQ-024	HG14	REQ-APGGE-024	WP21		governance	Formal delivery requires authentic AES full-scope FSAR/trusted-runner registration, same-digest acceptance binding, Mission Gate receipt and tested LKG/rollback.	raw/AC-REQ-024.json	NOT_RUN
+AC-REQ-025	HG14	REQ-APGGE-025	WP21		ci	CI is least privilege with pinned actions, no secrets on untrusted PRs, aggregate no-skip/no-neutral gate, same-SHA merge_group coverage and protected required checks.	raw/AC-REQ-025.json	NOT_RUN
+AC-REQ-026	HG14	REQ-APGGE-026	WP00		governance	JIT orchestration + HARNESS + LOOP + dynamic DAG: exact capability triggers, scoped write ownership, resumable checkpoint/lease/effect reconciliation, deterministic stop on exhaustion and no blind UNKNOWN retry.	raw/AC-REQ-026.json	NOT_RUN
+AC-REQ-027	HG06	REQ-APGGE-027	WP02		structural	Domain contracts for game brief, art direction, recipe, visual defect and evidence use JSON Schema 2020-12 and reference AES authority fields without creating a parallel authority schema.	raw/AC-REQ-027.json	NOT_RUN
+AC-REQ-028	HG02	REQ-APGGE-028	WP01	PG55,PG57	functional	Clean repository build/install/run is reproducible and offline for normal play; the shipped game does not require Codex/AES/CKRS/DeepSeek API at runtime.	raw/AC-REQ-028.json	NOT_RUN
+AC-REQ-029	HG14	REQ-APGGE-029	WP00		governance	Risk register CR01-CR20 records owner role, trigger, closure evidence and fail-closed degradation; no CR closes from prose alone.	raw/AC-REQ-029.json	NOT_RUN
+AC-REQ-030	HG14	REQ-APGGE-030	WP00		governance	No duplicate scheduler, daemon, task store, mission state machine, canonical writer or fourth AES runtime is introduced by APGGE.	raw/AC-REQ-030.json	NOT_RUN
+AC-REQ-031	HG07	REQ-APGGE-031	WP03		toolchain	All tools, technologies, selections, workflows and open-source projects are named with owner, disposition, trigger, qualification evidence, fallback and anti-degradation rule.	raw/AC-REQ-031.json	NOT_RUN
+AC-REQ-032	HG14	REQ-APGGE-032	WP15		governance	Structural verifiers return STRUCTURAL_PASS_ONLY and cannot manufacture Mission acceptance, host attestation, product release or semantic visual PASS.	raw/AC-REQ-032.json	NOT_RUN
+AC-REQ-033	HG01	REQ-APGGE-033	WP02		research	Reverse source audit maps every Owner intent/decision to requirements/cases and records locale, SHA-256, conflicts, rejected proposals and unresolved external claims.	raw/AC-REQ-033.json	NOT_RUN
+AC-REQ-034	HG01	REQ-APGGE-034	WP00	PG01,PG02,PG03,PG04,PG05,PG06,PG07,PG08,PG09,PG10,PG11,PG12,PG13,PG14,PG15,PG16,PG17,PG18,PG19,PG20,PG21,PG22,PG23,PG24,PG25,PG26,PG27,PG28,PG29,PG30,PG31,PG32,PG33,PG34,PG35,PG36,PG37,PG38,PG39,PG40,PG41,PG42,PG43,PG44,PG45,PG46,PG47,PG48,PG49,PG50,PG51,PG52,PG53,PG54,PG55,PG56,PG57,PG58,PG59,PG60	governance	Full-scope non-shrinking final construction: staged execution is allowed, but all 24 WPs, dependency splits, applicable PG capabilities, A/B/C works, and hard gates remain mandatory for final acceptance; optional/deferred cannot silently remove core scope.	raw/AC-REQ-034.json	NOT_RUN
+AC-REQ-035	HG02	REQ-APGGE-035	WP17		structural	Delivery pack contains playable build, complete source, recipes, provenance, GDD/art direction, controls/user guide, quality evidence, reproduction instructions and LKG.	raw/AC-REQ-035.json	NOT_RUN
+AC-HG-01	HG01	REQ-APGGE-001	WP15		multi-oracle	HG01 Intent exact coverage passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.	raw/hg01/case.json	NOT_RUN
+AC-HG-02	HG02	REQ-APGGE-015	WP15		multi-oracle	HG02 Clean launch real input passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.	raw/hg02/case.json	NOT_RUN
+AC-HG-03	HG03	REQ-APGGE-015	WP15		multi-oracle	HG03 Full gameplay loop passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.	raw/hg03/case.json	NOT_RUN
+AC-HG-04	HG04	REQ-APGGE-015	WP15		multi-oracle	HG04 Controls and UI target passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.	raw/hg04/case.json	NOT_RUN
+AC-HG-05	HG05	REQ-APGGE-015	WP15		multi-oracle	HG05 Runtime assets loaded/visible/interactable passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.	raw/hg05/case.json	NOT_RUN
+AC-HG-06	HG06	REQ-APGGE-015	WP15		multi-oracle	HG06 Strict code-native rebuild and provenance passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.	raw/hg06/case.json	NOT_RUN
+AC-HG-07	HG07	REQ-APGGE-023	WP15		multi-oracle	HG07 Rights/SBOM exact set passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.	raw/hg07/case.json	NOT_RUN
+AC-HG-08	HG08	REQ-APGGE-015	WP15		multi-oracle	HG08 No placeholder/semantic recognition passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.	raw/hg08/case.json	NOT_RUN
+AC-HG-09	HG09	REQ-APGGE-015	WP15		multi-oracle	HG09 No severe visual defects passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.	raw/hg09/case.json	NOT_RUN
+AC-HG-10	HG10	REQ-APGGE-015	WP15		multi-oracle	HG10 Art direction blind calibrated review passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.	raw/hg10/case.json	NOT_RUN
+AC-HG-11	HG11	REQ-APGGE-015	WP15		multi-oracle	HG11 Audio/motion synchronization passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.	raw/hg11/case.json	NOT_RUN
+AC-HG-12	HG12	REQ-APGGE-015	WP15		multi-oracle	HG12 Target GPU performance passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.	raw/hg12/case.json	NOT_RUN
+AC-HG-13	HG13	REQ-APGGE-015	WP15		multi-oracle	HG13 Regression and compatibility passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.	raw/hg13/case.json	NOT_RUN
+AC-HG-14	HG14	REQ-APGGE-015	WP15		multi-oracle	HG14 Evidence integrity and no equivocation passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.	raw/hg14/case.json	NOT_RUN
+AC-HG-15	HG15	REQ-APGGE-024	WP15		multi-oracle	HG15 Formal AES FSAR/Mission binding passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.	raw/hg15/case.json	NOT_RUN
+AC-WP00	HG14	REQ-APGGE-003	WP00		multi-oracle	WP00 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP00.json	NOT_RUN
+AC-WP01	HG14	REQ-APGGE-004	WP01		multi-oracle	WP01 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP01.json	NOT_RUN
+AC-WP02	HG14	REQ-APGGE-001	WP02		multi-oracle	WP02 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP02.json	NOT_RUN
+AC-WP03	HG14	REQ-APGGE-007	WP03		multi-oracle	WP03 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP03.json	NOT_RUN
+AC-WP04	HG14	REQ-APGGE-008	WP04		multi-oracle	WP04 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP04.json	NOT_RUN
+AC-WP05	HG14	REQ-APGGE-010	WP05		multi-oracle	WP05 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP05.json	NOT_RUN
+AC-WP06	HG14	REQ-APGGE-011	WP06		multi-oracle	WP06 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP06.json	NOT_RUN
+AC-WP07	HG14	REQ-APGGE-012	WP07		multi-oracle	WP07 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP07.json	NOT_RUN
+AC-WP08	HG14	REQ-APGGE-001	WP08		multi-oracle	WP08 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP08.json	NOT_RUN
+AC-WP09	HG14	REQ-APGGE-002	WP09		multi-oracle	WP09 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP09.json	NOT_RUN
+AC-WP10	HG14	REQ-APGGE-018	WP10		multi-oracle	WP10 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP10.json	NOT_RUN
+AC-WP11	HG14	REQ-APGGE-018	WP11		multi-oracle	WP11 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP11.json	NOT_RUN
+AC-WP12	HG14	REQ-APGGE-018	WP12		multi-oracle	WP12 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP12.json	NOT_RUN
+AC-WP13	HG14	REQ-APGGE-014	WP13		multi-oracle	WP13 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP13.json	NOT_RUN
+AC-WP14	HG14	REQ-APGGE-017	WP14		multi-oracle	WP14 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP14.json	NOT_RUN
+AC-WP15	HG14	REQ-APGGE-015	WP15		multi-oracle	WP15 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP15.json	NOT_RUN
+AC-WP16	HG14	REQ-APGGE-021	WP16		multi-oracle	WP16 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP16.json	NOT_RUN
+AC-WP17	HG14	REQ-APGGE-022	WP17		multi-oracle	WP17 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP17.json	NOT_RUN
+AC-WP18	HG14	REQ-APGGE-009	WP18		multi-oracle	WP18 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP18.json	NOT_RUN
+AC-WP19	HG14	REQ-APGGE-022	WP19		multi-oracle	WP19 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP19.json	NOT_RUN
+AC-WP20	HG14	REQ-APGGE-022	WP20		multi-oracle	WP20 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP20.json	NOT_RUN
+AC-WP21	HG14	REQ-APGGE-024	WP21		multi-oracle	WP21 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP21.json	NOT_RUN
+AC-WP22	HG15	REQ-APGGE-024	WP22		multi-oracle	WP22 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP22.json	NOT_RUN
+AC-WP23	HG14	REQ-APGGE-035	WP23		multi-oracle	WP23 exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP23.json	NOT_RUN
+AC-WP08a	HG14	REQ-APGGE-014	WP08a		multi-oracle	WP08a exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP08a.json	NOT_RUN
+AC-WP13a	HG14	REQ-APGGE-019	WP13a		multi-oracle	WP13a exit gate passes with exact raw evidence, no stale or self-signed receipt.	raw/workpackages/WP13a.json	NOT_RUN
+AC-PG-GEOMETRY	HG05	REQ-APGGE-012	WP07	PG01,PG02,PG03,PG04,PG05,PG06,PG07,PG08,PG09,PG10	structural+visual	Every GEOMETRY capability is either required and consumed into actual scene/evidence, or explicitly N/A with frozen approval; vacuous collection fails.	raw/pg/geometry.json	NOT_RUN
+AC-PG-MATERIAL	HG05	REQ-APGGE-012	WP07	PG11,PG12,PG13,PG14,PG15,PG16,PG17,PG18,PG19,PG20	structural+visual	Every MATERIAL capability is either required and consumed into actual scene/evidence, or explicitly N/A with frozen approval; vacuous collection fails.	raw/pg/material.json	NOT_RUN
+AC-PG-ENVIRONMENT	HG05	REQ-APGGE-012	WP07	PG21,PG22,PG23,PG24,PG25,PG26,PG27,PG28,PG29,PG30	structural+visual	Every ENVIRONMENT capability is either required and consumed into actual scene/evidence, or explicitly N/A with frozen approval; vacuous collection fails.	raw/pg/environment.json	NOT_RUN
+AC-PG-LIGHTING	HG05	REQ-APGGE-012	WP07	PG31,PG32,PG33,PG34,PG35,PG36,PG37,PG38,PG39,PG40	structural+visual	Every LIGHTING capability is either required and consumed into actual scene/evidence, or explicitly N/A with frozen approval; vacuous collection fails.	raw/pg/lighting.json	NOT_RUN
+AC-PG-ANIMATION	HG05	REQ-APGGE-012	WP07	PG41,PG42,PG43,PG44,PG45,PG46,PG47,PG48,PG49,PG50	structural+visual	Every ANIMATION capability is either required and consumed into actual scene/evidence, or explicitly N/A with frozen approval; vacuous collection fails.	raw/pg/animation.json	NOT_RUN
+AC-PG-PRODUCTION	HG05	REQ-APGGE-012	WP07	PG51,PG52,PG53,PG54,PG55,PG56,PG57,PG58,PG59,PG60	structural+visual	Every PRODUCTION capability is either required and consumed into actual scene/evidence, or explicitly N/A with frozen approval; vacuous collection fails.	raw/pg/production.json	NOT_RUN
+AC-BENCH-A	HG03	REQ-APGGE-022	WP17		end-to-end	Benchmark A passes all shared Hard Gates and its frozen scope; B/C cannot be substituted by A.	raw/benchmarks/a/acceptance.json	NOT_RUN
+AC-BENCH-B	HG03	REQ-APGGE-022	WP18		end-to-end	Benchmark B passes all shared Hard Gates and its frozen scope; B/C cannot be substituted by A.	raw/benchmarks/b/acceptance.json	NOT_RUN
+AC-BENCH-C	HG03	REQ-APGGE-022	WP20		end-to-end	Benchmark C passes all shared Hard Gates and its frozen scope; B/C cannot be substituted by A.	raw/benchmarks/c/acceptance.json	NOT_RUN
+AC-T01	HG01	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T01 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T01.json	NOT_RUN
+AC-T02	HG02	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T02 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T02.json	NOT_RUN
+AC-T03	HG03	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T03 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T03.json	NOT_RUN
+AC-T04	HG05	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T04 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T04.json	NOT_RUN
+AC-T05	HG05	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T05 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T05.json	NOT_RUN
+AC-T06	HG06	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T06 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T06.json	NOT_RUN
+AC-T07	HG07	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T07 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T07.json	NOT_RUN
+AC-T08	HG08	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T08 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T08.json	NOT_RUN
+AC-T09	HG09	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T09 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T09.json	NOT_RUN
+AC-T10	HG11	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T10 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T10.json	NOT_RUN
+AC-T11	HG12	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T11 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T11.json	NOT_RUN
+AC-T12	HG10	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T12 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T12.json	NOT_RUN
+AC-T13	HG13	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T13 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T13.json	NOT_RUN
+AC-T14	HG14	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T14 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T14.json	NOT_RUN
+AC-T15	HG13	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T15 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T15.json	NOT_RUN
+AC-T16	HG13	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T16 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T16.json	NOT_RUN
+AC-T17	HG06	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T17 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T17.json	NOT_RUN
+AC-T18	HG14	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T18 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T18.json	NOT_RUN
+AC-T19	HG14	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T19 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T19.json	NOT_RUN
+AC-T20	HG10	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T20 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T20.json	NOT_RUN
+AC-T21	HG15	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T21 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T21.json	NOT_RUN
+AC-T22	HG07	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T22 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T22.json	NOT_RUN
+AC-T23	HG14	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T23 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T23.json	NOT_RUN
+AC-T24	HG13	REQ-APGGE-032	WP15		negative/adversarial	Regression negative T24 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.	raw/regression/T24.json	NOT_RUN
+AC-TOOL-01	HG07	REQ-APGGE-007	WP03		toolchain	pin/probe/version/hash match	raw/tools/check-01.json	NOT_RUN
+AC-TOOL-02	HG07	REQ-APGGE-007	WP03		toolchain	actual consumer receipt and input digest	raw/tools/check-02.json	NOT_RUN
+AC-TOOL-03	HG07	REQ-APGGE-007	WP03		toolchain	license/rights evidence	raw/tools/check-03.json	NOT_RUN
+AC-TOOL-04	HG07	REQ-APGGE-007	WP03		toolchain	rollback/fallback qualification	raw/tools/check-04.json	NOT_RUN
+AC-TOOL-05	HG07	REQ-APGGE-007	WP03		toolchain	unqualified/selected-only defect rejected	raw/tools/check-05.json	NOT_RUN
+AC-GOV-01	HG14	REQ-APGGE-005	WP02		governance	Only Main merges canonical state; child lanes have disjoint scopes.	raw/governance/single_writer.json	NOT_RUN
+AC-GOV-02	HG14	REQ-APGGE-030	WP02		governance	No additional scheduler, daemon, task store or mission state machine exists.	raw/governance/no_fourth_runtime.json	NOT_RUN
+AC-GOV-03	HG14	REQ-APGGE-005	WP02		governance	Reviewer has fresh/read-only context and does not write the candidate.	raw/governance/independent_review.json	NOT_RUN
+AC-GOV-04	HG14	REQ-APGGE-005	WP02		governance	Checkpoint, lease/grant, effect reconciliation and stop-on-budget are evidenced.	raw/governance/unattended_recovery.json	NOT_RUN
+AC-EDL-01	HG13	REQ-APGGE-021	WP16		edl	Defect red receipt and minimized input are preserved before patching.	raw/edl/step-01.json	NOT_RUN
+AC-EDL-02	HG13	REQ-APGGE-021	WP16		edl	Scoped candidate patch runs under same Oracle/fixture and turns green.	raw/edl/step-02.json	NOT_RUN
+AC-EDL-03	HG13	REQ-APGGE-021	WP16		edl	Impacted plus full required regression passes with zero regression failures.	raw/edl/step-03.json	NOT_RUN
+AC-EDL-04	HG13	REQ-APGGE-021	WP16		edl	UNKNOWN effect is reconciled and rollback/resume produces identical accepted digest.	raw/edl/step-04.json	NOT_RUN

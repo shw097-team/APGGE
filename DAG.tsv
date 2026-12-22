@@ -1,0 +1,20 @@
+task_id	depends_on	stage	owner	write_scope	expected
+T00		S0	Main	evidence/toolchain/	versions/digests recorded
+T01		S0	Main	evidence/source/	exact sha256/locators
+T02	T00,T01	S0	Main	orchestration/	single owner/disjoint lanes/acyclic
+T03	T02	S1	A1	workstreams/A1*	blueprint obligations extracted
+T04	T02	S1	A2	workstreams/A2*	discussion decisions/conflicts extracted
+T05	T02	S1	A3	workstreams/A3*	PGF/AVD/RCA extracted
+T06	T02	S1	A4	workstreams/A4*	AES binding/toolchain automation audited
+T07	T02	S1	A5	workstreams/A5*	destructive/rights/governance review
+T08	T03,T04,T05,T06,T07	S2	Main	AMBP/MASTER-BLUEPRINT.md	complete full-scope blueprint
+T09	T08	S2	Main	AMBP/blueprint/,AMBP/bundle/	4 PACK + dag + digest
+T10	T08	S2	Main	AMBP/openspec/	single behavioral spec
+T11	T08	S2	Main	AMBP/acceptance/	all obligations mapped
+T12	T08	S2	Main	AMBP/contracts/,orchestration/	schemas and DAG valid
+T13	T09,T10,T11,T12	S3	Main	scripts/	verifier plus mutation suite
+T14	T13	S3	Main	AMBP/r1/	source reverse/drift/coverage audit
+T15	T13,T07	S3	Main	AMBP/r1/	feasibility/owner/automation/governance audit
+T16	T14,T15	S3	Main	AMBP/r1/,evidence/loop/	red to green regression
+T17	T16	S4	Main	DELIVERY-MANIFEST.json,evidence/	manifest and secret scan pass
+T18	T17	S4	Main	evidence/github/	remote readback matches local

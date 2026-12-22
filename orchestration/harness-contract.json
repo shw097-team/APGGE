@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "mission_id": "apgge-ambp-fullstack-loop-2026-12-23",
+  "harness": "native_codex_goal_plan_subagents_worktrees",
+  "canonical_writer": "Main",
+  "lanes": 6,
+  "loop": ["author","structural_and_destructive_check","research_or_rca","repair","regression","accept"],
+  "max_strategies_per_root_cause": 2,
+  "unknown_effect_policy": "reconcile_before_retry",
+  "mutation_test_expectation": "all_rejected",
+  "secret_policy": "credential read only into memory/environment; never repository/log/argv"
+}

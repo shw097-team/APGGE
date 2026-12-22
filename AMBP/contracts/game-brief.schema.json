@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/shw097-team/APGGE/contracts/game-brief.schema.json",
+  "title": "APGGE Game Brief",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "mission_id", "title", "owner_intent_refs", "core_loop", "pillars", "controls", "art_direction_ref", "rights_constraints", "non_goals"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "mission_id": {"type": "string", "minLength": 1},
+    "title": {"type": "string", "minLength": 1},
+    "owner_intent_refs": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^I[0-9]{2}$"}},
+    "genre": {"type": "string"},
+    "perspective": {"enum": ["3d-first-person", "3d-third-person", "2.5d", "2d", "other"]},
+    "target_session_minutes": {"type": "number", "exclusiveMinimum": 0},
+    "core_loop": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "pillars": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "controls": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "art_direction_ref": {"type": "string", "minLength": 1},
+    "rights_constraints": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "non_goals": {"type": "array", "items": {"type": "string"}},
+    "active_requirement_ids": {"type": "array", "items": {"type": "string", "pattern": "^REQ-APGGE-[0-9]{3}$"}}
+  }
+}

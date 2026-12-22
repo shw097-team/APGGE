@@ -1,0 +1,20 @@
+task_id	stage	title	depends_on	owner	write_scope	expected	state
+T00	S0	Mount AES 0.11.0/r12, CKRS 0.7.0, Blueprint Compiler 0.5.0 contract and capture identity		Main	evidence/toolchain/	versions/digests recorded; fail-closed on missing	DONE
+T01	S0	Hash and inventory three owner sources		Main	evidence/source/	exact sha256/line count/locators	DONE
+T02	S0	Bind GoalCard, PlanRevision, LaneMatrix, JIT routing, HARNESS contract	T00,T01	Main	orchestration/	single owner; disjoint write scopes; DAG acyclic	DONE
+T03	S1	Extract blueprint axis (intent/architecture/WP/HG/PG/CR)	T02	A1	workstreams/A1*	all 16 intent, 15 HG, 24 WP, 60 PG, 20 CR mapped	DONE
+T04	S1	Synthesize APGGE discussions and historical conflict decisions	T02	A2	workstreams/A2*	adopt/reject/defer with locators	DONE
+T05	S1	Extract PGF/AVD/RCA/60-PG/dual-loop rules	T02	A3	workstreams/A3*	oracle mismatch RCA; five-layer map; AVD role	DONE
+T06	S1	Audit AES r12 control plane and toolchain automation	T02	A4	workstreams/A4*	AES reuse matrix; TRC/JIT/RCC/EDL binding; no 4th runtime	DONE
+T07	S1	Adversarial review, destructive gap tests, rights/CI/governance	T02	A5	workstreams/A5*	>=20 negative mutations; conflict/blocker list	DONE
+T08	S2	Compile canonical full-scope AMBP master blueprint	T03,T04,T05,T06,T07	Main	AMBP/MASTER-BLUEPRINT.md	complete executable spec; no placeholders	DONE
+T09	S2	Write four PACKS and fixed bundle digest	T08	Main	AMBP/blueprint/,AMBP/bundle/	exact 6 files; sha256/digests valid	DONE
+T10	S2	Write OpenSpec proposal/design/tasks/spec	T08	Main	AMBP/openspec/	single behavioral spec projection	DONE
+T11	S2	Create acceptance matrices: intent/HG/WP/PG/Q/tools/cases/owners	T08	Main	AMBP/acceptance/	100% mapped; no duplicates/unmapped	DONE
+T12	S2	Create JSON Schemas/contracts and machine-readable DAG	T08	Main	AMBP/contracts/,orchestration/	schema-valid; DAG cycles/orphans checked	DONE
+T13	S3	Implement structural verifier and mutation test harness	T09,T10,T11,T12	Main	scripts/	positive PASS; all mutations fail-closed	DONE
+T14	S3	Run source reverse check and drift/coverage audit	T13	Main	AMBP/r1/	hashes, locators, missing/conflict/drift disposition	DONE
+T15	S3	Run feasibility, single-owner, unattended automation, governance audit	T13	Main	AMBP/r1/	blockers/links/over-governance resolved or explicit HOLD	DONE
+T16	S3	RCA/fix any failed checks and regression	T14,T15	Main	AMBP/r1/,evidence/loop/	red->green evidence; same oracle regression	DONE
+T17	S4	Build delivery manifest and secret scan	T16	Main	DELIVERY-MANIFEST.json,evidence/	0 secret findings; manifest verified	DONE
+T18	S4	Create/push public GitHub repo and read back SHA/digest	T17	Main	evidence/github/	remote commit/tree/bundle digest match	PENDING

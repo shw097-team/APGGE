@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/shw097-team/APGGE/contracts/recipe.schema.json",
+  "title": "APGGE Procedural Recipe",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "recipe_id", "kind", "mode", "code_ref", "producer", "tool_locks", "seed", "inputs", "outputs", "provenance", "rights", "validation"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "recipe_id": {"type": "string", "minLength": 1},
+    "kind": {"enum": ["geometry", "material", "scene", "animation", "audio", "vfx", "ui"]},
+    "mode": {"enum": ["strict-code-native", "hybrid"]},
+    "timing": {"enum": ["build-time", "load-time", "runtime", "gpu", "cached"]},
+    "code_ref": {"type": "string", "minLength": 1},
+    "producer": {"type": "string", "minLength": 1},
+    "tool_locks": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "seed": {"type": ["string", "integer"]},
+    "inputs": {"type": "array", "items": {"type": "string"}},
+    "outputs": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "deterministic": {"type": "boolean"},
+    "provenance": {"type": "object", "minProperties": 1},
+    "rights": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["license", "attribution", "redistribution"],
+      "properties": {
+        "license": {"type": "string", "minLength": 1},
+        "attribution": {"type": "string"},
+        "redistribution": {"type": "string", "minLength": 1}
+      }
+    },
+    "validation": {"type": "object", "minProperties": 1}
+  }
+}

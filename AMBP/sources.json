@@ -1,0 +1,1032 @@
+{
+  "schema_version": 1,
+  "mission_id": "APGGE",
+  "revision": "2026.12.23-r1-apgge-ambp",
+  "base_ref": "none",
+  "target_ref": "refs/heads/main",
+  "acceptance_ref": "AMBP/acceptance/cases.tsv",
+  "scope_ref": "scope:apgge-full-ambp-r1",
+  "turns": [
+    {
+      "id": "U-01",
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "以 APGGE × AES 藍圖為主軸，整合討論文件，完成全量可執行且可施工的新版 AMBP；依 AES 全棧規範進行多子代理並行、JIT/HARNESS/LOOP/動態 DAG 的編寫、檢測、RCA、修補、回歸、驗收，並將過程證據與交付物發佈至 GitHub 公開倉庫 shw097-team/APGGE。"
+    },
+    {
+      "id": "U-02",
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "AMBP 不可直接縮小施工範圍或切片；可在施工 LOOP 內分施工階段，但最終必須完整全量落地實作施工。"
+    },
+    {
+      "id": "U-03",
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "經檢測、檢查、修補後產出的新版 AMBP 直接升格/授權為「主用 + 可執行施工」。"
+    },
+    {
+      "id": "U-04",
+      "role": "explicit",
+      "speaker": "Owner",
+      "text": "設置可用的 Goal、PLAN、任務清單，使用新版 AES、AES-CKRS、AES-PA-ASES Blueprint Compiler 對應工具鏈，並完成破壞性缺漏、反向來源、漂移、覆蓋、可行性、治理與閉環檢查。"
+    },
+    {
+      "id": "R-01",
+      "role": "inferred",
+      "speaker": "Blueprint",
+      "text": "來源藍圖自述為候選 v1.0.0、未真編譯、無正式施工資格；其 24 WP、15 HG、60 PG、CR01-CR20 與證據邊界是本 AMBP 的工程骨架。"
+    },
+    {
+      "id": "R-02",
+      "role": "inferred",
+      "speaker": "Discussion",
+      "text": "最新全域方案裁決 Greenfield + External-First + stock Three.js/TS/Vite/WebGL2 主線、Greenware 優先候選、Blender/Material Maker 備援、Codex+AES 控制面、DeepSeek V4.1 Flash 視覺監督候選，並拒絕自研渲染器、強制 MiMo-Pro、以單一遊戲冒稱泛化。"
+    },
+    {
+      "id": "R-03",
+      "role": "inferred",
+      "speaker": "PGF_AVD",
+      "text": "Oracle 語義錯配與 Golden 自循環必須以盲辨識、負測、Reference/Target/Golden 分離、獨立審查、同 Oracle EDL 與三個 benchmark 修補。"
+    },
+    {
+      "id": "C-01",
+      "role": "conflict",
+      "speaker": "Owner",
+      "conflict_id": "model-role-and-multi-runtime",
+      "supersedes": [
+        "R-02"
+      ],
+      "text": "歷史討論曾把 MiMo-Pro 或雙 Runtime 並列為必要；本 AMBP 裁決：MiMo-Pro 非必要候選、Godot 僅 B legacy profile，主線只保留一個 Three.js Web profile。"
+    },
+    {
+      "id": "J-01",
+      "role": "rejected",
+      "speaker": "Discussion",
+      "text": "拒絕自研底層渲染器、自訓視覺模型、全裝 267 工具、以 85.20 PDQS 或 Golden 存在直接通關、複製 Saltline 受保護內容。"
+    },
+    {
+      "id": "D-01",
+      "role": "delegation",
+      "speaker": "Owner",
+      "text": "Owner 授權 Main 以公開 repo shw097-team/APGGE 發佈本次 AMBP 過程產物與證據；秘密不得進 repo。"
+    }
+  ],
+  "attachments": [
+    {
+      "id": "ATT-01",
+      "name": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+      "role": "blueprint",
+      "path": "source/APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+      "bytes": 163711,
+      "sha256": "12b36b20704e65eb7b1e1871e5c1a75c6723cd92fc8fed42c84ef85af4774e00"
+    },
+    {
+      "id": "ATT-02",
+      "name": "APGGE × AES_討論.md",
+      "role": "discussion",
+      "path": "source/APGGE × AES_討論.md",
+      "bytes": 386567,
+      "sha256": "ba9408359825954690cc0a637a79bce734cb09ece60138634a3b543e3299bd71"
+    },
+    {
+      "id": "ATT-03",
+      "name": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+      "role": "pgf_avd_rca",
+      "path": "source/CNPGP_PGF & AVD_重構升級_討論-1.md",
+      "bytes": 459045,
+      "sha256": "f726ee473565b0de230094754bf2047472dc1fb5030faf7cfe789d4e38ea802d"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "REQ-APGGE-001",
+      "text": "Owner intent atoms MUST map to OIRP/GDD/active requirements and exact cases without omission or contradiction."
+    },
+    {
+      "id": "REQ-APGGE-002",
+      "text": "Deliver a complete playable original demo with start, progression, success, failure/retry, completion and replay."
+    },
+    {
+      "id": "REQ-APGGE-003",
+      "text": "AES is the sole engineering control plane; retain native Goal/Plan/subagent/worktree/resume; no fourth runtime, scheduler or mission state machine."
+    },
+    {
+      "id": "REQ-APGGE-004",
+      "text": "Create a Greenfield APGGE repository with no mandatory CNPGP runtime dependency; migrate only licensed, verified, actually consumed fragments."
+    },
+    {
+      "id": "REQ-APGGE-005",
+      "text": "Single Owner and single Main canonical writer; RACI separates maker, reviewer, publisher and controller; reviewer cannot self-sign acceptance."
+    },
+    {
+      "id": "REQ-APGGE-006",
+      "text": "External-First discovery via CKRS/SBB-LI; material external claims require two independent supports or remain UNVERIFIED, with Build-Minimum and Reuse-with-Exit."
+    },
+    {
+      "id": "REQ-APGGE-007",
+      "text": "TRC is the single tool-status authority: every used tool is named, pinned, probed, consumed, evidenced and has rollback; Selected is never treated as Installed or Qualified."
+    },
+    {
+      "id": "REQ-APGGE-008",
+      "text": "Main web profile uses stock Three.js + TypeScript + Vite + WebGL2; WebGPU/TSL is conditional, not a mandatory simultaneous runtime."
+    },
+    {
+      "id": "REQ-APGGE-009",
+      "text": "Godot is an independent legacy profile only for authorized Windforge preservation; it is not a second concurrent main runtime."
+    },
+    {
+      "id": "REQ-APGGE-010",
+      "text": "Greenware is P0 candidate for agentic procedural assets; Blender/Geometry Nodes/Python bake+GLB is the qualified fallback path with the same oracle."
+    },
+    {
+      "id": "REQ-APGGE-011",
+      "text": "Material Maker/LYGIA/engine-native PBR and shader capabilities are qualified before use; material families must differentiate surfaces, not share one flat color shader."
+    },
+    {
+      "id": "REQ-APGGE-012",
+      "text": "All 60 PG capabilities are mapped; JIT marks required/not-applicable/deferred with justification before oracle freeze; no silently dropped or vacuous capability is allowed."
+    },
+    {
+      "id": "REQ-APGGE-013",
+      "text": "Strict Code-Native output is reproducible from source/recipe/seed/tool locks; hidden imported main geometry/texture is forbidden; hybrid assets are separately labeled and rights-gated."
+    },
+    {
+      "id": "REQ-APGGE-014",
+      "text": "Reference Art, Target Art and Golden Art are distinct; Target/Oracle freeze occurs before candidate implementation; a candidate cannot create or mutate its own Golden/quality baseline."
+    },
+    {
+      "id": "REQ-APGGE-015",
+      "text": "Use six Oracles and 15 non-compensatory Hard Gates; weighted quality scores are diagnostic only and can never offset a failed Hard Gate."
+    },
+    {
+      "id": "REQ-APGGE-016",
+      "text": "Blind semantic recognition and adversarial negative cases are mandatory; colorful primitive blocks, empty sets and proxy metrics must fail visual/placeholder gates."
+    },
+    {
+      "id": "REQ-APGGE-017",
+      "text": "Maker and reviewer operate in isolated contexts; same-model repeated scoring is not independent truth; visual judge calibration covers blindness, order swap, A/A and severe-defect recall."
+    },
+    {
+      "id": "REQ-APGGE-018",
+      "text": "Actual input, controls, HUD/UI, audio, animation and feedback are synchronized and verified through a complete observed game journey, not decorative strings or static screenshots."
+    },
+    {
+      "id": "REQ-APGGE-019",
+      "text": "Performance is measured on an Owner-aligned target hardware/browser/renderer profile with cold/hot load, memory and p50/p95/p99; software capture cannot substitute for target GPU."
+    },
+    {
+      "id": "REQ-APGGE-020",
+      "text": "Save/load/schema compatibility and required legacy active behavior are regression-tested; added and removed requirements use exact updated suites and an immutable oracle."
+    },
+    {
+      "id": "REQ-APGGE-021",
+      "text": "Double LOOP uses AES EDL: preserve red evidence, isolate a scoped patch, rerun the same Oracle, reject regression, reconcile UNKNOWN effects, and retain LKG rollback."
+    },
+    {
+      "id": "REQ-APGGE-022",
+      "text": "A/B/C benchmarks: original industrial demo, authorized Windforge art remake, and sealed unseen original game revealed after freeze; cross-game reuse requires at least two real consumers."
+    },
+    {
+      "id": "REQ-APGGE-023",
+      "text": "Every used dependency, asset and model has verified rights/attribution/distribution terms; SBOM and asset manifests are exact-set; unknown rights are quarantined."
+    },
+    {
+      "id": "REQ-APGGE-024",
+      "text": "Formal delivery requires authentic AES full-scope FSAR/trusted-runner registration, same-digest acceptance binding, Mission Gate receipt and tested LKG/rollback."
+    },
+    {
+      "id": "REQ-APGGE-025",
+      "text": "CI is least privilege with pinned actions, no secrets on untrusted PRs, aggregate no-skip/no-neutral gate, same-SHA merge_group coverage and protected required checks."
+    },
+    {
+      "id": "REQ-APGGE-026",
+      "text": "JIT orchestration + HARNESS + LOOP + dynamic DAG: exact capability triggers, scoped write ownership, resumable checkpoint/lease/effect reconciliation, deterministic stop on exhaustion and no blind UNKNOWN retry."
+    },
+    {
+      "id": "REQ-APGGE-027",
+      "text": "Domain contracts for game brief, art direction, recipe, visual defect and evidence use JSON Schema 2020-12 and reference AES authority fields without creating a parallel authority schema."
+    },
+    {
+      "id": "REQ-APGGE-028",
+      "text": "Clean repository build/install/run is reproducible and offline for normal play; the shipped game does not require Codex/AES/CKRS/DeepSeek API at runtime."
+    },
+    {
+      "id": "REQ-APGGE-029",
+      "text": "Risk register CR01-CR20 records owner role, trigger, closure evidence and fail-closed degradation; no CR closes from prose alone."
+    },
+    {
+      "id": "REQ-APGGE-030",
+      "text": "No duplicate scheduler, daemon, task store, mission state machine, canonical writer or fourth AES runtime is introduced by APGGE."
+    },
+    {
+      "id": "REQ-APGGE-031",
+      "text": "All tools, technologies, selections, workflows and open-source projects are named with owner, disposition, trigger, qualification evidence, fallback and anti-degradation rule."
+    },
+    {
+      "id": "REQ-APGGE-032",
+      "text": "Structural verifiers return STRUCTURAL_PASS_ONLY and cannot manufacture Mission acceptance, host attestation, product release or semantic visual PASS."
+    },
+    {
+      "id": "REQ-APGGE-033",
+      "text": "Reverse source audit maps every Owner intent/decision to requirements/cases and records locale, SHA-256, conflicts, rejected proposals and unresolved external claims."
+    },
+    {
+      "id": "REQ-APGGE-034",
+      "text": "Full-scope non-shrinking final construction: staged execution is allowed, but all 24 WPs, dependency splits, applicable PG capabilities, A/B/C works, and hard gates remain mandatory for final acceptance; optional/deferred cannot silently remove core scope."
+    },
+    {
+      "id": "REQ-APGGE-035",
+      "text": "Delivery pack contains playable build, complete source, recipes, provenance, GDD/art direction, controls/user guide, quality evidence, reproduction instructions and LKG."
+    }
+  ],
+  "non_goals": [
+    "Self-built renderer/graphics kernel, self-trained visual judge, or exhaustive 267-tool dump",
+    "Copying Saltline protected content or claiming Saltline quality without A/B/C evidence",
+    "Treating structural audit as product release or formal Mission acceptance",
+    "Mandatory MiMo-Pro or concurrent dual main runtimes"
+  ],
+  "domain_terms": [
+    {
+      "term": "Code-Native",
+      "meaning": "Asset produced from source/recipe/seed; hybrid timing is allowed only if labeled and provenance-complete."
+    },
+    {
+      "term": "AMBP",
+      "meaning": "Agent-ready master blueprint package compiled into four PACK/bundle/DAG and exact acceptance."
+    },
+    {
+      "term": "Oracle Semantic Mismatch",
+      "meaning": "A verifier claims a quality property but checks an unrelated proxy; forbidden by HG08/HG09."
+    },
+    {
+      "term": "Reference / Target / Golden",
+      "meaning": "External reference, Owner-approved original target, and accepted runtime screenshot; never collapsed."
+    },
+    {
+      "term": "TRC",
+      "meaning": "Tool realization chain: named/selected/pinned/probed/consumed/evidenced/rollback."
+    },
+    {
+      "term": "EDL",
+      "meaning": "Engineering defect loop: preserve red, scoped patch, same oracle green, regression, LKG."
+    },
+    {
+      "term": "JIT",
+      "meaning": "Just-in-time capability trigger; deferred is allowed only with explicit trigger and must not erase full-scope obligations."
+    }
+  ],
+  "components": [
+    {
+      "name": "APGGE Plugin",
+      "role": "codex game-domain entry + skills + contracts; thin layer over AES"
+    },
+    {
+      "name": "Production Workspace",
+      "role": "recipes, templates, asset-library, locks and source-controlled game projects"
+    },
+    {
+      "name": "Game Runtime Profiles",
+      "role": "stock Three.js/TS/Vite/WebGL2 main profile; Godot legacy profile only for authorized B"
+    },
+    {
+      "name": "Visual & Quality Layer",
+      "role": "six Oracles, 15 HG, blind semantic/visual review, calibration and capture"
+    },
+    {
+      "name": "AES Control Plane Adapter",
+      "role": "uses actual AES Goal/Plan/grant/lease/closure/EDL/FSAR/Mission contracts; no duplicate scheduler"
+    },
+    {
+      "name": "CKRS Research Adapter",
+      "role": "authorized source retrieval, provenance/challenge/RCA; outputs labeled honestly"
+    }
+  ],
+  "contracts": [
+    {
+      "name": "bundle_contract",
+      "rule": "four PACK + dag.tsv + compiler validation; digest includes all declared members; scope_state OPEN/HOLD"
+    },
+    {
+      "name": "SBB_DECISION:DEF-001",
+      "rule": "Adopt External-First with stock Three.js/TS/Vite/WebGL2 main profile; evaluate ThreeNative only in isolation; no self-built renderer."
+    },
+    {
+      "name": "SBB_DECISION:DEF-002",
+      "rule": "Adopt Greenware as P0 candidate for WP05 with Blender bake+GLB fallback under same Oracle; no silent renderer/asset kernel swap."
+    },
+    {
+      "name": "SBB_DECISION:DEF-003",
+      "rule": "Adopt Material Maker + LYGIA + engine-native PBR as material family candidates; selected-only is a defect until TRC consumption."
+    },
+    {
+      "name": "SBB_DECISION:DEF-004",
+      "rule": "Use Godot only for authorized Windforge legacy profile (B); not a second concurrent main runtime."
+    },
+    {
+      "name": "SBB_DECISION:DEF-005",
+      "rule": "Use DeepSeek V4.1 Flash as candidate visual supervisor; MiMo-Pro is non-essential deferred; calibrate judge before visual gate."
+    },
+    {
+      "name": "SBB_DECISION:DEF-006",
+      "rule": "Use AES EDL / dual LOOP / same-Oracle RCA / LKG rollback; no new scheduler, daemon or mission state machine."
+    },
+    {
+      "name": "exact_case_contract",
+      "rule": "all active requirements/cases/HG/WP/PG are exact-set; NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks; no weighted-score compensation."
+    },
+    {
+      "name": "evidence_contract",
+      "rule": "raw stdout/exit + screenshot/video/metrics/trace + observed/expected + producer/run/commit/digest, immutable and non-reused."
+    },
+    {
+      "name": "release_contract",
+      "rule": "Owner release approval + accepted Mission + verified rights + SBOM + clean install + rollback; no public release by default."
+    }
+  ],
+  "hosts": [
+    {
+      "host": "Native Codex",
+      "role": "host planning/subagent/worktree/resume",
+      "state": "ACTIVE_OBSERVED"
+    },
+    {
+      "host": "AES 0.11.0 / AMBP 2026.12.22-r12",
+      "role": "sole control plane (Owner-selected source baseline)",
+      "state": "ACTIVE_OWNER_SELECTED"
+    },
+    {
+      "host": "AES-CKRS 0.7.0",
+      "role": "research/evidence",
+      "state": "ACTIVE_MOUNTED"
+    },
+    {
+      "host": "PA-ASES Blueprint Compiler 0.5.0",
+      "role": "AMBP compile",
+      "state": "MOUNTED_COMPILED"
+    },
+    {
+      "host": "PA-ASES FDE Stack 0.4.0",
+      "role": "SBB/RCA/Execute/Assure/Deliver adapter",
+      "state": "MOUNTED_DEFERRED_EXECUTION"
+    },
+    {
+      "host": "Target GPU/browser",
+      "role": "visual/performance oracle",
+      "state": "NOT_RUN"
+    },
+    {
+      "host": "DeepSeek V4.1 Flash API",
+      "role": "optional calibrated visual reviewer candidate",
+      "state": "NOT_RUN"
+    }
+  ],
+  "acceptance_cases": [
+    {
+      "id": "AC-REQ-001",
+      "expected": "Owner intent atoms MUST map to OIRP/GDD/active requirements and exact cases without omission or contradiction."
+    },
+    {
+      "id": "AC-REQ-002",
+      "expected": "Deliver a complete playable original demo with start, progression, success, failure/retry, completion and replay."
+    },
+    {
+      "id": "AC-REQ-003",
+      "expected": "AES is the sole engineering control plane; retain native Goal/Plan/subagent/worktree/resume; no fourth runtime, scheduler or mission state machine."
+    },
+    {
+      "id": "AC-REQ-004",
+      "expected": "Create a Greenfield APGGE repository with no mandatory CNPGP runtime dependency; migrate only licensed, verified, actually consumed fragments."
+    },
+    {
+      "id": "AC-REQ-005",
+      "expected": "Single Owner and single Main canonical writer; RACI separates maker, reviewer, publisher and controller; reviewer cannot self-sign acceptance."
+    },
+    {
+      "id": "AC-REQ-006",
+      "expected": "External-First discovery via CKRS/SBB-LI; material external claims require two independent supports or remain UNVERIFIED, with Build-Minimum and Reuse-with-Exit."
+    },
+    {
+      "id": "AC-REQ-007",
+      "expected": "TRC is the single tool-status authority: every used tool is named, pinned, probed, consumed, evidenced and has rollback; Selected is never treated as Installed or Qualified."
+    },
+    {
+      "id": "AC-REQ-008",
+      "expected": "Main web profile uses stock Three.js + TypeScript + Vite + WebGL2; WebGPU/TSL is conditional, not a mandatory simultaneous runtime."
+    },
+    {
+      "id": "AC-REQ-009",
+      "expected": "Godot is an independent legacy profile only for authorized Windforge preservation; it is not a second concurrent main runtime."
+    },
+    {
+      "id": "AC-REQ-010",
+      "expected": "Greenware is P0 candidate for agentic procedural assets; Blender/Geometry Nodes/Python bake+GLB is the qualified fallback path with the same oracle."
+    },
+    {
+      "id": "AC-REQ-011",
+      "expected": "Material Maker/LYGIA/engine-native PBR and shader capabilities are qualified before use; material families must differentiate surfaces, not share one flat color shader."
+    },
+    {
+      "id": "AC-REQ-012",
+      "expected": "All 60 PG capabilities are mapped; JIT marks required/not-applicable/deferred with justification before oracle freeze; no silently dropped or vacuous capability is allowed."
+    },
+    {
+      "id": "AC-REQ-013",
+      "expected": "Strict Code-Native output is reproducible from source/recipe/seed/tool locks; hidden imported main geometry/texture is forbidden; hybrid assets are separately labeled and rights-gated."
+    },
+    {
+      "id": "AC-REQ-014",
+      "expected": "Reference Art, Target Art and Golden Art are distinct; Target/Oracle freeze occurs before candidate implementation; a candidate cannot create or mutate its own Golden/quality baseline."
+    },
+    {
+      "id": "AC-REQ-015",
+      "expected": "Use six Oracles and 15 non-compensatory Hard Gates; weighted quality scores are diagnostic only and can never offset a failed Hard Gate."
+    },
+    {
+      "id": "AC-REQ-016",
+      "expected": "Blind semantic recognition and adversarial negative cases are mandatory; colorful primitive blocks, empty sets and proxy metrics must fail visual/placeholder gates."
+    },
+    {
+      "id": "AC-REQ-017",
+      "expected": "Maker and reviewer operate in isolated contexts; same-model repeated scoring is not independent truth; visual judge calibration covers blindness, order swap, A/A and severe-defect recall."
+    },
+    {
+      "id": "AC-REQ-018",
+      "expected": "Actual input, controls, HUD/UI, audio, animation and feedback are synchronized and verified through a complete observed game journey, not decorative strings or static screenshots."
+    },
+    {
+      "id": "AC-REQ-019",
+      "expected": "Performance is measured on an Owner-aligned target hardware/browser/renderer profile with cold/hot load, memory and p50/p95/p99; software capture cannot substitute for target GPU."
+    },
+    {
+      "id": "AC-REQ-020",
+      "expected": "Save/load/schema compatibility and required legacy active behavior are regression-tested; added and removed requirements use exact updated suites and an immutable oracle."
+    },
+    {
+      "id": "AC-REQ-021",
+      "expected": "Double LOOP uses AES EDL: preserve red evidence, isolate a scoped patch, rerun the same Oracle, reject regression, reconcile UNKNOWN effects, and retain LKG rollback."
+    },
+    {
+      "id": "AC-REQ-022",
+      "expected": "A/B/C benchmarks: original industrial demo, authorized Windforge art remake, and sealed unseen original game revealed after freeze; cross-game reuse requires at least two real consumers."
+    },
+    {
+      "id": "AC-REQ-023",
+      "expected": "Every used dependency, asset and model has verified rights/attribution/distribution terms; SBOM and asset manifests are exact-set; unknown rights are quarantined."
+    },
+    {
+      "id": "AC-REQ-024",
+      "expected": "Formal delivery requires authentic AES full-scope FSAR/trusted-runner registration, same-digest acceptance binding, Mission Gate receipt and tested LKG/rollback."
+    },
+    {
+      "id": "AC-REQ-025",
+      "expected": "CI is least privilege with pinned actions, no secrets on untrusted PRs, aggregate no-skip/no-neutral gate, same-SHA merge_group coverage and protected required checks."
+    },
+    {
+      "id": "AC-REQ-026",
+      "expected": "JIT orchestration + HARNESS + LOOP + dynamic DAG: exact capability triggers, scoped write ownership, resumable checkpoint/lease/effect reconciliation, deterministic stop on exhaustion and no blind UNKNOWN retry."
+    },
+    {
+      "id": "AC-REQ-027",
+      "expected": "Domain contracts for game brief, art direction, recipe, visual defect and evidence use JSON Schema 2020-12 and reference AES authority fields without creating a parallel authority schema."
+    },
+    {
+      "id": "AC-REQ-028",
+      "expected": "Clean repository build/install/run is reproducible and offline for normal play; the shipped game does not require Codex/AES/CKRS/DeepSeek API at runtime."
+    },
+    {
+      "id": "AC-REQ-029",
+      "expected": "Risk register CR01-CR20 records owner role, trigger, closure evidence and fail-closed degradation; no CR closes from prose alone."
+    },
+    {
+      "id": "AC-REQ-030",
+      "expected": "No duplicate scheduler, daemon, task store, mission state machine, canonical writer or fourth AES runtime is introduced by APGGE."
+    },
+    {
+      "id": "AC-REQ-031",
+      "expected": "All tools, technologies, selections, workflows and open-source projects are named with owner, disposition, trigger, qualification evidence, fallback and anti-degradation rule."
+    },
+    {
+      "id": "AC-REQ-032",
+      "expected": "Structural verifiers return STRUCTURAL_PASS_ONLY and cannot manufacture Mission acceptance, host attestation, product release or semantic visual PASS."
+    },
+    {
+      "id": "AC-REQ-033",
+      "expected": "Reverse source audit maps every Owner intent/decision to requirements/cases and records locale, SHA-256, conflicts, rejected proposals and unresolved external claims."
+    },
+    {
+      "id": "AC-REQ-034",
+      "expected": "Full-scope non-shrinking final construction: staged execution is allowed, but all 24 WPs, dependency splits, applicable PG capabilities, A/B/C works, and hard gates remain mandatory for final acceptance; optional/deferred cannot silently remove core scope."
+    },
+    {
+      "id": "AC-REQ-035",
+      "expected": "Delivery pack contains playable build, complete source, recipes, provenance, GDD/art direction, controls/user guide, quality evidence, reproduction instructions and LKG."
+    },
+    {
+      "id": "AC-HG-01",
+      "expected": "HG01 Intent exact coverage passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks."
+    },
+    {
+      "id": "AC-HG-02",
+      "expected": "HG02 Clean launch real input passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks."
+    },
+    {
+      "id": "AC-HG-03",
+      "expected": "HG03 Full gameplay loop passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks."
+    },
+    {
+      "id": "AC-HG-04",
+      "expected": "HG04 Controls and UI target passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks."
+    },
+    {
+      "id": "AC-HG-05",
+      "expected": "HG05 Runtime assets loaded/visible/interactable passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks."
+    },
+    {
+      "id": "AC-HG-06",
+      "expected": "HG06 Strict code-native rebuild and provenance passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks."
+    },
+    {
+      "id": "AC-HG-07",
+      "expected": "HG07 Rights/SBOM exact set passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks."
+    },
+    {
+      "id": "AC-HG-08",
+      "expected": "HG08 No placeholder/semantic recognition passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks."
+    },
+    {
+      "id": "AC-HG-09",
+      "expected": "HG09 No severe visual defects passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks."
+    },
+    {
+      "id": "AC-HG-10",
+      "expected": "HG10 Art direction blind calibrated review passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks."
+    },
+    {
+      "id": "AC-HG-11",
+      "expected": "HG11 Audio/motion synchronization passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks."
+    },
+    {
+      "id": "AC-HG-12",
+      "expected": "HG12 Target GPU performance passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks."
+    },
+    {
+      "id": "AC-HG-13",
+      "expected": "HG13 Regression and compatibility passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks."
+    },
+    {
+      "id": "AC-HG-14",
+      "expected": "HG14 Evidence integrity and no equivocation passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks."
+    },
+    {
+      "id": "AC-HG-15",
+      "expected": "HG15 Formal AES FSAR/Mission binding passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks."
+    },
+    {
+      "id": "AC-WP00",
+      "expected": "WP00 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP01",
+      "expected": "WP01 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP02",
+      "expected": "WP02 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP03",
+      "expected": "WP03 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP04",
+      "expected": "WP04 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP05",
+      "expected": "WP05 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP06",
+      "expected": "WP06 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP07",
+      "expected": "WP07 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP08",
+      "expected": "WP08 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP09",
+      "expected": "WP09 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP10",
+      "expected": "WP10 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP11",
+      "expected": "WP11 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP12",
+      "expected": "WP12 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP13",
+      "expected": "WP13 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP14",
+      "expected": "WP14 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP15",
+      "expected": "WP15 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP16",
+      "expected": "WP16 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP17",
+      "expected": "WP17 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP18",
+      "expected": "WP18 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP19",
+      "expected": "WP19 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP20",
+      "expected": "WP20 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP21",
+      "expected": "WP21 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP22",
+      "expected": "WP22 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP23",
+      "expected": "WP23 exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP08a",
+      "expected": "WP08a exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-WP13a",
+      "expected": "WP13a exit gate passes with exact raw evidence, no stale or self-signed receipt."
+    },
+    {
+      "id": "AC-PG-GEOMETRY",
+      "expected": "Every GEOMETRY capability is either required and consumed into actual scene/evidence, or explicitly N/A with frozen approval; vacuous collection fails."
+    },
+    {
+      "id": "AC-PG-MATERIAL",
+      "expected": "Every MATERIAL capability is either required and consumed into actual scene/evidence, or explicitly N/A with frozen approval; vacuous collection fails."
+    },
+    {
+      "id": "AC-PG-ENVIRONMENT",
+      "expected": "Every ENVIRONMENT capability is either required and consumed into actual scene/evidence, or explicitly N/A with frozen approval; vacuous collection fails."
+    },
+    {
+      "id": "AC-PG-LIGHTING",
+      "expected": "Every LIGHTING capability is either required and consumed into actual scene/evidence, or explicitly N/A with frozen approval; vacuous collection fails."
+    },
+    {
+      "id": "AC-PG-ANIMATION",
+      "expected": "Every ANIMATION capability is either required and consumed into actual scene/evidence, or explicitly N/A with frozen approval; vacuous collection fails."
+    },
+    {
+      "id": "AC-PG-PRODUCTION",
+      "expected": "Every PRODUCTION capability is either required and consumed into actual scene/evidence, or explicitly N/A with frozen approval; vacuous collection fails."
+    },
+    {
+      "id": "AC-BENCH-A",
+      "expected": "Benchmark A passes all shared Hard Gates and its frozen scope; B/C cannot be substituted by A."
+    },
+    {
+      "id": "AC-BENCH-B",
+      "expected": "Benchmark B passes all shared Hard Gates and its frozen scope; B/C cannot be substituted by A."
+    },
+    {
+      "id": "AC-BENCH-C",
+      "expected": "Benchmark C passes all shared Hard Gates and its frozen scope; B/C cannot be substituted by A."
+    },
+    {
+      "id": "AC-T01",
+      "expected": "Regression negative T01 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T02",
+      "expected": "Regression negative T02 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T03",
+      "expected": "Regression negative T03 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T04",
+      "expected": "Regression negative T04 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T05",
+      "expected": "Regression negative T05 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T06",
+      "expected": "Regression negative T06 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T07",
+      "expected": "Regression negative T07 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T08",
+      "expected": "Regression negative T08 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T09",
+      "expected": "Regression negative T09 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T10",
+      "expected": "Regression negative T10 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T11",
+      "expected": "Regression negative T11 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T12",
+      "expected": "Regression negative T12 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T13",
+      "expected": "Regression negative T13 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T14",
+      "expected": "Regression negative T14 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T15",
+      "expected": "Regression negative T15 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T16",
+      "expected": "Regression negative T16 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T17",
+      "expected": "Regression negative T17 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T18",
+      "expected": "Regression negative T18 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T19",
+      "expected": "Regression negative T19 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T20",
+      "expected": "Regression negative T20 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T21",
+      "expected": "Regression negative T21 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T22",
+      "expected": "Regression negative T22 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T23",
+      "expected": "Regression negative T23 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-T24",
+      "expected": "Regression negative T24 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS."
+    },
+    {
+      "id": "AC-TOOL-01",
+      "expected": "pin/probe/version/hash match"
+    },
+    {
+      "id": "AC-TOOL-02",
+      "expected": "actual consumer receipt and input digest"
+    },
+    {
+      "id": "AC-TOOL-03",
+      "expected": "license/rights evidence"
+    },
+    {
+      "id": "AC-TOOL-04",
+      "expected": "rollback/fallback qualification"
+    },
+    {
+      "id": "AC-TOOL-05",
+      "expected": "unqualified/selected-only defect rejected"
+    },
+    {
+      "id": "AC-GOV-01",
+      "expected": "Only Main merges canonical state; child lanes have disjoint scopes."
+    },
+    {
+      "id": "AC-GOV-02",
+      "expected": "No additional scheduler, daemon, task store or mission state machine exists."
+    },
+    {
+      "id": "AC-GOV-03",
+      "expected": "Reviewer has fresh/read-only context and does not write the candidate."
+    },
+    {
+      "id": "AC-GOV-04",
+      "expected": "Checkpoint, lease/grant, effect reconciliation and stop-on-budget are evidenced."
+    },
+    {
+      "id": "AC-EDL-01",
+      "expected": "Defect red receipt and minimized input are preserved before patching."
+    },
+    {
+      "id": "AC-EDL-02",
+      "expected": "Scoped candidate patch runs under same Oracle/fixture and turns green."
+    },
+    {
+      "id": "AC-EDL-03",
+      "expected": "Impacted plus full required regression passes with zero regression failures."
+    },
+    {
+      "id": "AC-EDL-04",
+      "expected": "UNKNOWN effect is reconciled and rollback/resume produces identical accepted digest."
+    }
+  ],
+  "dag": [
+    {
+      "task_id": "WP00",
+      "depends_on": "",
+      "write_scope": "AMBP/control/preflight",
+      "expected": "identity/probe/grant/rights/budget captured"
+    },
+    {
+      "task_id": "WP01",
+      "depends_on": "WP00",
+      "write_scope": "repo/README.md,AGENTS.md,.github/",
+      "expected": "greenfield repo; no CNPGP dependency"
+    },
+    {
+      "task_id": "WP02",
+      "depends_on": "WP01",
+      "write_scope": "AMBP/,contracts/,skills/",
+      "expected": "OIRP and compiled exact-case AMBP digest"
+    },
+    {
+      "task_id": "WP03",
+      "depends_on": "WP00,WP02",
+      "write_scope": "locks/,integrations/",
+      "expected": "CKRS/SBB-LI/TRC candidate provider lock/rights"
+    },
+    {
+      "task_id": "WP08a",
+      "depends_on": "WP02",
+      "write_scope": "games/*/design/,benchmarks/target/",
+      "expected": "initial GDD/art target/scene and freeze"
+    },
+    {
+      "task_id": "WP04",
+      "depends_on": "WP03,WP08a",
+      "write_scope": "game-templates/web-three/",
+      "expected": "stock Three/TS/Vite starter + controls"
+    },
+    {
+      "task_id": "WP13a",
+      "depends_on": "WP04",
+      "write_scope": "tests/visual/,evidence/capture/",
+      "expected": "fixed capture and gameplay trace digest"
+    },
+    {
+      "task_id": "WP05",
+      "depends_on": "WP03,WP08a",
+      "write_scope": "recipes/geometry/,asset-library/",
+      "expected": "Greenware/Blender rebuildable GLB"
+    },
+    {
+      "task_id": "WP06",
+      "depends_on": "WP03,WP08a",
+      "write_scope": "recipes/materials/",
+      "expected": "Material Maker/LYGIA PBR families in scene"
+    },
+    {
+      "task_id": "WP07",
+      "depends_on": "WP04,WP05,WP06,WP13a",
+      "write_scope": "games/breakwater-protocol/scene/",
+      "expected": "professional scene passes M1 art gate"
+    },
+    {
+      "task_id": "WP08",
+      "depends_on": "WP07,WP08a",
+      "write_scope": "games/*/docs/,benchmarks/target/",
+      "expected": "final GDD/Art Contract and exact cases"
+    },
+    {
+      "task_id": "WP09",
+      "depends_on": "WP08",
+      "write_scope": "games/*/gameplay/",
+      "expected": "whitebox full loop/level/state/save"
+    },
+    {
+      "task_id": "WP10",
+      "depends_on": "WP05,WP09",
+      "write_scope": "games/*/characters/,games/*/physics/",
+      "expected": "rig/animation/interaction/physics"
+    },
+    {
+      "task_id": "WP11",
+      "depends_on": "WP09,WP10",
+      "write_scope": "games/*/ui/,games/*/audio/",
+      "expected": "complete playable vertical slice"
+    },
+    {
+      "task_id": "WP12",
+      "depends_on": "WP11",
+      "write_scope": "tests/journey/",
+      "expected": "seeded real journey and negative input"
+    },
+    {
+      "task_id": "WP13",
+      "depends_on": "WP12,WP13a",
+      "write_scope": "tests/visual/,evidence/capture/",
+      "expected": "multi-view/clay/depth/ID captures"
+    },
+    {
+      "task_id": "WP14",
+      "depends_on": "WP13",
+      "write_scope": "benchmarks/calibration/",
+      "expected": "reviewer calibration and negative examples"
+    },
+    {
+      "task_id": "WP15",
+      "depends_on": "WP12,WP13,WP14",
+      "write_scope": "tests/negative/,scripts/verify_evidence.py",
+      "expected": "all 15 HG and adversarial exact set"
+    },
+    {
+      "task_id": "WP16",
+      "depends_on": "WP15",
+      "write_scope": "tests/integration/,evidence/edl/",
+      "expected": "same-oracle red-green and rollback/resume"
+    },
+    {
+      "task_id": "WP17",
+      "depends_on": "WP11,WP16",
+      "write_scope": "games/breakwater-protocol/",
+      "expected": "original full demo benchmark A"
+    },
+    {
+      "task_id": "WP18",
+      "depends_on": "WP05,WP16",
+      "write_scope": "games/windforge-remake/",
+      "expected": "authorized gameplay-preserving art remake B"
+    },
+    {
+      "task_id": "WP19",
+      "depends_on": "WP17,WP18",
+      "write_scope": "asset-library/validated/,recipes/",
+      "expected": "LOOP B transferable recipes; two consumers"
+    },
+    {
+      "task_id": "WP20",
+      "depends_on": "WP19",
+      "write_scope": "benchmarks/sealed-holdout/",
+      "expected": "sealed unseen original game C"
+    },
+    {
+      "task_id": "WP21",
+      "depends_on": "WP17,WP18,WP19,WP20",
+      "write_scope": "tests/,evidence/regression/",
+      "expected": "all regression/license/security/clean build/GPU"
+    },
+    {
+      "task_id": "WP22",
+      "depends_on": "WP21",
+      "write_scope": "evidence/aes/",
+      "expected": "immutable FSAR/trust binding/Mission receipt"
+    },
+    {
+      "task_id": "WP23",
+      "depends_on": "WP22",
+      "write_scope": "dist/,docs/,DELIVERY-MANIFEST.json",
+      "expected": "private plugin/source/build/docs/LKG"
+    }
+  ]
+}

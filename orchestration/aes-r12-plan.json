@@ -1,0 +1,28 @@
+{
+  "plan_id": "apgge-fullstack-loop-plan-r2",
+  "goal_id": "apgge-ambp-fullstack-loop-2026-12-23-goal",
+  "change_reason": "Owner directed use of AES 0.11.0 / AMBP 2026.12.22-r12 as canonical control plane; preserve read-only research lanes and main canonical authoring.",
+  "plan_version": 2,
+  "status": "ACTIVE",
+  "tasks": [
+    {"id":"T00","depends_on":[],"lane":"main","write_scope":["evidence/toolchain"],"expected":"AES 0.11.0/r12 identity, doctor, CKRS, compiler and model/tool probes recorded"},
+    {"id":"T01","depends_on":[],"lane":"main","write_scope":["evidence/source"],"expected":"three owner source files hashed with exact lines and bytes"},
+    {"id":"T02","depends_on":["T00","T01"],"lane":"main","write_scope":["orchestration"],"expected":"GoalCard/Plan/DAG/harness/JIT projections valid and acyclic"},
+    {"id":"T03","depends_on":["T02"],"lane":"A1","write_scope":["workstreams/a1-blueprint-extract.md"],"expected":"blueprint intents/WP/HG/PG/CR extracted with locators"},
+    {"id":"T04","depends_on":["T02"],"lane":"A2","write_scope":["workstreams/a2-discussion-synthesis.md"],"expected":"discussion decisions and conflicts synthesized with locators"},
+    {"id":"T05","depends_on":["T02"],"lane":"A3","write_scope":["workstreams/a3-pgf-avd-rca.md"],"expected":"PGF/AVD/Oracle RCA and PG crosswalk extracted"},
+    {"id":"T06","depends_on":["T02"],"lane":"A4","write_scope":["workstreams/a4-aes-toolchain.md"],"expected":"AES full-stack toolchain and unattended automation audited"},
+    {"id":"T07","depends_on":["T02"],"lane":"A5","write_scope":["workstreams/a5-adversarial-review.md"],"expected":"destructive gaps, rights, governance and recovery checklist produced"},
+    {"id":"T08","depends_on":["T03","T04","T05","T06","T07"],"lane":"main","write_scope":["AMBP/MASTER-BLUEPRINT.md"],"expected":"full-scope master blueprint compiled without placeholders"},
+    {"id":"T09","depends_on":["T08"],"lane":"main","write_scope":["AMBP/bundle"],"expected":"digest-bound bundle compiled and validated with exact members"},
+    {"id":"T10","depends_on":["T08"],"lane":"main","write_scope":["AMBP/openspec"],"expected":"OpenSpec proposal/design/tasks/spec projected"},
+    {"id":"T11","depends_on":["T08"],"lane":"main","write_scope":["AMBP/acceptance"],"expected":"all acceptance and coverage matrices exact and complete"},
+    {"id":"T12","depends_on":["T08"],"lane":"main","write_scope":["AMBP/contracts"],"expected":"five JSON Schema 2020-12 domain contracts valid"},
+    {"id":"T13","depends_on":["T09","T10","T11","T12"],"lane":"main","write_scope":["scripts"],"expected":"structural verifier and mutation suite pass/fail as specified"},
+    {"id":"T14","depends_on":["T13"],"lane":"main","write_scope":["AMBP/r1/SOURCE-REVERSE-AUDIT.md"],"expected":"source reverse and drift coverage audit complete"},
+    {"id":"T15","depends_on":["T13"],"lane":"main","write_scope":["AMBP/r1/FEASIBILITY-AND-AUTOMATION-AUDIT.md"],"expected":"feasibility, single owner, unattended automation and governance audit complete"},
+    {"id":"T16","depends_on":["T14","T15"],"lane":"main","write_scope":["AMBP/r1/REGRESSION-REPORT.md"],"expected":"red-to-green RCA regression and final self-check pass"},
+    {"id":"T17","depends_on":["T16"],"lane":"main","write_scope":["DELIVERY-MANIFEST.json"],"expected":"delivery manifest verified and secret scan clean"},
+    {"id":"T18","depends_on":["T17"],"lane":"main","write_scope":["evidence/github"],"expected":"public repository pushed and remote readback matches"}
+  ]
+}

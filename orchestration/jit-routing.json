@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "mission_id": "apgge-ambp-fullstack-loop-2026-12-23",
+  "routing_policy": "triggered_capability_only",
+  "capabilities": [
+    {"id":"CAP-AES","trigger":"always","disposition":"INVOKE","evidence":"evidence/toolchain/aes-r12-version.json,evidence/toolchain/aes-r12-doctor.json"},
+    {"id":"CAP-CKRS","trigger":"always","disposition":"INVOKE","evidence":"evidence/toolchain/ckrs-version.json"},
+    {"id":"CAP-PA-COMPILER","trigger":"always","disposition":"INVOKE","evidence":"evidence/toolchain/blueprint-compiler-manifest.json"},
+    {"id":"CAP-JSONSCHEMA","trigger":"contract validation","disposition":"INVOKE","evidence":"scripts/verify_ambp.py"},
+    {"id":"CAP-GIT","trigger":"repository publication","disposition":"INVOKE","evidence":"evidence/github/"},
+    {"id":"CAP-GITHUB-API","trigger":"public repo creation/readback","disposition":"INVOKE","evidence":"evidence/github/"},
+    {"id":"CAP-BLENDER","trigger":"WP05 asset production","disposition":"DEFER","evidence":"not triggered in AMBP compilation"},
+    {"id":"CAP-GREENWARE","trigger":"WP05 asset production","disposition":"DEFER","evidence":"not triggered in AMBP compilation"},
+    {"id":"CAP-MATERIAL-MAKER","trigger":"WP06 material production","disposition":"DEFER","evidence":"not triggered in AMBP compilation"},
+    {"id":"CAP-THREE","trigger":"WP04 runtime starter","disposition":"DEFER","evidence":"not triggered in AMBP compilation"},
+    {"id":"CAP-PLAYWRIGHT","trigger":"WP12/WP13 runtime capture","disposition":"DEFER","evidence":"not triggered in AMBP compilation"},
+    {"id":"CAP-GPU","trigger":"WP07/WP13/WP17/WP21 performance and visual evidence","disposition":"DEFER","evidence":"not available; remains HOLD for game implementation"}
+  ]
+}

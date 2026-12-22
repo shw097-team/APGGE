@@ -1,0 +1,9 @@
+role	owner	can	cannot
+Owner	user	intent, rights, budget, public release, scope change	不能繞過 fail-closed、不能冒稱驗收；可改 scope 但需 CR
+Main	single canonical writer	merge, author AMBP, exact evidence binding, manifest	不能自我核准不可驗證事項、不能把 structural 當 product PASS
+Worker/Maker	subagent in isolated scope	implementation/recipe/asset under grant	不得寫 canonical、不得改 oracle/golden、不得 publish
+Researcher	CKRS lane	source retrieval, qualification, challenge, RCA	不得把 operator-fed 當 direct verified，不得未授權掃描
+Reviewer/FSAR	fresh read-only context	independent review, negative cases, blocker finding	不得寫 candidate、不得簽自己產物、不得充當最終 Mission Gate
+AES Control Plane	AES runtime	grant/lease/round/effect/closure/Mission binding	不得被 APGGE 複製、繞過或第二套化
+FDE Deliver	deliver role	approved package, install/rollback, manifest	不得讀秘密進 artifact、不得未授權 push/release
+Publisher	Owner-authorized role	release only after accepted artifact and rights	不得將 private/source 與 public release 自動混同

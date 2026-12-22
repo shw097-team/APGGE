@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "mission_id": "apgge-ambp-fullstack-loop-2026-12-23",
+  "mode": "M2",
+  "lanes": [
+    {"lane_id":"MAIN","role":"single canonical writer","write_scope":["AMBP/","orchestration/","scripts/","evidence/","README.md","PLAN.md","GOAL.md","task-list.tsv","DELIVERY-MANIFEST.json"],"state":"ACTIVE"},
+    {"lane_id":"A1","role":"blueprint extractor","write_scope":["workstreams/A1*"],"state":"ACTIVE","read_only_sources":true},
+    {"lane_id":"A2","role":"discussion synthesizer","write_scope":["workstreams/A2*"],"state":"ACTIVE","read_only_sources":true},
+    {"lane_id":"A3","role":"PGF/AVD/RCA specialist","write_scope":["workstreams/A3*"],"state":"ACTIVE","read_only_sources":true},
+    {"lane_id":"A4","role":"AES/toolchain/automation specialist","write_scope":["workstreams/A4*"],"state":"ACTIVE","read_only_sources":true},
+    {"lane_id":"A5","role":"adversarial acceptance reviewer","write_scope":["workstreams/A5*"],"state":"ACTIVE","read_only_sources":true}
+  ],
+  "disjoint": true,
+  "notes": "Subagent lanes are non-canonical; only Main merges and authors canonical AMBP."
+}

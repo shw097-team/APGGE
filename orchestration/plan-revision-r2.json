@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "mission_id": "apgge-ambp-fullstack-loop-2026-12-23",
+  "revision": "r2",
+  "supersedes": "r1",
+  "owner": "user",
+  "status": "ACTIVE",
+  "reason": "Owner explicitly directed continuation on AES 0.11.0 / AMBP 2026.12.22-r12.",
+  "canonical_control_plane": {
+    "path": "C:/Projects/Agent_Workspace/AES_Workspace/AES",
+    "version": "0.11.0",
+    "ambp_revision": "2026.12.22-r12",
+    "profile": "aes-joint",
+    "evidence": ["evidence/toolchain/aes-r12-version.json", "evidence/toolchain/aes-r12-doctor.json"]
+  },
+  "dag_ref": "DAG.tsv",
+  "task_list_ref": "task-list.tsv",
+  "acceptance_ref": "GOAL.md#acceptance"
+}

@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "plan_id": "apgge-fullstack-loop-plan-r2",
+  "plan_version": 2,
+  "goal_id": "apgge-ambp-fullstack-loop-2026-12-23-goal",
+  "topological_order": [
+    "T00",
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10",
+    "T11",
+    "T12",
+    "T13",
+    "T14",
+    "T15",
+    "T16",
+    "T17",
+    "T18"
+  ],
+  "task_count": 19,
+  "lane_count": 5,
+  "lanes": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+  ],
+  "independent_slices": 2,
+  "leaf_slices": [],
+  "warnings": []
+}

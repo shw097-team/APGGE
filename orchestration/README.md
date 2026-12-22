@@ -1,0 +1,16 @@
+# Orchestration Projections
+
+- `goal-card.json`: on-disk GoalCard projection; required fields align with
+  AES 0.11.0/r12 `validate_goal_card`.
+- `aes-r12-plan.json`: AES r12-compatible ExecPlan projection; validated by
+  `python -B -m aes plan validate` with topological order T00–T18.
+- `plan-revision.json` / `plan-revision-r2.json`: human audit trail for plan
+  revisions; r2 records Owner's switch to AES 0.11.0/r12.
+- `lane-matrix.json`, `harness-contract.json`, `jit-routing.json`: APGGE
+  planning projections. They are not AES state-database receipts and do not
+  claim AES grant/lease activation.
+- The five A1–A5 research agents were native host read-only lanes with
+  disjoint `workstreams/` files; Main remained the sole canonical writer.
+- The only authoritative accept state would be an authentic AES r12 full-scope
+  Mission receipt. No such receipt is created by these files or by the local
+  structural verifier.

@@ -1,0 +1,17 @@
+id	intent	source_refs	work_packages	hard_gates
+I01	非工程 Owner 以自然語言表達創意即可得到完整、可玩、原創、具專業質感遊戲 DEMO	U; N0 §1/§9; N1; N7	WP02,WP08a,WP08,WP09-WP12,WP17,WP23	HG01,HG02,HG03,HG10
+I02	外部優先、重搜尋不重造輪子；工具/技術/工作流具名並實際 qualification 與消費	U; N0 §2; N3; N4 App B	WP03,WP05,WP06,WP21	HG06,HG07
+I03	Saltline 級專業 Code-Native 程序化圖形能力，但原創不複製 Saltline 內容/關卡/素材	U; N7; N0 §6	WP05,WP06,WP07,WP17	HG08,HG09,HG10
+I04	客觀品質評估與自主改善：多 Oracle、盲辨識、負測、校準、雙 LOOP	U; N7; N0 §8/§11/§12	WP12-WP16,WP19	HG08,HG09,HG10,HG13
+I05	新 APGGE Greenfield，避免歷史架構負擔；CNPGP 只做授權白名單抽取	U; N0 §4/§9/§14/§15	WP00,WP01,WP18	HG01,HG06,HG07
+I06	最大化複用 AES 全棧唯一工程控制面，不建立第四 runtime/第二 scheduler/第二 canonical writer	N0 §6/§10/§16; N4 §5; N5/N6; R2	WP00,WP02,WP22	HG14,HG15
+I07	圖形五層、60 能力、混合生成時機、嚴格/混合模式分離與完整可追溯來源	N7 L9500+; N0 §6/§7	WP05,WP06,WP07,WP19	HG05,HG06,HG07
+I08	低成本低磨合模型協同；Codex 施工、DeepSeek V4.1 Flash 視覺監督候選，實際模型須綁定與校準	N7 L9812+; N0 §8; N0 歷史模型衝突	WP00,WP14	HG09,HG10,HG15
+I09	真正可玩、操作、UI、音訊、Game Feel、完整旅程與回饋，不是只看靜態截圖	N0 §9/§12; N4 App C; N2	WP09-WP12,WP17,WP18	HG02,HG03,HG04,HG05,HG11
+I10	跨遊戲可重用與跨 Runtime 泛化：A/B/C 三層驗收與至少兩個真消費端	N0 §13; N7 L9979+	WP17,WP18,WP19,WP20	HG01,HG05,HG13
+I11	受控、可量測演化：RCA、patch、同 Oracle 回歸、rollback、resume、LKG	N5 L1220+; N6 L361+; N0 §11	WP15,WP16,WP19,WP22	HG13,HG14,HG15
+I12	可信 Mission 交付與證據：exact-set、FSAR、Mission binding、Owner-controlled release	N6 §11/§12; R2; U	WP21,WP22,WP23	HG14,HG15
+I13	目標硬體效能、可離線遊戲、正常遊玩不依賴 Agent/API	N6 §4; N0 §17	WP04,WP12,WP13,WP21,WP23	HG02,HG12
+I14	Current-state 工具/版本/來源衝突檢查與 fail-closed 漂移處理	U; N0 §3; R1/R2	WP00,WP02,WP21	HG01,HG14
+I15	供應鏈、CI、權限、秘密、授權與工作流安全	U; N4 §5.7; N6 §4; W12-W14	WP00,WP03,WP21,WP22,WP23	HG07,HG14
+I16	雙獨立證據、來源品質、fail-closed、未證事項不升格	U; CKRS; N0 App E	WP00,WP02,WP14,WP15,WP21	HG09,HG10,HG14,HG15

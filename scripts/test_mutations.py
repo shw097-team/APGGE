@@ -1,0 +1,398 @@
+#!/usr/bin/env python3
+"""Destructive-gap mutation suite for scripts/verify_ambp.py.
+
+Each mutation runs against an isolated temporary copy. The original repository
+is never modified. The suite requires the positive baseline to pass and every
+mutation to fail closed with a matching structural error.
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+
+def sha(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest() if path.is_file() else "MISSING"
+
+
+def rs(path: Path, old: str, new: str, count: int = 1) -> None:
+    text = path.read_text(encoding="utf-8")
+    if old not in text:
+        raise RuntimeError(f"mutation anchor not found in {path}: {old!r}")
+    path.write_text(text.replace(old, new, count), encoding="utf-8")
+
+
+def lines_filter(path: Path, predicate) -> None:
+    lines = path.read_text(encoding="utf-8").splitlines(True)
+    out = [ln for ln in lines if predicate(ln)]
+    path.write_text("".join(out), encoding="utf-8")
+
+
+def canonical_json(obj) -> str:
+    return json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+
+
+def reseal_bundle(root: Path) -> None:
+    bdir = root / "AMBP" / "bundle"
+    bp = bdir / "bundle.json"
+    bundle = json.loads(bp.read_text(encoding="utf-8"))
+    for item in bundle.get("files", []):
+        p = bdir / item["path"]
+        if p.is_file():
+            item["sha256"] = sha(p)
+    bundle.pop("bundle_digest", None)
+    no_content = {k: v for k, v in bundle.items() if k not in {"bundle_digest", "content_digest", "created_at"}}
+    bundle["content_digest"] = hashlib.sha256(canonical_json(no_content).encode("utf-8")).hexdigest()
+    bundle["bundle_digest"] = hashlib.sha256(canonical_json(bundle).encode("utf-8")).hexdigest()
+    bp.write_text(json.dumps(bundle, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def mutations() -> list[tuple[str, str, str, str, callable]]:
+    def m01(r):
+        (r / "AMBP/bundle/packs/01-intent-outcomes.md").unlink()
+
+    def m02(r):
+        p = r / "AMBP/bundle/packs/01-intent-outcomes.md"
+        p.write_text(p.read_text(encoding="utf-8") + "\ntamper\n", encoding="utf-8")
+
+    def m03(r):
+        p = r / "AMBP/bundle/bundle.json"
+        b = json.loads(p.read_text(encoding="utf-8"))
+        b["bundle_digest"] = "0" * 64
+        p.write_text(json.dumps(b, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    def m04(r):
+        (r / "AMBP/bundle/extra.txt").write_text("unexpected\n", encoding="utf-8")
+
+    def m05(r):
+        (r / "AMBP/bundle/discovery.json").unlink()
+
+    def m06(r):
+        p = r / "AMBP/bundle/bundle.json"
+        b = json.loads(p.read_text(encoding="utf-8"))
+        b["scope_state"] = "HOLD"
+        p.write_text(json.dumps(b, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        reseal_bundle(r)
+
+    def m07(r):
+        p = r / "AMBP/bundle/dag.tsv"
+        lines = p.read_text(encoding="utf-8").splitlines(True)
+        lines = [ln.replace("WP00\t\t", "WP00\tWP23\t", 1) if ln.startswith("WP00\t") else ln for ln in lines]
+        p.write_text("".join(lines), encoding="utf-8")
+        reseal_bundle(r)
+
+    def m08(r):
+        p = r / "AMBP/bundle/dag.tsv"
+        rs(p, "WP01\tWP00\t", "WP01\tWP99\t")
+        reseal_bundle(r)
+
+    def m09(r):
+        p = r / "AMBP/bundle/dag.tsv"
+        lines_filter(p, lambda ln: not ln.startswith("WP23\t"))
+        reseal_bundle(r)
+
+    def m10(r):
+        p = r / "AMBP/acceptance/cases.tsv"
+        lines = p.read_text(encoding="utf-8").splitlines(True)
+        lines.append(lines[1])
+        p.write_text("".join(lines), encoding="utf-8")
+
+    def m11(r):
+        lines_filter(r / "AMBP/acceptance/hard-gates.tsv", lambda ln: not ln.startswith("HG15\t"))
+
+    def m12(r):
+        lines_filter(r / "AMBP/acceptance/pg-capabilities.tsv", lambda ln: not ln.startswith("PG60\t"))
+
+    def m13(r):
+        lines_filter(r / "AMBP/acceptance/cases.tsv", lambda ln: "REQ-APGGE-001" not in ln)
+
+    def m14(r):
+        lines_filter(r / "AMBP/acceptance/cases.tsv", lambda ln: not ln.startswith("AC-BENCH-B\t"))
+
+    def m15(r):
+        lines_filter(r / "AMBP/acceptance/cases.tsv", lambda ln: not ln.startswith("AC-T24\t"))
+
+    def m16(r):
+        lines_filter(r / "AMBP/acceptance/cases.tsv", lambda ln: "\tWP23\t" not in ln)
+
+    def m17(r):
+        lines_filter(r / "AMBP/acceptance/cases.tsv", lambda ln: not ln.startswith("AC-PG-ANIMATION\t"))
+
+    def m18(r):
+        lines_filter(r / "AMBP/acceptance/historical-tool-index.tsv", lambda ln: not ln.startswith("HIST-305\t"))
+
+    def m19(r):
+        p = r / "AMBP/acceptance/toolchain-coverage.tsv"
+        lines = p.read_text(encoding="utf-8").splitlines(True)
+        c = lines[1].rstrip("\n").split("\t")
+        c[-2] = ""
+        lines[1] = "\t".join(c) + "\n"
+        p.write_text("".join(lines), encoding="utf-8")
+
+    def m20(r):
+        rs(r / "AMBP/acceptance/toolchain-coverage.tsv", "Greenware 0.1.5", "Unknown Asset Tool")
+
+    def m21(r):
+        lines_filter(r / "AMBP/acceptance/workflow-capabilities.tsv", lambda ln: "\tEDL / dual LOOP\t" not in ln)
+
+    def m22(r):
+        lines_filter(r / "AMBP/acceptance/risk-register.tsv", lambda ln: not ln.startswith("CR20\t"))
+
+    def m23(r):
+        lines_filter(r / "AMBP/acceptance/oracles.tsv", lambda ln: not ln.startswith("O6\t"))
+
+    def m24(r):
+        lines_filter(r / "AMBP/acceptance/owners-raci.tsv", lambda ln: not ln.startswith("Reviewer/FSAR\t"))
+
+    def m25(r):
+        p = r / "evidence/source/source-inventory.json"
+        inv = json.loads(p.read_text(encoding="utf-8"))
+        inv[0]["sha256"] = "0" * 64
+        p.write_text(json.dumps(inv, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    def m26(r):
+        (r / "AMBP/contracts/evidence.schema.json").unlink()
+
+    def m27(r):
+        (r / "AMBP/contracts/game-brief.schema.json").write_text("{broken json", encoding="utf-8")
+
+    def m28(r):
+        (r / "AMBP/openspec/changes/build-apgge/specs/apgge/spec.md").unlink()
+
+    def m29(r):
+        p = r / "orchestration/goal-card.json"
+        g = json.loads(p.read_text(encoding="utf-8"))
+        g["canonical_writer"] = "SecondWriter"
+        p.write_text(json.dumps(g, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    def m30(r):
+        p = r / "orchestration/lane-matrix.json"
+        l = json.loads(p.read_text(encoding="utf-8"))
+        l["lanes"].append(dict(l["lanes"][0], lane_id="MAIN"))
+        p.write_text(json.dumps(l, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    def m31(r):
+        p = r / "AMBP/MASTER-BLUEPRINT.md"
+        p.write_text(p.read_text(encoding="utf-8") + "\nTODO: unresolved scope\n", encoding="utf-8")
+
+    def m32(r):
+        p = r / "AMBP/MASTER-BLUEPRINT.md"
+        text = p.read_text(encoding="utf-8")
+        text = text.replace("STRUCTURAL_PASS_ONLY", "FORMAL_ACCEPTED")
+        text = text.replace("host_authenticity_verified=false", "host_authenticity_verified=true")
+        p.write_text(text, encoding="utf-8")
+
+    def m33(r):
+        (r / "AMBP/r1/SELF-CHECK-REPORT.md").unlink()
+
+    def m34(r):
+        (r / ".github/workflows/validate.yml").unlink()
+
+    def m35(r):
+        p = r / "AMBP/acceptance/requirements.tsv"
+        lines = p.read_text(encoding="utf-8").splitlines(True)
+        lines.append(lines[1])
+        p.write_text("".join(lines), encoding="utf-8")
+
+    def m36(r):
+        p = r / "AMBP/acceptance/requirements.tsv"
+        lines = p.read_text(encoding="utf-8").splitlines(True)
+        cols = lines[1].rstrip("\n").split("\t")
+        cols[2] += ",I99"
+        lines[1] = "\t".join(cols) + "\n"
+        p.write_text("".join(lines), encoding="utf-8")
+
+    def m37(r):
+        p = r / "AMBP/acceptance/traceability-matrix.tsv"
+        lines = p.read_text(encoding="utf-8").splitlines(True)
+        lines[1] = lines[1].replace("AC-REQ-001", "AC-DOES-NOT-EXIST")
+        p.write_text("".join(lines), encoding="utf-8")
+
+    def m39(r):
+        p = r / "AMBP/acceptance/toolchain-coverage.tsv"
+        lines = p.read_text(encoding="utf-8").splitlines(True)
+        cols = lines[1].rstrip("\n").split("\t")
+        cols[5] = "SELECTED_QUALIFIED"
+        lines[1] = "\t".join(cols) + "\n"
+        p.write_text("".join(lines), encoding="utf-8")
+
+    def m40(r):
+        p = r / "AMBP/MASTER-BLUEPRINT.md"
+        rs(p, "REQ-APGGE-034", "REQ-APGGE-REMOVED")
+
+    def m42(r):
+        p = r / "AMBP/acceptance/toolchain-coverage.tsv"
+        lines = p.read_text(encoding="utf-8").splitlines(True)
+        dup = lines[1].replace("CTL-01", "CTL-01", 1)
+        lines.append(dup)
+        p.write_text("".join(lines), encoding="utf-8")
+
+    def m43(r):
+        p = r / "AMBP/acceptance/requirements.tsv"
+        lines = p.read_text(encoding="utf-8").splitlines(True)
+        cols = lines[1].rstrip("\n").split("\t")
+        cols[1] = ""
+        lines[1] = "\t".join(cols) + "\n"
+        p.write_text("".join(lines), encoding="utf-8")
+
+    def m38(r):
+        rs(r / "DAG.tsv", "T18\tT17\t", "T18\tT18\t")
+
+    return [
+        ("M01", "delete PACK01", "AMBP/bundle/packs/01-intent-outcomes.md", "bundle.file.packs/01-intent-outcomes.md.exists", m01),
+        ("M02", "tamper PACK01 bytes without manifest update", "AMBP/bundle/packs/01-intent-outcomes.md", "bundle.file.packs/01-intent-outcomes.md.sha256", m02),
+        ("M03", "tamper bundle_digest", "AMBP/bundle/bundle.json", "bundle.bundle_digest", m03),
+        ("M04", "add undeclared bundle file", "AMBP/bundle/extra.txt", "bundle.actual_exact", m04),
+        ("M05", "delete declared discovery member", "AMBP/bundle/discovery.json", "bundle.file.discovery.json.exists", m05),
+        ("M06", "set bundle scope_state HOLD", "AMBP/bundle/bundle.json", "bundle.scope_state", m06),
+        ("M07", "introduce bundle DAG cycle", "AMBP/bundle/dag.tsv", "bundle.dag.acyclic", m07),
+        ("M08", "introduce dangling bundle DAG dependency", "AMBP/bundle/dag.tsv", "bundle.dag.WP01.dep_exists", m08),
+        ("M09", "drop WP23 from bundle DAG", "AMBP/bundle/dag.tsv", "bundle.dag.exact_ids", m09),
+        ("M10", "duplicate acceptance case id", "AMBP/acceptance/cases.tsv", "acceptance.cases.unique", m10),
+        ("M11", "drop HG15 hard gate", "AMBP/acceptance/hard-gates.tsv", "acceptance.hard_gates.exact", m11),
+        ("M12", "drop PG60 capability", "AMBP/acceptance/pg-capabilities.tsv", "acceptance.pg.exact", m12),
+        ("M13", "remove requirement coverage cases", "AMBP/acceptance/cases.tsv", "acceptance.requirements.covered_by_cases", m13),
+        ("M14", "remove benchmark B case", "AMBP/acceptance/cases.tsv", "acceptance.cases.required_markers", m14),
+        ("M15", "remove regression T24 case", "AMBP/acceptance/cases.tsv", "acceptance.cases.required_markers", m15),
+        ("M16", "remove WP23 acceptance coverage", "AMBP/acceptance/cases.tsv", "acceptance.workpackages.covered_by_cases", m16),
+        ("M17", "remove PG animation exact group case", "AMBP/acceptance/cases.tsv", "acceptance.pg.group_cases_exact.AC-PG-ANIMATION", m17),
+        ("M18", "drop historical tool index row", "AMBP/acceptance/historical-tool-index.tsv", "acceptance.historical_tools.coverage", m18),
+        ("M19", "blank tool anti-degradation rule", "AMBP/acceptance/toolchain-coverage.tsv", "acceptance.tools.no_empty_guard", m19),
+        ("M20", "remove Greenware from named tool coverage", "AMBP/acceptance/toolchain-coverage.tsv", "acceptance.tools.required.greenware", m20),
+        ("M21", "remove EDL workflow", "AMBP/acceptance/workflow-capabilities.tsv", "acceptance.workflow.required.edl", m21),
+        ("M22", "drop CR20 risk", "AMBP/acceptance/risk-register.tsv", "acceptance.risk.exact", m22),
+        ("M23", "drop performance oracle O6", "AMBP/acceptance/oracles.tsv", "acceptance.oracles.exact", m23),
+        ("M24", "remove independent reviewer RACI", "AMBP/acceptance/owners-raci.tsv", "acceptance.raci.Reviewer_FSAR", m24),
+        ("M25", "tamper source inventory hash", "evidence/source/source-inventory.json", "source.", m25),
+        ("M26", "delete evidence contract schema", "AMBP/contracts/evidence.schema.json", "contract.evidence.schema.json.exists", m26),
+        ("M27", "corrupt contract JSON", "AMBP/contracts/game-brief.schema.json", "contract.game-brief.schema.json.parse", m27),
+        ("M28", "delete OpenSpec spec", "AMBP/openspec/changes/build-apgge/specs/apgge/spec.md", "openspec.specs/apgge/spec.md.exists", m28),
+        ("M29", "assign second canonical writer", "orchestration/goal-card.json", "governance.canonical_writer", m29),
+        ("M30", "duplicate MAIN writer lane id", "orchestration/lane-matrix.json", "governance.single_main", m30),
+        ("M31", "insert TODO placeholder in master", "AMBP/MASTER-BLUEPRINT.md", "no_placeholder.AMBP/MASTER-BLUEPRINT.md.todo:", m31),
+        ("M32", "upgrade structural claim to formal acceptance", "AMBP/MASTER-BLUEPRINT.md", "master.token.STRUCTURAL_PASS_ONLY", m32),
+        ("M33", "delete r1 self-check report", "AMBP/r1/SELF-CHECK-REPORT.md", "r1.SELF-CHECK-REPORT.md.exists", m33),
+        ("M34", "delete CI workflow", ".github/workflows/validate.yml", "ci.workflow.exists", m34),
+        ("M35", "duplicate requirement id", "AMBP/acceptance/requirements.tsv", "acceptance.requirements.exact", m35),
+        ("M36", "dangling requirement intent reference", "AMBP/acceptance/requirements.tsv", "acceptance.req.REQ-APGGE-001.intent_refs", m36),
+        ("M37", "dangling traceability case reference", "AMBP/acceptance/traceability-matrix.tsv", "acceptance.traceability.case_refs", m37),
+        ("M38", "self dependency in task DAG", "DAG.tsv", "taskdag.T18.dep_exists", m38),
+        ("M39", "treat SELECTED as QUALIFIED", "AMBP/acceptance/toolchain-coverage.tsv", "acceptance.tools.no_selected_as_qualified", m39),
+        ("M40", "remove REQ-APGGE-034 from master", "AMBP/MASTER-BLUEPRINT.md", "master.req.REQ-APGGE-034", m40),
+        ("M42", "duplicate curated tool id", "AMBP/acceptance/toolchain-coverage.tsv", "acceptance.tools.unique", m42),
+        ("M43", "blank requirement text", "AMBP/acceptance/requirements.tsv", "acceptance.req.REQ-APGGE-001.fields", m43),
+    ]
+
+
+def copy_repo(root: Path, dst: Path) -> None:
+    def ignore(dirpath, names):
+        ignored = {".git", "__pycache__", ".pytest_cache"}
+        return [n for n in names if n in ignored]
+
+    shutil.copytree(root, dst, ignore=ignore)
+
+
+def run_validator(root: Path) -> tuple[int, dict, str]:
+    out = root / "evidence" / "loop" / "mutation-check.json"
+    if out.exists():
+        out.unlink()
+    proc = subprocess.run(
+        [sys.executable, "-B", str(root / "scripts" / "verify_ambp.py"), "--root", str(root), "--out", str(out)],
+        cwd=str(root), text=True, capture_output=True, timeout=60,
+    )
+    data = {}
+    if out.is_file():
+        try:
+            data = json.loads(out.read_text(encoding="utf-8"))
+        except Exception:
+            data = {}
+    log = (proc.stdout or "") + "\n" + (proc.stderr or "")
+    return proc.returncode, data, log
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--root", type=Path, default=Path("."))
+    ap.add_argument("--out", type=Path, default=Path("evidence/loop/mutations.json"))
+    args = ap.parse_args()
+    root = args.root.resolve()
+
+    # Positive baseline in an isolated copy.
+    with tempfile.TemporaryDirectory(prefix="apgge-positive-") as td:
+        base = Path(td) / "repo"
+        copy_repo(root, base)
+        rc, data, log = run_validator(base)
+        positive = {
+            "exit": rc,
+            "verdict": data.get("verdict"),
+            "errors": data.get("errors", []),
+            "passed": rc == 0 and data.get("verdict") == "STRUCTURAL_PASS_ONLY",
+        }
+
+    records = []
+    for mid, name, target_rel, expected, fn in mutations():
+        with tempfile.TemporaryDirectory(prefix=f"apgge-{mid}-") as td:
+            temp = Path(td) / "repo"
+            copy_repo(root, temp)
+            target = temp / target_rel
+            before = sha(target)
+            mutation_error = None
+            try:
+                fn(temp)
+            except Exception as exc:
+                mutation_error = repr(exc)
+            after = sha(target)
+            if mutation_error:
+                records.append({
+                    "mutation_id": mid, "name": name, "target": target_rel,
+                    "before_sha256": before, "after_sha256": after,
+                    "expected_reason": expected, "observed_exit": None,
+                    "observed_errors": [mutation_error], "rejected": False,
+                    "passed_reason": False,
+                })
+                continue
+            rc, data, log = run_validator(temp)
+            errors = data.get("errors", [])
+            joined = " | ".join(errors)
+            reason_match = expected in joined
+            rejected = rc != 0 and data.get("verdict") == "FAIL_CLOSED"
+            records.append({
+                "mutation_id": mid, "name": name, "target": target_rel,
+                "before_sha256": before, "after_sha256": after,
+                "expected_reason": expected, "observed_exit": rc,
+                "observed_errors": errors[:8],
+                "observed_reason_match": reason_match,
+                "rejected": rejected,
+                "passed_reason": rejected and reason_match,
+            })
+
+    passed = sum(1 for r in records if r["passed_reason"])
+    summary = {
+        "schema_version": 1,
+        "verdict": "STRUCTURAL_PASS_ONLY" if positive["passed"] and passed == len(records) else "FAIL_CLOSED",
+        "can_accept_mission": False,
+        "host_authenticity_verified": False,
+        "evidence_environment": "TEST_ENV_ONLY",
+        "positive_baseline": positive,
+        "total_mutations": len(records),
+        "mutations_rejected_with_expected_reason": passed,
+        "unexpected_pass": [r["mutation_id"] for r in records if not r["rejected"]],
+        "reason_mismatch": [r["mutation_id"] for r in records if r["rejected"] and not r["passed_reason"]],
+        "mutations": records,
+    }
+    out = args.out if args.out.is_absolute() else root / args.out
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps({k: summary[k] for k in ("verdict", "total_mutations", "mutations_rejected_with_expected_reason", "unexpected_pass", "reason_mismatch")}, ensure_ascii=False))
+    return 0 if summary["verdict"] == "STRUCTURAL_PASS_ONLY" else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

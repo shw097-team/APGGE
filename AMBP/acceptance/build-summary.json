@@ -1,0 +1,11 @@
+{
+  "intents": 16,
+  "requirements": 35,
+  "cases": 122,
+  "dag_rows": 26,
+  "oracles": 6,
+  "tools_curated": 50,
+  "workflows": 18,
+  "raci_roles": 8,
+  "sources_sha256": "da968509dad09eefc3263c6f6d9350999e3d9a977a317aab38d0d519f96f7323"
+}

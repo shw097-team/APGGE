@@ -1,0 +1,8 @@
+term	meaning
+Code-Native	Asset produced from source/recipe/seed; hybrid timing is allowed only if labeled and provenance-complete.
+AMBP	Agent-ready master blueprint package compiled into four PACK/bundle/DAG and exact acceptance.
+Oracle Semantic Mismatch	A verifier claims a quality property but checks an unrelated proxy; forbidden by HG08/HG09.
+Reference / Target / Golden	External reference, Owner-approved original target, and accepted runtime screenshot; never collapsed.
+TRC	Tool realization chain: named/selected/pinned/probed/consumed/evidenced/rollback.
+EDL	Engineering defect loop: preserve red, scoped patch, same oracle green, regression, LKG.
+JIT	Just-in-time capability trigger; deferred is allowed only with explicit trigger and must not erase full-scope obligations.

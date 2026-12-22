@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "mission_id": "apgge-ambp-fullstack-loop-2026-12-23",
+  "revision": "r1",
+  "owner": "user",
+  "status": "ACTIVE",
+  "dag_ref": "DAG.tsv",
+  "task_list_ref": "task-list.tsv",
+  "acceptance_ref": "GOAL.md#acceptance",
+  "note": "Append-only plan revision. Changes append rN+1 and retain previous revisions."
+}

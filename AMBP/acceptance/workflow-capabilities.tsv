@@ -1,0 +1,19 @@
+id	workflow	purpose	work_packages	owner	evidence	fail_closed
+WF-01	OIRP	Owner intent atoms -> requirements -> reverse closure	WP02,WP08a	Main/AES	intent map + no missing atoms	HOLD on missing intent; never infer Owner mandate
+WF-02	AIKD / knowledge reuse	authorized source distillation and capability lookup	WP03,WP19	CKRS/Main	source locators + reuse decision	UNVERIFIED/CANDIDATE only; no untraceable reuse
+WF-03	AMBP Blueprint Compiler	DISCOVERY/COMPILE/REVISE four PACK digest bundle	WP02	Main	bundle digest + scope_state OPEN/HOLD	do not hand-edit digest or shrink scope
+WF-04	SBB-LI	Search-Before-Build / Reuse-First / Build-Minimum / Reuse-with-Exit	WP03	Main/researcher	candidate comparison + actual qualification	no self-built wheel without gap evidence
+WF-05	TRC	named -> selected -> probe -> consumed -> evidenced -> rollback	WP03+	Main	per-tool registry with exact raw receipts	unqualified is never active/fallback silently
+WF-06	JIT orchestration	triggered capabilities only with explicit non-trigger justification	all WPs	Main	jit-routing.json + per-task decisions	no preinstalled dumping or orphan capability
+WF-07	RCC closure	requirement -> capability -> task -> acceptance closure	all WPs	Main	closure projection + exact-case set	dangling/cycle/uncovered blocks
+WF-08	FSCL / FSOC	full committed universe of obligations and oracle mapping	WP21,WP22	Main	scope/oracle lock + coverage ledger	removed/added scope without CR fails
+WF-09	Oracle Lock	freeze target, active requirements, cases, seeds, judge and runner before run	WP08a/WP13-WP15	Owner/Main/Reviewer	signed/frozen digest	self-updated golden/oracle rejected
+WF-10	EDL / dual LOOP	LOOP A deliver current game; LOOP B evolve reusable capabilities through same-oracle RCA	WP15,WP16,WP19	Main/FDE	red -> patch -> green -> regression -> LKG	no blind UNKNOWN retry; max 2 strategies/root cause
+WF-11	FSAR	fresh independent full-scope review of immutable candidate	WP21,WP22	Independent Reviewer	reviewer receipt + exact evidence refs	reviewer cannot self-sign or edit candidate
+WF-12	LKG / rollback	retain last-known-good artifact and reproducible rollback	WP16,WP23	Main/Deliver	tested restore + digest match	missing rollback blocks delivery
+WF-13	Mission Gate	AES trusted runner + same-digest acceptance binding writes final acceptance	WP22	AES/Main	authentic Mission receipt	structural audit alone cannot accept
+WF-14	CEE	descriptive-only comparison; no relative-advantage claim/threshold	all	Main	descriptive comparison log	never invent superiority claim
+WF-15	HARNESS	single canonical writer; disjoint lane scopes; immutable effect ledger	all	Main	orchestration receipts + leases	no second scheduler/state machine
+WF-16	Dynamic DAG	append/revise plan; fail on cycles/orphans/dangling; milestone stop-loss	all	Main	validated DAG + topo order	no silent scope shrink or stale task acceptance
+WF-17	E0-E12 transaction	permission/revision -> patch -> red/green -> regression -> heldout -> approval -> atomic switch/resume	WP16	Main/FDE	same-oracle test and rollback receipts	mismatch/stale/unknown -> HOLD or rollback
+WF-18	CI / protected check	PR minimal regression; protected full-scope/Mission/release checks	WP21,WP22,WP23	Owner/Main/CI	same SHA + no skip/neutral + expected app	skipped/cancelled cannot pass; ruleset unset = HOLD

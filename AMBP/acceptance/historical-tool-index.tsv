@@ -1,0 +1,306 @@
+id	name	url	historical_use	disposition	source_locator	blueprint_line
+HIST-001	Native Codex		Agent自主施工、Plan、Subagent / P0	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1130	1060
+HIST-002	AES		工程控制及治理 / P0	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1131	1061
+HIST-003	AES-CKRS		深度研究、知識及技術調查 / P0	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1132	1062
+HIST-004	AES-PA-ASES		AMBP、SBB、FDE、RCA、CEE / P0	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1133	1063
+HIST-005	Python		CNPGP核心及自動化工具 / P0	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1134	1064
+HIST-006	Git		版本、差量及回滾 / P0	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1135	1065
+HIST-007	Git Worktree		隔離施工及修補 / P0	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1136	1066
+HIST-008	JSON Schema		生產契約及Recipe驗證 / P0	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1137	1067
+HIST-009	Pydantic		Python結構化資料驗證 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1138	1068
+HIST-010	Node.js／npm		Skills CLI及Web工具 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1139	1069
+HIST-011	MCP		外部專業工具接合協議 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1140	1070
+HIST-012	GitHub CLI		Repo、PR及Release操作 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1141	1071
+HIST-013	Git LFS		大型模型、音訊及貼圖 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1142	1072
+HIST-014	github.com	https://github.com/htdt/godogen	引擎及資產專業Skills / P1	DEFER/REFERENCE；需要時 SBB	N4 L1148	1073
+HIST-015	github.com	https://github.com/OpenDCAI/GameFactory-3A	跨引擎資產、動畫、音訊、玩法 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1149	1074
+HIST-016	github.com	https://github.com/TheMarco/godot-game-skills	程序化世界、存檔、效能及驗收 / P1	按 §4.3 候選；TRC_NOT_RUN	N4 L1150	1075
+HIST-017	github.com	https://github.com/setcodes/gamedev-skills	遊戲設計、Godot、Blender / P1	DEFER/REFERENCE；需要時 SBB	N4 L1151	1076
+HIST-018	gail.wharton.upenn.edu	https://gail.wharton.upenn.edu/research-and-insights/pre-obsoleted-report-1/	六階段生產及遊玩迭代 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1152	1077
+HIST-019	github.com	https://github.com/monstermic/godot-ai-game-workflow	遊戲規格、工作項目及證據 / P2	按 §4.3 候選；TRC_NOT_RUN	N4 L1153	1078
+HIST-020	Three.js Game Skills		WebGL遊戲製作知識 / P2	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1154	1079
+HIST-021	OpenAI three-webgl-game		Web遊戲開發Skills / P2	DEFER/REFERENCE；需要時 SBB	N4 L1155	1080
+HIST-022	CloudAI-X Skills		遊戲專業Skills / P2	DEFER/REFERENCE；需要時 SBB	N4 L1156	1081
+HIST-023	wolffe Three.js Skills		Three.js專業知識 / P2	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1157	1082
+HIST-024	guizang-game-skill		遊戲製作方法 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1158	1083
+HIST-025	Automated GDD		遊戲設計文件生成 / P3	DEFER/REFERENCE；需要時 SBB	N4 L1159	1084
+HIST-026	BMAD		需求及軟體生產方法 / P3	DEFER/REFERENCE；需要時 SBB	N4 L1160	1085
+HIST-027	Tencent Game Creation Agents		遊戲Agent研究 / P3	DEFER/REFERENCE；需要時 SBB	N4 L1161	1086
+HIST-028	Codex Game Studios		AI遊戲生產流程 / P3	DEFER/REFERENCE；需要時 SBB	N4 L1162	1087
+HIST-029	github.com	https://github.com/godotengine/godot	主要2D／3D遊戲引擎 / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1168	1088
+HIST-030	GDScript		遊戲邏輯及資料驅動系統 / P0	DEFER/REFERENCE；需要時 SBB	N4 L1169	1089
+HIST-031	Godot CLI		自動匯入、執行、建置及匯出 / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1170	1090
+HIST-032	Godot Export Templates		桌面及其他平台輸出 / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1171	1091
+HIST-033	HTML／CSS／Canvas2D		舊版輕量2D遊戲 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1172	1092
+HIST-034	github.com	https://github.com/mrdoob/three.js	Web 3D渲染 / P2	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1173	1093
+HIST-035	TypeScript		Web遊戲開發 / P2	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1174	1094
+HIST-036	Vite		Web開發及建置 / P2	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1175	1095
+HIST-037	WebGL2		Web渲染底座 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1176	1096
+HIST-038	WebGPU		新一代Web GPU能力 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1177	1097
+HIST-039	github.com	https://github.com/phaserjs/phaser	完整2D Web遊戲框架 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1178	1098
+HIST-040	github.com	https://github.com/pixijs/pixijs	高效2D渲染 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1179	1099
+HIST-041	Babylon.js		Web 3D引擎 / P3	DEFER/REFERENCE；需要時 SBB	N4 L1180	1100
+HIST-042	Bevy		Rust ECS遊戲引擎 / P3	DEFER/REFERENCE；需要時 SBB	N4 L1181	1101
+HIST-043	ThreeNative		Three.js原生執行研究 / P3	按 §4.3 候選；TRC_NOT_RUN	N4 L1182	1102
+HIST-044	ThreeDog.js		Agent-oriented Web遊戲框架 / P3	DEFER/REFERENCE；需要時 SBB	N4 L1183	1103
+HIST-045	Unity／Unreal Engine		大型遊戲生產生態 / P3	DEFER/REFERENCE；需要時 SBB	N4 L1184	1104
+HIST-046	blender.org	https://www.blender.org/	建模、材質、動畫及資產生產 / P0	DEFER/REFERENCE；需要時 SBB	N4 L1190	1105
+HIST-047	Blender Python API		Code-Native自動建模 / P0	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1191	1106
+HIST-048	Geometry Nodes		程序化模型及環境 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1192	1107
+HIST-049	Blender CLI		Headless資產生產 / P0	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1193	1108
+HIST-050	glTF／GLB		3D資產交換格式 / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1194	1109
+HIST-051	glTF Validator		3D格式驗證 / P1	按 §4.3 候選；TRC_NOT_RUN	N4 L1195	1110
+HIST-052	GeoMeshy		Models-as-Code幾何生成 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1196	1111
+HIST-053	github.com	https://github.com/elalish/manifold	幾何布林及拓撲 / P2	按 §4.3 候選；TRC_NOT_RUN	N4 L1197	1112
+HIST-054	github.com	https://github.com/mikedh/trimesh	Mesh分析及處理 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1198	1113
+HIST-055	github.com	https://github.com/Auburn/FastNoiseLite	地形及程序化噪聲 / P1	按 §4.3 候選；TRC_NOT_RUN	N4 L1199	1114
+HIST-056	three-bvh-csg		Web 3D布林 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1200	1115
+HIST-057	three-mesh-bvh		Web Mesh空間查詢 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1201	1116
+HIST-058	glTF Transform		GLB處理及最佳化 / P1	按 §4.3 候選；TRC_NOT_RUN	N4 L1202	1117
+HIST-059	meshoptimizer		Mesh最佳化及壓縮 / P1	按 §4.3 候選；TRC_NOT_RUN	N4 L1203	1118
+HIST-060	KTX2／Basis Universal		GPU貼圖壓縮 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1204	1119
+HIST-061	Mirage Engine		程序化場景及世界研究 / P3	DEFER/REFERENCE；需要時 SBB	N4 L1205	1120
+HIST-062	PICG／PCG-AI		程序化資產Graph / P3	DEFER/REFERENCE；需要時 SBB	N4 L1206	1121
+HIST-063	AssetMaking		Code-Native資產製作研究 / P3	DEFER/REFERENCE；需要時 SBB	N4 L1207	1122
+HIST-064	Draum		程式化3D資產及Shader / P2	DEFER/REFERENCE；需要時 SBB	N4 L1208	1123
+HIST-065	SpriteKiln		程序化3D轉像素Sprite / P2	按 §4.3 候選；TRC_NOT_RUN	N4 L1209	1124
+HIST-066	Godot Shader Language		手繪式材質及NPR渲染 / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1215	1125
+HIST-067	Blender UV工具		UV展開及投影 / P0	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1216	1126
+HIST-068	Blender Texture Baking		手繪貼圖及光影烘焙 / P1	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1217	1127
+HIST-069	Camera Projection		固定視角2D投影至3D幾何 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1218	1128
+HIST-070	Godot StandardMaterial3D		基礎材質及快速白模 / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1219	1129
+HIST-071	github.com	https://github.com/python-pillow/Pillow	貼圖處理、色盤及Atlas / P1	DEFER/REFERENCE；需要時 SBB	N4 L1220	1130
+HIST-072	CairoSVG		SVG轉點陣及資產輸出 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1221	1131
+HIST-073	github.com	https://github.com/opencv/opencv	視覺分析及圖像處理 / P1	按 §4.3 候選；TRC_NOT_RUN	N4 L1222	1132
+HIST-074	Krita		手繪圖像及貼圖編修 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1223	1133
+HIST-075	GIMP		圖像編輯及處理 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1224	1134
+HIST-076	github.com	https://github.com/RodZill4/material-maker	程序化材質 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1225	1135
+HIST-077	Godot Shaders資源庫		現有Shader搜尋及複用 / P1	按 §4.3 候選；TRC_NOT_RUN	N4 L1226	1136
+HIST-078	Three.js ShaderMaterial／GLSL		Web NPR及特效 / P2	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1227	1137
+HIST-079	ComfyUI		選配圖像及貼圖生成 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1228	1138
+HIST-080	Blender Armature		角色骨架及蒙皮 / P0	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1234	1139
+HIST-081	Blender IK／FK		動作及骨架控制 / P1	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1235	1140
+HIST-082	Godot Skeleton3D		遊戲骨架Runtime / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1236	1141
+HIST-083	Godot AnimationPlayer		動作及事件控制 / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1237	1142
+HIST-084	Godot AnimationTree		動作混合及狀態 / P1	按 §4.3 候選；TRC_NOT_RUN	N4 L1238	1143
+HIST-085	Godot Skeleton2D		2D骨架動畫 / P2	按 §4.3 候選；TRC_NOT_RUN	N4 L1239	1144
+HIST-086	GameFactory-3A Motion		自動骨架、動作及Retarget / P1	DEFER/REFERENCE；需要時 SBB	N4 L1240	1145
+HIST-087	Quaternius動畫資源		合法角色及動作資源 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1241	1146
+HIST-088	Mixamo		角色骨架及動作服務 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1242	1147
+HIST-089	Three.js AnimationMixer		Web動畫Runtime / P2	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1243	1148
+HIST-090	Three.js SkinnedMesh		Web骨架及蒙皮 / P2	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1244	1149
+HIST-091	Godot CharacterBody		角色控制 / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1250	1150
+HIST-092	Godot Physics／Jolt		碰撞及物理模擬 / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1251	1151
+HIST-093	Godot NavigationServer		NavMesh及導航 / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1252	1152
+HIST-094	Godot AStar		尋路 / P1	按 §4.3 候選；TRC_NOT_RUN	N4 L1253	1153
+HIST-095	Godot Resource		資料驅動玩法 / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1254	1154
+HIST-096	Godot InputMap		鍵鼠及控制器 / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1255	1155
+HIST-097	Godot FileAccess		存檔及資料存取 / P1	按 §4.3 候選；TRC_NOT_RUN	N4 L1256	1156
+HIST-098	github.com	https://github.com/limbonaut/limboai	Behavior Tree、HSM、Blackboard / P1	DEFER/REFERENCE；需要時 SBB	N4 L1257	1157
+HIST-099	Game AI Kit		GOAP、MCTS、Utility AI等 / P3	DEFER/REFERENCE；需要時 SBB	N4 L1258	1158
+HIST-100	Godot Gameplay Systems		技能及Ability架構 / P2	按 §4.3 候選；TRC_NOT_RUN	N4 L1259	1159
+HIST-101	github.com	https://github.com/peter-kish/gloot	背包及物品系統 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1260	1160
+HIST-102	github.com	https://github.com/dialogic-godot/dialogic	對話及劇情 / P2	按 §4.3 候選；TRC_NOT_RUN	N4 L1261	1161
+HIST-103	Dialogue & Quest System		任務及對話 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1262	1162
+HIST-104	github.com	https://github.com/inkle/ink	分支劇情腳本 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1263	1163
+HIST-105	Godot MultiplayerAPI／ENet		多人連線 / P2	按 §4.3 候選；TRC_NOT_RUN	N4 L1264	1164
+HIST-106	github.com	https://github.com/heroiclabs/nakama	多人遊戲後端 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1265	1165
+HIST-107	github.com	https://github.com/dimforge/rapier	Web物理 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1266	1166
+HIST-108	Recast Navigation JS		Web NavMesh / P2	按 §4.3 候選；TRC_NOT_RUN	N4 L1267	1167
+HIST-109	github.com	https://github.com/Mugen87/yuka	Web遊戲AI / P2	按 §4.3 候選；TRC_NOT_RUN	N4 L1268	1168
+HIST-110	XState		Web狀態機 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1269	1169
+HIST-111	bitECS		Web ECS / P2	DEFER/REFERENCE；需要時 SBB	N4 L1270	1170
+HIST-112	OpenSpiel		策略博弈及AI研究 / P3	DEFER/REFERENCE；需要時 SBB	N4 L1271	1171
+HIST-113	Wave Function Collapse		程序化關卡 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1272	1172
+HIST-114	Godot GridMap		模組化3D關卡 / P1	按 §4.3 候選；TRC_NOT_RUN	N4 L1278	1173
+HIST-115	Godot TileMapLayer		2D關卡 / P2	按 §4.3 候選；TRC_NOT_RUN	N4 L1279	1174
+HIST-116	Blender程序化場景		3D關卡及環境生成 / P1	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1280	1175
+HIST-117	github.com	https://github.com/mapeditor/tiled	2D地圖資料 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1281	1176
+HIST-118	github.com	https://github.com/deepnight/ldtk	2D關卡編輯 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1282	1177
+HIST-119	MDA Framework		玩法、動態及玩家體驗設計 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1283	1178
+HIST-120	Game Design Patterns		成熟遊戲設計模式 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1284	1179
+HIST-121	Machinations		遊戲經濟及資源流模擬 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1285	1180
+HIST-122	NumPy		數值及平衡模擬 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1286	1181
+HIST-123	SciPy		最佳化及統計分析 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1287	1182
+HIST-124	pandas		遊戲數值及遊玩資料分析 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1288	1183
+HIST-125	JSON／CSV		資料驅動內容 / P0	DEFER/REFERENCE；需要時 SBB	N4 L1289	1184
+HIST-126	Godot Resource		遊戲內容及數值 / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1290	1185
+HIST-127	Godot Control／Theme		UI、HUD、選單 / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1296	1186
+HIST-128	Godot GPUParticles3D		3D粒子及特效 / P1	按 §4.3 候選；TRC_NOT_RUN	N4 L1297	1187
+HIST-129	Godot CPUParticles		低成本粒子 / P1	按 §4.3 候選；TRC_NOT_RUN	N4 L1298	1188
+HIST-130	Godot Tween		UI及遊戲回饋 / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1299	1189
+HIST-131	Godot AudioStream／AudioBus		音效及混音 / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1300	1190
+HIST-132	GameFactory-3A VFX		可編輯跨引擎特效 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1301	1191
+HIST-133	GameFactory-3A Audio		音效、語音及環境音 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1302	1192
+HIST-134	jsfxr／sfxr		程序化遊戲音效 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1303	1193
+HIST-135	ZzFX		輕量程序化音效 / P2	按 §4.3 候選；TRC_NOT_RUN	N4 L1304	1194
+HIST-136	Tone.js		程序化音樂及音訊 / P2	按 §4.3 候選；TRC_NOT_RUN	N4 L1305	1195
+HIST-137	Web Audio API		瀏覽器音訊 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1306	1196
+HIST-138	three.quarks		Web 3D粒子特效 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1307	1197
+HIST-139	FFmpeg		音訊、影片及格式處理 / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1308	1198
+HIST-140	Audacity		音訊編修 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1309	1199
+HIST-141	LMMS		音樂製作 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1310	1200
+HIST-142	ElevenLabs		語音、音效及音樂服務 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1311	1201
+HIST-143	kenney.nl	https://kenney.nl/assets	2D／3D、UI、Icon、音效 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1317	1202
+HIST-144	quaternius.com	https://quaternius.com/	3D角色、場景及動畫 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1318	1203
+HIST-145	kaylousberg.itch.io	https://kaylousberg.itch.io/	風格化3D模型 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1319	1204
+HIST-146	polyhaven.com	https://polyhaven.com/	材質、HDRI及模型 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1320	1205
+HIST-147	ambientcg.com	https://ambientcg.com/	材質及貼圖 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1321	1206
+HIST-148	game-icons.net	https://game-icons.net/	遊戲Icon / P1	DEFER/REFERENCE；需要時 SBB	N4 L1322	1207
+HIST-149	freesound.org	https://freesound.org/	音效及環境音 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1323	1208
+HIST-150	opengameart.org	https://opengameart.org/	多類型遊戲資產 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1324	1209
+HIST-151	Google Fonts		字型 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1325	1210
+HIST-152	Godot Asset Library／Store		遊戲系統、工具及Shader / P1	按 §4.3 候選；TRC_NOT_RUN	N4 L1326	1211
+HIST-153	itch.io Game Assets		商業及免費遊戲資產 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1327	1212
+HIST-154	GitHub		開源遊戲、模組及範例 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1328	1213
+HIST-155	原生Agent圖像理解能力		美術及遊戲畫面驗收 / P0	DEFER/REFERENCE；需要時 SBB	N4 L1334	1214
+HIST-156	OpenAI圖像生成能力		概念圖、貼圖、Sprite / P2	DEFER/REFERENCE；需要時 SBB	N4 L1335	1215
+HIST-157	Gemini圖像生成能力		圖像及貼圖 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1336	1216
+HIST-158	ComfyUI		本機生成工作流 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1337	1217
+HIST-159	Meshy		3D模型生成 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1338	1218
+HIST-160	Tripo		3D模型及角色資產 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1339	1219
+HIST-161	Replicate		外部模型服務 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1340	1220
+HIST-162	ElevenLabs		語音、音效及音樂 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1341	1221
+HIST-163	godogen\_assets		本機GPU資產生成 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1342	1222
+HIST-164	GameFactory-3A模型Providers		多模態資產生成 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1343	1223
+HIST-165	Godot CLI		啟動、Headless、建置 / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1349	1224
+HIST-166	github.com	https://github.com/Godot4-Addons/godot-agent-kit	引擎操作、資產搜尋、輸入、截圖及QA / P1	按 §4.3 候選；TRC_NOT_RUN	N4 L1350	1225
+HIST-167	github.com	https://github.com/satelliteoflove/godot-mcp	遊戲輸入、狀態及確定性操作 / P1	按 §4.3 候選；TRC_NOT_RUN	N4 L1351	1226
+HIST-168	Godot AI MCP		編輯器及Runtime操作 / P2	按 §4.3 候選；TRC_NOT_RUN	N4 L1352	1227
+HIST-169	Orca		Godot Agent操作及變更審查 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1353	1228
+HIST-170	Ziva		AI遊玩及商業化工具 / P3	DEFER/REFERENCE；需要時 SBB	N4 L1354	1229
+HIST-171	WASD Engine		多工具AI遊戲生產 / P3	DEFER/REFERENCE；需要時 SBB	N4 L1355	1230
+HIST-172	github.com	https://github.com/microsoft/playwright	瀏覽器E2E遊玩 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1356	1231
+HIST-173	Playwright CLI／Skills		Agent操作瀏覽器 / P2	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1357	1232
+HIST-174	Chromium／Edge		真實瀏覽器Runtime / P2	DEFER/REFERENCE；需要時 SBB	N4 L1358	1233
+HIST-175	Chrome DevTools Protocol		瀏覽器狀態及效能 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1359	1234
+HIST-176	Playwright Trace Viewer		遊玩及操作證據 / P2	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1360	1235
+HIST-177	FFmpeg		遊玩影片及證據處理 / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1361	1236
+HIST-178	Godot Movie Maker		引擎影片輸出 / P1	按 §4.3 候選；TRC_NOT_RUN	N4 L1362	1237
+HIST-179	github.com	https://github.com/bitwes/Gut	Godot單元及整合測試 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1368	1238
+HIST-180	github.com	https://github.com/MikeSchulze/gdUnit4	Godot測試替代方案 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1369	1239
+HIST-181	pytest		CNPGP Python核心測試 / P0	DEFER/REFERENCE；需要時 SBB	N4 L1370	1240
+HIST-182	Python unittest		輕量原生測試 / P0	DEFER/REFERENCE；需要時 SBB	N4 L1371	1241
+HIST-183	Hypothesis		Python屬性測試 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1372	1242
+HIST-184	Vitest		Web遊戲測試 / P2	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1373	1243
+HIST-185	fast-check		Web屬性及隨機測試 / P2	按 §4.3 候選；TRC_NOT_RUN	N4 L1374	1244
+HIST-186	Playwright Test		Web端到端驗收 / P2	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1375	1245
+HIST-187	Godot Profiler		CPU、GPU及Runtime效能 / P1	按 §4.3 候選；TRC_NOT_RUN	N4 L1376	1246
+HIST-188	renderdoc.org	https://renderdoc.org/	GPU及渲染診斷 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1377	1247
+HIST-189	Tracy		深度效能分析 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1378	1248
+HIST-190	Spector.js		WebGL渲染分析 / P2	按 §4.3 候選；TRC_NOT_RUN	N4 L1379	1249
+HIST-191	OpenCV		圖像比較及視覺檢查 / P1	按 §4.3 候選；TRC_NOT_RUN	N4 L1380	1250
+HIST-192	glTF Validator		3D資產格式驗證 / P1	按 §4.3 候選；TRC_NOT_RUN	N4 L1381	1251
+HIST-193	Trimesh		幾何品質檢查 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1382	1252
+HIST-194	GameDevBench		Agent遊戲開發能力評估 / P3	DEFER/REFERENCE；需要時 SBB	N4 L1383	1253
+HIST-195	GameFactory-GameBench		全週期遊戲製作評估 / P3	DEFER/REFERENCE；需要時 SBB	N4 L1384	1254
+HIST-196	GameRecreationBench		完整玩法重建及覆蓋評估 / P3	DEFER/REFERENCE；需要時 SBB	N4 L1385	1255
+HIST-197	AES-CKRS		知識、研究及技術調查 / P0	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1391	1256
+HIST-198	AES RCA Specialist		根因分析及修補路由 / P0	DEFER/REFERENCE；需要時 SBB	N4 L1392	1257
+HIST-199	AES CEE		成本及效果比較 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1393	1258
+HIST-200	OpenTelemetry		通用執行跡證 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1394	1259
+HIST-201	OpenTelemetry GenAI		Agent觀測語義 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1395	1260
+HIST-202	Weaver		Telemetry Schema / P3	DEFER/REFERENCE；需要時 SBB	N4 L1396	1261
+HIST-203	Langfuse		Agent追蹤及分析 / P3	DEFER/REFERENCE；需要時 SBB	N4 L1397	1262
+HIST-204	Phoenix		LLM觀測及評估 / P3	DEFER/REFERENCE；需要時 SBB	N4 L1398	1263
+HIST-205	GEPA		Prompt／Skill局部最佳化 / P3	DEFER/REFERENCE；需要時 SBB	N4 L1399	1264
+HIST-206	Git Worktree		候選修補隔離 / P0	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1400	1265
+HIST-207	GitHub Actions		CI/CD及回歸 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1406	1266
+HIST-208	OSV-Scanner		依賴漏洞檢查 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1407	1267
+HIST-209	SPDX		授權及SBOM標準 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1408	1268
+HIST-210	REUSE Tool		授權資訊檢查 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1409	1269
+HIST-211	CycloneDX		SBOM格式 / P1	DEFER/REFERENCE；需要時 SBB	N4 L1410	1270
+HIST-212	Syft		SBOM產生 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1411	1271
+HIST-213	Renovate		依賴更新 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1412	1272
+HIST-214	Dependabot		依賴更新替代方案 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1413	1273
+HIST-215	OpenSSF Scorecard		OSS供應鏈風險 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1414	1274
+HIST-216	SLSA		建置及供應鏈完整性 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1415	1275
+HIST-217	actionlint		GitHub Actions檢查 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1416	1276
+HIST-218	zizmor		GitHub Actions安全分析 / P2	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1417	1277
+HIST-219	Godot Export		遊戲建置及輸出 / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1418	1278
+HIST-220	SteamPipe		Steam遊戲發布 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1419	1279
+HIST-221	itch.io Butler		itch.io發布 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1420	1280
+HIST-222	Weblate		在地化工作流 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1421	1281
+HIST-223	Godot TranslationServer		遊戲在地化 / P1	按 §4.3 候選；TRC_NOT_RUN	N4 L1422	1282
+HIST-224	OBS Studio		遊玩及宣傳影片 / P2	DEFER/REFERENCE；需要時 SBB	N4 L1423	1283
+HIST-225	FFmpeg		宣傳及交付影片 / P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1424	1284
+HIST-226	Three.js Game Skills		L63、L212 / L2：選擇性重用	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1434	1285
+HIST-227	OpenAI three-webgl-game		L212 / L2：選擇性重用	DEFER/REFERENCE；需要時 SBB	N4 L1435	1286
+HIST-228	CloudAI-X Skills		L212 / L2：選擇性重用	DEFER/REFERENCE；需要時 SBB	N4 L1436	1287
+HIST-229	GameFactory-3A		L218 / L1：候選	DEFER/REFERENCE；需要時 SBB	N4 L1437	1288
+HIST-230	Tencent Game Creation Agents		L218 / L1：候選	DEFER/REFERENCE；需要時 SBB	N4 L1438	1289
+HIST-231	Codex Game Studios		L218 / L1：候選	DEFER/REFERENCE；需要時 SBB	N4 L1439	1290
+HIST-232	wolffe Three.js Skills		L218 / L1：候選	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1440	1291
+HIST-233	ThreeNative		L218 / L1：候選	按 §4.3 候選；TRC_NOT_RUN	N4 L1441	1292
+HIST-234	Automated GDD		L218 / L1：候選	DEFER/REFERENCE；需要時 SBB	N4 L1442	1293
+HIST-235	BMAD		L218 / L1：候選	DEFER/REFERENCE；需要時 SBB	N4 L1443	1294
+HIST-236	Godogen		L218 / L1：候選	DEFER/REFERENCE；需要時 SBB	N4 L1444	1295
+HIST-237	guizang-game-skill		L218 / L1：候選	DEFER/REFERENCE；需要時 SBB	N4 L1445	1296
+HIST-238	Three.js		L205、L210 / L2：預設 Web Runtime	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1446	1297
+HIST-239	GeoMeshy		L64、L213 / L2：P1 按需	DEFER/REFERENCE；需要時 SBB	N4 L1447	1298
+HIST-240	Blender Python		L213、L224 / L2：P1 按需	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1448	1299
+HIST-241	Mirage Engine		L218 / L1：候選	DEFER/REFERENCE；需要時 SBB	N4 L1449	1300
+HIST-242	AssetMaking		L218 / L1：候選	DEFER/REFERENCE；需要時 SBB	N4 L1450	1301
+HIST-243	PICG		L218 / L1：候選	DEFER/REFERENCE；需要時 SBB	N4 L1451	1302
+HIST-244	Threedog.js		L218 / L1：候選	DEFER/REFERENCE；需要時 SBB	N4 L1452	1303
+HIST-245	three-bvh-csg		L213 / L2：P1 按需	DEFER/REFERENCE；需要時 SBB	N4 L1453	1304
+HIST-246	Manifold		L213 / L2：P1 按需	按 §4.3 候選；TRC_NOT_RUN	N4 L1454	1305
+HIST-247	FastNoiseLite		L213 / L2：P1 按需	按 §4.3 候選；TRC_NOT_RUN	N4 L1455	1306
+HIST-248	three-mesh-bvh		L213 / L2：P1 按需	DEFER/REFERENCE；需要時 SBB	N4 L1456	1307
+HIST-249	glTF Transform		L213 / L2：P1 按需	按 §4.3 候選；TRC_NOT_RUN	N4 L1457	1308
+HIST-250	meshoptimizer		L213 / L2：P1 按需	按 §4.3 候選；TRC_NOT_RUN	N4 L1458	1309
+HIST-251	ShaderMaterial		L215 / L2：P1 按需	DEFER/REFERENCE；需要時 SBB	N4 L1459	1310
+HIST-252	Node.js		L210 / L2：P0 Reference	DEFER/REFERENCE；需要時 SBB	N4 L1460	1311
+HIST-253	TypeScript		L205、L210 / L2：P0 Reference	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1461	1312
+HIST-254	Vite		L205、L210 / L2：P0 Reference	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1462	1313
+HIST-255	Three.js WebGL2		L205、L224 / L2：預設 Web Runtime	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1463	1314
+HIST-256	Rapier		L214 / L2：P1 按類型	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1464	1315
+HIST-257	Recast Navigation JS		L214 / L2：P1 按類型	按 §4.3 候選；TRC_NOT_RUN	N4 L1465	1316
+HIST-258	Yuka		L214 / L2：P1 按類型	按 §4.3 候選；TRC_NOT_RUN	N4 L1466	1317
+HIST-259	XState		L214 / L2：P1 按類型	DEFER/REFERENCE；需要時 SBB	N4 L1467	1318
+HIST-260	OpenSpiel		L214 / L2：P1 按類型	DEFER/REFERENCE；需要時 SBB	N4 L1468	1319
+HIST-261	Godot		L205 / L2：候選 Runtime	按 §4.3 候選；TRC_NOT_RUN	N4 L1469	1320
+HIST-262	Phaser		L205 / L2：候選 Runtime	DEFER/REFERENCE；需要時 SBB	N4 L1470	1321
+HIST-263	Pixi		L205 / L2：候選 Runtime	DEFER/REFERENCE；需要時 SBB	N4 L1471	1322
+HIST-264	bitECS		未找到明確收錄 / MISSING	DEFER/REFERENCE；需要時 SBB	N4 L1472	1323
+HIST-265	Web Audio		L210 / L2：P0 Reference	DEFER/REFERENCE；需要時 SBB	N4 L1473	1324
+HIST-266	ZzFX		L215 / L2：P1 按需	按 §4.3 候選；TRC_NOT_RUN	N4 L1474	1325
+HIST-267	Tone.js		L215 / L2：P1 按需	按 §4.3 候選；TRC_NOT_RUN	N4 L1475	1326
+HIST-268	three.quarks		L215 / L2：P1 按需	DEFER/REFERENCE；需要時 SBB	N4 L1476	1327
+HIST-269	ShaderMaterial		L215 / L2：P1 按需	DEFER/REFERENCE；需要時 SBB	N4 L1477	1328
+HIST-270	ElevenLabs		L219 / L2：預設關閉	DEFER/REFERENCE；需要時 SBB	N4 L1478	1329
+HIST-271	Playwright Test		L211 / L2：P0	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1479	1330
+HIST-272	Playwright CLI		L65、L211 / L2：P0	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1480	1331
+HIST-273	Playwright Skills		L65、L211 / L2：P0	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1481	1332
+HIST-274	Chromium		L211 / L2：P0	DEFER/REFERENCE；需要時 SBB	N4 L1482	1333
+HIST-275	Vitest		L211 / L2：P0	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1483	1334
+HIST-276	fast-check		L211 / L2：P0	按 §4.3 候選；TRC_NOT_RUN	N4 L1484	1335
+HIST-277	JSON Schema		L211 / L2：P0	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1485	1336
+HIST-278	Chrome DevTools Protocol		L216 / L2：P1／P2	DEFER/REFERENCE；需要時 SBB	N4 L1486	1337
+HIST-279	Spector.js		L216 / L2：P1／P2	按 §4.3 候選；TRC_NOT_RUN	N4 L1487	1338
+HIST-280	FFmpeg		L216 / L2：P1／P2	按 §4.3 候選；TRC_NOT_RUN	N4 L1488	1339
+HIST-281	OpenTelemetry GenAI		L216 / L2：P1／P2	DEFER/REFERENCE；需要時 SBB	N4 L1489	1340
+HIST-282	Weaver		L216 / L2：P1／P2	DEFER/REFERENCE；需要時 SBB	N4 L1490	1341
+HIST-283	AES		L103-120、L209 / L3：核心協作契約候選	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1491	1342
+HIST-284	CKRS		L106、L209 / L3：研究協作契約候選	DEFER/REFERENCE；需要時 SBB	N4 L1492	1343
+HIST-285	PA Blueprint Compiler		L107 / L3：AMBP 接合候選	DEFER/REFERENCE；需要時 SBB	N4 L1493	1344
+HIST-286	PA FDE		L108 / L3：施工及驗收接合候選	DEFER/REFERENCE；需要時 SBB	N4 L1494	1345
+HIST-287	Git		L209 / L2：P0	按 §4.3 主/條件路徑；TRC_NOT_RUN	N4 L1495	1346
+HIST-288	Python 3.11+		L209 / L2：P0	DEFER/REFERENCE；需要時 SBB	N4 L1496	1347
+HIST-289	Renovate		L217 / L2：按需	DEFER/REFERENCE；需要時 SBB	N4 L1497	1348
+HIST-290	Dependabot		L217 / L2：按需	DEFER/REFERENCE；需要時 SBB	N4 L1498	1349
+HIST-291	OSV		L217 / L2：按需	DEFER/REFERENCE；需要時 SBB	N4 L1499	1350
+HIST-292	CycloneDX		L217 / L2：按需	DEFER/REFERENCE；需要時 SBB	N4 L1500	1351
+HIST-293	SLSA		L217 / L2：按需	DEFER/REFERENCE；需要時 SBB	N4 L1501	1352
+HIST-294	OpenSSF Scorecard		L217 / L2：按需	DEFER/REFERENCE；需要時 SBB	N4 L1502	1353
+HIST-295	GEPA		L217 / L2：隔離局部最佳化	DEFER/REFERENCE；需要時 SBB	N4 L1503	1354
+HIST-296	Langfuse		未找到明確收錄 / MISSING	DEFER/REFERENCE；需要時 SBB	N4 L1504	1355
+HIST-297	Phoenix		未找到明確收錄 / MISSING	DEFER/REFERENCE；需要時 SBB	N4 L1505	1356
+HIST-298	共用 CKRS		QMD、pdfplumber、pypdfium2、python-docx、openpyxl、python-pptx、Pillow、HTTPX / 經 AES-CKRS 調用，缺 QMD binary 則 lexical fallback 不冒稱 hybrid	DEFER/REFERENCE；需要時 SBB	N4 L1512	1357
+HIST-299	CKRS optional		Docling、MarkItDown、Firecrawl、Context7、PaperQA2、Hyperresearch、RLM、last30days、ARIS、GraphRAG/RAPTOR/CRAG / 檢索功能缺口由 CKRS SBB/authorize；ARIS 方法可讀但無 runtime；拒重裝	DEFER/REFERENCE；需要時 SBB	N4 L1513	1358
+HIST-300	Engineering shared		OpenSpec、OIRP、AIKD、AMBP、CEE、SBB、RCA/FDE Execute/Assure/Deliver / 依 AES 正式狀態，CNPGP 領域 mapping only	DEFER/REFERENCE；需要時 SBB	N4 L1514	1359
+HIST-301	美術審查		scikit-image、OpenCV、Pillow、Trimesh、glTF Validator、OpenCLIP、DINOv2、LPIPS、Qwen-Image-Bench/Q-Judger / P1 technical validator，P2 視覺輔助；未知 license/模型不預裝；不作美感 final oracle	DEFER/REFERENCE；需要時 SBB	N4 L1515	1360
+HIST-302	手繪技術		固定 Camera Projection、UV bake、NPR、Godot StandardMaterial、ShaderLanguage、GLSL / 引擎原生，不是需獨立安裝套件	DEFER/REFERENCE；需要時 SBB	N4 L1516	1361
+HIST-303	Steam		SteamPipe/itch.io Butler / 發布權限、帳號/外部 effect 與 game delivery 分別；先建 private package	DEFER/REFERENCE；需要時 SBB	N4 L1517	1362
+HIST-304	對照近期平台		Godot AI MCP、Orca、Ziva、Godot agent studio / 單一 bridge，次選 only after need；Ziva 商業服務 default off	DEFER/REFERENCE；需要時 SBB	N4 L1518	1363
+HIST-305	獨立安全		SLSA 新 actions、GitHub artifact attestations、actionlint、zizmor / 共用 AES CI，不新採淘汰工具。真 pin/provenance/readback先做	DEFER/REFERENCE；需要時 SBB	N4 L1519	1364
