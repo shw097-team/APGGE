@@ -39,6 +39,7 @@ T00…T18.
 ```powershell
 Set-Location "C:\Projects\Agent_Workspace\APGGE_Workspace"
 python -B scripts\extract_source_tables.py
+python -B scripts\build_source_inventory.py
 python -B scripts\build_ambp_artifacts.py
 python -B scripts\build_openspec_spec.py
 ```

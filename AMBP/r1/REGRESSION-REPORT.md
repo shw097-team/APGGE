@@ -45,6 +45,22 @@
 - Regression: verifier 1,154/1,154 PASS; mutation suite 42/42 rejected with
   expected reason, `unexpected_pass=[]`, `reason_mismatch=[]`.
 
+### Round 3: Linux GitHub Actions portability
+
+- Red: GitHub Actions run 51116648109 checked out the exact commit on Ubuntu
+  and failed the verify step on all three source files; the job log showed
+  `/source\\...` Windows separators embedded in
+  `evidence/source/source-inventory.json`, so the Linux runner treated the
+  backslash as part of a filename.
+- RCA: the initial PowerShell-created source inventory used platform-native
+  path separators instead of canonical POSIX relative paths.
+- Repair: added `scripts/build_source_inventory.py`, regenerated the inventory
+  with forward-slash relative paths (`source/<file>`), and added the generator
+  to the reproduction guide.
+- Regression: rebuilt AMBP artifacts and reran verifier (1,154/1,154 PASS),
+  42/42 mutation rejection, secret scan clean, manifest verified. Remote CI
+  revalidation is performed after the fixing commit is pushed.
+
 ## Regression Rule
 
 The same verifier and exact-set oracle are run before/after any repair.

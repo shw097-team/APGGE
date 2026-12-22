@@ -397,8 +397,8 @@
       "mutation_id": "M25",
       "name": "tamper source inventory hash",
       "target": "evidence/source/source-inventory.json",
-      "before_sha256": "51a3c28689ccd6b5acf267d1ab0dfc37ef8c510b03bc085e04c987b9e6cee7dd",
-      "after_sha256": "e07672ccf1b2b4699ed1f6752e499cbf97d0fc652da3122a2f3503cedcd75613",
+      "before_sha256": "7e74881350d9fdc58b28f34831a734b36723b8d275ab756551dc5dee0e086c6c",
+      "after_sha256": "0d87c4801a639078f099cdc09172a508930058d9e7a1aad75326aad7c39024ec",
       "expected_reason": "source.",
       "observed_exit": 1,
       "observed_errors": [
@@ -417,7 +417,7 @@
       "expected_reason": "contract.evidence.schema.json.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "contract.evidence.schema.json.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{af222de8-a2df-4936-a4ce-4cc333f252a6}\\Temp\\apgge-M26-ep9dh928\\repo\\AMBP\\contracts\\evidence.schema.json"
+        "contract.evidence.schema.json.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{afc5091c-a92c-4917-9897-204d7c90942f}\\Temp\\apgge-M26-kn_kl9br\\repo\\AMBP\\contracts\\evidence.schema.json"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -447,7 +447,7 @@
       "expected_reason": "openspec.specs/apgge/spec.md.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "openspec.specs/apgge/spec.md.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{af222de8-a2df-4936-a4ce-4cc333f252a6}\\Temp\\apgge-M28-_18f1emw\\repo\\AMBP\\openspec\\changes\\build-apgge\\specs\\apgge\\spec.md"
+        "openspec.specs/apgge/spec.md.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{afc5091c-a92c-4917-9897-204d7c90942f}\\Temp\\apgge-M28-s_hhawo9\\repo\\AMBP\\openspec\\changes\\build-apgge\\specs\\apgge\\spec.md"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -540,7 +540,7 @@
       "expected_reason": "ci.workflow.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "ci.workflow.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{af222de8-a2df-4936-a4ce-4cc333f252a6}\\Temp\\apgge-M34-7r00xv0w\\repo\\.github\\workflows\\validate.yml"
+        "ci.workflow.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{afc5091c-a92c-4917-9897-204d7c90942f}\\Temp\\apgge-M34-kqfnbicl\\repo\\.github\\workflows\\validate.yml"
       ],
       "observed_reason_match": true,
       "rejected": true,
