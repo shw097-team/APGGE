@@ -3,7 +3,8 @@
 Date: 2026-12-23  
 Repository: `https://github.com/shw097-team/APGGE`  
 Promotion state: `MAIN_PRIMARY_RELEASED_V0_1_0`  
-Release tag: `v0.1.0`
+Release tag: `v0.1.0` (target commit `6d70f45c892d72658ed72e2dbb049a8a210abe96`)  
+GitHub Release: `https://github.com/shw097-team/APGGE/releases/tag/v0.1.0` (ID `493736568`)
 
 ## 1. Session result
 
@@ -64,8 +65,9 @@ the historical intermediate logs.
 - `python -B scripts/secret_scan.py` — CLEAN, 0 findings
 - `python -B scripts/build_manifest.py --verify` — verified delivery manifest
 - GitHub Actions — verification, mutation, locked install, build, unit and
-  Chrome E2E workflow successful
-- GitHub Release — `v0.1.0` assets verified by SHA-256/digest readback
+  Chrome E2E workflow successful (main run `51199463889`, tag run `51199876597`)
+- GitHub Release — `v0.1.0` assets verified by SHA-256/digest readback: web,
+  source, evidence ZIPs and `SHA256SUMS.txt` all match local hashes
 
 ## 5. Remaining follow-ups for future sessions
 

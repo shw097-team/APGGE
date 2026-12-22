@@ -13,6 +13,8 @@ evidence.
 | Promotion state | `MAIN_PRIMARY_RELEASED_V0_1_0` |
 | Canonical branch | `main` |
 | Release tag | `v0.1.0` |
+| Tag target commit | `6d70f45c892d72658ed72e2dbb049a8a210abe96` |
+| GitHub Release ID | `493736568` |
 | GitHub Release | `https://github.com/shw097-team/APGGE/releases/tag/v0.1.0` |
 | Product package | `deliverables/apgge-0.1.0-web.zip` |
 | Source package | `deliverables/apgge-0.1.0-source.zip` |

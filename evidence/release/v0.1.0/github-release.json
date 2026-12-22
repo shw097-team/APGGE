@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "repository": "shw097-team/APGGE",
+  "tag_name": "v0.1.0",
+  "release_name": "APGGE 0.1.0 — Playable Procedural Worlds",
+  "release_id": 493736568,
+  "html_url": "https://github.com/shw097-team/APGGE/releases/tag/v0.1.0",
+  "published_at": "2026-12-22T23:40:02Z",
+  "draft": false,
+  "prerelease": false,
+  "target_commitish": "main",
+  "tag_ref_object_sha": "f30c5e88d0d890b7a64473f34d7fb307e9aa2eb9",
+  "tag_target_commit_sha": "6d70f45c892d72658ed72e2dbb049a8a210abe96",
+  "assets": [
+    {
+      "id": 924589782,
+      "name": "apgge-0.1.0-web.zip",
+      "size": 864749,
+      "content_type": "application/zip",
+      "browser_download_url": "https://github.com/shw097-team/APGGE/releases/download/v0.1.0/apgge-0.1.0-web.zip",
+      "digest": "sha256:2059d1b162131925cd72dca4e481bb4e64e74dfb190c2a82f6a45273451e2ef5",
+      "local_sha256": "2059d1b162131925cd72dca4e481bb4e64e74dfb190c2a82f6a45273451e2ef5",
+      "sha256_match": true
+    },
+    {
+      "id": 924589943,
+      "name": "apgge-0.1.0-source.zip",
+      "size": 153470,
+      "content_type": "application/zip",
+      "browser_download_url": "https://github.com/shw097-team/APGGE/releases/download/v0.1.0/apgge-0.1.0-source.zip",
+      "digest": "sha256:12c236f2cab3b9515d8bb49101e81e2143aa13ce3ce9b44966212a3ab5740224",
+      "local_sha256": "12c236f2cab3b9515d8bb49101e81e2143aa13ce3ce9b44966212a3ab5740224",
+      "sha256_match": true
+    },
+    {
+      "id": 924590052,
+      "name": "apgge-0.1.0-evidence.zip",
+      "size": 5288615,
+      "content_type": "application/zip",
+      "browser_download_url": "https://github.com/shw097-team/APGGE/releases/download/v0.1.0/apgge-0.1.0-evidence.zip",
+      "digest": "sha256:ed2dad0a30f1696f42b12a01cb13a847e4a724295f14c646d74f93216aefb068",
+      "local_sha256": "ed2dad0a30f1696f42b12a01cb13a847e4a724295f14c646d74f93216aefb068",
+      "sha256_match": true
+    },
+    {
+      "id": 924590630,
+      "name": "SHA256SUMS.txt",
+      "size": 269,
+      "content_type": "text/plain",
+      "browser_download_url": "https://github.com/shw097-team/APGGE/releases/download/v0.1.0/SHA256SUMS.txt",
+      "digest": "sha256:a8e3021bdf330beaea678df639933f90198fadf0013330141444590bc352fdc9",
+      "local_sha256": "a8e3021bdf330beaea678df639933f90198fadf0013330141444590bc352fdc9",
+      "sha256_match": true
+    }
+  ],
+  "owner_authorization": "2026-12-23 Owner authorized promotion to MAIN_PRIMARY, main merge, public release and evidence upload",
+  "github_authenticated_actor": "shw097"
+}

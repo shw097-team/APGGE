@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "repository": "shw097-team/APGGE",
+  "visibility": "public",
+  "default_branch": "main",
+  "promotion_state": "MAIN_PRIMARY_RELEASED_V0_1_0",
+  "release_tag": "v0.1.0",
+  "release_id": 493736568,
+  "release_html_url": "https://github.com/shw097-team/APGGE/releases/tag/v0.1.0",
+  "tag_target_commit_sha": "6d70f45c892d72658ed72e2dbb049a8a210abe96",
+  "main_sha_at_release": "6d70f45c892d72658ed72e2dbb049a8a210abe96",
+  "assets": {
+    "apgge-0.1.0-web.zip": {
+      "size": 864749,
+      "sha256": "2059d1b162131925cd72dca4e481bb4e64e74dfb190c2a82f6a45273451e2ef5",
+      "match": true
+    },
+    "apgge-0.1.0-source.zip": {
+      "size": 153470,
+      "sha256": "12c236f2cab3b9515d8bb49101e81e2143aa13ce3ce9b44966212a3ab5740224",
+      "match": true
+    },
+    "apgge-0.1.0-evidence.zip": {
+      "size": 5288615,
+      "sha256": "ed2dad0a30f1696f42b12a01cb13a847e4a724295f14c646d74f93216aefb068",
+      "match": true
+    },
+    "SHA256SUMS.txt": {
+      "size": 269,
+      "sha256": "a8e3021bdf330beaea678df639933f90198fadf0013330141444590bc352fdc9",
+      "match": true
+    }
+  },
+  "ci": {
+    "main_run_id": 51199463889,
+    "main_run_conclusion": "success",
+    "tag_run_id": 51199876597,
+    "tag_run_conclusion": "success"
+  },
+  "note": "Readback performed after release publication. A subsequent evidence-only commit may advance main; tag v0.1.0 remains at the release commit."
+}
