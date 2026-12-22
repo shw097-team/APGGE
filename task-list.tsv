@@ -17,4 +17,4 @@ T14	S3	Run source reverse check and drift/coverage audit	T13	Main	AMBP/r1/	hashe
 T15	S3	Run feasibility, single-owner, unattended automation, governance audit	T13	Main	AMBP/r1/	blockers/links/over-governance resolved or explicit HOLD	DONE
 T16	S3	RCA/fix any failed checks and regression	T14,T15	Main	AMBP/r1/,evidence/loop/	red->green evidence; same oracle regression	DONE
 T17	S4	Build delivery manifest and secret scan	T16	Main	DELIVERY-MANIFEST.json,evidence/	0 secret findings; manifest verified	DONE
-T18	S4	Create/push public GitHub repo and read back SHA/digest	T17	Main	evidence/github/	remote commit/tree/bundle digest match	PENDING
+T18	S4	Create/push public GitHub repo and read back SHA/digest	T17	Main	evidence/github/	remote commit/tree/bundle digest match	DONE

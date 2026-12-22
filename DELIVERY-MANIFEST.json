@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "root_label": "APGGE",
-  "file_count": 102,
-  "total_bytes": 1974009,
+  "file_count": 105,
+  "total_bytes": 1980371,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
@@ -280,6 +280,16 @@
       "sha256": "125f5a0cb37b3699f48bd63d86457b4ab392497852648bcbbb6ce97798905bb3"
     },
     {
+      "path": "evidence/github/push-raw.txt",
+      "bytes": 126,
+      "sha256": "c1dec7d60341e4479c57aca68fc837afdcd0cdf10cde34992e778ece0710bcd7"
+    },
+    {
+      "path": "evidence/github/remote-readback.json",
+      "bytes": 1434,
+      "sha256": "18cc963559abfa621ca3e7d7d8b21db68abc8fa958b28b51fe220ac9e70de6f7"
+    },
+    {
       "path": "evidence/loop/bundle-info.txt",
       "bytes": 182,
       "sha256": "826fedc78373a157292476f414b80bc745bf48cb48409664f3e0f0137330341d"
@@ -297,7 +307,7 @@
     {
       "path": "evidence/secret-scan.json",
       "bytes": 101,
-      "sha256": "53221fb467ba36ea79c890ca4542f9819f00814d7ca425554a00a06191dab5d0"
+      "sha256": "49b5c7182b6c1d78f8728ee53e24c6d3d1f66b5bc2571178da66d9b49109b148"
     },
     {
       "path": "evidence/source/source-inventory.json",
@@ -455,6 +465,11 @@
       "sha256": "6af895808b6bab70456d8273d072135eb0c62f237f46223bf822205941e5b771"
     },
     {
+      "path": "scripts/github_readback.py",
+      "bytes": 4805,
+      "sha256": "a9d83103b4bc906fb28564be2d15c6e29a065acdd183f9f2dac36c85ea77cd5f"
+    },
+    {
       "path": "scripts/secret_scan.py",
       "bytes": 2850,
       "sha256": "f5da299639f99b85e6a5eb6898c1b677fd90ad2e30fc60ee3167ac6ef927334a"
@@ -486,8 +501,8 @@
     },
     {
       "path": "task-list.tsv",
-      "bytes": 2727,
-      "sha256": "1ab465c0e5e1723db76af7918e522109f6c768a8421b44088553e31ff1bc0098"
+      "bytes": 2724,
+      "sha256": "88d9f0d67d47861df3136cc2d235cedb8d67c9235863104d06ff404d8d83989e"
     },
     {
       "path": "workstreams/A1-blueprint-extract.md",
@@ -515,5 +530,5 @@
       "sha256": "32e222b33e5ea623b773ceadd8fdb949198d88bc50a6d1546c24585645ae6709"
     }
   ],
-  "manifest_digest": "c56f72b5fcdc2c8e23cf48d6fdf47706c077aa226c92ff21a9457489b203a3c6"
+  "manifest_digest": "2958b63794185ebc1a8afaafdbb44c68464bda242b8c01b63ffa8fa111c77ea0"
 }

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "repository": "shw097-team/APGGE",
+  "html_url": "https://github.com/shw097-team/APGGE",
+  "private": false,
+  "default_branch": "main",
+  "verified_commit_sha": "be25a8aa7463d39ece4eff98101963bea88421e9",
+  "remote_tree_sha": "be25a8aa7463d39ece4eff98101963bea88421e9",
+  "remote_blob_count": 103,
+  "required_paths_present": {
+    "AMBP/MASTER-BLUEPRINT.md": true,
+    "AMBP/bundle/bundle.json": true,
+    "AMBP/r1/DESTRUCTIVE-GAP-TESTS.json": true,
+    "AMBP/acceptance/cases.tsv": true,
+    "evidence/loop/verify-raw.json": true,
+    "scripts/verify_ambp.py": true
+  },
+  "local_bundle_sha256": "4de04903cd4d7560036b339a0d4cc8cb5f0c2247b44f4086a768932950e7dd71",
+  "remote_bundle_sha256": "4de04903cd4d7560036b339a0d4cc8cb5f0c2247b44f4086a768932950e7dd71",
+  "bundle_byte_match": true,
+  "local_bundle_digest": "dbaaca94bb25715f06743ec4b27a254375dc3eab26deb426e9d367610dedc5f0",
+  "remote_bundle_digest": "dbaaca94bb25715f06743ec4b27a254375dc3eab26deb426e9d367610dedc5f0",
+  "bundle_digest_match": true,
+  "local_master_sha256": "a2c83ac9988bc5924638fa383c67390a8a37868cd7274e439b13e050cb8fe626",
+  "remote_master_sha256": "a2c83ac9988bc5924638fa383c67390a8a37868cd7274e439b13e050cb8fe626",
+  "master_byte_match": true,
+  "note": "Readback performed after push; this evidence file may be committed in a later commit than verified_commit_sha.",
+  "verdict": "REMOTE_MATCH"
+}
