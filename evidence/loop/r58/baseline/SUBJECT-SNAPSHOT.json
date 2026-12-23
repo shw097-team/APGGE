@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "kind": "APGGE_R58_SUBJECT_SNAPSHOT",
+  "captured_at": "2026-12-23T16:14:37.284441+00:00",
+  "repo": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace",
+  "head_commit": "6e95cea194d5adf42d628130492b393a8da7964d",
+  "head_tree": "4e00460a1f5d3fa1ed21c98567b9e4d926f70239",
+  "tag_v0_3_0_commit": "d815803fbdefef80da62ef976fc018e65bd138a2",
+  "branch": "main",
+  "dirty_status_lines": [
+    "M  APGGE_0.2.5_\\344\\270\\200\\351\\215\\265\\345\\225\\237\\345\\213\\225.html",
+    "?? deliverables/APGGE-R58-ART-PLAYABILITY-RCA.md",
+    "?? deliverables/APGGE-R58-FULLSTACK-REMEDY.md",
+    "?? evidence/loop/r58/",
+    "?? orchestration/loop-r58/",
+    "?? workstreams/loop-r58/"
+  ],
+  "r58_untracked_roots": [
+    "orchestration/loop-r58/",
+    "workstreams/loop-r58/",
+    "evidence/loop/r58/",
+    "deliverables/APGGE-R58-*"
+  ],
+  "canonical_and_dirty_file_hashes": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "9e70bb74434093df10aa2232ec1688284d58ca5dc98ff31c7047ad4b8f86cf72",
+      "bytes": 7166
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "d52e60b47e4d89dbb6ee79805b82194b163c8c68eed9743aceefbe98facffe60",
+      "bytes": 10882
+    },
+    {
+      "path": "CLOSEOUT.md",
+      "sha256": "3d93fc4163ff53153283c04b9d0a3eeb551d91dc09ab5c3df829eeba6372053f",
+      "bytes": 6985
+    },
+    {
+      "path": "RELEASE-v0.3.0.md",
+      "sha256": "bb955b3098f58ee33f828f9d6e4f92e62cdb2f2581d3570b9e67475d7ff47482",
+      "bytes": 4249
+    },
+    {
+      "path": "package.json",
+      "sha256": "eef20250f5c09f7fb5396414a47ad3b65086257f7dd8ca237d75f31561a37de2",
+      "bytes": 1268
+    },
+    {
+      "path": "ASSET-MANIFEST.json",
+      "sha256": "36e9cc73697b36d4af7294b3b00a287a8dd58696d312fb3d2d8929e7b4fcedb0",
+      "bytes": 7331
+    },
+    {
+      "path": "AMBP/r6/R6-AUDIT-RCA.md",
+      "sha256": "afe3cbee83d3a4a7e12a351c4e78f171fe033cb676a296a3fe8af15894c80f75",
+      "bytes": 10182
+    },
+    {
+      "path": "AMBP/r6/FINDINGS.tsv",
+      "sha256": "88754aee992b6da293366d638e58db856dd5d844d38439c4ba5d5bea15140130",
+      "bytes": 9162
+    },
+    {
+      "path": "AMBP/r6/EXTERNAL-GATES.md",
+      "sha256": "57a22ca23c8fcfba0e817f9b94dc44f2ff8bcc0c90924c797b3670ee9df3f07d",
+      "bytes": 4267
+    },
+    {
+      "path": "AMBP/acceptance/toolchain-coverage.tsv",
+      "sha256": "5412bcdae395b844d86677b2232549121b43cd2139af7ed69df9cd7b339ab350",
+      "bytes": 17142
+    },
+    {
+      "path": "AMBP/acceptance/cases.tsv",
+      "sha256": "eb60b5913b2af2d40309439335682122ce5b1e887f0d7847df722b106e575485",
+      "bytes": 53114
+    },
+    {
+      "path": "AMBP/acceptance/requirements.tsv",
+      "sha256": "a10b9b2d99e1162ed0859e2b9b98142b1d3ffff9de5d3ea535463d58da831bce",
+      "bytes": 25287
+    },
+    {
+      "path": "AMBP/acceptance/hard-gates.tsv",
+      "sha256": "9dc6d8fb597d2dff53e227d3ad89717d4c243e39d638a03a6488698ae2fd9d66",
+      "bytes": 2483
+    },
+    {
+      "path": "AMBP/acceptance/optional-external.tsv",
+      "sha256": "1e1d9a31ca16a9af9b8031b3eb785c00d00211b83071e07e4b45b8b5453ac1a5",
+      "bytes": 639
+    },
+    {
+      "path": "raw/INDEX.json",
+      "sha256": "b40c0a1f58311e405b9e87da1f99e8847e774358888d994ff862787c9dc17aeb",
+      "bytes": 82589
+    },
+    {
+      "path": "scripts/verify_r6.py",
+      "sha256": "b9d27d9070dd86596c46cbe6cd535280d9bcec06921cd02e3451468a3c2a764c",
+      "bytes": 25635
+    },
+    {
+      "path": "scripts/verify_claims.py",
+      "sha256": "4c164cd6851c389e89989008b18b3ffdbc60ae3b3b5b4a80c3b56a420e4972d2",
+      "bytes": 5644
+    },
+    {
+      "path": "scripts/verify_rights.py",
+      "sha256": "2910a7439d2cf7c540353321845865c91d5eb88a50fe6c3cc6784f76af77f4bb",
+      "bytes": 7080
+    },
+    {
+      "path": "source/APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+      "sha256": "12b36b20704e65eb7b1e1871e5c1a75c6723cd92fc8fed42c84ef85af4774e00",
+      "bytes": 163711
+    },
+    {
+      "path": "source/APGGE × AES_討論.md",
+      "sha256": "ba9408359825954690cc0a637a79bce734cb09ece60138634a3b543e3299bd71",
+      "bytes": 386567
+    },
+    {
+      "path": "source/CNPGP_PGF & AVD_重構升級_討論-1.md",
+      "sha256": "f726ee473565b0de230094754bf2047472dc1fb5030faf7cfe789d4e38ea802d",
+      "bytes": 459045
+    },
+    {
+      "path": "deliverables/APGGE-R58-ART-PLAYABILITY-RCA.md",
+      "sha256": "4973b13d3a6291d618d8179a435824fd833139dd5f5f32bfec6ae269555e2257",
+      "bytes": 15964
+    },
+    {
+      "path": "deliverables/APGGE-R58-FULLSTACK-REMEDY.md",
+      "sha256": "977637f7dbcbb7e5454d748dc2c42d3d1d654d6c97335f6694ba0f58bee0ebdf",
+      "bytes": 15084
+    }
+  ],
+  "note": "Core-subject snapshot includes tracked baseline plus current tracked source docs/dirty launcher hash; R58 untracked outputs are session artifacts."
+}

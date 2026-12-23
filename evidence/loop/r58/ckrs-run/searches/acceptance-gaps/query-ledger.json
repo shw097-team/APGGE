@@ -1,0 +1,2035 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-23T15:37:20.101964+00:00",
+  "scope_id": "apgge-r58-fullstack-audit-remedy-2026-12-23",
+  "registry_ref": "search-registry.json",
+  "registry_basis": "caller_authorized_external_basename_only",
+  "query": "Benchmark",
+  "engine": "ripgrep",
+  "roots": [
+    {
+      "root_id": "apgge-source-docs",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "Owner APGGE source corpus",
+      "evidence_ref": "user-attached-directory",
+      "kind": "markdown_files",
+      "enabled": true,
+      "authorized": true,
+      "query": "Benchmark",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 67,
+      "locators": [
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 545,
+          "column": 20
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 553,
+          "column": 31
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 1372,
+          "column": 394
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 2593,
+          "column": 74
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 3104,
+          "column": 62
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 3752,
+          "column": 110
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 3832,
+          "column": 142
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 4477,
+          "column": 52
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 4859,
+          "column": 62
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 5052,
+          "column": 56
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 6233,
+          "column": 133
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 6706,
+          "column": 57
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 7711,
+          "column": 96
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 8276,
+          "column": 44
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 8284,
+          "column": 81
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 9113,
+          "column": 44
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 9827,
+          "column": 205
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 123,
+          "column": 810
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 395,
+          "column": 3
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 438,
+          "column": 25
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 67,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "apgge-r6-audit",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "APGGE R6 audit overlay",
+      "evidence_ref": "session-authorized-project-root",
+      "kind": "review_artifacts",
+      "enabled": true,
+      "authorized": true,
+      "query": "Benchmark",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 44,
+      "locators": [
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "SELF-CHECK-REPORT.md",
+          "line": 29,
+          "column": 6
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "SELF-CHECK-REPORT.md",
+          "line": 30,
+          "column": 6
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "SELF-CHECK-REPORT.md",
+          "line": 31,
+          "column": 6
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "SELF-CHECK-REPORT.md",
+          "line": 32,
+          "column": 6
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "SELF-CHECK-REPORT.md",
+          "line": 38,
+          "column": 3
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "SELF-CHECK-REPORT.md",
+          "line": 50,
+          "column": 3
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "SELF-CHECK-REPORT.md",
+          "line": 51,
+          "column": 70
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "SELF-CHECK-REPORT.md",
+          "line": 56,
+          "column": 3
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "SELF-CHECK-REPORT.md",
+          "line": 72,
+          "column": 424
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "SELF-CHECK-REPORT.md",
+          "line": 81,
+          "column": 67
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "SELF-CHECK-REPORT.md",
+          "line": 82,
+          "column": 48
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "SELF-CHECK-REPORT.md",
+          "line": 83,
+          "column": 1
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "R6-AUDIT-RCA.md",
+          "line": 32,
+          "column": 12
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "R6-AUDIT-RCA.md",
+          "line": 64,
+          "column": 6
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "R6-AUDIT-RCA.md",
+          "line": 66,
+          "column": 38
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "R6-AUDIT-RCA.md",
+          "line": 68,
+          "column": 4
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "R6-AUDIT-RCA.md",
+          "line": 71,
+          "column": 6
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "R6-AUDIT-RCA.md",
+          "line": 76,
+          "column": 22
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "R6-AUDIT-RCA.md",
+          "line": 79,
+          "column": 28
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "R6-AUDIT-RCA.md",
+          "line": 98,
+          "column": 7
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 44,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "apgge-r6-workstreams",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "APGGE R6 lane reports",
+      "evidence_ref": "session-authorized-project-root",
+      "kind": "review_artifacts",
+      "enabled": true,
+      "authorized": true,
+      "query": "Benchmark",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 110,
+      "locators": [
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "CONSOLIDATED.md",
+          "line": 7,
+          "column": 54
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "CONSOLIDATED.md",
+          "line": 16,
+          "column": 23
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "CONSOLIDATED.md",
+          "line": 20,
+          "column": 35
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A2-toolchain-governance-audit.md",
+          "line": 48,
+          "column": 249
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A2-toolchain-governance-audit.md",
+          "line": 64,
+          "column": 208
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A2-toolchain-governance-audit.md",
+          "line": 135,
+          "column": 180
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A2-toolchain-governance-audit.md",
+          "line": 194,
+          "column": 86
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A2-toolchain-governance-audit.md",
+          "line": 195,
+          "column": 128
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A2-toolchain-governance-audit.md",
+          "line": 196,
+          "column": 278
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A2-toolchain-governance-audit.md",
+          "line": 206,
+          "column": 75
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A4-source-drift-audit.md",
+          "line": 23,
+          "column": 12
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A4-source-drift-audit.md",
+          "line": 52,
+          "column": 62
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A4-source-drift-audit.md",
+          "line": 71,
+          "column": 359
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A4-source-drift-audit.md",
+          "line": 76,
+          "column": 530
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A4-source-drift-audit.md",
+          "line": 100,
+          "column": 252
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A4-source-drift-audit.md",
+          "line": 111,
+          "column": 263
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A4-source-drift-audit.md",
+          "line": 128,
+          "column": 341
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A4-source-drift-audit.md",
+          "line": 254,
+          "column": 9
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A4-source-drift-audit.md",
+          "line": 257,
+          "column": 20
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A4-source-drift-audit.md",
+          "line": 261,
+          "column": 9
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 110,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "apgge-docs",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "APGGE docs",
+      "evidence_ref": "session-authorized-project-root",
+      "kind": "markdown_files",
+      "enabled": true,
+      "authorized": true,
+      "query": "Benchmark",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 59,
+      "locators": [
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "releases/v0.1.1.md",
+          "line": 13,
+          "column": 26
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "releases/v0.1.1.md",
+          "line": 15,
+          "column": 12
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "releases/v0.1.1.md",
+          "line": 46,
+          "column": 64
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "releases/v0.1.1.md",
+          "line": 47,
+          "column": 17
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "releases/v0.2.0.md",
+          "line": 15,
+          "column": 62
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "releases/v0.2.0.md",
+          "line": 16,
+          "column": 5
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "releases/v0.2.0.md",
+          "line": 17,
+          "column": 5
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "releases/v0.2.0.md",
+          "line": 18,
+          "column": 5
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "releases/v0.2.0.md",
+          "line": 26,
+          "column": 87
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "releases/v0.2.0.md",
+          "line": 27,
+          "column": 53
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "releases/v0.2.0.md",
+          "line": 38,
+          "column": 32
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "R5-IMPLEMENTATION-REPORT.md",
+          "line": 16,
+          "column": 3
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "R5-IMPLEMENTATION-REPORT.md",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "R5-IMPLEMENTATION-REPORT.md",
+          "line": 18,
+          "column": 3
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "R5-IMPLEMENTATION-REPORT.md",
+          "line": 30,
+          "column": 48
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "R5-IMPLEMENTATION-REPORT.md",
+          "line": 31,
+          "column": 4
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "R5-IMPLEMENTATION-REPORT.md",
+          "line": 36,
+          "column": 4
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "reproduction.md",
+          "line": 26,
+          "column": 121
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "reproduction.md",
+          "line": 39,
+          "column": 25
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "reproduction.md",
+          "line": 44,
+          "column": 38
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 59,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "apgge-runtime-src",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "APGGE runtime source",
+      "evidence_ref": "session-authorized-project-root",
+      "kind": "repository",
+      "enabled": true,
+      "authorized": true,
+      "query": "Benchmark",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 10,
+      "locators": [
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "main-menu.ts",
+          "line": 21,
+          "column": 62
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "main-menu.ts",
+          "line": 22,
+          "column": 159
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "main-menu.ts",
+          "line": 31,
+          "column": 174
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "main-menu.ts",
+          "line": 36,
+          "column": 19
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "main-menu.ts",
+          "line": 39,
+          "column": 64
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "games/breakwater/world.ts",
+          "line": 101,
+          "column": 16
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "games/windforge/world.ts",
+          "line": 74,
+          "column": 16
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "games/sealed/world.ts",
+          "line": 34,
+          "column": 16
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "games/sealed/world.ts",
+          "line": 97,
+          "column": 51
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "games/holdout/world.ts",
+          "line": 74,
+          "column": 16
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 10,
+      "locators_truncated": false
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 290,
+      "locators": [
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 545,
+          "column": 20
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 553,
+          "column": 31
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 1372,
+          "column": 394
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 2593,
+          "column": 74
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 3104,
+          "column": 62
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 3752,
+          "column": 110
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 3832,
+          "column": 142
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 4477,
+          "column": 52
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 4859,
+          "column": 62
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 5052,
+          "column": 56
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 6233,
+          "column": 133
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 6706,
+          "column": 57
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 7711,
+          "column": 96
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 8276,
+          "column": 44
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 8284,
+          "column": 81
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 9113,
+          "column": 44
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 9827,
+          "column": 205
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 123,
+          "column": 810
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 395,
+          "column": 3
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 438,
+          "column": 25
+        }
+      ],
+      "sources": [
+        {
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "owner": "user",
+          "scope": "Owner APGGE source corpus",
+          "evidence_ref": "user-attached-directory",
+          "kind": "markdown_files",
+          "enabled": true,
+          "authorized": true,
+          "query": "Benchmark",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 67,
+          "locators": [
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 545,
+              "column": 20
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 553,
+              "column": 31
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 1372,
+              "column": 394
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 2593,
+              "column": 74
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 3104,
+              "column": 62
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 3752,
+              "column": 110
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 3832,
+              "column": 142
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 4477,
+              "column": 52
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 4859,
+              "column": 62
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 5052,
+              "column": 56
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 6233,
+              "column": 133
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 6706,
+              "column": 57
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 7711,
+              "column": 96
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 8276,
+              "column": 44
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 8284,
+              "column": 81
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 9113,
+              "column": 44
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 9827,
+              "column": 205
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+              "line": 123,
+              "column": 810
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+              "line": 395,
+              "column": 3
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+              "line": 438,
+              "column": 25
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 67,
+          "locators_truncated": true
+        },
+        {
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "owner": "user",
+          "scope": "APGGE R6 audit overlay",
+          "evidence_ref": "session-authorized-project-root",
+          "kind": "review_artifacts",
+          "enabled": true,
+          "authorized": true,
+          "query": "Benchmark",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 44,
+          "locators": [
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "SELF-CHECK-REPORT.md",
+              "line": 29,
+              "column": 6
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "SELF-CHECK-REPORT.md",
+              "line": 30,
+              "column": 6
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "SELF-CHECK-REPORT.md",
+              "line": 31,
+              "column": 6
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "SELF-CHECK-REPORT.md",
+              "line": 32,
+              "column": 6
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "SELF-CHECK-REPORT.md",
+              "line": 38,
+              "column": 3
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "SELF-CHECK-REPORT.md",
+              "line": 50,
+              "column": 3
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "SELF-CHECK-REPORT.md",
+              "line": 51,
+              "column": 70
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "SELF-CHECK-REPORT.md",
+              "line": 56,
+              "column": 3
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "SELF-CHECK-REPORT.md",
+              "line": 72,
+              "column": 424
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "SELF-CHECK-REPORT.md",
+              "line": 81,
+              "column": 67
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "SELF-CHECK-REPORT.md",
+              "line": 82,
+              "column": 48
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "SELF-CHECK-REPORT.md",
+              "line": 83,
+              "column": 1
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "R6-AUDIT-RCA.md",
+              "line": 32,
+              "column": 12
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "R6-AUDIT-RCA.md",
+              "line": 64,
+              "column": 6
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "R6-AUDIT-RCA.md",
+              "line": 66,
+              "column": 38
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "R6-AUDIT-RCA.md",
+              "line": 68,
+              "column": 4
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "R6-AUDIT-RCA.md",
+              "line": 71,
+              "column": 6
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "R6-AUDIT-RCA.md",
+              "line": 76,
+              "column": 22
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "R6-AUDIT-RCA.md",
+              "line": 79,
+              "column": 28
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "R6-AUDIT-RCA.md",
+              "line": 98,
+              "column": 7
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 44,
+          "locators_truncated": true
+        },
+        {
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "owner": "user",
+          "scope": "APGGE R6 lane reports",
+          "evidence_ref": "session-authorized-project-root",
+          "kind": "review_artifacts",
+          "enabled": true,
+          "authorized": true,
+          "query": "Benchmark",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 110,
+          "locators": [
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "CONSOLIDATED.md",
+              "line": 7,
+              "column": 54
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "CONSOLIDATED.md",
+              "line": 16,
+              "column": 23
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "CONSOLIDATED.md",
+              "line": 20,
+              "column": 35
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A2-toolchain-governance-audit.md",
+              "line": 48,
+              "column": 249
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A2-toolchain-governance-audit.md",
+              "line": 64,
+              "column": 208
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A2-toolchain-governance-audit.md",
+              "line": 135,
+              "column": 180
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A2-toolchain-governance-audit.md",
+              "line": 194,
+              "column": 86
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A2-toolchain-governance-audit.md",
+              "line": 195,
+              "column": 128
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A2-toolchain-governance-audit.md",
+              "line": 196,
+              "column": 278
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A2-toolchain-governance-audit.md",
+              "line": 206,
+              "column": 75
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A4-source-drift-audit.md",
+              "line": 23,
+              "column": 12
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A4-source-drift-audit.md",
+              "line": 52,
+              "column": 62
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A4-source-drift-audit.md",
+              "line": 71,
+              "column": 359
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A4-source-drift-audit.md",
+              "line": 76,
+              "column": 530
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A4-source-drift-audit.md",
+              "line": 100,
+              "column": 252
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A4-source-drift-audit.md",
+              "line": 111,
+              "column": 263
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A4-source-drift-audit.md",
+              "line": 128,
+              "column": 341
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A4-source-drift-audit.md",
+              "line": 254,
+              "column": 9
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A4-source-drift-audit.md",
+              "line": 257,
+              "column": 20
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A4-source-drift-audit.md",
+              "line": 261,
+              "column": 9
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 110,
+          "locators_truncated": true
+        },
+        {
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "owner": "user",
+          "scope": "APGGE docs",
+          "evidence_ref": "session-authorized-project-root",
+          "kind": "markdown_files",
+          "enabled": true,
+          "authorized": true,
+          "query": "Benchmark",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 59,
+          "locators": [
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "releases/v0.1.1.md",
+              "line": 13,
+              "column": 26
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "releases/v0.1.1.md",
+              "line": 15,
+              "column": 12
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "releases/v0.1.1.md",
+              "line": 46,
+              "column": 64
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "releases/v0.1.1.md",
+              "line": 47,
+              "column": 17
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "releases/v0.2.0.md",
+              "line": 15,
+              "column": 62
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "releases/v0.2.0.md",
+              "line": 16,
+              "column": 5
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "releases/v0.2.0.md",
+              "line": 17,
+              "column": 5
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "releases/v0.2.0.md",
+              "line": 18,
+              "column": 5
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "releases/v0.2.0.md",
+              "line": 26,
+              "column": 87
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "releases/v0.2.0.md",
+              "line": 27,
+              "column": 53
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "releases/v0.2.0.md",
+              "line": 38,
+              "column": 32
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "R5-IMPLEMENTATION-REPORT.md",
+              "line": 16,
+              "column": 3
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "R5-IMPLEMENTATION-REPORT.md",
+              "line": 17,
+              "column": 3
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "R5-IMPLEMENTATION-REPORT.md",
+              "line": 18,
+              "column": 3
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "R5-IMPLEMENTATION-REPORT.md",
+              "line": 30,
+              "column": 48
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "R5-IMPLEMENTATION-REPORT.md",
+              "line": 31,
+              "column": 4
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "R5-IMPLEMENTATION-REPORT.md",
+              "line": 36,
+              "column": 4
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "reproduction.md",
+              "line": 26,
+              "column": 121
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "reproduction.md",
+              "line": 39,
+              "column": 25
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "reproduction.md",
+              "line": 44,
+              "column": 38
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 59,
+          "locators_truncated": true
+        },
+        {
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "owner": "user",
+          "scope": "APGGE runtime source",
+          "evidence_ref": "session-authorized-project-root",
+          "kind": "repository",
+          "enabled": true,
+          "authorized": true,
+          "query": "Benchmark",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 10,
+          "locators": [
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "main-menu.ts",
+              "line": 21,
+              "column": 62
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "main-menu.ts",
+              "line": 22,
+              "column": 159
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "main-menu.ts",
+              "line": 31,
+              "column": 174
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "main-menu.ts",
+              "line": 36,
+              "column": 19
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "main-menu.ts",
+              "line": 39,
+              "column": 64
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "games/breakwater/world.ts",
+              "line": 101,
+              "column": 16
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "games/windforge/world.ts",
+              "line": 74,
+              "column": 16
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "games/sealed/world.ts",
+              "line": 34,
+              "column": 16
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "games/sealed/world.ts",
+              "line": 97,
+              "column": 51
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "games/holdout/world.ts",
+              "line": 74,
+              "column": 16
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 10,
+          "locators_truncated": false
+        }
+      ],
+      "locators_total": 290,
+      "locators_truncated": true
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ],
+  "session_attachments": [],
+  "findings": [
+    {
+      "excerpt": "完整遊戲生產 Benchmark，將生產拆分為 Whitebox、獨立資產生成、遊玩與修補三個階段。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 545,
+        "column": 20
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "\\[[3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities](https://arxiv.org/abs/2612.01413?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 553,
+        "column": 31
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "最後一項也有相關研究反例。2026 年 10 月 22 日的 AnyGameRenderer 研究，正是試圖將 AI 生成的 Programmer Art 影片轉化為高品質視覺，但其物件時間一致性仍存在明顯限制。它適合作為研究方向，不能直接代替可靠的遊戲資產及 Runtime。\\[[AnyGameRenderer: Entity-Consistent Generative Rendering Across Games and an Entity-Level Benchmark](https://arxiv.org/abs/2610.31466?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 1372,
+        "column": 394
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "以下是基於現有能力及生產步驟的工程評估，並非實際 Benchmark 分數。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 2593,
+        "column": 74
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "以上為 OpenAI 官方發布數據，不是 CNPGP 的實測 Benchmark。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 3104,
+        "column": 62
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "以下為依照現有工具能力、架構複雜度及整合步驟所作的定性評估，不是實際對照 Benchmark。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 3752,
+        "column": 110
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "本輪最新資料主要來自 OpenAI 官方文件，足以確認產品功能與服務規範，但未取得足夠的獨立遊戲美術生產 Benchmark，不能據此宣稱某條路線已實測節省特定百分比的工時。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 3832,
+        "column": 142
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| 評估案例 | GameAtlas／GameDevBench | 全新 Benchmark 體系 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 4477,
+        "column": 52
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "以下是可調整的工程預算模型，不是實際生產 Benchmark。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 4859,
+        "column": 62
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "不需要自行訓練模型，也不需要新建大型 Benchmark。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 5052,
+        "column": 56
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "美元。假設各模型使用相同 tokens；未計入 GPT Images、DeepSeek、工具、重試及返工費用。不是實際生產 Benchmark。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 6233,
+        "column": 133
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "這些資料的重要性遠高於一般 AI 遊戲生成 Benchmark，因為它們直接回答了主人提出的問題：**Saltline 究竟如何用程式碼產生如此高品質的遊戲畫面？**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 6706,
+        "column": 57
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    }
+  ],
+  "findings_total": 290,
+  "findings_returned": 12,
+  "findings_truncated": true,
+  "findings_ref": "findings-full.json",
+  "drilldown": {
+    "required": true,
+    "materialized": true,
+    "mode": "rerun_search_with_--drilldown",
+    "artifact_ref": "findings-full.json"
+  },
+  "conflicts": [],
+  "operation_status": "SUCCESS",
+  "retrieval_mode": "exact_lexical_ripgrep",
+  "scope_limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "drilldown: materialized 290 findings at findings-full.json; returned 12 in ledger"
+  ],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "drilldown: materialized 290 findings at findings-full.json; returned 12 in ledger"
+  ]
+}

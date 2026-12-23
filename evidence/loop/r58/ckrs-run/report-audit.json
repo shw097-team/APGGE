@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "kind": "ReportAudit",
+  "at": "2026-12-23T16:16:31.471756+00:00",
+  "report_ref": "research-report.md",
+  "report_sha256": "8b978d35e734cf2b58071b07ddb0451c4a73fbcd90971acb4854231278989185",
+  "report_bytes": 21482,
+  "report_lines": 179,
+  "non_whitespace_chars": 13178,
+  "requested_dimensions": [
+    "original_intent",
+    "design_intent",
+    "requirements",
+    "pain_points",
+    "goals",
+    "comparison",
+    "counterevidence",
+    "root_cause",
+    "recommendation",
+    "evidence",
+    "limitations"
+  ],
+  "covered_dimensions": [
+    "original_intent",
+    "design_intent",
+    "requirements",
+    "pain_points",
+    "goals",
+    "comparison",
+    "counterevidence",
+    "root_cause",
+    "recommendation",
+    "evidence",
+    "limitations"
+  ],
+  "missing_dimensions": [],
+  "locator_count": 15,
+  "distinct_locator_count": 14,
+  "locator_pattern_counts": {
+    "file_ref": 15,
+    "bracket_ref": 0,
+    "L_ref": 0,
+    "line_cn": 0,
+    "filename_line": 0
+  },
+  "distinct_locator_sample": [
+    "file:blueprint.md:405-436",
+    "file:blueprint.md:438-446",
+    "file:blueprint.md:443-445",
+    "file:blueprint.md:448-468",
+    "file:blueprint.md:51-93",
+    "file:blueprint.md:8-29",
+    "file:blueprint.md:8-93",
+    "file:cnpgp-pgf-avd.md:10130-10219",
+    "file:cnpgp-pgf-avd.md:195-237",
+    "file:cnpgp-pgf-avd.md:195-300",
+    "file:cnpgp-pgf-avd.md:9523-9743",
+    "file:discussion.md:5256-5344",
+    "file:discussion.md:7185-7235",
+    "file:discussion.md:7410-7421"
+  ],
+  "explicit_file_locators": {
+    "checked": 15,
+    "valid": 15,
+    "invalid": [],
+    "unresolved": []
+  },
+  "source_inventory": {
+    "source_root_basename": "source-view",
+    "inventory_file_count": 4,
+    "referenced_source_files": 3,
+    "source_coverage_ratio": 0.75,
+    "referenced_sample": [
+      "blueprint.md",
+      "cnpgp-pgf-avd.md",
+      "discussion.md"
+    ],
+    "unreferenced_sample": [
+      "projection-manifest.json"
+    ],
+    "scan_errors": []
+  },
+  "thresholds": {
+    "min_locators": 12,
+    "min_distinct_source_files": 3,
+    "min_source_coverage_ratio": 0.25,
+    "strict_coverage": true
+  },
+  "errors": [],
+  "warnings": [],
+  "ok": true,
+  "limitations": [
+    "Deterministic coverage audit only; it does not prove semantic truth or completeness of every cited passage.",
+    "Source coverage detects filename mentions, not necessarily substantive reading."
+  ]
+}

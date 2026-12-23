@@ -1,0 +1,1073 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-23T15:37:19.951068+00:00",
+  "scope_id": "apgge-r58-fullstack-audit-remedy-2026-12-23",
+  "registry_ref": "search-registry.json",
+  "registry_basis": "caller_authorized_external_basename_only",
+  "query": "External-First",
+  "engine": "ripgrep",
+  "roots": [
+    {
+      "root_id": "apgge-source-docs",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "Owner APGGE source corpus",
+      "evidence_ref": "user-attached-directory",
+      "kind": "markdown_files",
+      "enabled": true,
+      "authorized": true,
+      "query": "External-First",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 29,
+      "locators": [
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+          "line": 182,
+          "column": 9
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+          "line": 199,
+          "column": 10
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+          "line": 255,
+          "column": 117
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+          "line": 454,
+          "column": 10
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+          "line": 495,
+          "column": 81
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+          "line": 555,
+          "column": 3
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 6,
+          "column": 46
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 167,
+          "column": 9
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 1833,
+          "column": 331
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 1835,
+          "column": 118
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_討論.md",
+          "line": 3003,
+          "column": 16
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_討論.md",
+          "line": 3261,
+          "column": 17
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_討論.md",
+          "line": 3700,
+          "column": 3
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_討論.md",
+          "line": 3875,
+          "column": 4
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_討論.md",
+          "line": 3895,
+          "column": 20
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_討論.md",
+          "line": 4116,
+          "column": 17
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_討論.md",
+          "line": 4214,
+          "column": 68
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_討論.md",
+          "line": 4511,
+          "column": 49
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_討論.md",
+          "line": 4539,
+          "column": 20
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_討論.md",
+          "line": 5012,
+          "column": 120
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 29,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "apgge-r6-audit",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "APGGE R6 audit overlay",
+      "evidence_ref": "session-authorized-project-root",
+      "kind": "review_artifacts",
+      "enabled": true,
+      "authorized": true,
+      "query": "External-First",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 2,
+      "locators": [
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "FINDINGS.tsv",
+          "line": 20,
+          "column": 84
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "path": "EXTERNAL-GATES.md",
+          "line": 20,
+          "column": 70
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 2,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "apgge-r6-workstreams",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "APGGE R6 lane reports",
+      "evidence_ref": "session-authorized-project-root",
+      "kind": "review_artifacts",
+      "enabled": true,
+      "authorized": true,
+      "query": "External-First",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 3,
+      "locators": [
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A4-source-drift-audit.md",
+          "line": 77,
+          "column": 391
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A4-source-drift-audit.md",
+          "line": 92,
+          "column": 493
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A4-source-drift-audit.md",
+          "line": 326,
+          "column": 25
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 3,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "apgge-docs",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "APGGE docs",
+      "evidence_ref": "session-authorized-project-root",
+      "kind": "markdown_files",
+      "enabled": true,
+      "authorized": true,
+      "query": "External-First",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 5,
+      "locators": [
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "R5-IMPLEMENTATION-REPORT.md",
+          "line": 14,
+          "column": 6
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+          "line": 26,
+          "column": 138
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+          "line": 139,
+          "column": 11
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+          "line": 172,
+          "column": 6
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+          "line": 312,
+          "column": 312
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 5,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "apgge-runtime-src",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "APGGE runtime source",
+      "evidence_ref": "session-authorized-project-root",
+      "kind": "repository",
+      "enabled": true,
+      "authorized": true,
+      "query": "External-First",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 39,
+      "locators": [
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+          "line": 182,
+          "column": 9
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+          "line": 199,
+          "column": 10
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+          "line": 255,
+          "column": 117
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+          "line": 454,
+          "column": 10
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+          "line": 495,
+          "column": 81
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+          "line": 555,
+          "column": 3
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 6,
+          "column": 46
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 167,
+          "column": 9
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 1833,
+          "column": 331
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 1835,
+          "column": 118
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_討論.md",
+          "line": 3003,
+          "column": 16
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_討論.md",
+          "line": 3261,
+          "column": 17
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_討論.md",
+          "line": 3700,
+          "column": 3
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_討論.md",
+          "line": 3875,
+          "column": 4
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_討論.md",
+          "line": 3895,
+          "column": 20
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_討論.md",
+          "line": 4116,
+          "column": 17
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_討論.md",
+          "line": 4214,
+          "column": 68
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_討論.md",
+          "line": 4511,
+          "column": 49
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_討論.md",
+          "line": 4539,
+          "column": 20
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_討論.md",
+          "line": 5012,
+          "column": 120
+        }
+      ],
+      "sources": [
+        {
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "owner": "user",
+          "scope": "Owner APGGE source corpus",
+          "evidence_ref": "user-attached-directory",
+          "kind": "markdown_files",
+          "enabled": true,
+          "authorized": true,
+          "query": "External-First",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 29,
+          "locators": [
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+              "line": 182,
+              "column": 9
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+              "line": 199,
+              "column": 10
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+              "line": 255,
+              "column": 117
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+              "line": 454,
+              "column": 10
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+              "line": 495,
+              "column": 81
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+              "line": 555,
+              "column": 3
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+              "line": 6,
+              "column": 46
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+              "line": 167,
+              "column": 9
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+              "line": 1833,
+              "column": 331
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+              "line": 1835,
+              "column": 118
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_討論.md",
+              "line": 3003,
+              "column": 16
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_討論.md",
+              "line": 3261,
+              "column": 17
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_討論.md",
+              "line": 3700,
+              "column": 3
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_討論.md",
+              "line": 3875,
+              "column": 4
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_討論.md",
+              "line": 3895,
+              "column": 20
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_討論.md",
+              "line": 4116,
+              "column": 17
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_討論.md",
+              "line": 4214,
+              "column": 68
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_討論.md",
+              "line": 4511,
+              "column": 49
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_討論.md",
+              "line": 4539,
+              "column": 20
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_討論.md",
+              "line": 5012,
+              "column": 120
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 29,
+          "locators_truncated": true
+        },
+        {
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "owner": "user",
+          "scope": "APGGE R6 audit overlay",
+          "evidence_ref": "session-authorized-project-root",
+          "kind": "review_artifacts",
+          "enabled": true,
+          "authorized": true,
+          "query": "External-First",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 2,
+          "locators": [
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "FINDINGS.tsv",
+              "line": 20,
+              "column": 84
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-audit",
+              "family": "knowledge",
+              "path": "EXTERNAL-GATES.md",
+              "line": 20,
+              "column": 70
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 2,
+          "locators_truncated": false
+        },
+        {
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "owner": "user",
+          "scope": "APGGE R6 lane reports",
+          "evidence_ref": "session-authorized-project-root",
+          "kind": "review_artifacts",
+          "enabled": true,
+          "authorized": true,
+          "query": "External-First",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 3,
+          "locators": [
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A4-source-drift-audit.md",
+              "line": 77,
+              "column": 391
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A4-source-drift-audit.md",
+              "line": 92,
+              "column": 493
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A4-source-drift-audit.md",
+              "line": 326,
+              "column": 25
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 3,
+          "locators_truncated": false
+        },
+        {
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "owner": "user",
+          "scope": "APGGE docs",
+          "evidence_ref": "session-authorized-project-root",
+          "kind": "markdown_files",
+          "enabled": true,
+          "authorized": true,
+          "query": "External-First",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 5,
+          "locators": [
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "R5-IMPLEMENTATION-REPORT.md",
+              "line": 14,
+              "column": 6
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+              "line": 26,
+              "column": 138
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+              "line": 139,
+              "column": 11
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+              "line": 172,
+              "column": 6
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+              "line": 312,
+              "column": 312
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 5,
+          "locators_truncated": false
+        },
+        {
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "owner": "user",
+          "scope": "APGGE runtime source",
+          "evidence_ref": "session-authorized-project-root",
+          "kind": "repository",
+          "enabled": true,
+          "authorized": true,
+          "query": "External-First",
+          "attempted": true,
+          "outcome": "NO_MATCH",
+          "result_count": 0,
+          "locators": [],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 0,
+          "locators_truncated": false
+        }
+      ],
+      "locators_total": 39,
+      "locators_truncated": true
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ],
+  "session_attachments": [],
+  "findings": [
+    {
+      "excerpt": "### 5.2 External-First 工具鏈",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+        "line": 182,
+        "column": 9
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "因此 **External-First 的技術整合義務尚未完成**。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+        "line": 199,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "因此 APGGE 目前主要仍是一套自行以 Three.js 實作程序化圖形的原型，而不是藍圖規劃的 **External-First、成熟工具驅動、Agentic Procedural Asset Production** 完整體系。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 255,
+        "column": 117
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| WP03 | External-First／TRC | PARTIAL |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 454,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| 外部成熟工具未完整整合 | TRC 記錄主要候選為 NOT\\_CONSUMED | External-First 核心目標未達成 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 495,
+        "column": 81
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| External-First 程序化資產工具鏈是否完整落地？ | **否** |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 555,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "> **架構裁決：推薦採用 Greenfield + External-First + AES 唯一控制面 + Code-Native 圖形生產 + 真實多 Oracle + 雙 LOOP。** 可立即啟動 WP00 的唯讀盤點與授權內隔離試驗；不能將本藍圖當作已經安裝、編譯、運行或正式驗收的引擎。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 6,
+        "column": 46
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "### 4.3 External-first toolchain／成熟輪子與 qualification",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 167,
+        "column": 9
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "CKRS 目前實裝 CLI **0.7.0**（tree 5419ce27e6eb5779fcafdb7d91f585e83d0dc8855af962ffb55fb73e483d7e46），由實際 `version` 讀回，並執行 authorized scope brief、JIT init（先前錯 scope 的初次 brief 已修正後在 fresh run init）、C02 exact lexical summary 查 7 詞（Saltline 417、Oracle 334、LOOP B 63、External-First 19、CR_OPEN 12、AES 1317、DeepSeek 199），8 files full mechanical inventory＋targeted deep reading；search findings total 是 lexical matches，不等獨立證據。使用宿主 Web Search 和 GitHub connector；CKRS 文件規定平台取回資料屬 supplementary operator-fed，不直接升格 formal U1 source。未取得 CKRS 0.6.0，故 **沒有聲稱按 0.6.0 完整運行**。未驗滿 formal evidence-verify 的 2 independent provenance/semantic alignment/challenge，不聲稱 VERIFIED。R1/R2/R3 readback 是當前 README blob，不是本輪全 repo 原始碼審計/運行；N7 程式證據來自歷史轉錄。所有 critical 假設維持 CR_OPEN。此文件提供完整工程設計與機器可讀施工起點，不表示所有外部輪子已合格、所有歷史細項已被正式 semantic closur",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 1833,
+        "column": 331
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**最終工程冷啟動：WP00 actual identity and grant → WP01/02 greenfield and real compilation → WP03 proven external-first → M1 professional scene → actual playable slice → calibrated quality and EDL → A/B/C → independent AES mission acceptance → authorized private delivery.** 禁止把本文的候選 path 或 gate name 冒稱真 API、正式規範或已落地產品。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 1835,
+        "column": 118
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "工程原則：External-First、Reuse-First、Code-Native、Outcome-Driven",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3003,
+        "column": 16
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "## 五、完整 External-First 技術工具鏈選型",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3261,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    }
+  ],
+  "findings_total": 39,
+  "findings_returned": 12,
+  "findings_truncated": true,
+  "findings_ref": "findings-full.json",
+  "drilldown": {
+    "required": true,
+    "materialized": true,
+    "mode": "rerun_search_with_--drilldown",
+    "artifact_ref": "findings-full.json"
+  },
+  "conflicts": [],
+  "operation_status": "SUCCESS",
+  "retrieval_mode": "exact_lexical_ripgrep",
+  "scope_limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "drilldown: materialized 39 findings at findings-full.json; returned 12 in ledger"
+  ],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "drilldown: materialized 39 findings at findings-full.json; returned 12 in ledger"
+  ]
+}

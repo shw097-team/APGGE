@@ -1,0 +1,12 @@
+task_id	stage	title	depends_on	owner	write_scope	expected	state
+R58-00	R58-0	Verify new AES 1.0.0/r14 + CKRS 0.7.0 toolchain and freeze APGGE baseline		Main	orchestration/loop-r58/,evidence/loop/r58/	toolchain readback + baseline manifest	DONE
+R58-01	R58-0	Authorize source registry, OutcomeContract scope and CKRS brief	R58-00	Main	evidence/loop/r58/ckrs-run/	scope + registry + brief	DONE
+R58-02	R58-0	Initialize CKRS dynamic JIT DAG and R58 operational HARNESS	R58-01	Main	evidence/loop/r58/ckrs-run/,orchestration/loop-r58/	jit-state + harness contract	DONE
+R58-03	R58-1	Launch A1-A5 multi-subagent parallel audit/research lanes	R58-02	A1;A2;A3;A4;A5	workstreams/loop-r58/	five disjoint evidence-backed lane reports	DONE
+R58-04	R58-2	Consolidate current state, gap ledger, RCA and source-to-requirement trace	R58-03	Main	workstreams/loop-r58/	R58-CURRENT-STATE.md + GAP-LEDGER.tsv + intent matrix	DONE
+R58-05	R58-2	Cross-compare external 2026-11-01+ research with APGGE and evaluate remedy options	R58-03	Main	workstreams/loop-r58/	external comparison + option decision matrix	DONE
+R58-06	R58-3	Run non-mutating baseline product/verifier checks and record observed evidence	R58-00	Main	workstreams/loop-r58/evidence/	baseline verification raw/results	DONE
+R58-07	R58-4	Author executable global remedy solution and delivery plan	R58-04;R58-05;R58-06	Main	deliverables/APGGE-R58-*.md,workstreams/loop-r58/	complete executable solution	DONE
+R58-08	R58-5	Independent red-team review and Main disposition	R58-07	R1;Main	workstreams/loop-r58/R1-red-team-review.md,workstreams/loop-r58/R58-REVIEW-DISPOSITION.md	review + resolved findings	DONE
+R58-09	R58-6	Final CKRS coverage audit, evidence axes, query summary and manifest verification	R58-08	Main	evidence/loop/r58/ckrs-run/,workstreams/loop-r58/	audit + manifests verified	DONE
+R58-10	R58-6	Finalize R58 task/DAG state and delivery closeout	R58-09	Main	orchestration/loop-r58/,deliverables/,workstreams/loop-r58/	tasks all DONE + closeout	DONE

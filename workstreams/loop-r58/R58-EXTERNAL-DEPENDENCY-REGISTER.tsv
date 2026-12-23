@@ -1,0 +1,10 @@
+gate	obligation	authority_owner	required_receipt	current_state	unblock_condition	agent_controlled
+EXT-01	Independent blind visual/semantic review and calibrated judge	Owner-appointed qualified reviewer/judge	calibration + blind rubric receipts	OPEN_EXTERNAL	qualified non-maker reviewer appointed, calibrated and results recorded	NO
+EXT-02	Reference/Target/Golden separation with external immutable anchor	Owner rights + external anchor	custody/anchor receipt	OPEN_EXTERNAL	licensed references and immutable external anchor established	PARTIAL
+EXT-03	Authentic AES full-scope FSAR/trusted-runner/same-digest Mission Gate	AES external trust authority	authentic same-digest FSAR/Mission receipt	OPEN_EXTERNAL	AES authority and trusted runner provide valid receipt	NO
+EXT-04	External Benchmark C custodian and unseen package	independent custodian	custodian freeze/reveal + unseen run	EXTERNAL_CUSTODY_OPEN	custodian appointed and package frozen outside repo before reveal	NO
+EXT-05	Benchmark B old/new paired art review	Owner + qualified reviewer	paired blind review receipt	OPEN_OWNER	qualifying art remaster exists and reviewer evaluates matched captures	PARTIAL
+EXT-06	Benchmark A 600-1200 second complete journey	Owner scope + Main implementation	full journey trace/playtest evidence	OPEN_LOCAL_SCOPE	M2 complete game built and measurable journey passes	YES
+EXT-07	Formal closure of external/partial raw cases	Owner + external authorities	raw-derived current truth + external receipts	PARTIAL_EXTERNAL_OPEN	per-case raw artifacts and required external receipts exist	PARTIAL
+EXT-10	Owner GDD required/N-A triage and provider budget	Owner	Owner-signed decisions	OPEN_OWNER	OD-02/03/04/10 receipts signed	NO
+EXT-12	Legal opinion/store submission	Owner/legal	optional external decision	OPTIONAL_NOT_CLAIMED	Owner chooses to pursue	NO

@@ -1,0 +1,1628 @@
+{
+  "schema_version": 1,
+  "kind": "QueryFindingsFull",
+  "query": "Greenware",
+  "findings_total": 135,
+  "findings": [
+    {
+      "excerpt": "| Greenware | 未消費 | 未完成 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+        "line": 188,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| WP05 | Greenware、GLB、資產驗收與消費 | FAIL |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+        "line": 271,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| P0 | 真實接入 Greenware／Blender 或同等正式合格生產路徑 | PGF 主要能力未完整交付 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+        "line": 334,
+        "column": 21
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Greenware | 未整合至生產流程 | 未完成 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 246,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "Greenware 官方文件已提供 Python SDK、CLI、MCP、Codex Skills 以及 Three.js／Godot 等匯入工具，屬於明確存在的可複用技術路徑。 [GitHub](https://github.com/instruktlabs/greenware/blob/main/docs/installation.md?utm_source=chatgpt.com) [GitHub](https://github.com/instruktlabs/greenware/blob/main/docs/engines.md?utm_source=chatgpt.com)",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 257,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "APGGE 尚未實際使用這些能力，不能將「Greenware 已被列入工具清單」認定為「Greenware 已經完成整合」。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 259,
+        "column": 52
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| WP05 | Greenware／GLB 資產生產 | FAIL |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 456,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| P0-3 | 整合 Greenware、Blender、Material Maker 等選定主工具 | 真實 Probe→Generate→Import→Consume |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 518,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| R3 [Greenware README](https://github.com/instruktlabs/greenware) | SUPPORT | 直接 repo readback，CLI、bundle、importers | Found |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 47,
+        "column": 7
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| 生成 | Greenware 優先驗證，Blender/Geometry Nodes 和 Material Maker 成熟備援 | primitive factory 作唯一供應、自己造 geometry kernel | N0 L5934–6010, N7 L9517–9679 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 86,
+        "column": 12
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| W7 | [Greenware 0.1.5 公告 12-21](https://instruktlabs.com/press/greenware-0-1-5/)（搜尋摘要；直接 open 不可取）；[R3 README](https://github.com/instruktlabs/greenware)；[Kiln](https://github.com/instruktlabs/kiln) | 同開發者，不計兩獨立來源；官方聲稱 Python+CLI+MCP+GLB/measure/check；獨立成熟度 UNVERIFIED | P0 優先候選，隔離 pinned smoke；不自研 SDK；Blender fallback |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 113,
+        "column": 9
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| procedural geometry | Greenware 0.1.5（候選 P0） | Blender Geometry Nodes/Rig（R P0）；Kiln（donor P1）、threejs-generator（P1）、GeoMeshy（P2） | pin wheel/tree/lock、compare contact sheets、seed change、bake/import、runtime consumption |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 174,
+        "column": 25
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| assets libraries | Greenware examples / code snippets with verified rights | Poly Haven、ambientCG、Kenney、Quaternius、OpenGameArt、Fab/Unity licensed packs only Hybrid | 按 asset/source/license/attribution/bundle terms；不以站點名稱推定 license |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 185,
+        "column": 22
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "python -m pip install --require-hashes -r locks/greenware.requirements.txt",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 206,
+        "column": 49
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware discover --capabilities",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 207,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware init --path workshop --harness codex",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 208,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware examples --copy example:trailstop/bench --out programs",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 209,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware build --program programs/trailstop/bench.gw.py --out out",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 210,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware measure --bundle out/bench --contacts",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 211,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware check --bundle out/bench",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 212,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware export --bundle out/bench --out delivery/bench --runtime",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 213,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware matrix --bundle delivery/bench --engines three",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 214,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "R3/N0 §7 CLI 候選：以 pinned 0.1.5 --help/manifest 讀回驗證實際參數與輸出目錄；matrix 所需 browser/WebGPU/three extra 單獨准入。上列示例是官方範例 smoke，不是新遊戲；不得無授權提交外部範例成品。幾何/palette/material/LOD/rig/collision/origin/UV/normals/scale/triangle budgets 必檢；export 用原生 full bundle、GLB＋sidecar，再 validate→Three GLTFLoader→in-game interaction/render/collision proof；headless preview 不等實際 runtime 消費。Greenware fail 就 Blender Geometry Nodes＋Python headless bake；保持相同 recipe acceptance，不改目標。所有輸出 preserve author source（native bundles 帶完整生成資訊），runtime copy 只含必要 bytes。只建 APGGE delta，包括 category/style intent/game asset slot/PG IDs/acceptance refs，不複製原生 asset database。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 217,
+        "column": 516
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "# contracts/domain/recipe.example.yaml — PROPOSED, not Greenware/AES native",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 220,
+        "column": 58
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "provider_ref: trc:greenware",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 223,
+        "column": 19
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Greenware/driver unsupported | qualified Blender bake+GLB import, same oracle | fake measure/import; direct fallback 未准入 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 367,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "  integrations/{aes,greenware,blender,material-maker,three,godot}/",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 389,
+        "column": 21
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| 05｜03,08a | Greenware smoke+author/GLB+runtime accepted assets | validation/variants/measure/rights/consumed |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 416,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| CR04 | P0 toolchain provider installation / compatibility not tested incl Greenware WebGPU, ThreeNative WebGPU, Blender/MM pins | source version/hash, two independent evidence when available, actual smoke/rebuild/import/negative/rollback TRC | stock + qualified fallback only; unqualified never Active |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 721,
+        "column": 77
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "    \"assets\": \"Greenware 0.1.5 candidate; Blender fallback\",",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 762,
+        "column": 16
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "integrations/greenware/\tADAPT\tWP05\tnative bundle/CLI\tN0 §7; W7\tHIGH\tNOT_RUN",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 859,
+        "column": 14
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG01 | Parametric Primitive Modeling | Three.js／Greenware | N0 L6404 | NOT_RUN |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 908,
+        "column": 53
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG02 | Bevel & Chamfer | Greenware／Blender | N0 L6405 | NOT_RUN |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 909,
+        "column": 28
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG04 | Lathe & Revolve | Three.js／Greenware | N0 L6407 | NOT_RUN |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 911,
+        "column": 39
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG05 | Sweep & Loft | Greenware／Blender | N0 L6408 | NOT_RUN |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 912,
+        "column": 25
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG08 | Surface Deformation | Blender／Greenware | N0 L6411 | NOT_RUN |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 915,
+        "column": 42
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG09 | UV Generation & Projection | Blender／Greenware | N0 L6412 | NOT_RUN |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 916,
+        "column": 49
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG23 | Modular Architecture | Greenware | N0 L6436 | NOT_RUN |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 930,
+        "column": 33
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG24 | Industrial Asset Families | Greenware／Blender | N0 L6437 | NOT_RUN |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 931,
+        "column": 38
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG25 | Vegetation Generation | Greenware／Geometry Nodes | N0 L6438 | NOT_RUN |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 932,
+        "column": 34
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG41 | Parametric Character Modeling | Greenware／Blender | N0 L6464 | NOT_RUN |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 948,
+        "column": 42
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG52 | Level of Detail | Greenware／Three.js | N0 L6480 | NOT_RUN |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 959,
+        "column": 28
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG57 | Multi-view Asset Review | Greenware | N0 L6485 | NOT_RUN |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 964,
+        "column": 36
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "- L6538–6668：第七篇｜程序化資產生產與 Greenware 整合",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 1479,
+        "column": 55
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "但最新 README 亦顯示，開發重心正移向後繼專案 Greenware。**Kiln 應列為高優先級技術供體與候選工具，不應未經版本及維護評估就成為唯一核心依賴。**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 4339,
+        "column": 64
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Agent 資產生成 | Kiln、Greenware 候選 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5285,
+        "column": 31
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "本輪重新確認 Kiln 已具有 JavaScript 程序化資產生成、MCP、CLI、SDK、渲染審查及 GLB 匯出能力；其 2026 年 12 月 15 日 Roadmap 亦指出主要開發重心已移向 Greenware。\\[[GitHub - instruktlabs/kiln: Build and revise procedural 3D assets with your coding agent. Local MCP server, CLI and TypeScript engine with rendered review, editable source and GLB export.](https://github.com/instruktlabs/kiln?utm_source=chatgpt.com); [kiln/ROADMAP.md at main · instruktlabs/kiln](https://github.com/instruktlabs/kiln/blob/main/ROADMAP.md?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5300,
+        "column": 195
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "因此，APGGE 應直接複用這類現成資產工作台的有效能力，而非先自建完整程序化建模 SDK。Greenware 尚未完成本輪原始碼級比較，不直接指定為已選定的正式依賴。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5302,
+        "column": 119
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "> **整理 CNPGP、AES 與 Greenware 專案文件瞭解**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5827,
+        "column": 28
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "本輪重新研究外部資料後，有四項值得納入 APGGE 的重要技術發現。其中 Greenware 尤其值得提升優先級。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5896,
+        "column": 96
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "## 2.2 近期高價值外部專案：Greenware",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5934,
+        "column": 38
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**[github.com](https://github.com/instruktlabs/greenware?utm_source=chatgpt.com)**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5938,
+        "column": 48
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "本輪透過 GitHub Connector 直接取得 Greenware 原始 README，而非只沿用前輪 Kiln 的研究結論。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5944,
+        "column": 44
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "Greenware 已經提供多項 APGGE 原先規劃自行整合的能力。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5948,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| APGGE 所需能力 | Greenware 現有能力 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5950,
+        "column": 24
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "### Greenware 的直接工程價值",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5971,
+        "column": 5
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "python -m pip install greenware",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5976,
+        "column": 23
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware discover --capabilities",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5977,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware init --path workshop --harness codex",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5978,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware workspace --path workshop",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5979,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware examples --query bench",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5985,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware examples --copy example:trailstop/bench --out programs",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5987,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware build --program programs/trailstop/bench.gw.py --out out",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5989,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware measure --bundle out/bench --contacts",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5991,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware check --bundle out/bench",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5993,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "### Greenware 選型裁決",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5998,
+        "column": 5
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "Blender 仍保留為成熟 DCC、Geometry Nodes、複雜模型與動畫生產工具；Greenware 則優先承擔 Agent 可直接操作的參數化資產生產工作。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6002,
+        "column": 87
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "原始來源：[github.com](https://github.com/instruktlabs/greenware/blob/main/README.md?utm_source=chatgpt.com)、[greenware.dev](https://greenware.dev/?utm_source=chatgpt.com)。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6006,
+        "column": 61
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| [github.com](https://github.com/instruktlabs/greenware?utm_source=chatgpt.com) | 程序化資產生產與驗證 | P0 | CANDIDATE |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6077,
+        "column": 48
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "這些成熟工具與近期新興專案也應分開看待：Three.js、Blender、Playwright 等屬長期成熟技術基礎；Greenware、ThreeNative 等屬值得優先研究的近期 Agentic 工具。不能將所有工具都宣稱為近兩個月新發布或高熱度專案。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6136,
+        "column": 126
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Greenware Example Library | 可直接執行的參數化資產範例 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6152,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| 自建 AAF-CN 資產工作台 | Greenware／Blender／Material Maker 優先 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6203,
+        "column": 35
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "最新搜尋進一步取得 Greenware 的正式版本公告與 ThreeNative 的社群討論資料。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6215,
+        "column": 29
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Greenware | 12 月 15 日首版；12 月 21 日發布 0.1.5，提供 70 個程序化範例 | 高技術適配度，但版本非常新 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6219,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Kiln | 11 月 29 日發布 1.10.1；12 月 15 日宣布 Greenware 為後繼專案 | 保留既有技術價值，不作長期唯一依賴 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6221,
+        "column": 59
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "\\[[Greenware 0.1.5: 3D game assets as Python programs](https://instruktlabs.com/press/greenware-0-1-5/?utm_source=chatgpt.com); [ThreeNative (free, MIT): Vibe-code 3D games on \"Three.js on steroids\" - C\\+\\+ WASM/Rust engine, native desktop &amp; Android, built-in MCPs &amp; playtests](https://www.reddit.com/r/threejs/comments/1y9gz0g/threenative_free_mit_vibecode_3d_games_on_threejs/?utm_source=chatgpt.com); [kiln/ROADMAP.md at main · instruktlabs/kiln](https://github.com/instruktlabs/kiln/blob/main/ROADMAP.md?utm_source=chatgpt.com); [Change Log](https://api-docs.deepseek.com/updates/?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6224,
+        "column": 4
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "Greenware 開發者亦於近期 AI 遊戲開發社群分享從 Kiln 轉向 Greenware 的理由，核心是讓 Agent 能以零件、資產、場景的層次進行程序化生產，而不是受限於過度封裝的工具操作。\\[[I started wondering whether my own tools were holding back the AI agents using them. So I rebuilt everything.](https://www.reddit.com/r/aigamedev/comments/1ylikbz/i_started_wondering_whether_my_own_tools_were/?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6226,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "- Greenware 0.1.5：優先驗證的程序化資產工作台。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6242,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "Greenware 的預覽功能需要 WebGPU 驅動，因此應將其 Build-time Asset Production 與 Three.js WebGL2 Runtime 分開驗證。不能因為兩者都是程序化圖形工具，就假設所有 GPU、Shader 及匯入能力天然相容。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6247,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "Greenware",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6287,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Procedural Graphics | 美術目標、資產需求 | Greenware、Blender、Three.js | 生成失敗、結構不合格 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6354,
+        "column": 55
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "Greenware、ThreeNative 已經提供自身的 Agent Skills 與工具使用指引。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6366,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG01 | Parametric Primitive Modeling | Three.js／Greenware |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6404,
+        "column": 53
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG02 | Bevel &amp; Chamfer | Greenware／Blender |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6405,
+        "column": 32
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG04 | Lathe &amp; Revolve | Three.js／Greenware |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6407,
+        "column": 43
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG05 | Sweep &amp; Loft | Greenware／Blender |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6408,
+        "column": 29
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG08 | Surface Deformation | Blender／Greenware |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6411,
+        "column": 42
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG09 | UV Generation &amp; Projection | Blender／Greenware |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6412,
+        "column": 53
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG23 | Modular Architecture | Greenware |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6436,
+        "column": 33
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG24 | Industrial Asset Families | Greenware／Blender |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6437,
+        "column": 38
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG25 | Vegetation Generation | Greenware／Geometry Nodes |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6438,
+        "column": 34
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG41 | Parametric Character Modeling | Greenware／Blender |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6464,
+        "column": 42
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG52 | Level of Detail | Greenware／Three.js |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6480,
+        "column": 28
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG57 | Multi-view Asset Review | Greenware |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6485,
+        "column": 36
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "# 第七篇｜程序化資產生產與 Greenware 整合",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6538,
+        "column": 40
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "其中 Greenware 已具備的操作，應直接透過其 CLI、SDK 或 MCP 完成。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6546,
+        "column": 8
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": ".\\.venv-assets\\Scripts\\python.exe -m pip install greenware==0.1.5",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6555,
+        "column": 50
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": ".\\.venv-assets\\Scripts\\greenware.exe discover --capabilities",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6557,
+        "column": 24
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware examples --query bench",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6563,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware examples --copy example:trailstop/bench --out programs",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6565,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware build --program programs/trailstop/bench.gw.py --out out",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6567,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware measure --bundle out/bench --contacts",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6569,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware check --bundle out/bench",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6571,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware build --program programs/trailstop/bench.gw.py --params '{\"width\":1.8}' --out studies",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6577,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware check --bundle studies/bench --against out/bench",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6579,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "greenware export --bundle studies/bench --out delivery/bench --runtime",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6585,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "這些操作來源於 Greenware 官方文件；本輪未在實際環境執行。正式施工應將版本、套件 Hash、執行環境、生成結果及匯入證據納入 AES TRC。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6588,
+        "column": 23
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "Greenware 不因為展示畫面漂亮而自動成為正式主依賴。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6592,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "Greenware 遇到特定能力缺口時，優先採用 Blender、Material Maker 或 Three.js 原生能力補足，不立即修補 Greenware 上游或建立 APGGE 自研替代框架。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6611,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "以下為 APGGE 候選領域資料契約，不是 Greenware 或 AES 已存在的原生 Schema。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6617,
+        "column": 51
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "  name: greenware",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6624,
+        "column": 9
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "原生 Greenware Bundle 已提供的資料應直接引用，不重新建立一套平行 Asset Database。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6663,
+        "column": 8
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Structural | Mesh、Rig、Material、資產結構 | Greenware、glTF Validator |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 7070,
+        "column": 55
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "│   ├── greenware/",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 7322,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "本輪將前次 18 個 WP 展開為 24 個可分別驗收的 Work Packages，加入 Greenware、AES 版本對齊、Oracle 負測及實際模型校準。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 7399,
+        "column": 85
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| WP05 | Greenware 資產生產 | 可重建 GLB | 幾何、材質、匯入合格 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 7415,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "Greenware、Blender 或其他工具已有原生 Cache 時，直接使用其能力，不再自建一套通用 Cache Server。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 7578,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Greenware 版本過新 | P0 | Pin、隔離驗證、Blender 替代路徑 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 7620,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Greenware 程序化資產工作台 | P0 優先候選 | 中高 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 7691,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "- 未實際安裝 Greenware、ThreeNative 或執行 DeepSeek API、GPU 渲染及 AES 完整 E2E。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 7720,
+        "column": 19
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "尤其本輪發現 Greenware 已開始提供相當完整的 Agentic Procedural Asset Production 能力，更加支持 External-First 路線。APGGE 應集中於外部工具尚未完整解決的遊戲領域整合、自主品質改善及端到端交付，而非重複建立這些工具已提供的功能。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 7762,
+        "column": 20
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "  3. `toolchain-coverage.tsv:43,44,48,61` 仍有 `REFERENCE_ONLY_NOT_TRIGGERED`、`候選` 狀態；`AMBP/MASTER-BLUEPRINT.md:52,97,164,169` 保留 Greenware/DeepSeek 候選、deferred 用語；`:344-358` 仍有 `HOLD/BLOCKED` 邊界段（部分屬 R4 歷史敘述，`:303+` 標示 R4，但仍在 current canonical master）。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 242,
+        "column": 149
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| F-A4-08 | **CRITICAL** | Blueprint L167-188、L192-200、L705-712；兩報告 L167-199 / L239-289；`R3 RCA` L138-142、L170-174、L198-209 | `toolchain-coverage.tsv:19` Greenware `REFERENCE_ONLY_NOT_TRIGGERED`、`:21` Material Maker reference-only、`:22` LYGIA reference-only、`:43` DeepSeek reference-only；`:62-64` ASSET-11/GAME-05/QA-08 adapters `ADAPTER_CONSUMED_LOCAL`；`trc-ledger.tsv:17` QA-05 被重定義成 Chrome hardware GPU capture，而 `toolchain-coverage.tsv:40` QA-05 仍是 FFmpeg reference-only；`toolchain-probes.json:103-121` 顯示 FFmpeg 實際被用來編 capture reel 卻不在 TRC rows；`requirements.tsv:47` REQ-046 被改寫成只要求 probe Blender/Godot/FFmpeg 或 adapter | 反證：Blueprint L169 說候選清單不是全裝；Blender、Godot、FFmpeg 確實是真實 local external tool，Blender/Godot probe/consume 有 argv/exit/hash；但 Greenware/Material Maker/LYGIA 從未 probe/qualify，不能用",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 73,
+        "column": 173
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| F-A4-11 | **HIGH** | Blueprint L167-188、L412-417、L459-461；`R3 RCA` L170-174、L231 | `oracle-freeze.json:12-18` 的 reference_art 只是 source 藍圖／報告／art-direction 文件 hash，沒有 licensed reference 圖片；target_art 只是 `docs/R5-ART-TARGET.md`；`golden_art` 在 `2026-12-23T10:40Z` 才 capture（freeze 為 10:21Z），status 是 `SEPARATE_POST_ACCEPTANCE_CAPTURE`；`procedural-assets.json` 只有 hash/triangles/vertices/material 名稱，沒有 UV/PBR/LOD/rig/animation/collision provenance；`benchmark-b.json` 無舊作 comparison | 反證：有 frozen target digest、golden 與 target 分開、12 個 stdlib GLB 的 rebuild hash identical、1 個 Blender GLB 與 4 遊戲的 runtime import；但「Reference = 文件／報告」不是已授權 Reference Art；「Golden = local capture」也不是經過獨立驗收的 Golden；WP08a/WP05/HG06 的環境仍缺完整 proof | 建立真正 licensed references、target visuals、approved Golden pack 與獨立 reviewer app",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 76,
+        "column": 1112
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| WP03 | Blueprint L412 | `work-packages.tsv:5` `PASS_LOCAL` | **HIGH** — CKRS/SBB-LI/TRC qualification 被縮成 local probe | 反證：Blender/Godot/FFmpeg local probes 有 argv/exit/hash；缺口：ASSET-01 Greenware、ASSET-03 Material Maker、ASSET-04 LYGIA、AI-01 DeepSeek 仍 reference-only；SBB-LI 無實際 receipts；QA-05/FFmpeg TRC ID 衝突 | Owner 授權/預算與資料傳輸；CKRS/SBB-LI provider 選擇 | 列 provider 為 not-qualified，關閉 local fallback 不等於 External-First 完成；補 provision/qualify/consume/rollback |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 92,
+        "column": 213
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| WP05 | Blueprint L416 | `work-packages.tsv:9` `PASS_LOCAL` | **HIGH** — Greenware smoke+GLB+runtime accepted assets 未完成 | 反證：12 個 deterministic stdlib GLB 有 rebuild identical hash，1 個 Blender 5.3.1 headless GLB，四遊戲實際 load 2 GLB；缺口：Greenware 完全 reference-only；GLB validation 只有 magic/version/hash/vertices/triangles/material 名，沒有 UV/PBR/LOD/rig/animation/collision provenance；13 asset families 遠少於 mature scope | Owner 是否授權 Greenware/Blender/Material Maker；是否有合法 reference/asset library | 先 record Greenware probe/unavailable；用 Blender fallback 時補完整 GLB validation/provenance；不把 local adapter 叫 Greenware |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 96,
+        "column": 77
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| HG06 Code-native | clean rebuild from recipe/seed/tool locks，no hidden asset；normalized output+provenance | `hard-gates.tsv:7` PASS_LOCAL | **MEDIUM/HIGH** — deterministic GLB 可重建，但 provenance 不完整 | 反證：12 GLB rebuild hash identical；Blender 5.3.1 bmesh GLB 有 argv/exit/hash；無第三方主體模型；問題：`procedural-assets.json` 沒有 UV/PBR/LOD/rig/animation/collision 完整驗證；Greenware fallback 未經 probe；tool locks/source recipe 不完整 | Greenware probe/fallback Owner 授權；license/rights reference | 補完 recipe/source/tool lock/UV/PBR/LOD/rig/collision normalization；fallback 需實證 unavailable/不合格，不能只說 unavailable |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 131,
+        "column": 428
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| ASSET-11（stdlib deterministic GLB builder + Three.js importer） | `toolchain-coverage.tsv:62` `ADAPTER_CONSUMED_LOCAL`；`trc-ledger.tsv:19` | WP05 Greenware smoke + author/GLB/runtime accepted assets；Blueprint L174 Greenware P0、L416、L188 provider lifecycle | **HIGH** | 反證：12 GLB 有 rebuild identical hash，1 Blender GLB，4 games runtime loaded；但 Greenware 仍是 `REFERENCE_ONLY_NOT_TRIGGERED`，未 probe/qualify；Blender 只生成 1 hero tower，非完整 asset pipeline；GLB provenance 不完整 | 先 probe Greenware 或記錄實際 unavailable/unsupported；Blender fallback 必須符合 Blueprint L367 same oracle；補完整 asset validation/rig/LOD/collision；不得把 stdlib adapter 直接等於 Greenware/provider qualified |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 321,
+        "column": 154
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| `REQ-046` 文本 / P0 External-First | `requirements.tsv:47`；`A4 design L111` | Blueprint L167-188：Greenware P0 candidate、Material Maker P0、LYGIA P0、Blender fallback；provider lifecycle Named→Selected→Qualified→Active，fallback 要 actual qualification/rights | **HIGH** | 反證：Blueprint L169 不是要求無條件安裝所有候選，Blender/Godot/FFmpeg 真的有 local consumption；但 R5 把 REQ-046 寫成只 probe/consume Blender/Godot/FFmpeg，並允許 adapter；沒有任何 Greenware/Material Maker/LYGIA 的 probe failure 或 Owner fallback decision，故把「可按能力選主路」改成「只做三個 local tools」是縮 scope | 恢復 capability-based External-First 條文；每個 P0 provider 要有 probe/選定/資格/consume/rollback 或已記錄 unavailable；adapter 只在真實 fallback 條件且同 oracle 時使用；Owner 授權/預算寫入 CR |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 326,
+        "column": 106
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| Owner — external providers/API | Greenware/Material Maker/LYGIA/Blender/Godot/DeepSeek 或替代 judge 的安裝、授權、資料傳輸、費用與 pin | 涉及第三方 license、API key/隱私/成本、provider qualification；本機不能假設授權 | WP03/05/06/14/18、HG06/07、TRC/adapter |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 353,
+        "column": 38
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "7. **修 TRC/tool identity**：還原 QA-05=FFmpeg、另建 GPU capture ID；ASSET-11/GAME-05/QA-08 標為 local adapter 且不得替代 Greenware/原版 B/external C/independent judge；CTL-03 標明 pa-ases 0.1.0 local runtime，不把 0.5 skill 當 executable；evidence path 全部對齊 R5。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 372,
+        "column": 138
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| **RC-03 External-First 未營運化** | TRC 以清單與摘要代替 probe/qualify/consume/rollback；Greenware/Blender/Material Maker/LYGIA/DeepSeek/Godot 均未真消費 | R3-F06, F24 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 139,
+        "column": 105
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "4. **External-First 真消費**：Greenware/Blender/Material Maker/LYGIA/DeepSeek/Godot 按 capability 逐項 qualification；未消費即 `HOLD`，不得以「已選型」充當 `Qualified/Consumed`。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 172,
+        "column": 35
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "| **1** | R3-01 / R3-02 | 凍結 Art Contract/Oracle/calibration；開始 provider qualification（Greenware/Blender/Material Maker/LYGIA） | frozen pack digest；240-case 校準；provider probe/consume/rollback receipts |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 183,
+        "column": 100
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "5. **外部 provider/成本**：Greenware/Blender/Material Maker/DeepSeek/其他 API 的安裝、授權、資料傳輸、費用。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 206,
+        "column": 33
+      },
+      "origin_key": "knowledge:apgge-docs"
+    }
+  ]
+}

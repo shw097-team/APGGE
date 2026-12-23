@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "kind": "AES_GOAL_CARD_VALIDATION",
+  "ok": true,
+  "goal_id": "apgge-loop-r58-fullstack-audit-remedy",
+  "canonical_digest": "2ddc68f8587e05792cd3ed27f76378aabc88cbf43d9a51ab6ef4c05eefd88275",
+  "goal_sha256": "3177e1831be6293104b3c05bf731df8dd991f707f54c9ead1a6f4d62a0b54d12",
+  "source": "PORTABLE_GOAL",
+  "aes_activation": "NOT_ACTIVATED_PORTABLE_GOAL_ONLY",
+  "validated_at": "2026-12-23T16:14:21.528356+00:00",
+  "command": "PYTHONPATH=C:/Projects/Agent_Workspace/AES_Workspace/AES/src python -m aes validate_goal_card (source API)"
+}

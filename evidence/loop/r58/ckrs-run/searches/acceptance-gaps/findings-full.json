@@ -1,0 +1,3488 @@
+{
+  "schema_version": 1,
+  "kind": "QueryFindingsFull",
+  "query": "Benchmark",
+  "findings_total": 290,
+  "findings": [
+    {
+      "excerpt": "完整遊戲生產 Benchmark，將生產拆分為 Whitebox、獨立資產生成、遊玩與修補三個階段。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 545,
+        "column": 20
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "\\[[3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities](https://arxiv.org/abs/2612.01413?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 553,
+        "column": 31
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "最後一項也有相關研究反例。2026 年 10 月 22 日的 AnyGameRenderer 研究，正是試圖將 AI 生成的 Programmer Art 影片轉化為高品質視覺，但其物件時間一致性仍存在明顯限制。它適合作為研究方向，不能直接代替可靠的遊戲資產及 Runtime。\\[[AnyGameRenderer: Entity-Consistent Generative Rendering Across Games and an Entity-Level Benchmark](https://arxiv.org/abs/2610.31466?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 1372,
+        "column": 394
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "以下是基於現有能力及生產步驟的工程評估，並非實際 Benchmark 分數。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 2593,
+        "column": 74
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "以上為 OpenAI 官方發布數據，不是 CNPGP 的實測 Benchmark。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 3104,
+        "column": 62
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "以下為依照現有工具能力、架構複雜度及整合步驟所作的定性評估，不是實際對照 Benchmark。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 3752,
+        "column": 110
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "本輪最新資料主要來自 OpenAI 官方文件，足以確認產品功能與服務規範，但未取得足夠的獨立遊戲美術生產 Benchmark，不能據此宣稱某條路線已實測節省特定百分比的工時。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 3832,
+        "column": 142
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| 評估案例 | GameAtlas／GameDevBench | 全新 Benchmark 體系 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 4477,
+        "column": 52
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "以下是可調整的工程預算模型，不是實際生產 Benchmark。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 4859,
+        "column": 62
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "不需要自行訓練模型，也不需要新建大型 Benchmark。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 5052,
+        "column": 56
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "美元。假設各模型使用相同 tokens；未計入 GPT Images、DeepSeek、工具、重試及返工費用。不是實際生產 Benchmark。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 6233,
+        "column": 133
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "這些資料的重要性遠高於一般 AI 遊戲生成 Benchmark，因為它們直接回答了主人提出的問題：**Saltline 究竟如何用程式碼產生如此高品質的遊戲畫面？**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 6706,
+        "column": 57
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "此為原理示意圖，不是 Saltline 或 Godot 的真實 GPU 渲染，也不是已執行的 Benchmark。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7711,
+        "column": 96
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "\\[[Terminal-Bench 2.1](https://trymidas.io/benchmarks?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 8276,
+        "column": 44
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "但 Terminal-Bench 是終端工程任務，並非程序化美術或美感鑑定 Benchmark。不能用上述分數證明 MiMo 的美術視覺能力，也不能證明 DeepSeek 已超越製作 Saltline 的 Fable 5.2。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 8284,
+        "column": 81
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Fable 5.2、Flash、MiMo 同條件美術 Benchmark | 未取得 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9113,
+        "column": 44
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "用戶已經明確選定 DeepSeek V4.1 Flash，本輪應直接採納此決策。至於 MiMo 的視覺美術能力是否顯著優於 Flash，本輪沒有取得足以支持該結論的同條件專業美術 Benchmark，因此不再以這項未證明的優勢作為架構依賴。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9827,
+        "column": 205
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "補充歷史候選：[3AGameFactory-GameBench](https://arxiv.org/abs/2612.01413)、[Wharton Pre-Obsoleted](https://gail.wharton.upenn.edu/research-and-insights/pre-obsoleted-report-1/)、[Three.js Journey](https://threejs-journey.com/)、[Book of Shaders](https://thebookofshaders.com/)、[GPU Gems](https://developer.nvidia.com/gpugems/gpugems/contributors)、[LearnOpenGL](https://learnopengl.com/)、[Scratchapixel](https://www.scratchapixel.com/)、[Blender manual](https://docs.blender.org/manual/en/latest/)、[Shadertoy](https://www.shadertoy.com/)，均見 N0 §2.1/2.6；本輪未重新逐項核證／觀看，標 UNVERIFIED（候選 learning source，不是規範）。近兩月兩項近期工具的產品聲明與關注度有資料，但沒有可獨立比較下載量、留存、issue resolution、benchmark 和實作成本的完整樣本；禁止宣稱「全社群最熱門／無須試錯」。工程以 qualification 取代摸索。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 123,
+        "column": 810
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "  benchmarks/{reference,target,calibration,negative}/ # holdout externally sealed",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 395,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "### 6.3 三款產品級 benchmark / DOGFOOD",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 438,
+        "column": 25
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "A/B/C 共用 quality contract，但 benchmark 特化的 scope/mandatory cases 由 frozen GDD 定義。Cross-game reuse 實際消費≥2（候選），以圖形 recipe/adapter 在不同場景實際 artifact refs 證明；單一成功圖或複製成品不算泛化。N0 §13, N7 L9979–10174。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 446,
+        "column": 37
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| CR06 | P0 target art Reference/Target/Golden frozen pack and benchmark rights/independent human preference missing | locked user art contract and representative target, actual licensed refs, reviewer approval | M1 experiment, no Saltline-level attainment |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 723,
+        "column": 64
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| CR16 | P1 community popularity/recency/independent benchmark partial; many historical candidates not verified | dated upstream release/issue and independent real usage + benchmark for selected tools only | no “consensus best” claims |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 733,
+        "column": 54
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "benchmarks/reference/\tADD_LOCKED_REFS\tWP08a\tauthorized reference\tN0 §8\tHIGH\tNOT_RUN",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 867,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "benchmarks/target/\tADD_LOCKED\tWP08a\towner art direction\tN0 §8\tHIGH\tNOT_RUN",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 868,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "benchmarks/calibration/\tADD_LOCKED\tWP14\thuman/positive negatives\tN0 §8.6\tHIGH\tNOT_RUN",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 869,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "benchmarks/negative/\tADD\tWP15\tsemantic fail negatives\tN0 §12.4\tHIGH\tNOT_RUN",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 870,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "games/breakwater-protocol/\tADD\tWP17\toriginal strict benchmark\tN0 §13\tHIGH\tNOT_RUN",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 878,
+        "column": 53
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "- L5863–5907：十八、建議建立 CNPGP-AMBP 專屬 Benchmark",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 1544,
+        "column": 58
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| 正式 Benchmark | 藍圖要求 | 現有 Repository | 裁決 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 265,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "\\*\\*Benchmark B：\\*\\*藍圖要求解決原 CNPGP Windforge 的美術品質問題，同時保留原本玩法、存檔及回歸基線。重新製作一款不同 Runtime、不同內容的小遊戲，沒有驗證原作品的修復能力。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 273,
+        "column": 5
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "\\*\\*Benchmark C：\\*\\*藍圖要求外部封存與凍結後揭題。直接包含於 Repository 的 Signal Vault 已為施工系統可見，不能證明真正的未見遊戲泛化能力。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 275,
+        "column": 5
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Benchmark B 不成立 | 新建 Web 原型代替原 Godot 作品重製 | 無法證明既有美術失敗被修復 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 496,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Benchmark C 不成立 | 已知 Repository 內的遊戲代替外部封存題目 | 無法證明未見泛化 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 497,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "Breakwater 可繼續作為正式 Benchmark A 的原型基礎；Windforge: Ember Line 與 Signal Vault 可保留為額外回歸及工具泛化練習，但**不得替代 Benchmark B 與 C**。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 529,
+        "column": 34
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "我會重新讀取 APGGE 的最新 `main`，不沿用上一輪的提交狀態；接著核對藍圖原文、35 項需求、15 道 Hard Gates、60 項 PG 能力、三個 Benchmark，以及 GitHub Actions 的實際證據，並交叉檢查 CNPGP 與 AES。最終會明確區分「已施工」「已通過局部測試」和「正式全量驗收」。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+        "line": 15,
+        "column": 169
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "交叉比對已確認三個關鍵界線：APGGE 的 60 項 PG 是未被遊戲消費的數值配方；現有 Windforge／Signal Vault 並不是藍圖規定的 Benchmark B／C；AES 的本地控制面整合不等於 APGGE 已取得 FSAR／Mission Gate 接受。下一段會把 15 道 Hard Gates、24 個工作包與 CNPGP／AES 差距整合成最終驗收表。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+        "line": 17,
+        "column": 159
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Breakwater Protocol | 第一人稱工業探索、收集能源、維修、撤離 | Benchmark A 的局部原型 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+        "line": 119,
+        "column": 85
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Windforge: Ember Line | 3D 採礦、戰鬥、防禦工坊 | 額外 Web 遊戲，不能代替 Benchmark B |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+        "line": 120,
+        "column": 96
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Signal Vault | 2.5D 戰術移動、攻擊、佔領 | 額外 Web 遊戲，不能代替 Benchmark C |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+        "line": 121,
+        "column": 89
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "但是，正式 Benchmark B 要求重製 CNPGP 的既有 Godot Windforge Expedition；正式 Benchmark C 要求在能力與驗收標準凍結之後，由外部提出未見的新遊戲題目。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+        "line": 125,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Godot Legacy Runtime | 未實作 Benchmark B | 未完成 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+        "line": 193,
+        "column": 36
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| 舊遊戲修復與跨遊戲泛化 | 提供技術供體及舊作品 | 提供驗收控制 | Benchmark B／C 未達標 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+        "line": 310,
+        "column": 93
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "但原先要求「將 CNPGP 的舊問題真正修復，並交由 AES 驗證形成可重用能力」的工程鏈尚未完成。CNPGP 中既存的 Godot Windforge 才是正式 Benchmark B 的回歸對象，APGGE 的新 Web Windforge 不能取代它。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+        "line": 316,
+        "column": 175
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| P0 | 完整 Breakwater 圖形／玩法驗收 | Benchmark A 未正式完成 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+        "line": 337,
+        "column": 50
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| P0 | 原版 Godot Windforge 美術重製 | Benchmark B 缺失 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+        "line": 338,
+        "column": 46
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| P0 | 外部封存未知題材完整遊戲 | Benchmark C 缺失 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+        "line": 339,
+        "column": 47
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "研究證明視覺相似與真正的遊戲實作能力不能混為一談。這正是 CNPGP 複刻 Saltline 時必須分離圖形能力與畫面品質驗收的原因。\\[[GameReplica: A Benchmark for Black-Box Visual Game Replication by Vision-Language Agents](https://borowiecki.dev/pdf/2609.22308?utm_source=chatgpt.com#page=1); [GameReplica: A Benchmark for Black-Box Visual Game Replication by Vision-Language Agents](https://borowiecki.dev/abs/2609.22308?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 1586,
+        "column": 186
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "2026 年 5 月的 Visual Aesthetic Benchmark（VAB）研究，直接探討多模態模型能否可靠判斷美感。這篇研究雖早於指定近期區間，但對本輪工程決策非常重要。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 1643,
+        "column": 36
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "VAB 特定美術比較任務結果，非遊戲畫面專屬測試。\\[[Visual Aesthetic Benchmark: Can Frontier Models Judge Beauty?](https://arxiv.org/abs/2605.12684?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 1655,
+        "column": 88
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "### 5.1 建立 Saltline Reference Benchmark Pack",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 1853,
+        "column": 35
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| VQ-WP03 | Saltline Reference Benchmark Pack | P0 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 2710,
+        "column": 32
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "在自主驗收方面，11 月更新的 GameReplica 與 12 月的 AAAWorld 研究，均已提供參考遊戲、實際遊玩、視覺評估及多輪回饋等方法，沒有必要從零發明一套完全封閉的遊戲品質評估理論。\\[[GameReplica: A Benchmark for Black-Box Visual Game Replication by Vision-Language Agents](https://borowiecki.dev/pdf/2609.22308?utm_source=chatgpt.com#page=1); [GameReplica](https://qqqqqqby.github.io/GameReplica/?utm_source=chatgpt.com); [AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?](https://rt.cindy.cat/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvaHRtbC8yNjExLjM4ODAwdjEjQTMuRjEw&utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3038,
+        "column": 256
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**Saltline 應作為技術能力與視覺品質的 Benchmark，而不是要求 Codex 再獨立發明一次所有算法。**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3101,
+        "column": 52
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**導入裁決：** 重用參考遊戲操作、畫面捕捉、多狀態比較及獨立評審方法。\\[[GameReplica: A Benchmark for Black-Box Visual Game Replication by Vision-Language Agents](https://borowiecki.dev/pdf/2609.22308?utm_source=chatgpt.com#page=1); [GameReplica](https://qqqqqqby.github.io/GameReplica/?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3471,
+        "column": 120
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "├── benchmarks/",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3789,
+        "column": 11
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**[AgentReconArena](https://arxiv.org/abs/2612.15179)**（2026-12-09）將 3D 重建品質拆分為幾何、物件匹配、布局、視覺保真度及物理穩定性，而不是只看一張圖片。\\[[AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction](https://arxiv.org/abs/2612.15179?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 4367,
+        "column": 219
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**[BlenderArena](https://arxiv.org/abs/2612.19785)**（2026-12-12）進一步把 Topology、UV、材質、Rigging 及下游交付相容性納入專業 Technical Art 驗收。\\[[BlenderArena: A Professional-Pipeline Benchmark for 3D Agents](https://arxiv.org/abs/2612.19785?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 4369,
+        "column": 216
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**[Frontier3DBench](https://arxiv.org/abs/2611.09017)**（2026 年 11 月）評估物件、場景與互動世界的外觀、結構及行為。\\[[Frontier3DBench: Benchmarking Coding Agents for 3D Creation across Objects, Scenes, and Interactive Open Worlds](https://arxiv.org/abs/2611.09017?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 4371,
+        "column": 163
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| AAAWorld | End-to-End Game Generation Benchmark | 完整遊戲體驗驗收 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 4883,
+        "column": 41
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "其重要發現是：程式功能正確並不代表玩家喜歡該遊戲，長程 3D 遊戲自主製作仍是尚未充分解決的工程問題。\\[[3D GameDev Arena: Benchmarking Coding Agents That Plan, Build, and Playtest extreme Long-Horizon Browser Games](https://arxiv.org/abs/2611.24073?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 4898,
+        "column": 167
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "研究結果指出，高品質獨立資產並不保證最後能整合成高品質可玩遊戲。\\[[3AGameFactory-GameBench: A Benchmark for Evaluating LLMs&amp;\\#39; Real-World Game Development Capabilities](https://arcxiv.org/abs/2612.01413?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 4924,
+        "column": 127
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "以下為架構適配度的定性鑑定，並非已執行的工時 Benchmark。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 4998,
+        "column": 68
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "├── benchmarks/",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5574,
+        "column": 11
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "研究採用自主規劃、施工、測試與修補流程，並分別評估功能、3D 表現、可玩性及玩家偏好。其結果顯示，程式正確性與玩家偏好不能畫上等號。\\[[3D GameDev Arena: Benchmarking Coding Agents That Plan, Build, and Playtest extreme Long-Horizon Browser Games](https://arxiv.org/abs/2611.24073?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5902,
+        "column": 214
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "研究發現，即使獨立資產品質優良，仍不能保證成功整合成完整遊戲。\\[[3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities](https://arxiv.org/abs/2612.01413?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5910,
+        "column": 124
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "├── benchmarks/",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 7350,
+        "column": 11
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| R6 Benchmark A journey | won + keyboard restart; 307 key events; mutator audit all 0 |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "SELF-CHECK-REPORT.md",
+        "line": 29,
+        "column": 6
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "| R6 Benchmark A failure/retry/save | hazard loss → KeyR retry → F5/F9 checkpoint; production exposed mutators=[] |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "SELF-CHECK-REPORT.md",
+        "line": 30,
+        "column": 6
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "| R6 Benchmark B legacy parity | Godot 4.8 40/40 WF cases + scene boot; both art profiles |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "SELF-CHECK-REPORT.md",
+        "line": 31,
+        "column": 6
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "| R6 Benchmark C browser journey | PASS_LOCAL: production page no QA; 47 key events; won turn 12/26, score 375; 4 shards, 3 relays; hazard -8 then X rest +4 x2 → stability 100; HUD save/restart/load; R replay; exposed mutators=[]; `sealed=false`, external custody open |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "SELF-CHECK-REPORT.md",
+        "line": 32,
+        "column": 6
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "| Benchmark C Sealed tests | 5/5 local tests; audit `sealed=false` |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "SELF-CHECK-REPORT.md",
+        "line": 38,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "- Benchmark A instrumentation/KeyR; Benchmark B legacy-parity Godot remake",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "SELF-CHECK-REPORT.md",
+        "line": 50,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "  (40/40 WF cases + scene boot for painted-frontier and inked-myth); Benchmark C",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "SELF-CHECK-REPORT.md",
+        "line": 51,
+        "column": 70
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "- Benchmark C local browser route closed: `scripts/run_r6_sealed_journey.mjs`",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "SELF-CHECK-REPORT.md",
+        "line": 56,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "- SBOM/assets regenerated for version 0.3.0; v0.2.1-v0.2.3 were superseded while closing CRLF/LF, absolute-path, and cross-OS bundle/zip metadata differences exposed by the CI drift gate; v0.2.7 was superseded by v0.2.8 after Linux CI exposed CRLF/LF raw-byte digest differences in `EVIDENCE-INDEX.tsv` (v0.2.7 remains immutable and its failed CI is recorded in `evidence/release/v0.2.7/ci-failure.json`); v0.2.9 added the Benchmark C browser journey and active remote protection; v0.3.0 adds real OSV/REUSE receipts.",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "SELF-CHECK-REPORT.md",
+        "line": 72,
+        "column": 424
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "external oracle anchor; authentic AES FSAR/Mission Gate; external Benchmark C",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "SELF-CHECK-REPORT.md",
+        "line": 81,
+        "column": 67
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "custodian; paired old/new human art review for Benchmark B; 600-1200s",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "SELF-CHECK-REPORT.md",
+        "line": 82,
+        "column": 48
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "Benchmark A journey; formal closure of externally gated/partial raw cases",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "SELF-CHECK-REPORT.md",
+        "line": 83,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "| RC-R6-03 Benchmark purpose substitution | A was shortened; B was replaced by a new defense prototype; C was locally self-sealed with key/SPEC in repo | R6-F04, F05, F11, F23 |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "R6-AUDIT-RCA.md",
+        "line": 32,
+        "column": 12
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "7. **Benchmark truthfulness** — R6 Benchmark A records post-run mutator",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "R6-AUDIT-RCA.md",
+        "line": 64,
+        "column": 6
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "   coordinate-based extraction path. Benchmark B is rebuilt as a Godot 4.8",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "R6-AUDIT-RCA.md",
+        "line": 66,
+        "column": 38
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "   Benchmark C removes the tracked",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "R6-AUDIT-RCA.md",
+        "line": 68,
+        "column": 4
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "8. **Benchmark B legacy parity** — Godot scene now delegates to `LegacyState`",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "R6-AUDIT-RCA.md",
+        "line": 71,
+        "column": 6
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "   `evidence/loop/r6/benchmark-b-legacy.json`.",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "R6-AUDIT-RCA.md",
+        "line": 76,
+        "column": 22
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "   mode. E2E sets QA mode; benchmark journey runs production with zero mutators.",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "R6-AUDIT-RCA.md",
+        "line": 79,
+        "column": 28
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "13. **Benchmark C browser route & remote protection (R6-7 / v0.2.9)** —",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "R6-AUDIT-RCA.md",
+        "line": 98,
+        "column": 7
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "FSAR/Mission Gate, external Benchmark C custodian, paired old/new human art",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "R6-AUDIT-RCA.md",
+        "line": 129,
+        "column": 29
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "review for Benchmark B, 600-1200s Benchmark A content, formal closure of the",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "R6-AUDIT-RCA.md",
+        "line": 130,
+        "column": 12
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "R6-F04\tA1/A4\tCRITICAL\tBenchmark B is a new action-defense Godot bench not CNPGP Windforge Expedition legacy parity\tA1-01;A4-06;CNPGP games/windforge-expedition/contracts/slice.json\tFIXED_LOCAL\tBenchmark B rebuilt as legacy-parity Godot scene using LegacyState (40/40 WF cases + scene boot for painted-frontier and inked-myth); evidence/loop/r6/benchmark-b-legacy.json\tOWNER_PAIRED_ART_REVIEW_OPEN",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "FINDINGS.tsv",
+        "line": 5,
+        "column": 23
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "R6-F05\tA1/A3/A4\tCRITICAL\tR5 Benchmark C key.txt and plaintext SPEC were in repo and v0.2.0 source ZIP; not sealed/unseen\tA1-02;A3-04;A4-06\tPARTIAL_LOCAL_FIX\tcustodian key removed from tracked tree and quarantined; builder now requires external key/spec; R6 audit says sealed=false and records historical leak\tEXTERNAL_CUSTODIAN_AND_UNSEEN_EVAL_OPEN",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "FINDINGS.tsv",
+        "line": 6,
+        "column": 29
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "R6-F10\tA1/A3\tMEDIUM\tR5 Benchmark A report hardcoded no-teleport flags; restart used pointer click; gate extraction stopped outside radius\tA1-07\tFIXED_LOCAL\tR6 journey instruments all exposed mutators, uses KeyR restart and W-tap extraction; separate real-keyboard hazard-loss/KeyR-retry/F5-save/Shift+R-reset/F9-load journey verifies production has no exposed mutators\tDURATION_CONTENT_EXPANSION_OPEN",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "FINDINGS.tsv",
+        "line": 11,
+        "column": 24
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "R6-F11\tA4\tHIGH\tBenchmark A journey is seconds not the originally required 600-1200s complete experience and lacks lose/retry/save evidence\tA4-06\tOPEN\tR6 report records exact gap; no false duration claim\tSCENARIO_EXPANSION_OPEN",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "FINDINGS.tsv",
+        "line": 12,
+        "column": 16
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "R6-F23\tA1\tHIGH\tBenchmark C revealed spec had rest_action_restores=4 but runtime lacked rest action and browser journey\tA1-09;evidence/loop/r6/benchmark-c-browser-journey.json\tPARTIAL_LOCAL_FIX\trest action implemented and tested; real-keyboard production browser journey wins Tideglass Foundry (4 shards, 3 relays, exit; hazard step then X rest +4 x2 restored 100 stability; HUD save/restart/load; R replay; 47 key events, 0 production mutators); benchmark-c-audit explicitly sealed=false\tEXTERNAL_CUSTODY_OPEN",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "FINDINGS.tsv",
+        "line": 24,
+        "column": 16
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "| EXT-04 | External independent Benchmark C custodian and unseen package | EXTERNAL_CUSTODY_OPEN (local real-keyboard production browser journey passes and is recorded, but `sealed=false`; local fixture is not unseen custody) | Independent custodian outside candidate repo |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "EXTERNAL-GATES.md",
+        "line": 14,
+        "column": 33
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "| EXT-05 | Benchmark B CNPGP Windforge old/new paired art review (gameplay/save legacy parity now implemented locally: 40/40 WF cases + scene boot for both profiles) | OPEN_OWNER | Owner / visual reviewer paired art acceptance |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "EXTERNAL-GATES.md",
+        "line": 15,
+        "column": 12
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "| EXT-06 | Benchmark A 600-1200 second complete journey incl. lose/retry/save/replay | OPEN_LOCAL_SCOPE | Owner-approved scenario scope; local game content expansion |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "EXTERNAL-GATES.md",
+        "line": 16,
+        "column": 12
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "Locally closed in R6: Benchmark B gameplay/save legacy parity (3 zones, 3",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "EXTERNAL-GATES.md",
+        "line": 23,
+        "column": 23
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "so Windows and Linux verify identically); Benchmark C real-keyboard production",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "EXTERNAL-GATES.md",
+        "line": 29,
+        "column": 43
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "  FSAR/Mission remain HOLD` and `Benchmark B remains HOLD` prose from the R4→R5",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "CANONICAL-TRUTH-NOTES.md",
+        "line": 8,
+        "column": 34
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "  Mission remains an external open gate (`EXT-03`), and Benchmark B local",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "CANONICAL-TRUTH-NOTES.md",
+        "line": 10,
+        "column": 57
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "- Benchmark A: real-keyboard journey won/restarted; instrumented mutators all 0.",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "ACCEPTANCE-REPORT.md",
+        "line": 32,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "- Benchmark A failure/retry/save: real-keyboard hazard loss, KeyR retry, F5/F9",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "ACCEPTANCE-REPORT.md",
+        "line": 33,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "- Benchmark B legacy parity: Godot 4.8 40/40 WF cases + scene boot for both",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "ACCEPTANCE-REPORT.md",
+        "line": 35,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "  art profiles; paired human art review remains external. Benchmark C sealed",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "ACCEPTANCE-REPORT.md",
+        "line": 36,
+        "column": 59
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "- Benchmark C local browser route: real-keyboard production-page journey wins",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "ACCEPTANCE-REPORT.md",
+        "line": 38,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "FSAR/trusted-runner/same-digest Mission Gate; external Benchmark C custodian;",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "ACCEPTANCE-REPORT.md",
+        "line": 70,
+        "column": 56
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "paired old/new human art review for Benchmark B; 600-1200s Benchmark A complete",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "ACCEPTANCE-REPORT.md",
+        "line": 71,
+        "column": 37
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "R6-CASE-AC-BENCH-A\tAC-BENCH-A\tREQ-APGGE-022\tHG03\traw/benchmarks/a/acceptance.json\t95bd6f15136b0f8f15776280c0b7c606c5457f8235cea3d9bf85fcda9bdb12b0\t884\tLOCAL_STRUCTURAL_PASS\tR6 raw record; local structural/external open boundary preserved",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "EVIDENCE-INDEX.tsv",
+        "line": 2,
+        "column": 54
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "R6-CASE-AC-BENCH-B\tAC-BENCH-B\tREQ-APGGE-022\tHG03\traw/benchmarks/b/acceptance.json\tb36799f9117de1f794c64ddcd54cbeeec88b94ade606a7cad4478d52ed17d8d3\t884\tLOCAL_STRUCTURAL_PASS\tR6 raw record; local structural/external open boundary preserved",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "EVIDENCE-INDEX.tsv",
+        "line": 3,
+        "column": 54
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "R6-CASE-AC-BENCH-C\tAC-BENCH-C\tREQ-APGGE-022\tHG03\traw/benchmarks/c/acceptance.json\t89f4ff3724fd732b84fcaf576bfe8847feb84fb70cd05dc8435966bc85c7f992\t1039\tEXTERNAL_CUSTODY_OPEN\tR6 raw record; local structural/external open boundary preserved",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "EVIDENCE-INDEX.tsv",
+        "line": 4,
+        "column": 54
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "| A1 | `A1-product-runtime-audit.md` | FAIL-CLOSED | Benchmark B/C, 60-PG, determinism, save invariants, lifecycle |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "CONSOLIDATED.md",
+        "line": 7,
+        "column": 54
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "raw-recompute oracle, Benchmark C key/spec removal, Benchmark A instrumentation)",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "CONSOLIDATED.md",
+        "line": 16,
+        "column": 23
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "blind visual acceptance, external Benchmark C custody, or legal certification.",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "CONSOLIDATED.md",
+        "line": 20,
+        "column": 35
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `AMBP/acceptance/r5-obligations.tsv:10` `R3-F09`＝「Authentic AES FSAR/Mission/LKG acceptance absent」，`CLOSED_LOCAL`；closure `evidence/loop/r5/closure/R3-F09.json` 的 `evidence_refs` 只有 `oracle-freeze.json`、`visual-oracle.json`、`benchmark-c.json`──沒有 FSAR/Mission receipt、trusted runner、same-digest acceptance binding 或 LKG rollback 收據；title 仍寫 absent，verdict 卻 `PASS_LOCAL`（語義錯配）。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A2-toolchain-governance-audit.md",
+        "line": 48,
+        "column": 249
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "2. `R3-F09` closure 改綁真正存在的 `evidence/toolchain/aes-r12-*` 與 local LKG/rollback 測試，或改標題 local-scope 並保持 `can_accept_mission=false`；不得用 oracle-freeze/visual-oracle/benchmark-c 假綁 FSAR/Mission。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A2-toolchain-governance-audit.md",
+        "line": 64,
+        "column": 208
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- 反向：`toolchain-coverage.tsv` 41/63 列 `REFERENCE/REFERENCE_ONLY_NOT_TRIGGERED`，含 `WORK-01`（AES 全棧能力實際消費）與 `EXTRA-10`；`EXTRA-10` rollback 寫「Benchmark B remains HOLD」（`:61`），`WORK-01` evidence 寫「formal FSAR/Mission remain HOLD」（`:51`）——與 R5 宣稱 Benchmark B 完成、FSAR/Mission optional 矛盾（見 A2-06）。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A2-toolchain-governance-audit.md",
+        "line": 135,
+        "column": 180
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `toolchain-coverage.tsv:61`（EXTRA-10 Godot GUT）rollback 寫 `no Godot profile; Benchmark B remains HOLD`。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A2-toolchain-governance-audit.md",
+        "line": 194,
+        "column": 86
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `README.md:7,62-64,107-117`、`AGENTS.md:13,34-35`、`HANDOFF.md:62-68`、`CLOSEOUT.md:54-60` 宣稱 no core gap、no HOLD、Benchmark B implemented、AES full-stack consumed；`orchestration/loop-r5/RESULTS.md` 列「no core candidate/PLANNED/unimplemented/HOLD」。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A2-toolchain-governance-audit.md",
+        "line": 195,
+        "column": 128
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `verify_claims.py:31-33` 的 `FORBIDDEN_STATES` 只查 toolchain-coverage 的 `state`/`disposition` 欄，不掃 evidence/rollback/anti_degrade 文字；`verify_ambp.py:340-347` 只看 state/disposition 與非空。→ current R5 canonical 表有兩個字面 `HOLD` 殘留（Benchmark B、FSAR/Mission），WORK-01「AES 全棧實際消費」卻 REFERENCE，與 `AGENTS.md:37`「Named/Selected 不是 Consumed」矛盾。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A2-toolchain-governance-audit.md",
+        "line": 196,
+        "column": 278
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "1. 改寫 `toolchain-coverage.tsv:51,61` HOLD 文字為 R5 真實狀態（Benchmark B `CONSUMED_LOCAL`；FSAR/Mission 依 A2-01 裁決改 local scope 狀態，不再叫 HOLD 也不叫 PASS）。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A2-toolchain-governance-audit.md",
+        "line": 206,
+        "column": 75
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| A/B/C | `benchmark-a/b/c.json` 全 `PASS_LOCAL` | A 只有 28.57 秒；B 是新建 23-mesh/810-unique-vertex Godot bench，無舊作基線／old-new paired art review；C 是 local simulated custodian，repo 內有 key，freeze/reveal 同一秒 | 三者均改寫原驗收目的 |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 23,
+        "column": 12
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `evidence/loop/r5/{oracle-freeze,visual-oracle,gpu-profile,benchmark-a,benchmark-b,benchmark-c,procedural-assets,toolchain-probes,compiler-provenance}.json`",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 52,
+        "column": 62
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| F-A4-06 | **CRITICAL** | Blueprint L438-446；A 10-20 分鐘完整原創旅程（L442）；B 原 CNPGP Godot Windforge 玩法/探索/採集/工坊/Boss/撤返/save/retry，舊新同場景 paired art review（L443）；C 獨立管理人 freeze-after-commit 才揭題、外部 unseen original game（L444）；`正式驗收報告` L263-275、L334-340 | A：`benchmark-a.json:556` `journey_seconds=28.57`，`events` 只有 3 cells + 3 breakers + restart，無 lose/retry/save；`REQ-047` 說 10-20 min（`requirements.tsv:48`）；A4 design L246 自己要 `600-1200s`。B：`benchmark-b.json` 10 checks、`unique_vertex_total=810`、只驗新 bench 自身狀態，無原 CNPGP baseline、無 paired art images；`GAME-05` local adapter。C：`benchmark-c.json:68,80` `locally_simulated_custodian=true`、`custodian_mode=LOCAL_SIMULATED_CUSTODIAN__EXTERNAL_INDEPENDENT_OPTIONAL_NONBLOCKING`；`freeze_utc=reveal_utc=2026-12-23T10:23:09Z`；`reveal-receipt.json:7` 同秒；`benchmarks/s",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 71,
+        "column": 359
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| F-A4-11 | **HIGH** | Blueprint L167-188、L412-417、L459-461；`R3 RCA` L170-174、L231 | `oracle-freeze.json:12-18` 的 reference_art 只是 source 藍圖／報告／art-direction 文件 hash，沒有 licensed reference 圖片；target_art 只是 `docs/R5-ART-TARGET.md`；`golden_art` 在 `2026-12-23T10:40Z` 才 capture（freeze 為 10:21Z），status 是 `SEPARATE_POST_ACCEPTANCE_CAPTURE`；`procedural-assets.json` 只有 hash/triangles/vertices/material 名稱，沒有 UV/PBR/LOD/rig/animation/collision provenance；`benchmark-b.json` 無舊作 comparison | 反證：有 frozen target digest、golden 與 target 分開、12 個 stdlib GLB 的 rebuild hash identical、1 個 Blender GLB 與 4 遊戲的 runtime import；但「Reference = 文件／報告」不是已授權 Reference Art；「Golden = local capture」也不是經過獨立驗收的 Golden；WP08a/WP05/HG06 的環境仍缺完整 proof | 建立真正 licensed references、target visuals、approved Golden pack 與獨立 reviewer app",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 76,
+        "column": 530
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| WP09 | Blueprint L420 | `work-packages.tsv:13` `PASS_LOCAL` | **HIGH** — whitebox full loop/level graph/state/save 只到短 journey | 反證：Breakwater cells/breakers/gate/extraction 可用真 keyboard 完成，restart reset 正常；缺口：`benchmark-a.json:558-567` 只有開局 reset，沒有 lose/retry/save；旅程 28.57s，不足以證 10-20 分鐘 core loop 與 failure recovery | 無技術外部未決（由本地補強） | 補完整 fail/retry/replay/save-load、關卡圖與完整 10-20 分鐘 journey 證據 |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 100,
+        "column": 252
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| WP20 | Blueprint L431 | `work-packages.tsv:24` `PASS_LOCAL` | **CRITICAL** — external sealed holdout 被 local simulated custodian 取代 | 反證：有 freeze commitment、payload/key commitment hash、4 unit tests、leakage/retune=false 欄位；缺口：`benchmark-c.json:68,80` 自認 `locally_simulated_custodian`；`freeze_utc` 與 `reveal_utc` 同秒；repo 內 key（CLOSEOUT:44）；`src/games/sealed` 已存在；沒有 external manager、external spec 或 freeze-before-reveal 的獨立證明 | Owner/AES 指定 independent custodian/external 題目；本機不可自封自揭 | 重新封存由獨立管理人持有 key/題目；freeze 必須可驗早於 reveal；不得把 repo 內 local holdout 稱 external；未達 WP20 保持 NOT_VERIFIED/HOLD |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 111,
+        "column": 263
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| HG03 Gameplay | full core loop success+failure/retry，經 observed action assert | `hard-gates.tsv:4` PASS_LOCAL | **HIGH** — A 只 28.57 秒 won+restart；B/C 非完整 journey | 反證：A 304 key events、15 waypoints、無 teleport、3 breakers；問題：A 無 lost/retry/save，B 只 headless state tests，C 只 4 unit tests；`benchmark-a.json:558-567` 只有 restart | 無 Owner 裁量 | A/B/C 完整玩家 success/failure/retry/save/replay；B/C 不得用 unit/headless 代 observed journey |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 128,
+        "column": 341
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "### 7.1 Benchmark A — Breakwater Protocol",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 254,
+        "column": 9
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- **R5 證據**：`benchmark-a.json` 真實 keyboard 304 次、15 waypoints、3 cells/3 breakers/win、restart；`journey_seconds=28.57`（L556）；`events` 只有 6 個 gameplay events（L271-440）；沒有 lost_state/retry/save 欄位。無 teleport/direct mutation 是正面反證。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 257,
+        "column": 20
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "### 7.2 Benchmark B — Windforge Godot remake",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 261,
+        "column": 9
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- **R5 證據**：`benchmark-b.json` 是 `benches/windforge-godot` 新專案的 Godot 4.8 headless 10/10 checks：boot 3D、HUD、gather、repair、三波+Boss、lose/retry、save/load、corrupt save rejection、procedural meshes、deterministic replay；`procedural_mesh_vertices` 只有 `unique_vertex_total=810`、`unique_mesh_count=23`、`mesh_instance_count=34`。沒有原 CNPGP Windforge baseline/save 來源、沒有 old/new paired review 圖像、沒有雙 style profile、沒有原版角色/敵人/場景/UI art remake。Godot executable 是從 `CNPGP_Workspace\\.toolchain` 拿來執行，不代表使用 CNPGP 原遊戲。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 264,
+        "column": 20
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- **判定**：**CRITICAL**。這是「新造一個小型 Godot bench」而不是原版 Windforge 美術重製；它可作正面技術 smoke/額外原型，不能滿足 B 的驗收目的。`work-packages.tsv:22` PASS_LOCAL、`REQ-048` PASS_LOCAL、`benchmark-b.json` `status=PASS_LOCAL` 都是 overclaim；`GAME-05` 把「Godot legacy parity」與 sealed holdout harness 綁成一個 adapter 也未證同 oracle 等價。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 265,
+        "column": 250
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "### 7.3 Benchmark C — Sealed unseen original / external seal",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 268,
+        "column": 9
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- **R5 證據**：`benchmark-c.json` 自認 `custodian_mode=LOCAL_SIMULATED_CUSTODIAN__EXTERNAL_INDEPENDENT_OPTIONAL_NONBLOCKING`、`locally_simulated_custodian=true`（L68, L80）；`reveal-receipt.json:7` `revealed_at=2026-12-23T10:23:09Z` 與 `freeze.json:6` `frozen_at` 同秒；`CLOSEOUT.md:44` 明說把 simulated custodian key 放在 `benchmarks/sealed-holdout/custodian/key.txt`；game 已在 repo `src/games/sealed` / `sealed-holdout.html`。`sealed_files` 包含 `revealed-spec.json`、`payload.enc`，同 repo 可讀；commitment hash 與 4 unit test 存在。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 271,
+        "column": 20
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| External custodian | Benchmark C 真正 independent manager、題目/key、freeze timestamp authority | 未見題目/外部包/管理人；local simulated custodian 不能證 unseen generalization | WP20、REQ-049、HG15/C external seal |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 356,
+        "column": 24
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "**R5 的 `verify_ambp.py` 1986/1986 只能證明「自報 JSON 欄位互相一致」，不能證明 freeze-before-implementation、candidate 未自建 golden、raw 視覺證據存在或 Benchmark A/B/C 真正被執行。** 隔離副本中的五個 tamper probes 全部維持 `STRUCTURAL_PASS_ONLY 1986/1986`，其中 P1 讓 `build_visual_oracle.py` 以非 PNG 的假截圖與捏造 pixel metrics 產生 `48/48 PASS_LOCAL_STRUCTURAL` 並把假檔複製進 `golden-art/`。因此 R5 目前的 oracle/acceptance 證據鏈應判定為 **FAIL_CLOSED / 不得作為正式驗收依據**。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 12,
+        "column": 187
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| A3-04 | **HIGH** | Benchmark A/B/C 自報欄位 | Verifier 只讀 summary/booleans；Benchmark C 明文 SPEC 與 custodian key 都在 repo，freeze/reveal 同秒同 commit，不是 unseen/sealed。 |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 19,
+        "column": 22
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| A3-06 | **MEDIUM-HIGH** | Mutation 覆蓋空洞 | 實際是 85 項非 86 項（缺 M41）；多數只是翻 verifier 直接讀取的 JSON boolean；product mutation 僅 7 項且只覆蓋少數 state guard，未覆蓋 raw/oracle/GPU/Benchmark/index/closure bypass。 |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 21,
+        "column": 235
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| A3-07 | **MEDIUM** | 殘留 HOLD／REFERENCE／候選狀態 | R5 closure rows 本身全 CLOSED_LOCAL，但 current canonical tables 仍保留「Benchmark B remains HOLD」「formal FSAR/Mission remain HOLD」與 REFERENCE_ONLY_NOT_TRIGGERED，與 OPTIONAL_NONBLOCKING 邊界衝突。 |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 22,
+        "column": 147
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "  - PG/asset：部分有重算 GLB hash，但視覺／benchmark 區段主要讀欄位。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 98,
+        "column": 55
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "  - Benchmark A `:857-865`：只驗 `real_input_only/teleport_used/final_state/restart/key_events/waypoints/renderer/errors` 欄位；不驗 raw event trace、不 replay。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 99,
+        "column": 5
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "  - Benchmark B `:867-872`：只驗 `status/all_passed/exit_code/passed/total/checks length/tool_version` 與 project 檔存在；不驗 `stdout_sha256`、`stdout_tail`、tool binary。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 100,
+        "column": 5
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "  - Benchmark C `:874-879`：只驗 status/sealed/booleans/test counts/files 存在。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 101,
+        "column": 5
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| P4（Benchmark 自報） | `benchmark-a.json`：清空 `events`、把 `waypoints` 換成 10 個 `{}`、`key_events=100`；`benchmark-b.json`：把 10 個 checks 換成 `fake_0..9`、`stdout_sha256=\"0\"*64`、`stdout_tail=\"\"` | `verify_ambp.py` → **exit 0 / STRUCTURAL_PASS_ONLY / 1986/1986** |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 117,
+        "column": 8
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `HG14` 的 `receipts bind exact SHA/run/input; stale/forged rejected`（`AMBP/acceptance/r5-gate-reinforcement.tsv:15`）在 raw/visual/golden/closure/benchmark 層皆不成立。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 121,
+        "column": 154
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "## A3-04 — Benchmark A/B/C 都把自報欄位當證據；Benchmark C 並非 unseen/sealed（HIGH）",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 133,
+        "column": 14
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "#### Benchmark A（Breakwater）",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 137,
+        "column": 6
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "#### Benchmark B（Godot Windforge）",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 142,
+        "column": 6
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `evidence/loop/r5/benchmark-b.json:174-194` 有 `stdout_sha256` / `stdout_tail`、`tool`、`argv`；baseline 我們重算 `stdout_tail` 的 SHA 確實等於 `stdout_sha256`（`753dc3a71938f316...`；`stderr_tail` 亦等於 `e3b0...`），但 **verifier 完全不驗這些 hash**。P4 把 hash 改 0、checks 改成 fake 仍 PASS，所以這只是檔案內部一致，不是獨立執行證據。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 144,
+        "column": 21
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "#### Benchmark C（Tideglass Foundry）",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 146,
+        "column": 6
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `scripts/build_sealed_holdout.py:19-39` 在 repo script 內把完整 plaintext `SPEC`（含 `game_id: Tideglass Foundry`, seed, grid, rules, palette）硬編碼；`:18,54` 把 `BENCH / \"custodian\" / \"key.txt\"` 寫入並追蹤在 repo。`git ls-files benchmarks/sealed-holdout` 包含 `benchmarks/sealed-holdout/custodian/key.txt`（key 由 commit `d983a8a` 加入）。Candidate 可在同一 repo 讀到 SPEC 與 key。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 147,
+        "column": 253
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `freeze.json:6-8`、`reveal-receipt.json:7` 的 `frozen_at` 與 `revealed_at` 同為 `2026-12-23T10:23:09Z`；且 `freeze.json`、`payload.enc`、`reveal-receipt.json`、`revealed-spec.json`、`src/games/sealed/state.ts` 都由 `6715e14` 一起加入（`git show --name-status 6715e14 -- benchmarks/sealed-holdout src/games/sealed`）。沒有 freeze 先於候選實作的可驗證間隔。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 148,
+        "column": 291
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `scripts/build_benchmark_c_evidence.py:22` 無條件寫 `\"sealed\": True`；`:27` 無條件寫 `\"leakage_detected\": False`, `\"post_reveal_retuning\": False`, `\"substituted_in_repo_prototype\": False`；`:18` 的時間檢查是 `<=`，同秒也通過。這些欄位未從檢查計算出來。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 149,
+        "column": 18
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `evidence/loop/r5/benchmark-c.json:67-100` 列出 `commitments_verified=true`, `freeze_before_reveal=true`, `leakage_detected=false`, `post_reveal_retuning=false`, `substituted_in_repo_prototype=false`, `sealed=true`；`custodian_mode` 雖誠實標 `LOCAL_SIMULATED_CUSTODIAN...`（`:68`），但 `REQ-APGGE-049` 要求 sealed unseen original package、zero repository leakage/tuning，本地的「simulated」仍不符合該 claim。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 151,
+        "column": 21
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `REQ-APGGE-047/048/049`、`HG02/HG03/HG14` 的 Benchmark acceptance 只建立在一方自報 JSON；P4 已證明 A/B 可被偽造而不觸發 verifier。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 155,
+        "column": 50
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- Benchmark C 的「sealed/unseen」在 candidate 可讀 SPEC/key 的前提下是語意不成立，不只是外部獨立 custody 尚未做。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 156,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "3. 28 個 closure receipts 共只引用 24 個唯一 evidence；`benchmark-a.json`、`ci-integrity.json`、`generator-parity.json` 各被引用 6 次，`visual-oracle.json` 5 次，`compiler-provenance.json` 4 次（`build_r5_closure.py:18-47`）。不是每個 obligation 的獨立 per-case 證據；`R3-F16/F18/F20/F22/F26/F28` 共用 `generator-parity.json` 的同一份 receipt。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 181,
+        "column": 66
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "   - `test_mutations.py:395-410`：M74 改 `benchmark-a.teleport_used`，M75 改 `benchmark-c.sealed`，M76 改 GPU renderer 字串，M77 改 `visual-oracle.passed`，M78 改 freeze status，M82 改 closure verdict。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 213,
+        "column": 45
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "   沒有涵蓋 GLB asset loader（`src/engine/assets.ts`）、渲染世界/WebGL capture、HUD/UI、音訊（baseline HEAD 尚未有 P08；併發 lane 正新增 P08）、benchmark harness、sealed custody/freeze 流程；都是 unit test，沒有 browser／GPU／E2E 層。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 222,
+        "column": 172
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "1. 將 P1–P4 及 `evidence-index`／closure hash／benchmark raw stdout／invalid PNG／golden 重用等加入 `test_mutations.py`，並確保 mutation 是改 raw artifact／可執行流程，不只是改 verifier 已讀的欄位。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 227,
+        "column": 54
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "  2. `AMBP/acceptance/toolchain-coverage.tsv:61` EXTRA-10 寫 `no Godot profile; Benchmark B remains HOLD`；但 R5 self-check／`benchmark-b.json` 宣稱 Benchmark B 已 PASS_LOCAL／10 checks，且 GAME-01 row 為 `CONSUMED_LOCAL`。同一 current canonical 表內互相矛盾。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 241,
+        "column": 82
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "2. 將 toolchain-coverage WORK-01 的 FSAR/Mission 邊界改成 `OPTIONAL_NONBLOCKING` / `NOT_CLAIMED`（或明確區分 formal local controller vs optional external），移除 EXTRA-10 的 `Benchmark B remains HOLD`。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 248,
+        "column": 193
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "git -C $r show --name-status --format='%h %aI %s' 6715e14 -- docs/R5-ART-TARGET.md evidence/oracle-freeze.json scripts/build_visual_oracle.py src/games/sealed benchmarks/sealed-holdout evidence/loop/r5/golden-art",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 263,
+        "column": 160
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "    ba=p4/'evidence/loop/r5/benchmark-a.json'; d=json.loads(ba.read_text()); d['events']=[]; d['waypoints']=[{} for _ in range(10)]; d['key_events']=100; ba.write_text(json.dumps(d,indent=2)+'\\n')",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 335,
+        "column": 29
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "    bb=p4/'evidence/loop/r5/benchmark-b.json'; d=json.loads(bb.read_text()); d['checks']=[{'name':f'fake_{i}','passed':True,'detail':{}} for i in range(10)]; d['stdout_sha256']='0'*64; d['stdout_tail']=''; bb.write_text(json.dumps(d,indent=2)+'\\n')",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 336,
+        "column": 29
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "4. **Benchmark C sealed/unseen custody**：repo 內 key/SPEC 的 local simulation 不能充當 unseen external holdout；真正 Benchmark C 需外部 custodian 先 freeze、candidate 無 key/明文、外部 evaluator 跑 hidden package。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 350,
+        "column": 6
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "**本 Lane A3 最終判定**：以目前 `5f90fdd` baseline，R5 的 acceptance/oracle/evidence chain 為 **FAIL_CLOSED_FOR_FORMAL_ACCEPTANCE**；需先修補 A3-01～A3-06 的本地結構漏洞，並由外部獨立驗收方重做 freeze/custody/visual/benchmark 見證，才可重新考慮任何正式／高保證 claim。本地 receipt 仍只能標示 `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`，`formal_qualification=false`、`host_authenticity_verified=false`、`can_accept_mission=false`。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A3-acceptance-oracle-audit.md",
+        "line": 353,
+        "column": 254
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "# R6 / Lane A1 — 產品 Runtime／60-PG／Benchmark A/B/C 審查",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 1,
+        "column": 45
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "**整體：FAIL-CLOSED；R5 不可宣稱產品 runtime、Benchmark B/C 全量通過，R6 目前工作樹亦未全數關閉。**",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 10,
+        "column": 58
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "1. **Benchmark B 不是 CNPGP Windforge Expedition legacy remake**：它是另一套「gather ore → repair workshop → 3 waves → boss」Godot 防禦遊戲，沒有保留 legacy 的 3 區探索、3 種資源、3 個升級、3 段工坊修理、gate/boss/extract/END 流程與 save schema v2。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 14,
+        "column": 6
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "2. **Benchmark C 不是有效封存題**：題目 SPEC 明寫在 repo 的 `scripts/build_sealed_holdout.py`；解封金鑰 `benchmarks/sealed-holdout/custodian/key.txt` 被 Git 追蹤、納入 `DELIVERY-MANIFEST.json`，且被打包進已交付的 `deliverables/apgge-0.2.0-source.zip`。`sealed: true`、`leakage_detected: false` 只是 builder 硬寫常數，不是量測結果。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 15,
+        "column": 6
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| A1-01 | **CRITICAL** | Benchmark B 未保留 CNPGP Windforge legacy 玩法/存檔基線 | R5 未修 |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 25,
+        "column": 26
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| A1-02 | **CRITICAL** | Benchmark C key 在 repo/交付 ZIP 洩漏；題目自造且 SPEC 在 repo | R5 未修 |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 26,
+        "column": 26
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| A1-07 | **MEDIUM** | Benchmark A 核心旅程確實用鍵盤，但無防 teleport 量測、restart 用 pointer click、claims 硬寫 | 部分陳述可成立；證據強度不足 |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 31,
+        "column": 24
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "## A1-01 — CRITICAL — Benchmark B 未保留 CNPGP Windforge legacy 玩法與存檔基線",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 36,
+        "column": 27
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "**APGGE R5 Benchmark B**",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 61,
+        "column": 12
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `evidence/loop/r5/benchmark-b.json:1-181`",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 76,
+        "column": 21
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "  - 唯一引用 `benchmark-b.json` + `toolchain-probes.json` 即記 `CLOSED_LOCAL / PASS_LOCAL`，未做 legacy contract mapping 或 legacy save schema 回歸。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 79,
+        "column": 19
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "  .\\benches\\windforge-godot .\\evidence\\loop\\r5\\benchmark-b.json",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 89,
+        "column": 48
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "預期：Benchmark B 端只找到新防禦玩法的 drone/wave/workshop_hp，找不到 legacy 的 3 資源、3 upgrade、stage/repair_level、mire_colossus/cinder_hound/slag_sentry、save schema v2。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 92,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "1. 若保持原需求不降級：把 CNPGP `WindforgeState`（`SAVE_VERSION=2`）與 legacy 40 cases 移植成 Godot 4.8 Benchmark B 的真正 oracle，至少覆蓋：",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 96,
+        "column": 122
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "3. 在此之前，`evidence/loop/r5/closure/R3-F03.json` 不可宣稱 `CLOSED_LOCAL`；R6 必須明確維持 Benchmark B gap（或由 Main 重開 R3-F03）。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 101,
+        "column": 110
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- 需要 **Owner 明確決策**：若要把 R5 的新防禦玩法視為新 Benchmark B 範圍，等於縮減/改寫原 legacy 需求，不能被 R6 默默接受；依現行 `REQ-APGGE-048` 必須修成 legacy parity。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 105,
+        "column": 76
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "## A1-02 — CRITICAL — Benchmark C 金鑰在 repo/交付 ZIP 洩漏；SPEC 在 repo、非真封存",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 110,
+        "column": 27
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "Benchmark C 的「sealed holdout」只是一個在 repo 內執行、可任意重跑的自我模擬 harness；**不是 unseen sealed benchmark**。題目 SPEC 明寫在 repo；「custodian key」被 Git 追蹤且被打包進 source release；任何人都能解密 payload。`sealed: true`、`leakage_detected: false`、`substituted_in_repo_prototype: false` 只是 builder 硬寫，不是獨立量測。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 114,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `benchmarks/sealed-holdout/freeze.json:6-9`",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 127,
+        "column": 4
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `scripts/build_benchmark_c_evidence.py:18`",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 129,
+        "column": 18
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `scripts/build_benchmark_c_evidence.py:21-27`",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 131,
+        "column": 18
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "  - `benchmarks/sealed-holdout/custodian/key.txt` 是 tracked file，manifest 記錄其存在。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 134,
+        "column": 6
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "  - `\"benchmarks\"` 整棵目錄加入 source ZIP。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 136,
+        "column": 7
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- 實測交付 ZIP：`deliverables/apgge-0.2.0-source.zip` 內含 `benchmarks/sealed-holdout/custodian/key.txt`（66 bytes）。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 137,
+        "column": 68
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `evidence/loop/r5/benchmark-c.json:73-99`",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 142,
+        "column": 21
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "git ls-files -- benchmarks/sealed-holdout/custodian/key.txt",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 150,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "b = pathlib.Path('benchmarks/sealed-holdout')",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 159,
+        "column": 19
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "3. 真正 Benchmark C 需要 Owner 指定獨立 custodian、獨立 repo/時序與 pre-implementation freeze commit，再 reveal；本地只能稱 `LOCAL_SIMULATED_CUSTODIAN`，不能標 `sealed: true`。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 177,
+        "column": 11
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "4. 將 `build_benchmark_c_evidence.py` 的 `time_ok` 改為嚴格 `frozen_at < revealed_at` 且檢查兩者不在同一個可重跑腳本產物中；`freeze.json` 不應能任意覆寫已 reveal 的檔案。更根本是外部 custodian 流程，不是多寫一個 boolean。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 178,
+        "column": 15
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "5. `build_benchmark_c_evidence.py:27` 的 `leakage_detected/post_reveal_retuning/substituted_in_repo_prototype` 改為真正檢查或移除，避免假證據欄位。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 179,
+        "column": 11
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "## A1-07 — MEDIUM — Benchmark A 核心旅程沒有 teleport/direct-state，但證據硬寫且 restart 用 pointer click",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 465,
+        "column": 25
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "純就 `scripts/run_r5_journey.mjs` 的實際呼叫圖檢查：**核心勝利旅程確實是鍵盤驅動**，沒有呼叫 `debug.teleport()`、`window.__APGGE__.load()`、`window.__APGGE__.restart()` 或 `debug.interact()`；`state()` 與 `pos()` 只讀 `getState()`/`debug.position()`。`benchmark-a.json` 也有 15 個 waypoint、304 key events、狀態由 playing→won。這一點不應被誤判成作弊旅程。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 469,
+        "column": 290
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "3. `run_r5_journey.mjs:26` 依賴 `debug.position()` 這個 debug API；雖然唯讀，但生產頁面同時暴露 `debug.teleport`/`debug.interact`（`src/games/breakwater/world.ts:492-505`），且不受 benchmark mode 限制。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 475,
+        "column": 207
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `evidence/loop/r5/benchmark-a.json:1-40`：15 waypoint、`taps`、`key_events:304`（需讀末端）、`final_state.status:\"won\"`、`restart_state`。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 483,
+        "column": 21
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "rg -n 'teleport_used|direct_state_mutation|keyboard_only_navigation|real_input_only' scripts/run_r5_journey.mjs evidence/loop/r5/benchmark-a.json",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 491,
+        "column": 130
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "3. `run_r6_journey.mjs` 修正上面的問題並把 `verifier` 指自己；將 `evidence/loop/r6/benchmark-a.json` 綁定 script hash 與實際 mutator count。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 504,
+        "column": 98
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "4. 不要把既有 `benchmark-a.json` 的 hardcoded boolean 當獨立證明；可在 report 加 `mutator_calls: {teleport:0,...}` 的實測欄位。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 505,
+        "column": 21
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "即使 Benchmark A 本身沒有 teleport，**產品頁面仍把 direct-state 與作弊 API 暴露給任意 JS**，且無環境開關；同時 R3 RCA 已指出的相機 resize aspect 問題仍未修，Sealed 的 `R/M` 快捷鍵只在 playing 狀態處理，與 HUD 控制說明不一致。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 517,
+        "column": 8
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "1. 把 `teleport/interact/collect/pulse/repair/load` 等 mutator 置於 explicit QA mode（例如 `window.__APGGE_QA__` 或 build env flag），正常產品頁面與 Benchmark A 頁面不暴露；至少 Benchmark A 執行時要卸除或封印 `debug.teleport` 並 assert call count=0。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 561,
+        "column": 167
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- 無；本地 Main 修補即可。若 Owner 要保留公開 debug API 給外部工具，需定義安全/gating 規則；預設不應在 Benchmark/正式頁面暴露 direct-state cheat。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 568,
+        "column": 138
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "除 key 洩漏外，Tideglass Foundry 的本地實作與 `revealed-spec.json` 也不完全一致，且 Benchmark C 只有 4 個 pure-state Vitest 測試，並沒有像 A/B 那樣的完整 journey/HG/artifact 證據，不足以支撐「passes shared Hard Gates / full HG harness」。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 576,
+        "column": 104
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `benchmarks/sealed-holdout/revealed-spec.json`：`rules.rest_action_restores: 4`。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 580,
+        "column": 4
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `scripts/build_benchmark_c_evidence.py:10-15`：只跑 `npx vitest run tests/unit/sealed-holdout.test.ts`，要求 `numTotalTests==4`、`numPassedTests==4`。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 582,
+        "column": 18
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `evidence/loop/r5/benchmark-c.json:100-160`：4 個測試都是 state 層級；沒有 browser journey、完整交互、win path 在實際 sealed-holdout.html 的鍵盤/點擊測試，也沒有對完整場景的 hard-gate 結果。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 583,
+        "column": 21
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- `evidence/loop/r5/benchmark-c.json:79-99` 的 `sealed/leakage_detected/post_reveal_retuning/substituted_in_repo_prototype` 全部硬寫，見 A1-02。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 586,
+        "column": 21
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "rg -n 'rest_action_restores|type SealedAction|case \"channel\"|case \"collect\"' benchmarks/sealed-holdout/revealed-spec.json src/games/sealed",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 592,
+        "column": 78
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "rg -n 'sealed-holdout|numTotalTests|tests_total|sealed\":' scripts/build_benchmark_c_evidence.py tests/qa/e2e.mjs evidence/loop/r5/benchmark-c.json",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 593,
+        "column": 73
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "3. `benchmark-c.json` 改由實際檢查與 journey 結果產生 `leakage_detected/post_reveal_retuning/substituted_in_repo_prototype`，不得硬寫；測試總數不能只以 4 個 state tests 就 PASS。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 600,
+        "column": 5
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- 需 Owner/external 決定真 Benchmark C 封存/獨立評估邊界（同 A1-02）；本地至少先降級 claim 並補完整本地 browser journey。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 604,
+        "column": 32
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "1. **R5 release 不可再宣傳為完整產品通過**：`v0.2.0` 的 Benchmark B、Benchmark C、60/60 PG、engine determinism、save invariant 均有具體反證；v0.2.0 tag/release 不改寫，但 R6 truth/acceptance 必須明確列為 R5 overclaim。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 610,
+        "column": 71
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "   - 先修 A1-01（Benchmark B legacy parity 或正式降級）與 A1-02（key/custody claim 立即降級、移除金鑰），因為兩者直接推翻 R5/R6 的 A/B/C 核心資格。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 615,
+        "column": 21
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "4. 不需 Owner 決策的本地修補：A1-03 verifier wiring、A1-04 runtime consumers、A1-05 release truth、A1-06 save validators、A1-07 benchmark instrumentation、A1-08 debug gating/resize/lifecycle、A1-09 rest/spec + browser journey。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 617,
+        "column": 143
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "5. 必須 Owner/external 決策：A1-01 若要接受非 legacy 玩法替換（不建議；目前需求要求 preserve legacy）；A1-02 若要真 sealed Benchmark C 或接受 local simulated fixture；paired old/new art review 與正式視覺接受度亦不能由本地 headless 自簽。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 618,
+        "column": 154
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "    not the Godot legacy Benchmark B remake.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.1.1.md",
+        "line": 13,
+        "column": 26
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "    sealed Benchmark C.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.1.1.md",
+        "line": 15,
+        "column": 12
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "Owner license selection; formal rights/OSV/REUSE; Godot legacy Benchmark B;",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.1.1.md",
+        "line": 46,
+        "column": 64
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "external sealed Benchmark C; 60 PG runtime consumption; frozen Target/Golden",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.1.1.md",
+        "line": 47,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- **Four original playable web games**: Breakwater Protocol (Benchmark A), Windforge: Ember Line (extra), Signal Vault (extra), Tideglass Foundry (Benchmark C revealed sealed holdout, `sealed-holdout.html`).",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.2.0.md",
+        "line": 15,
+        "column": 62
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- **Benchmark A**: real-keyboard closed-loop journey win + HUD restart, 304 key events / 15 waypoints, `teleport_used=false`, hardware GPU.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.2.0.md",
+        "line": 16,
+        "column": 5
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- **Benchmark B**: Godot 4.8 legacy-profile Windforge remake under `benches/windforge-godot/` with procedural 3D art, gather/repair/3-wave/boss/win/lose/retry/save-load/corrupt-save rejection/deterministic replay; 10/10 headless checks.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.2.0.md",
+        "line": 17,
+        "column": 5
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- **Benchmark C**: sealed-holdout commitment freeze before reveal + reveal verification + Tideglass Foundry 4/4 unit tests.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.2.0.md",
+        "line": 18,
+        "column": 5
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- `apgge-0.2.0-source.zip` — reproducible source, tests, scripts, AMBP R5 contract, benchmarks and docs.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.2.0.md",
+        "line": 26,
+        "column": 87
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- `apgge-0.2.0-evidence.zip` — R5 local evidence (benchmarks, GPU profile, visual oracle/golden library, toolchain probes, rights/SBOM, closure receipts, verification/mutation outputs) and release docs.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.2.0.md",
+        "line": 27,
+        "column": 53
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "Open `http://127.0.0.1:4173/`. Benchmark B Godot project: `benches/windforge-godot/` (Godot 4.8 console headless test `tests/run_headless.gd`).",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.2.0.md",
+        "line": 38,
+        "column": 32
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "| Benchmark A partial, E2E used teleport | Breakwater real-keyboard closed-loop journey: 304 key events, 15 waypoints, all 3 cells/breakers/gate win, HUD restart, hardware GPU, `teleport_used=false` | `evidence/loop/r5/benchmark-a.json`, `scripts/run_r5_journey.mjs` |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R5-IMPLEMENTATION-REPORT.md",
+        "line": 16,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "| Benchmark B missing Godot remake | `benches/windforge-godot/` Godot 4.8 project: procedural 3D art, gather/repair/3 waves/win/lose/save-load/corrupt rejection/deterministic replay; 10/10 headless checks | `evidence/loop/r5/benchmark-b.json`, `benches/windforge-godot/` |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R5-IMPLEMENTATION-REPORT.md",
+        "line": 17,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "| Benchmark C not sealed | `benchmarks/sealed-holdout/` freeze (payload/capability/recipe/rubric commitments) before reveal; reveal verifies commitments; Tideglass Foundry game implemented + unit tests + launcher page | `evidence/loop/r5/benchmark-c.json`, `benchmarks/sealed-holdout/`, `src/games/sealed/` |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R5-IMPLEMENTATION-REPORT.md",
+        "line": 18,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- `benches/windforge-godot/`: Godot 4.8 legacy benchmark profile.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R5-IMPLEMENTATION-REPORT.md",
+        "line": 30,
+        "column": 48
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- `benchmarks/sealed-holdout/`: freeze/reveal payload and receipts.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R5-IMPLEMENTATION-REPORT.md",
+        "line": 31,
+        "column": 4
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- `benchmark-a.json`, `benchmark-b.json`, `benchmark-c.json`.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R5-IMPLEMENTATION-REPORT.md",
+        "line": 36,
+        "column": 4
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "Open `http://127.0.0.1:4173/` for the launcher. Playable entries: `index.html` (launcher / 4 games), `breakwater.html` (Benchmark A), `windforge.html` (extra web prototype), `holdout.html` (extra 2.5D prototype), `sealed-holdout.html` (Benchmark C Tideglass Foundry). Benchmark B Godot project is under `benches/windforge-godot/`.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "reproduction.md",
+        "line": 26,
+        "column": 121
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "python -B scripts\\build_benchmark_c_evidence.py",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "reproduction.md",
+        "line": 39,
+        "column": 25
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- `scripts/run_r5_journey.mjs` plays Benchmark A Breakwater with keyboard-only closed-loop navigation (no teleport/direct-state mutation) and writes `evidence/loop/r5/benchmark-a.json`.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "reproduction.md",
+        "line": 44,
+        "column": 38
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- `scripts/build_benchmark_c_evidence.py` runs the sealed-holdout unit tests against the revealed Tideglass Foundry spec.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "reproduction.md",
+        "line": 46,
+        "column": 18
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- Sealed-holdout reveal requires `benchmarks/sealed-holdout/custodian/key.txt` (local simulated custodian, not external independent custody).",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "reproduction.md",
+        "line": 47,
+        "column": 35
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "0.2.9 closes the local Benchmark C browser-route gap with a real-keyboard,",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.2.9.md",
+        "line": 5,
+        "column": 24
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "Windforge: Ember Line is an extra web prototype, **not** AMBP Benchmark B",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "IMPLEMENTATION-REPORT.md",
+        "line": 17,
+        "column": 63
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "prototype, **not** an externally sealed unseen Benchmark C.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "IMPLEMENTATION-REPORT.md",
+        "line": 19,
+        "column": 48
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "  A/B/C benchmarks, rights/license, AES Mission Gate, full-scope non-shrinking).",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "IMPLEMENTATION-REPORT.md",
+        "line": 67,
+        "column": 9
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- **REQ-009 / REQ-022**: Benchmark B/C are not implemented; three web prototypes",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "IMPLEMENTATION-REPORT.md",
+        "line": 71,
+        "column": 26
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "See `docs/R5-IMPLEMENTATION-REPORT.md` for the complete R5 implementation/evidence report. Current AMBP revision `2026.12.23-r5-apgge-ambp` is locally fully implemented: 60/60 PG runtime consumption, deterministic GLB assets imported at runtime, Benchmark A real-keyboard journey, Benchmark B Godot 4.8 legacy remake, Benchmark C sealed holdout Tideglass Foundry, frozen pre-implementation visual target + golden library, hardware GTX 1080 ANGLE/D3D11 profile, toolchain probes, rights/SBOM/provenance, CI/evidence integrity. Local receipts remain `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; external independent evaluation/J5/host signature are OPTIONAL_NONBLOCKING.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "IMPLEMENTATION-REPORT.md",
+        "line": 146,
+        "column": 247
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "| APGGE 是否已完成《APGGE × AES 藍圖》全量施工與正式驗收？ | **否，維持 FAIL-CLOSED。** | 0/15 正式 Hard Gate PASS；0/60 numeric PG 被遊戲 runtime 消費；Benchmark B/C 未完成；Art Target/Golden/盲視覺未凍結；實體 GPU 未量測；AES FSAR/Mission Gate 無 authentic receipt |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 19,
+        "column": 188
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "| 本次 R3 是否找到新增的真實瑕疵？ | **是。** | Runtime HUD 仍稱 Windforge 為 Benchmark B、Signal Vault 為 Benchmark C；多個存檔不變量缺失；軟體限光刪掉功能燈；resize 不更新 camera aspect；材質未 cache/dispose；重建腳本會倒退 R2 truth；CKRS profile 預設綁定與文件宣稱矛盾；mutation suites 並跑有競態 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 21,
+        "column": 98
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- Web Windforge 不是 Godot legacy Benchmark B；Signal Vault 不是外部 sealed Benchmark C。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 92,
+        "column": 37
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "  2. **Windforge: Ember Line**：額外原創 Web 防禦原型，ore→energy→pulse/repair→3 waves；**不是 Benchmark B**。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 119,
+        "column": 115
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "  3. **Signal Vault**：repo 內 2.5D tactics 原型，5×5 board、AP、relays、turns；**不是 Benchmark C**。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 120,
+        "column": 100
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- 三個 Web 原型不是完整 Benchmark A/B/C 驗收閉環。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 127,
+        "column": 33
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "| **RC-06 Responsible Authority 未閉環** | Owner license、Benchmark B/C rights、target GPU profile、trusted runner/FSAR/Mission Gate 均需 Owner/AES 外部授權；本機不能自簽 | R3-F07, F08, F09 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 142,
+        "column": 63
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "| R3-F15 | HIGH | HUD 仍寫 Benchmark B/C，claims lint 未掃 runtime 字串 | 修 HUD subtitle；claims lint 掃 src/runtime；加 negative mutation |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 152,
+        "column": 30
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "2. **保留 A 為原型基礎**：Breakwater 繼續作為 Benchmark A 的種子；Windforge Web 與 Signal Vault 保留作額外 R&D/回歸資產，永不冒充 B/C。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 170,
+        "column": 59
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "| **2** | R3-03 / R3-04 | recipe→GLB/material→runtime pipeline；PG required/N-A triage；完成 Benchmark A 完整原型旅程 | 實際 asset 消費、無 teleport 旅程、嚴格控制矩陣、內容規模/10-20 分鐘 proof |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 184,
+        "column": 102
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "| **4** | R3-06 / R3-07 | 授權 Godot Benchmark B；外部管理人封存 Benchmark C；跨遊戲重用 | B 保留舊玩法/save 與雙 style 對照；C freeze-before-reveal；至少兩個 consumer |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 186,
+        "column": 40
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "2. **Runtime claim 與存檔 invariant**：修 HUD Benchmark B/C 文字；補三款存檔 validator 與 invalid corpus；claims lint 掃 runtime。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 193,
+        "column": 52
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "2. **Benchmark B 授權與範圍**：是否授權 Godot Windforge 重製、使用哪些原版素材/代碼、雙 style 驗收偏好。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 203,
+        "column": 6
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "3. **Benchmark C 外部封存**：選定獨立管理人、封存包/題目/驗收 harness、避免 repo 泄漏。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 204,
+        "column": 6
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- 把 Windforge Web 當 Benchmark B、把 Signal Vault 當 Benchmark C。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 278,
+        "column": 25
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "**先做 Wave 0 的真相修補，再進 Wave 1 freeze/qualify。** 不要在 CKRS/profile/rebuild/readback/claim 邊界仍矛盾時擴張大量新內容；那只會讓更多證據無法綁定。等 binding、rebuild、receipt、manifest、HUD、save 與 runtime 瑕疵修正且 fresh run 全綠後，才進入 External-First provider qualification、Art Contract/Oracle Freeze 與 Benchmark A 完整 vertical slice；B/C 與正式 GPU/Mission 需 Owner 外部授權後才啟動。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 312,
+        "column": 383
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "> AMBP Benchmark B/C; the 60 PG catalog is numeric calculators `NOT_CONSUMED`;",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.1.0.md",
+        "line": 10,
+        "column": 8
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "    web prototype, **not** the authorized Godot legacy Benchmark B remake.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.1.0.md",
+        "line": 20,
+        "column": 56
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "    externally sealed unseen Benchmark C.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.1.0.md",
+        "line": 22,
+        "column": 30
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- Godot Benchmark B, externally sealed Benchmark C, 60 PG runtime consumption,",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.1.0.md",
+        "line": 62,
+        "column": 9
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "> repository. It does not redefine AMBP Benchmark B (Godot legacy Windforge",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "GDD.md",
+        "line": 4,
+        "column": 41
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "> remake) or Benchmark C (externally sealed unseen holdout).",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "GDD.md",
+        "line": 5,
+        "column": 14
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "  Windforge remake required by AMBP Benchmark B.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "GDD.md",
+        "line": 36,
+        "column": 37
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "  Benchmark C.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "GDD.md",
+        "line": 49,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "Current revision `2026.12.23-r5-apgge-ambp` implements four playable web games: Breakwater Protocol (Benchmark A, real keyboard-complete journey), Windforge: Ember Line (extra prototype), Signal Vault (extra 2.5D tactics prototype), and Tideglass Foundry (Benchmark C revealed sealed holdout, selectable from the launcher). The launcher now displays 60/60 PG capabilities runtime consumed. The authorized Godot legacy Windforge remake is Benchmark B in `benches/windforge-godot/`. Local hardware-GPU and structural evidence is under `evidence/loop/r5/`; local boundary `STRUCTURAL_PASS_ONLY`, not formal Mission acceptance.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "GDD.md",
+        "line": 60,
+        "column": 102
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "and canonical-truth notes, on top of Benchmark B legacy parity, Benchmark A",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.2.7.md",
+        "line": 7,
+        "column": 38
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "recomputation, Benchmark A instrumentation, and removes the tracked Benchmark C",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.2.1.md",
+        "line": 8,
+        "column": 16
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "blind art acceptance, external Benchmark C custody, or legacy Benchmark B",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.2.1.md",
+        "line": 10,
+        "column": 32
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "0.2.5 adds Benchmark B Godot 4.8 legacy-parity gameplay/save implementation",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.2.5.md",
+        "line": 5,
+        "column": 12
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "0.2.6 adds a production real-keyboard Benchmark A failure/retry/F5-F9 save",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.2.6.md",
+        "line": 5,
+        "column": 39
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "`raw/`, and carries the Godot Benchmark B legacy-parity remake, QA gating,",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.2.6.md",
+        "line": 7,
+        "column": 31
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "    tags: [\"THIRD-PERSON DEFENSE\", \"ORIGINAL WEB GAME\", \"NOT BENCHMARK B\"],",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "main-menu.ts",
+        "line": 21,
+        "column": 62
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "    text: \"An original brass-and-ember desert workshop defense prototype. It does not implement the authorized Godot legacy Windforge remake required by AMBP Benchmark B.\"",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "main-menu.ts",
+        "line": 22,
+        "column": 159
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "    text: \"An in-repository 2.5D tactics prototype with a different camera, genre and palette. It was authored in the same repository and is not an externally sealed unseen Benchmark C.\"",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "main-menu.ts",
+        "line": 31,
+        "column": 174
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "    number: \"04 / BENCHMARK C REVEALED\",",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "main-menu.ts",
+        "line": 36,
+        "column": 19
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "    tags: [\"SEALED HOLDOUT REVEALED\", \"ORIGINAL WEB GAME\", \"R5 BENCHMARK C\"],",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "main-menu.ts",
+        "line": 39,
+        "column": 64
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "    subtitle: \"Benchmark A · Strict Code-Native\",",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "games/breakwater/world.ts",
+        "line": 101,
+        "column": 16
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "    subtitle: \"Benchmark B · Desert Workshop Defense\",",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "games/windforge/world.ts",
+        "line": 74,
+        "column": 16
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "    subtitle: \"Benchmark C · Sealed Holdout Revealed\",",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "games/sealed/world.ts",
+        "line": 34,
+        "column": 16
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "  // (readability/colour variety for the revealed Benchmark C art direction).",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "games/sealed/world.ts",
+        "line": 97,
+        "column": 51
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "    subtitle: \"Benchmark C · Sealed Holdout Tactics\",",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "games/holdout/world.ts",
+        "line": 74,
+        "column": 16
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    }
+  ]
+}

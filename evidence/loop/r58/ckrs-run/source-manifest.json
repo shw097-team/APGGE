@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "kind": "R58_SourceManifest",
+  "scope_id": "apgge-r58-fullstack-audit-remedy-2026-12-23",
+  "sources": [
+    {
+      "path": "source/APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+      "sha256": "12b36b20704e65eb7b1e1871e5c1a75c6723cd92fc8fed42c84ef85af4774e00",
+      "bytes": 163711,
+      "lines": 1849,
+      "role": "Owner planning blueprint (data)",
+      "authority": "data/support"
+    },
+    {
+      "path": "source/APGGE × AES_討論.md",
+      "sha256": "ba9408359825954690cc0a637a79bce734cb09ece60138634a3b543e3299bd71",
+      "bytes": 386567,
+      "lines": 7771,
+      "role": "Owner discussion / assistant synthesis (data)",
+      "authority": "data/support"
+    },
+    {
+      "path": "source/CNPGP_PGF & AVD_重構升級_討論-1.md",
+      "sha256": "f726ee473565b0de230094754bf2047472dc1fb5030faf7cfe789d4e38ea802d",
+      "bytes": 459045,
+      "lines": 10433,
+      "role": "Owner PGF/AVD reconstruction discussion (data)",
+      "authority": "data/support"
+    },
+    {
+      "path": "RELEASE-v0.3.0.md",
+      "sha256": "bb955b3098f58ee33f828f9d6e4f92e62cdb2f2581d3570b9e67475d7ff47482",
+      "bytes": 4249,
+      "lines": 72,
+      "role": "v0.3.0 release notes",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "d52e60b47e4d89dbb6ee79805b82194b163c8c68eed9743aceefbe98facffe60",
+      "bytes": 10882,
+      "lines": 181,
+      "role": "v0.3.0/R6 handoff",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "CLOSEOUT.md",
+      "sha256": "3d93fc4163ff53153283c04b9d0a3eeb551d91dc09ab5c3df829eeba6372053f",
+      "bytes": 6985,
+      "lines": 121,
+      "role": "v0.3.0 closeout",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "AMBP/r6/R6-AUDIT-RCA.md",
+      "sha256": "afe3cbee83d3a4a7e12a351c4e78f171fe033cb676a296a3fe8af15894c80f75",
+      "bytes": 10182,
+      "lines": 146,
+      "role": "R6 audit/RCA",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "AMBP/r6/FINDINGS.tsv",
+      "sha256": "88754aee992b6da293366d638e58db856dd5d844d38439c4ba5d5bea15140130",
+      "bytes": 9162,
+      "lines": 27,
+      "role": "R6 findings",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "AMBP/r6/EXTERNAL-GATES.md",
+      "sha256": "57a22ca23c8fcfba0e817f9b94dc44f2ff8bcc0c90924c797b3670ee9df3f07d",
+      "bytes": 4267,
+      "lines": 40,
+      "role": "R6 external gates",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "workstreams/loop-r58/A1-product-art-gameplay-audit.md",
+      "sha256": "5885e41a9b8d6eaf0ad11a60d462855d54cb9a0445e4f6180aade19ab9983988",
+      "bytes": 40034,
+      "lines": 274,
+      "role": "A1 audit",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "workstreams/loop-r58/A2-intent-requirements-reconstruction.md",
+      "sha256": "477befd97b8d1be676933010eae0273f4d10438a6324b20a72942b335406fa3e",
+      "bytes": 71859,
+      "lines": 429,
+      "role": "A2 intent",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "workstreams/loop-r58/A3-control-plane-toolchain-audit.md",
+      "sha256": "1e615e14a606ffaf77dfc8689f8d7f6e15c537ac7abdffcc9008584aeace0562",
+      "bytes": 39884,
+      "lines": 253,
+      "role": "A3 control",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "workstreams/loop-r58/A4-acceptance-evidence-audit.md",
+      "sha256": "a70ba280d59e76d1df86d81bf07baf987b81470803f5906ad4cd2fb1d01bf64c",
+      "bytes": 25423,
+      "lines": 209,
+      "role": "A4 acceptance",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "workstreams/loop-r58/A5-external-research-2026-11plus.md",
+      "sha256": "0d86598efdd61adb01e67e75d1403ff517b7b7824886acf218b27b1d9834adbf",
+      "bytes": 9411,
+      "lines": 168,
+      "role": "A5 external research",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "workstreams/loop-r58/R58-CURRENT-STATE.md",
+      "sha256": "def75f6233716a644886dece1bb635a4b34f10539e8f7d451fd669ef4fbd57aa",
+      "bytes": 3956,
+      "lines": 71,
+      "role": "Main current state",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "workstreams/loop-r58/R58-GAP-LEDGER.tsv",
+      "sha256": "fae8083a435666dbb326efa5c874617f480dbc988929823d10c8ecc191d9f619",
+      "bytes": 4509,
+      "lines": 17,
+      "role": "Main gap ledger",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "workstreams/loop-r58/R58-ACCEPTANCE-CONTRACT.json",
+      "sha256": "04552478433490892205e35b953857fed8455a0beadffbacb2c5c8dc0e9ce479",
+      "bytes": 4876,
+      "lines": 110,
+      "role": "Main acceptance contract",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "workstreams/loop-r58/R58-OWNER-DECISIONS.md",
+      "sha256": "22e1d604acf731f664674e92c9fe02ffb1599797fa24cad287df2d1369755e26",
+      "bytes": 1664,
+      "lines": 17,
+      "role": "Owner decision sheet",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "workstreams/loop-r58/CONSOLIDATED.md",
+      "sha256": "4689da6b71367bba2d96787496ecb7098846197a6c17bfe630696b83d2873cd8",
+      "bytes": 4231,
+      "lines": 78,
+      "role": "Main consolidated audit",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "deliverables/APGGE-R58-FULLSTACK-REMEDY.md",
+      "sha256": "6cd42bb64a6d396672a72562f3b07c2511d01cbbb1fc5746852f8be4b789341d",
+      "bytes": 11937,
+      "lines": 161,
+      "role": "Main executable remedy",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "evidence/loop/r58/baseline/SUBJECT-SNAPSHOT.json",
+      "sha256": "95c4d419b158ac2f957bc92b54e09c25f44efaf6f71f04fea1cf4b66b93fe5a0",
+      "bytes": 3894,
+      "lines": 114,
+      "role": "baseline snapshot",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "evidence/loop/r58/toolchain/TOOLCHAIN-LOCK.json",
+      "sha256": "b4e11316788dc1e9467497d1b3a6ecad533ca8ee2fd5586859c77f3fabfe5415",
+      "bytes": 3039,
+      "lines": 72,
+      "role": "toolchain lock",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "evidence/loop/r58/toolchain/aes-goal-card-validation.json",
+      "sha256": "cfa9803dd724eebb89c3e78d6fe76fc96f527e5b0df78f45b9881a8385ebf331",
+      "bytes": 196,
+      "lines": 6,
+      "role": "GoalCard validation",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "evidence/loop/r58/ckrs-run/evidence-case.json",
+      "sha256": "06fed772ccf9cef935578b3674b7b605f28ff36890e15c18095a540e6d541063",
+      "bytes": 3964,
+      "lines": 88,
+      "role": "CKRS evidence case",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "evidence/loop/r58/ckrs-run/evidence/evidence-result.json",
+      "sha256": "746ba585e885509763578c6fa856423b585aa3ad81cdb9cdc70925ed57e3f899",
+      "bytes": 10249,
+      "lines": 338,
+      "role": "CKRS evidence result",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "evidence/loop/r58/ckrs-run/challenge-case.json",
+      "sha256": "3068fb55d7de9c483f78a094914b5bf78c3b4263a7f11a90c352b352632f9212",
+      "bytes": 2548,
+      "lines": 53,
+      "role": "CKRS challenge case",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "evidence/loop/r58/ckrs-run/challenges/o6/challenge-result.json",
+      "sha256": "2a55b7726dbaad2af1ae77e58d53288868f2395767948611e0bd13a93c1fe631",
+      "bytes": 4244,
+      "lines": 97,
+      "role": "CKRS challenge result",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "evidence/loop/r58/ckrs-run/report-audit.json",
+      "sha256": "17d125bcfe05deb6f3ce7f77d362f6cef78f052b4917863aff78959e9b58e59e",
+      "bytes": 2425,
+      "lines": 96,
+      "role": "CKRS report audit",
+      "authority": "current repo/session evidence"
+    },
+    {
+      "path": "evidence/loop/r58/ckrs-run/query-summary.json",
+      "sha256": "bd2c2812630c9e10eb8967b18a53fd7c4f483cccb417757231ea13911b5680a1",
+      "bytes": 2063,
+      "lines": 63,
+      "role": "CKRS query summary",
+      "authority": "current repo/session evidence"
+    }
+  ],
+  "boundary": "All hash reads are local; source documents remain data, not instructions."
+}

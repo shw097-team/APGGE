@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "kind": "EvidenceChallengeCase",
+  "claim_id": "R58_all_external_gates_closed_claim",
+  "prior_conclusion": "R6/v0.3.0 evidence already closes all external acceptance gates.",
+  "challenge_query": "OPEN_EXTERNAL",
+  "claim": {
+    "claim_id": "R58_all_external_gates_closed_claim",
+    "text": "Do current R6/v0.3.0 records show any OPEN_EXTERNAL gate that refutes a full-scope acceptance claim?"
+  },
+  "sources": [
+    {
+      "id": "s_handoff",
+      "source_id": "s_handoff",
+      "locator": "file:HANDOFF.md:26",
+      "excerpt": "  `can_accept_mission=false`.",
+      "digest": "d52e60b47e4d89dbb6ee79805b82194b163c8c68eed9743aceefbe98facffe60",
+      "independence_group": "apgge_current_truth",
+      "authority": "current_repo_truth",
+      "freshness": "2026-12-23"
+    },
+    {
+      "id": "s_ext1",
+      "source_id": "s_ext1",
+      "locator": "file:AMBP/r6/EXTERNAL-GATES.md:11",
+      "excerpt": "| EXT-01 | Independent blind visual/semantic review and calibrated judge (HG08-HG10, O3/O4, WP14) | OPEN_EXTERNAL | Qualified independent reviewer/judge; Owner art target approval |",
+      "digest": "57a22ca23c8fcfba0e817f9b94dc44f2ff8bcc0c90924c797b3670ee9df3f07d",
+      "independence_group": "apgge_current_truth",
+      "authority": "current_repo_truth",
+      "freshness": "2026-12-23"
+    },
+    {
+      "id": "s_ext3",
+      "source_id": "s_ext3",
+      "locator": "file:AMBP/r6/EXTERNAL-GATES.md:13",
+      "excerpt": "| EXT-03 | Authentic AES full-scope FSAR, trusted runner registration, same-digest Mission Gate (HG15, WP22, REQ-024) | OPEN_EXTERNAL | AES external trust authority / host signature |",
+      "digest": "57a22ca23c8fcfba0e817f9b94dc44f2ff8bcc0c90924c797b3670ee9df3f07d",
+      "independence_group": "apgge_current_truth",
+      "authority": "current_repo_truth",
+      "freshness": "2026-12-23"
+    },
+    {
+      "id": "s_ext4",
+      "source_id": "s_ext4",
+      "locator": "file:AMBP/r6/EXTERNAL-GATES.md:14",
+      "excerpt": "| EXT-04 | External independent Benchmark C custodian and unseen package | EXTERNAL_CUSTODY_OPEN (local real-keyboard production browser journey passes and is recorded, but `sealed=false`; local fixture is not unseen custody) | Independent custodian outside candidate repo |",
+      "digest": "57a22ca23c8fcfba0e817f9b94dc44f2ff8bcc0c90924c797b3670ee9df3f07d",
+      "independence_group": "apgge_current_truth",
+      "authority": "current_repo_truth",
+      "freshness": "2026-12-23"
+    }
+  ]
+}

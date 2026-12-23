@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "schema_version": 1,
+  "name": "ckrs",
+  "version": "0.7.0",
+  "plugin_root": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\AES-CKRS\\plugin-dist\\ckrs",
+  "plugin_manifest_sha256": "d9a9b9ace8bd2938b7a800a2fb4ada1e3f14417bb62d8cd778a89a3bd79cf06a",
+  "plugin_tree_sha256": "4da41ade1fded274b1a0486b0e331278256cd9f3d360d1b74e11ca7688faed39",
+  "plugin_identity": {
+    "name": "ckrs",
+    "version": "0.7.0",
+    "tree_sha256": "4da41ade1fded274b1a0486b0e331278256cd9f3d360d1b74e11ca7688faed39",
+    "identity_basis": "VERSION_AND_CONTENT_TREE_NOT_CACHE_PATH"
+  },
+  "schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "entries": [
+    "research",
+    "knowledge-search",
+    "technical-investigation"
+  ],
+  "runtime_dependency_on_pa_ases": false,
+  "dependency_metadata_source": "C:\\Projects\\Agent_Workspace\\AES_Workspace\\AES-CKRS\\plugin-dist\\ckrs\\dependencies.json",
+  "release_class": "formal_release",
+  "foundation_level": "PRIMARY_RELEASED_OUTCOME_DRIVEN_CLOSURE"
+}

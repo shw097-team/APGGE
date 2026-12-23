@@ -1,0 +1,1 @@
+{"verdict": "STRUCTURAL_PASS_ONLY", "checks_total": 106, "checks_passed": 106, "errors": []}

@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "kind": "DeliveryManifest",
+  "created_at": "2026-12-23T16:16:32.300576+00:00",
+  "root_ref": ".",
+  "canonical_report": "research-report.md",
+  "file_count": 34,
+  "total_bytes": 1696601,
+  "files": [
+    {
+      "path": "brief.json",
+      "role": "artifact",
+      "bytes": 15254,
+      "sha256": "5db194d3352da1a3e4cecd482cad851063eda9ef2607c90e29ba681358d3028b"
+    },
+    {
+      "path": "challenge-case.json",
+      "role": "artifact",
+      "bytes": 2548,
+      "sha256": "3068fb55d7de9c483f78a094914b5bf78c3b4263a7f11a90c352b352632f9212"
+    },
+    {
+      "path": "challenges/o6/challenge-query-6dfcb95bb555c065.json",
+      "role": "artifact",
+      "bytes": 2799,
+      "sha256": "46f3cfc0832911ebb2ba545f94bc5aa640178b422c8437c9cdfcd1505efa20cd"
+    },
+    {
+      "path": "challenges/o6/challenge-result.json",
+      "role": "artifact",
+      "bytes": 4244,
+      "sha256": "2a55b7726dbaad2af1ae77e58d53288868f2395767948611e0bd13a93c1fe631"
+    },
+    {
+      "path": "coverage-matrix.csv",
+      "role": "artifact",
+      "bytes": 1501,
+      "sha256": "5a0c71d4600ea9d5cd475ba9612cb28c3de7bf521094a719e0ce52cbeab4cacf"
+    },
+    {
+      "path": "coverage-outline.md",
+      "role": "artifact",
+      "bytes": 1585,
+      "sha256": "0e0c8a2c0118e98a49fc6022be7060ffd337eec6d1722b4a22e1dcc83b74f0ff"
+    },
+    {
+      "path": "evidence-case.json",
+      "role": "artifact",
+      "bytes": 3964,
+      "sha256": "96126440d572946c2162e4fb6638209d43b4b2593c798c9e96eebaf2a8830590"
+    },
+    {
+      "path": "evidence-ledger.md",
+      "role": "artifact",
+      "bytes": 3628,
+      "sha256": "563e9a5d625060882d078f8f3157b24d101b88957f8dcaa02e73c01411d55bd3"
+    },
+    {
+      "path": "evidence/evidence-result.json",
+      "role": "evidence",
+      "bytes": 11939,
+      "sha256": "80b87183b3eb4fab58b5da0699d26ec6db657e5cfd9797bf493d992d5f34d542"
+    },
+    {
+      "path": "intent-quotes.md",
+      "role": "artifact",
+      "bytes": 1957,
+      "sha256": "014fe943ae91827ff9bdaa6b1e43fb9f34fa0d4a77e4ccad2a27431cc0c1d034"
+    },
+    {
+      "path": "jit-state.json",
+      "role": "artifact",
+      "bytes": 11446,
+      "sha256": "ad012c0e8ec5fea127e298811fee213b4386b028178c53488531232ebbc5507f"
+    },
+    {
+      "path": "query-summary.json",
+      "role": "artifact",
+      "bytes": 2063,
+      "sha256": "24f23bb0000940836a26fcd4d3078955901de50231c51394a5010643c1052293"
+    },
+    {
+      "path": "report-audit.json",
+      "role": "artifact",
+      "bytes": 2425,
+      "sha256": "5055a1c54d79fd6588cf39f0cec1a1136d02452f132fea1270026e12529d365e"
+    },
+    {
+      "path": "research-report.md",
+      "role": "canonical_report",
+      "bytes": 21482,
+      "sha256": "8b978d35e734cf2b58071b07ddb0451c4a73fbcd90971acb4854231278989185"
+    },
+    {
+      "path": "reverse-audit.md",
+      "role": "artifact",
+      "bytes": 2784,
+      "sha256": "532b9c7459a0b97f7189565287bbfb1ae643960065fc1be4debbf5ea4345e746"
+    },
+    {
+      "path": "scope.json",
+      "role": "artifact",
+      "bytes": 1648,
+      "sha256": "434f4f8d3eb9dd673b1d5ee889a1f898c83cffaad3562fb48c6e9fb62ceee1ce"
+    },
+    {
+      "path": "search-registry.json",
+      "role": "artifact",
+      "bytes": 1676,
+      "sha256": "447df6a9235a469b801a7ef64607a321e083f097980a710907445cb361e46d2c"
+    },
+    {
+      "path": "searches/acceptance-gaps/findings-full.json",
+      "role": "artifact",
+      "bytes": 142791,
+      "sha256": "ee7e61f0aa44c0935086a0eeae6fd90d04938e82ba443fd864daf4f890481f6b"
+    },
+    {
+      "path": "searches/acceptance-gaps/query-ledger.json",
+      "role": "evidence",
+      "bytes": 61880,
+      "sha256": "5214a1b61135e1a14f718c27c5be1c045629fc1fbffaaaceb7b4a68604c4e49b"
+    },
+    {
+      "path": "searches/acceptance-gaps/roots-snapshot.json",
+      "role": "artifact",
+      "bytes": 23270,
+      "sha256": "41b223e7a55513a7e671acb1805ee4390727b8238bd27b4363599175014c9e7e"
+    },
+    {
+      "path": "searches/intent-requirements/findings-full.json",
+      "role": "artifact",
+      "bytes": 20761,
+      "sha256": "c05321d10613b0da9ef6677583146507889bf1d16d3802818de9231e4964103f"
+    },
+    {
+      "path": "searches/intent-requirements/query-ledger.json",
+      "role": "evidence",
+      "bytes": 34561,
+      "sha256": "e0b91565fdb409c6ac5e7039cf7569352ed5b1f535830915b48df32b078b1f71"
+    },
+    {
+      "path": "searches/intent-requirements/roots-snapshot.json",
+      "role": "artifact",
+      "bytes": 10176,
+      "sha256": "70c5033c982415caa4d7c288a644718d1dd0ee9cb1acea62d206b20457a4d0ce"
+    },
+    {
+      "path": "searches/runtime-art-gameplay/findings-full.json",
+      "role": "artifact",
+      "bytes": 110454,
+      "sha256": "6ad7221b514ad0336cb3a3cce63bf59e8ed3bdd2af32b2ef40a2c25e1f2aa249"
+    },
+    {
+      "path": "searches/runtime-art-gameplay/query-ledger.json",
+      "role": "evidence",
+      "bytes": 51078,
+      "sha256": "bad5a601b3976078d87c607c29fdb4c0805eb9a47adf08d53555365a6c7b8b52"
+    },
+    {
+      "path": "searches/runtime-art-gameplay/roots-snapshot.json",
+      "role": "artifact",
+      "bytes": 18074,
+      "sha256": "ea8d4ac054d444fd6af09e40e13fefb6240b43f62c78d6f13d07fa0295b8c0ff"
+    },
+    {
+      "path": "searches/toolchain-governance/findings-full.json",
+      "role": "artifact",
+      "bytes": 63129,
+      "sha256": "efd7d8dfc01587bdcbdd7c4838fef7ab35aaeb8ce23dd19c7cd18cc6dc3de02e"
+    },
+    {
+      "path": "searches/toolchain-governance/query-ledger.json",
+      "role": "evidence",
+      "bytes": 37038,
+      "sha256": "fb3aeeeb202615289e1c6e9df0f8b4f75bacec59ce0a5ded8c964b6572d1c873"
+    },
+    {
+      "path": "searches/toolchain-governance/roots-snapshot.json",
+      "role": "artifact",
+      "bytes": 11464,
+      "sha256": "896a243f24f8f8ddc4df4bb27f2174847f7b3ce16837fb409d882f85f6631240"
+    },
+    {
+      "path": "source-manifest.json",
+      "role": "source_manifest",
+      "bytes": 8730,
+      "sha256": "7427cb11a4dd0b4e0c3f185b0c67eb7ceab1fea9d842df75aeb07fff5ac8bb68"
+    },
+    {
+      "path": "source-view/blueprint.md",
+      "role": "artifact",
+      "bytes": 163711,
+      "sha256": "12b36b20704e65eb7b1e1871e5c1a75c6723cd92fc8fed42c84ef85af4774e00"
+    },
+    {
+      "path": "source-view/cnpgp-pgf-avd.md",
+      "role": "artifact",
+      "bytes": 459045,
+      "sha256": "f726ee473565b0de230094754bf2047472dc1fb5030faf7cfe789d4e38ea802d"
+    },
+    {
+      "path": "source-view/discussion.md",
+      "role": "artifact",
+      "bytes": 386567,
+      "sha256": "ba9408359825954690cc0a637a79bce734cb09ece60138634a3b543e3299bd71"
+    },
+    {
+      "path": "source-view/projection-manifest.json",
+      "role": "artifact",
+      "bytes": 929,
+      "sha256": "d4a3bd3ca87fb450a5f41201841295619863d3f26663e9d1351ac964f224a5d5"
+    }
+  ],
+  "issues": [],
+  "ok": true
+}

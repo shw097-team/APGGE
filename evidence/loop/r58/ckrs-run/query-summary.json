@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "kind": "QuerySummary",
+  "computed_from_ledgers": true,
+  "generated_at": "2026-12-23T16:16:31.897631+00:00",
+  "state_dir_ref": ".",
+  "ledger_count": 4,
+  "total_hits": 710,
+  "by_operation_status": {
+    "SUCCESS": 4
+  },
+  "by_retrieval_mode": {
+    "exact_lexical_ripgrep": 4
+  },
+  "queries": [
+    {
+      "ledger_ref": "searches/intent-requirements/query-ledger.json",
+      "query": "External-First",
+      "scope_id": "apgge-r58-fullstack-audit-remedy-2026-12-23",
+      "created_at": "2026-12-23T15:37:19.951068+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 39,
+      "findings_truncated": true,
+      "findings_ref": "findings-full.json"
+    },
+    {
+      "ledger_ref": "searches/acceptance-gaps/query-ledger.json",
+      "query": "Benchmark",
+      "scope_id": "apgge-r58-fullstack-audit-remedy-2026-12-23",
+      "created_at": "2026-12-23T15:37:20.101964+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 290,
+      "findings_truncated": true,
+      "findings_ref": "findings-full.json"
+    },
+    {
+      "ledger_ref": "searches/toolchain-governance/query-ledger.json",
+      "query": "Greenware",
+      "scope_id": "apgge-r58-fullstack-audit-remedy-2026-12-23",
+      "created_at": "2026-12-23T15:37:20.356978+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 135,
+      "findings_truncated": true,
+      "findings_ref": "findings-full.json"
+    },
+    {
+      "ledger_ref": "searches/runtime-art-gameplay/query-ledger.json",
+      "query": "procedural",
+      "scope_id": "apgge-r58-fullstack-audit-remedy-2026-12-23",
+      "created_at": "2026-12-23T15:37:20.401572+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 246,
+      "findings_truncated": true,
+      "findings_ref": "findings-full.json"
+    }
+  ],
+  "errors": [],
+  "ok": true
+}

@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "kind": "APGGE_R58_ACCEPTANCE_CONTRACT",
+  "authority": "Owner intent from APGGE blueprint/discussion/CNPGP PGF-AVD source documents plus R6 external gates",
+  "claim_ceiling": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY",
+  "evidence_levels": {
+    "L0": "static/schema/file presence",
+    "L1": "deterministic unit/integration test",
+    "L2": "real browser/engine/hardware capture and journey",
+    "L3": "independent verifier recomputation, negative/tamper and replay",
+    "L4": "qualified independent visual/playtest review",
+    "L5": "external custodian, authentic AES trusted-runner/FSAR/Mission acceptance, legal authority"
+  },
+  "reviewer_qualification": {
+    "blind_visual_reviewers": 3,
+    "must_be_non_maker": true,
+    "must_disclose_conflicts_of_interest": true,
+    "owner_or_external_authority_appoints": true,
+    "randomized_pair_order": true,
+    "calibration": "Before scoring, reviewers must reject all critical placeholder cases and reach >=80% agreement on a 12-item placeholder/target calibration set; A/A duplicates and invalid responses are re-reviewed.",
+    "no_self_signed_golden_or_reviewer_receipt": true
+  },
+  "truth_migration": {
+    "stage_1": "Archive AMBP/acceptance R5 blanket PASS tables and optional-external as historical; active consumers are blocked.",
+    "stage_2": "Quarantine R6 overlay records: mark 173 local pass, 3 partial, 28 external open and 3 custody-open records as UNCLASSIFIED_PENDING_REVIEW where not backed by case-specific raw evidence.",
+    "stage_3": "Only a new R58 CURRENT-ACCEPTANCE table derived from immutable obligation matrix plus per-case raw artifact, recomputed digest and applicable evidence level becomes current truth.",
+    "negative_tests": [
+      "active consumer reads archived R5 PASS table => FAIL",
+      "raw status upgraded without matching raw artifact => FAIL",
+      "summary file reused as sole evidence for multiple cases => FAIL",
+      "canonical current table differs from raw-derived projection => FAIL"
+    ]
+  },
+  "pre_m1_blockers": [
+    "Reparse all 13 GLBs with pinned parser and hash, rebuild ASSET-MANIFEST (actual 17,704 vs 13,868; Blender tower 3,836 vs 0); mismatch => INVALID_FOR_ACCEPTANCE",
+    "Complete R58 truth migration and negative tests",
+    "Complete baseline/toolchain release identity decision (AES 1.0.0/r14 and CKRS 0.7.0 remain candidate until packaged/tagged or explicitly accepted as local candidate)",
+    "AES/CKRS activation boundary declared: PORTABLE_GOAL only unless real AES grant/lease evidence exists"
+  ],
+  "gates": [
+    {
+      "id": "M0",
+      "name": "Owner Contract, Truth Migration and Asset Baseline",
+      "required_level": "L0 + L4 owner decision",
+      "criteria": [
+        "OD-01..OD-10 have Owner-signed disposition receipts",
+        "60-PG required/N-A triage and benchmark purposes frozen with Owner CR",
+        "Owner-approved Art Contract/Target/Reference rights and prohibited-negative list exist",
+        "provider budget/rights and external reviewer/custodian responsibility register exist",
+        "ASSET-MANIFEST is recomputed from GLB containers and verifier rejects mismatch",
+        "R5 archive and R6 provisional quarantine migration gate passes",
+        "AES/CKRS identity state is explicitly declared; no unclosed release is called formal"
+      ],
+      "fail_action": "STOP M1-M5 and all product releases"
+    },
+    {
+      "id": "M1",
+      "name": "Professional Art Vertical Slice",
+      "required_level": "L3 + L4",
+      "criteria": [
+        "one industrial representative scene only",
+        "5-8 high-recognition asset families with reproducible recipes, PBR/NPR materials, UV, LOD/collision and runtime consumption",
+        "ASSET-MANIFEST recomputed and valid; no critical placeholder or unreadable hero asset; no unresolved critical clipping/mapping defect",
+        "fixed three-view/lighting/diagnostic captures with viewport, camera, renderer, build digest and raw PNG decode",
+        "Owner-approved absolute 5-point art rubric: semantic clarity, shape/silhouette, material identity, lighting/composition and UI readability each median >=4/5, no axis below 3, zero critical defect",
+        "three Owner-appointed qualified blind reviewers plus calibration pass; pairwise preference over v0.3.0 is diagnostic only, not the pass criterion",
+        "no candidate-authored Golden or reviewer receipt"
+      ],
+      "fail_action": "HOLD and stop M2-M5"
+    },
+    {
+      "id": "M2",
+      "name": "Complete Playable Slice",
+      "required_level": "L2 + L3 + L4",
+      "criteria": [
+        "same candidate game as M3A, avoiding a separate disposable prototype",
+        "one 10-20 minute complete journey: tutorial, exploration, 3 challenge types, progression/upgrades, failure/retry, save/load, replay and ending",
+        "five non-builder playtesters: 5/5 complete the complete journey; at least 4/5 take 600-1200 seconds",
+        "report per-person time, failures, retries, hints, exits and unrecoverable states",
+        "anchored 5-point fun/clarity/control/presentation rubric: at least 4/5 playtesters rate clarity and controls >=4, fun and presentation median >=4, no axis median <4; total score cannot compensate a failed axis",
+        "audio events, controls and game feel pass event-sync checks"
+      ],
+      "fail_action": "Keep Benchmark A at LOCAL_PARTIAL and stop M3A"
+    },
+    {
+      "id": "M3A",
+      "name": "Benchmark A Original Full Journey",
+      "required_level": "L3 + L4",
+      "criteria": [
+        "clean install, real input only, zero mutator calls",
+        "full 600-1200 second journey with success, loss, retry, save/load and replay",
+        "per-input/state-hash trace and video/frame strip replayable by independent verifier",
+        "complete M2 playtest rubric and raw outcome table; no total-score compensation"
+      ],
+      "fail_action": "Do not close Benchmark A"
+    },
+    {
+      "id": "M3B",
+      "name": "Benchmark B Windforge Legacy Remake",
+      "required_level": "L3 + L4",
+      "criteria": [
+        "40/40 Windforge contract cases and save v2 parity retained",
+        "minimum art remaster: 3 visually distinct zone environments, named actor/enemy families replacing Box/Crystal placeholders where specified, NPR/PBR treatment, animation/VFX/UI, old/new matched-camera captures and real-time full playthrough",
+        "painted-frontier and inked-myth are visibly distinct beyond palette-only changes; 5-color swap or headless scene boot alone is explicitly insufficient",
+        "Owner/qualified reviewer blind paired review under the same qualification/calibration rules as M1"
+      ],
+      "fail_action": "Keep art acceptance OPEN_OWNER"
+    },
+    {
+      "id": "M3C",
+      "name": "Benchmark C External Unseen",
+      "required_level": "L5",
+      "criteria": [
+        "external custodian controls key/spec/package outside candidate repository",
+        "freeze commit/time precedes implementation/reveal",
+        "zero leakage, zero post-reveal retuning, independent unseen evaluation"
+      ],
+      "fail_action": "Keep EXTERNAL_CUSTODY_OPEN; not in agent-controlled schedule"
+    },
+    {
+      "id": "M4",
+      "name": "Cross-game Reuse",
+      "required_level": "L3 + L4",
+      "criteria": [
+        "one verified asset family/provider consumed by at least two different accepted games",
+        "cross-game digests, no project-specific special case",
+        "reuse reduces rework without weakening art/performance gates"
+      ],
+      "fail_action": "Do not claim generic engine capability"
+    },
+    {
+      "id": "M5",
+      "name": "Authorized Delivery",
+      "required_level": "L5",
+      "criteria": [
+        "all mandatory gates accepted separately",
+        "authentic AES trusted-runner/FSAR/same-digest Mission acceptance",
+        "Owner release approval, rights/legal decision, reproducible package and LKG rollback"
+      ],
+      "fail_action": "No full-scope/formal acceptance claim"
+    }
+  ],
+  "verifier_requirements": [
+    "each mandatory case has a case-specific command/stdout/stderr/artifact digest",
+    "aggregate summary may index cases but cannot be the only evidence for multiple cases",
+    "verifier recomputes raw PNG metrics, benchmark trace replay, Godot stdout/tool/contract hashes and all derived digests",
+    "verifier rejects coherent summary+index replacement, raw-status upgrades and archived-truth access",
+    "candidate cannot author acceptance golden or independent review receipts",
+    "one authoritative current truth derived from per-case raw artifacts; R5 and provisional R6 records are archived/quarantined",
+    "no external mandatory gate is moved to optional without Owner CR"
+  ]
+}

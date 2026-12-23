@@ -1,0 +1,12 @@
+task_id	depends_on	write_scope	expected
+R58-00		orchestration/loop-r58/,evidence/loop/r58/	toolchain readback + baseline manifest
+R58-01	R58-00	evidence/loop/r58/ckrs-run/	scope + registry + brief
+R58-02	R58-01	evidence/loop/r58/ckrs-run/,orchestration/loop-r58/	jit-state + harness contract
+R58-03	R58-02	workstreams/loop-r58/	five disjoint evidence-backed lane reports
+R58-04	R58-03	workstreams/loop-r58/	current-state + gap ledger + intent matrix
+R58-05	R58-03	workstreams/loop-r58/	external comparison + decision matrix
+R58-06	R58-00	workstreams/loop-r58/evidence/	baseline verification raw/results
+R58-07	R58-04;R58-05;R58-06	deliverables/,workstreams/loop-r58/	complete executable solution
+R58-08	R58-07	workstreams/loop-r58/	red-team review + disposition
+R58-09	R58-08	evidence/loop/r58/ckrs-run/,workstreams/loop-r58/	CKRS audit + manifests verified
+R58-10	R58-09	orchestration/loop-r58/,deliverables/,workstreams/loop-r58/	tasks DONE + delivery closeout

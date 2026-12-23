@@ -1,0 +1,476 @@
+{
+  "schema_version": 1,
+  "kind": "QueryFindingsFull",
+  "query": "External-First",
+  "findings_total": 39,
+  "findings": [
+    {
+      "excerpt": "### 5.2 External-First 工具鏈",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+        "line": 182,
+        "column": 9
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "因此 **External-First 的技術整合義務尚未完成**。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+        "line": 199,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "因此 APGGE 目前主要仍是一套自行以 Three.js 實作程序化圖形的原型，而不是藍圖規劃的 **External-First、成熟工具驅動、Agentic Procedural Asset Production** 完整體系。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 255,
+        "column": 117
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| WP03 | External-First／TRC | PARTIAL |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 454,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| 外部成熟工具未完整整合 | TRC 記錄主要候選為 NOT\\_CONSUMED | External-First 核心目標未達成 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 495,
+        "column": 81
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| External-First 程序化資產工具鏈是否完整落地？ | **否** |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 555,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "> **架構裁決：推薦採用 Greenfield + External-First + AES 唯一控制面 + Code-Native 圖形生產 + 真實多 Oracle + 雙 LOOP。** 可立即啟動 WP00 的唯讀盤點與授權內隔離試驗；不能將本藍圖當作已經安裝、編譯、運行或正式驗收的引擎。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 6,
+        "column": 46
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "### 4.3 External-first toolchain／成熟輪子與 qualification",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 167,
+        "column": 9
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "CKRS 目前實裝 CLI **0.7.0**（tree 5419ce27e6eb5779fcafdb7d91f585e83d0dc8855af962ffb55fb73e483d7e46），由實際 `version` 讀回，並執行 authorized scope brief、JIT init（先前錯 scope 的初次 brief 已修正後在 fresh run init）、C02 exact lexical summary 查 7 詞（Saltline 417、Oracle 334、LOOP B 63、External-First 19、CR_OPEN 12、AES 1317、DeepSeek 199），8 files full mechanical inventory＋targeted deep reading；search findings total 是 lexical matches，不等獨立證據。使用宿主 Web Search 和 GitHub connector；CKRS 文件規定平台取回資料屬 supplementary operator-fed，不直接升格 formal U1 source。未取得 CKRS 0.6.0，故 **沒有聲稱按 0.6.0 完整運行**。未驗滿 formal evidence-verify 的 2 independent provenance/semantic alignment/challenge，不聲稱 VERIFIED。R1/R2/R3 readback 是當前 README blob，不是本輪全 repo 原始碼審計/運行；N7 程式證據來自歷史轉錄。所有 critical 假設維持 CR_OPEN。此文件提供完整工程設計與機器可讀施工起點，不表示所有外部輪子已合格、所有歷史細項已被正式 semantic closur",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 1833,
+        "column": 331
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**最終工程冷啟動：WP00 actual identity and grant → WP01/02 greenfield and real compilation → WP03 proven external-first → M1 professional scene → actual playable slice → calibrated quality and EDL → A/B/C → independent AES mission acceptance → authorized private delivery.** 禁止把本文的候選 path 或 gate name 冒稱真 API、正式規範或已落地產品。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 1835,
+        "column": 118
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "工程原則：External-First、Reuse-First、Code-Native、Outcome-Driven",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3003,
+        "column": 16
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "## 五、完整 External-First 技術工具鏈選型",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3261,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**External-First Procedural Game Production Stack（EF-PGPS）**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3700,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "## External-First 建議施工排程",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3875,
+        "column": 4
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "## 十五、避免 External-First 變成另一種工具堆砌",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3895,
+        "column": 20
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "這才是本輪 External-First 深度重構應採取的最終工程方向。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 4116,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "最重要的是，這份文件本身並不完全背離上一輪的 External-First 原則。文件第 9519-9547 行已將 PGF 定義為成熟圖形算法、外部工具與可重用配方的集合，並明確主張：",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 4214,
+        "column": 68
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "1. 使用者前輪要求無歷史設計包袱、External-First。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 4511,
+        "column": 49
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "這能同時維持 External-First 的速度，以及 CNPGP 原有已完成工程成果的可追溯性。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 4539,
+        "column": 20
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**最終裁決：採用 Greenfield Architecture（全新架構建構）＋ Selective Migration（選擇性遷移）＋ External-First Integration（外部技術優先整合）。**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5012,
+        "column": 120
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| External-First 主技術路線 | **採納** | 高 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5707,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**External-First**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5768,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "方案性質：Greenfield Architecture × External-First Integration × AES Full-Stack Engineering × Autonomous Game Production",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5854,
+        "column": 43
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| 技術採用 | External-First |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5877,
+        "column": 18
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| 《CNPGP\\_藍圖》L106-130、L222-246 | 不造輪子、工具准入、領域隔離 | External-First、TRC |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6167,
+        "column": 89
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| WP03 | External-First 選型 | SBB-LI／TRC | 首批工具准入 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 7408,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "## External-First",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 7511,
+        "column": 4
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| 過度自建框架 | P0 | External-First Gate |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 7628,
+        "column": 29
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "尤其本輪發現 Greenware 已開始提供相當完整的 Agentic Procedural Asset Production 能力，更加支持 External-First 路線。APGGE 應集中於外部工具尚未完整解決的遊戲領域整合、自主品質改善及端到端交付，而非重複建立這些工具已提供的功能。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 7762,
+        "column": 119
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "R6-F19\tA4\tHIGH\tR5 overwrote 60-PG required/N-A triage as all-required and narrowed External-First provider scope to three local tools plus adapters\tA4-04;A4-08\tOPEN_OWNER\trecorded as owner scope/GDD decision; no silent N/A added\tOWNER_PROVIDER_AND_GDD_TRIAGE_OPEN",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "FINDINGS.tsv",
+        "line": 20,
+        "column": 84
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "| EXT-10 | Owner GDD required/N/A triage for PG capability scope and External-First provider budget | OPEN_OWNER | Owner CR / GDD decision |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-audit",
+        "family": "knowledge",
+        "path": "EXTERNAL-GATES.md",
+        "line": 20,
+        "column": 70
+      },
+      "origin_key": "knowledge:apgge-r6-audit"
+    },
+    {
+      "excerpt": "| F-A4-12 | **HIGH** | Blueprint L323、L355、L468、L710-712；`R3 RCA` L270-291 | `closure/R3-F09.json:3,28-30` 以 `TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY` 關閉 title「Authentic AES FSAR/Mission/LKG acceptance absent」；`closure/R3-F05.json` 以 `visual-oracle.json` 關閉「calibrated visual/semantic judge not frozen」；`closure/R3-F06.json` 以 local toolchain probes 關閉「External-First production providers not qualified and consumed」；`closure/R3-F07.json` 以 local static OSV/REUSE 關閉「Owner license, OSV, REUSE... unresolved」；`r5-obligations.tsv:2-29` 全 `CLOSED_LOCAL` | 反證：closure JSON 有 evidence refs、hash、run id、input/output digest，格式與本地重現關聯完整；問題是**closure 的推論前提被降格**：`claim_boundary=STRUCTURAL` 的 receipt 不能證 `authentic FSAR/Mission`、也不能證 independent visual judge。這是「有 receipt 但 receipt 不是該義務的 receipt」 | 重開 closure R",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 77,
+        "column": 391
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| WP03 | Blueprint L412 | `work-packages.tsv:5` `PASS_LOCAL` | **HIGH** — CKRS/SBB-LI/TRC qualification 被縮成 local probe | 反證：Blender/Godot/FFmpeg local probes 有 argv/exit/hash；缺口：ASSET-01 Greenware、ASSET-03 Material Maker、ASSET-04 LYGIA、AI-01 DeepSeek 仍 reference-only；SBB-LI 無實際 receipts；QA-05/FFmpeg TRC ID 衝突 | Owner 授權/預算與資料傳輸；CKRS/SBB-LI provider 選擇 | 列 provider 為 not-qualified，關閉 local fallback 不等於 External-First 完成；補 provision/qualify/consume/rollback |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 92,
+        "column": 493
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| `REQ-046` 文本 / P0 External-First | `requirements.tsv:47`；`A4 design L111` | Blueprint L167-188：Greenware P0 candidate、Material Maker P0、LYGIA P0、Blender fallback；provider lifecycle Named→Selected→Qualified→Active，fallback 要 actual qualification/rights | **HIGH** | 反證：Blueprint L169 不是要求無條件安裝所有候選，Blender/Godot/FFmpeg 真的有 local consumption；但 R5 把 REQ-046 寫成只 probe/consume Blender/Godot/FFmpeg，並允許 adapter；沒有任何 Greenware/Material Maker/LYGIA 的 probe failure 或 Owner fallback decision，故把「可按能力選主路」改成「只做三個 local tools」是縮 scope | 恢復 capability-based External-First 條文；每個 P0 provider 要有 probe/選定/資格/consume/rollback 或已記錄 unavailable；adapter 只在真實 fallback 條件且同 oracle 時使用；Owner 授權/預算寫入 CR |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 326,
+        "column": 25
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| No external-first asset pipeline / GLB | `scripts/build_procedural_assets.py` builds 12 deterministic valid GLBs; Blender 5.3.1 headless bakes `blender_hero_tower.glb`; `src/engine/assets.ts` imports GLBs into runtime scenes | `evidence/loop/r5/procedural-assets.json`, `evidence/loop/r5/toolchain-probes.json`, `ASSET-MANIFEST.json` |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R5-IMPLEMENTATION-REPORT.md",
+        "line": 14,
+        "column": 6
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "**APGGE v0.1.1 已交付一個可玩、可重建、有局部自動化證據的 Three.js reference slice；但距離藍圖要求的成熟 External-First 程序化圖形生產、三層 A/B/C 驗收、專業視覺與實體效能證明、以及 AES 正式接受，仍有多個不可由文件、CI 綠燈或 assertion 數量抵銷的硬缺口。**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 26,
+        "column": 138
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "| **RC-03 External-First 未營運化** | TRC 以清單與摘要代替 probe/qualify/consume/rollback；Greenware/Blender/Material Maker/LYGIA/DeepSeek/Godot 均未真消費 | R3-F06, F24 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 139,
+        "column": 11
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "4. **External-First 真消費**：Greenware/Blender/Material Maker/LYGIA/DeepSeek/Godot 按 capability 逐項 qualification；未消費即 `HOLD`，不得以「已選型」充當 `Qualified/Consumed`。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 172,
+        "column": 6
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "**先做 Wave 0 的真相修補，再進 Wave 1 freeze/qualify。** 不要在 CKRS/profile/rebuild/readback/claim 邊界仍矛盾時擴張大量新內容；那只會讓更多證據無法綁定。等 binding、rebuild、receipt、manifest、HUD、save 與 runtime 瑕疵修正且 fresh run 全綠後，才進入 External-First provider qualification、Art Contract/Oracle Freeze 與 Benchmark A 完整 vertical slice；B/C 與正式 GPU/Mission 需 Owner 外部授權後才啟動。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "line": 312,
+        "column": 312
+      },
+      "origin_key": "knowledge:apgge-docs"
+    }
+  ]
+}

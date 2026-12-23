@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "kind": "APGGE_R58_HARNESS_VERIFICATION",
+  "root": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace",
+  "require_complete": true,
+  "ok": true,
+  "task_count": 11,
+  "task_states": {
+    "R58-00": "DONE",
+    "R58-01": "DONE",
+    "R58-02": "DONE",
+    "R58-03": "DONE",
+    "R58-04": "DONE",
+    "R58-05": "DONE",
+    "R58-06": "DONE",
+    "R58-07": "DONE",
+    "R58-08": "DONE",
+    "R58-09": "DONE",
+    "R58-10": "DONE"
+  },
+  "ckrs_jit_status": "COMPLETE",
+  "ckrs_pending_nodes": [],
+  "errors": [],
+  "warnings": [],
+  "claim_ceiling": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY"
+}

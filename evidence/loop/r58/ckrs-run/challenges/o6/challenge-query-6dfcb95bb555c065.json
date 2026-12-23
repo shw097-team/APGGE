@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "kind": "ChallengeQueryReceipt",
+  "query": "OPEN_EXTERNAL",
+  "query_sha256": "6dfcb95bb555c06547b37f02909ce8a9d914db3a0182f0d1742045d1adc23c60",
+  "executed_at": "2026-12-23T16:03:31.790522+00:00",
+  "query_exit": 0,
+  "execution_basis": "LOCAL_SOURCE_SCAN",
+  "claim_id": "R58_all_external_gates_closed_claim",
+  "claim_digest": "29dc41af03c45ba4dc9b19b9152f18cfbf11357185456e44f96aeabc76f5659f",
+  "tested_candidates": 4,
+  "searched_source_hashes": [
+    "41cbae65c2d5440df09eb0dfdf3b20732f08e419f58d48873f3f6e89d0ace669",
+    "66104ebe93f51db5e8b7a19ce8c4df93132b15320359cdb5bc0c17f3d3c674f1",
+    "89088c40a74cd3de93349c66007c7b7293a1ff2b0869ecfdeb2595c73fa938de",
+    "8b9212d5bb46ffde1a8e36bb5929aebb343c431eefb42dc9e329f1c101ee57d8"
+  ],
+  "matched_source_ids": [
+    "s_ext1",
+    "s_ext3"
+  ],
+  "matched_locators": [
+    "file:AMBP/r6/EXTERNAL-GATES.md:11",
+    "file:AMBP/r6/EXTERNAL-GATES.md:13"
+  ],
+  "counterexamples": [
+    {
+      "source_id": "s_ext1",
+      "locator": "file:AMBP/r6/EXTERNAL-GATES.md:11",
+      "excerpt": "| EXT-01 | Independent blind visual/semantic review and calibrated judge (HG08-HG10, O3/O4, WP14) | OPEN_EXTERNAL | Qualified independent reviewer/judge; Owner art target approval |",
+      "digest": "57a22ca23c8fcfba0e817f9b94dc44f2ff8bcc0c90924c797b3670ee9df3f07d",
+      "text_sha256": "66104ebe93f51db5e8b7a19ce8c4df93132b15320359cdb5bc0c17f3d3c674f1",
+      "source_provenance": {
+        "source_id": "s_ext1",
+        "locator": "file:AMBP/r6/EXTERNAL-GATES.md:11",
+        "text_sha256": "66104ebe93f51db5e8b7a19ce8c4df93132b15320359cdb5bc0c17f3d3c674f1",
+        "file_sha256": "57a22ca23c8fcfba0e817f9b94dc44f2ff8bcc0c90924c797b3670ee9df3f07d",
+        "provenance_locator": "file:AMBP/r6/EXTERNAL-GATES.md:11",
+        "line": 11,
+        "basis": "VERIFIED_FILE_SHA256_AND_LINE"
+      }
+    },
+    {
+      "source_id": "s_ext3",
+      "locator": "file:AMBP/r6/EXTERNAL-GATES.md:13",
+      "excerpt": "| EXT-03 | Authentic AES full-scope FSAR, trusted runner registration, same-digest Mission Gate (HG15, WP22, REQ-024) | OPEN_EXTERNAL | AES external trust authority / host signature |",
+      "digest": "57a22ca23c8fcfba0e817f9b94dc44f2ff8bcc0c90924c797b3670ee9df3f07d",
+      "text_sha256": "89088c40a74cd3de93349c66007c7b7293a1ff2b0869ecfdeb2595c73fa938de",
+      "source_provenance": {
+        "source_id": "s_ext3",
+        "locator": "file:AMBP/r6/EXTERNAL-GATES.md:13",
+        "text_sha256": "89088c40a74cd3de93349c66007c7b7293a1ff2b0869ecfdeb2595c73fa938de",
+        "file_sha256": "57a22ca23c8fcfba0e817f9b94dc44f2ff8bcc0c90924c797b3670ee9df3f07d",
+        "provenance_locator": "file:AMBP/r6/EXTERNAL-GATES.md:13",
+        "line": 13,
+        "basis": "VERIFIED_FILE_SHA256_AND_LINE"
+      }
+    }
+  ]
+}

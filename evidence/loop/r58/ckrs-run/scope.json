@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "scope_id": "apgge-r58-fullstack-audit-remedy-2026-12-23",
+  "budget": {
+    "retry": {"limit": 60, "unit": "count"},
+    "wall": {"limit": 3600, "unit": "seconds"},
+    "token": {"limit": 500000, "unit": "tokens"},
+    "subagent": {"limit": 10, "unit": "count"},
+    "cost": {"limit": 0, "unit": "usd"},
+    "experiment": {"limit": 12, "unit": "count"}
+  },
+  "authorized_sources": [
+    {"family": "knowledge", "root_id": "apgge-source-docs", "path": "source"},
+    {"family": "knowledge", "root_id": "apgge-r6-audit", "path": "AMBP/r6"},
+    {"family": "knowledge", "root_id": "apgge-r6-workstreams", "path": "workstreams/loop-r6"},
+    {"family": "knowledge", "root_id": "apgge-r6-evidence", "path": "evidence/loop/r6"},
+    {"family": "knowledge", "root_id": "apgge-r6-orchestration", "path": "orchestration/loop-r6"},
+    {"family": "knowledge", "root_id": "apgge-r5-contract", "path": "AMBP/acceptance"},
+    {"family": "knowledge", "root_id": "apgge-docs", "path": "docs"},
+    {"family": "knowledge", "root_id": "apgge-runtime-src", "path": "src"},
+    {"family": "knowledge", "root_id": "apgge-scripts", "path": "scripts"},
+    {"family": "knowledge", "root_id": "apgge-benches", "path": "benches/windforge-godot"},
+    {"family": "knowledge", "root_id": "apgge-benchmarks", "path": "benchmarks"},
+    {"family": "knowledge", "root_id": "apgge-r58-session", "path": "workstreams/loop-r58"},
+    {"family": "knowledge", "root_id": "apgge-r58-orchestration", "path": "orchestration/loop-r58"},
+    {"family": "web", "root_id": "public-web-search-2026-11-plus", "path": "web_search", "mode": "operator-fed"}
+  ]
+}

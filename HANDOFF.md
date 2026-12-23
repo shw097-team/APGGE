@@ -1,181 +1,59 @@
-# HANDOFF — APGGE 0.3.0 / R6 Audit & Remediation over AMBP R5
+# HANDOFF — APGGE v0.3.0 + R58 全棧審查修補 SESSION
 
-## Fresh-session start
+- **Fresh-session 入口：** 先讀本檔、`CLOSEOUT.md`、`deliverables/APGGE-R58-ART-PLAYABILITY-RCA.md`、`deliverables/APGGE-R58-FULLSTACK-REMEDY.md`、`orchestration/loop-r58/GOAL-CARD.json`、`orchestration/loop-r58/PLAN.md`、`orchestration/loop-r58/task-list.tsv`、`orchestration/loop-r58/DAG.tsv`、`workstreams/loop-r58/CONSOLIDATED.md` 與 `workstreams/loop-r58/R58-REVIEW-DISPOSITION.md`。
+- **目前產品版本：** APGGE **0.3.0**（tag `v0.3.0`、release commit `d815803`；此 session 工作樹起始 HEAD 為 `6e95cea`）。AMBP base contract 為 `2026.12.23-r5-apgge-ambp`，R6/R58 audit overlay 保留於 `AMBP/r6/` 與 R58 session 目錄。R58 是 **audit/remedy-design session**，沒有新增產品版本、沒有修改 `src/`、沒有移動或覆寫任何歷史 tag/release。
+- **控制面基線：** 專案既有證據為 AES 0.11.0 / AMBP 2026.12.22-r12、CKRS 0.6.0；R58 另以 **AES 1.0.0 / AMBP 2026.12.23-r14 source candidate** 與 **CKRS 0.7.0 local candidate plugin tree** 完成 readback／研究；因兩者為 dirty candidate 且 AES 自身 loop 未封閉，R58 僅記為 `PORTABLE_GOAL` / `aes_activation=NOT_ACTIVATED_PORTABLE_GOAL_ONLY`，不宣稱 released 或 activated。
+- **宣稱邊界：** 所有本地收據為 `TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY`；`formal_qualification=false`、`host_authenticity_verified=false`、`can_accept_mission=false`。外部盲視覺／語意審查、external oracle anchor、external Benchmark C custodian、authentic AES FSAR/Mission Gate、Owner GDD/provider triage 全部仍 OPEN，從未偽報 PASS。
 
-1. Open `C:\Projects\Agent_Workspace\APGGE_Workspace`.
-2. Read `README.md`, `AGENTS.md`, `CLOSEOUT.md`, `AMBP/r6/R6-AUDIT-RCA.md`,
-   `AMBP/r6/FINDINGS.tsv`, `AMBP/r6/EXTERNAL-GATES.md`.
-3. Read `evidence/loop/r6/verify-r6.json`, `evidence/loop/r6/pg-consumption.json`,
-   `evidence/loop/r6/visual-oracle.json`, `evidence/loop/r6/benchmark-a.json`.
-4. Check `git status --short --branch`, `git log --oneline -8`, tags/remotes.
+## R58 最終產品裁決
 
-## Current truth
+**v0.3.0/R6 是可信的本地原型／證據硬化，不是產品目標完成。** R6 真修好了 60/60 live PG consumers、determinism、save invariants、lifecycle、Benchmark B 40/40 legacy gameplay/save parity、Benchmark C 本地真鍵盤 route、Benchmark A failure/retry/save、raw PNG recompute、OSV/REUSE、CI/remote protection；但沒有修好 M1 professional art、完整 10–20 分鐘玩法、B paired art review、C external unseen 或外部視覺／AES formal acceptance。
 
-- Product version: **APGGE 0.3.0** (adds real OSV-Scanner 2.8.0 online lookup — 95 locked packages, 0 vulnerable packages, exit 0 — and real REUSE 6.3.0 lint — compliant=true, exit 0, full copyright/licensing coverage with `REUSE.toml` and `LICENSES/` — closing EXT-09; carries 0.2.5-0.2.9 work: Benchmark C real-keyboard production browser journey, active remote `main` branch protection with required CI checks, canonical-LF cross-OS evidence index, explicit **多子代理並行協作** A1-A4 lanes, Benchmark B Godot 4.8 legacy-parity remake 40/40 WF cases + both art profiles, Benchmark A real-keyboard success and hazard-loss/retry/F5-F9 save journeys, 207 honest digest-bound raw case records, exact R6 gate-union/TRC delta overlays, QA debug-mutator gating, named-listener/scene resource disposal and Breakwater collected-cell provenance).
-- AMBP base contract: `2026.12.23-r5-apgge-ambp`; R6 audit overlay under
-  `AMBP/r6/`. AMBP R5 tables are retained as historical contract; R6 findings
-  record where R5 `PASS_LOCAL` / `CLOSED_LOCAL` claims were unsupported.
-- Control plane: AES `0.11.0` / AMBP `2026.12.22-r12`; CKRS `0.6.0` explicit
-  readback; local FDE/compiler contracts remain local only.
-- Canonical repo/branch: `https://github.com/shw097-team/APGGE`, `main`.
-- Immutable prior releases: `v0.2.0`, `v0.1.1`, `v0.1.0` and all published
-  `v0.2.1`-`v0.3.0` iteration tags/releases/assets plus archived `AMBP/r1..r4`
-  must never be moved or overwritten.
-- Boundary: local `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
-  `formal_qualification=false`, `host_authenticity_verified=false`,
-  `can_accept_mission=false`.
+原始規劃方向正確：External-First、Three.js/TS/Vite、Greenware/Blender/Material Maker/LYGIA/ThreeNative 候選、M1 professional scene stop-loss、A/B/C 三層 benchmark、Reference/Target/Golden 分離、盲審、Code-Native ≠ Code-Only Art。0.2.8 低美術／低可玩性的主因是施工順序偏離：**M1 沒有真正停止後續、External-First 降成 adapter-first、proxy metrics 被當品質、short smoke 被當完整玩法、AES 控制面被用成收據合規而不是產品否決權**。
 
-## R6 verdict in one paragraph
+## 本 session 已完成
 
-R5 delivered real playable Web games and useful local tests, but the R6 four-lane
-audit proved that its full-scope/formal acceptance claim was not supported:
-Benchmark B was a new action-defense prototype rather than the CNPGP Windforge
-legacy remake; Benchmark C was a self-simulated holdout with a tracked key and
-plaintext spec; R5 created only 40 PG runtime world objects and ignored
-Material/Production PG specs; engine audio used `Math.random()`; and R5's
-verifier trusted self-reported JSON. R6 repairs the locally-fixable defects and
-does **not** conceal the remaining Owner/external gates.
+- 五路並行稽核／研究：A1 產品美術玩法、A2 原始意圖需求、A3 AES/AES-CKRS 控制面、A4 驗收證據、A5 2026-11-01 後外部研究；Main 另派 R1 紅隊審查並完成 disposition。
+- 產品主報告：`deliverables/APGGE-R58-ART-PLAYABILITY-RCA.md`。
+- 全棧治理／milestone 方案：`deliverables/APGGE-R58-FULLSTACK-REMEDY.md`。
+- 驗收契約（含 M0、絕對 M1 rubric、M2/M3A/M3B 防止 short-smoke／palette-only、truth migration、asset manifest baseline）：
+  `workstreams/loop-r58/R58-ACCEPTANCE-CONTRACT.json`。
+- External dependency register：`workstreams/loop-r58/R58-EXTERNAL-DEPENDENCY-REGISTER.tsv`；
+  work packages：`workstreams/loop-r58/R58-WORK-PACKAGES.tsv`。
+- CKRS 0.7.0：brief → JIT O0–O8 `COMPLETE`；strict report audit `ok=true`；
+  evidence-verify `LIMITED`（Owner 規劃語料單一 origin）；query summary、delivery manifest（34 files）與 manifest verify 全部完成。
+- R58 harness：`workstreams/loop-r58/verify_r58_harness.py --require-complete`
+  → `ok=true`、11/11 tasks DONE、CKRS JIT COMPLETE（`evidence/loop/r58/harness-verify.json`）。
+- Secret history scan：CLEAN（`evidence/loop/r58/secret-scan-history-post.json`）；`verify_claims.py`、`verify_r6.py`、`verify_rights.py` 在基線仍為本地綠燈。
 
-## R6 locally-fixed items
+## 下一步（新 session 直接從這裡接）
 
-- True 60/60 PG runtime consumption: 60 live THREE objects, 10 per group, zero
-  anchor-only; Material meshes bind real materials/maps; Production creates
-  InstancedMesh/LOD/frustum/DataTexture/cache/deterministic/review/capture/
-  regression/profile objects.
-- Determinism: seeded audio noise, engine+games lint, determinism test, P08
-  product mutation.
-- Save invariants: Holdout/Sealed/Windforge fail-closed semantic validation and
-  invalid corpora; 44 unit tests pass.
-- Lifecycle: camera resize aspect tracking; Sealed R/M after end; Sealed rest
-  action (+4 stability, 1 AP).
-- Evidence/oracle: R6 pre-capture target freeze; raw PNG decode/metric
-  recomputation; candidate captures separated and marked non-independent.
-- Secret/CI: secret scan `--history`, deny-file negative fixture, CI diff drift
-  check. v0.2.7's Linux CI failed `r6.evidence_index.exact` because
-  `EVIDENCE-INDEX.tsv` hashed Windows CRLF working-tree bytes; v0.2.8 makes
-  the builder/verifier hash canonical LF bytes and rebuilds the index. The
-  immutable v0.2.7 tag/release is preserved with its failed CI runs recorded
-  in `evidence/release/v0.2.7/ci-failure.json`.
-- Benchmark truth: A instrumented real-keyboard journey with all mutator counts
-  zero; B legacy-parity Godot scene with 40/40 WF cases + scene boot for both
-  art profiles; C key removed/quarantined, builder requires external custodian
-  inputs, audit says `sealed=false`; C production browser route now passes with
-  real keyboard/HUD input (win turn 12/26, 47 key events, rest +4 x2 restoring
-  stability 100 after -8 hazard, HUD save/restart/load, R replay, 0 exposed
-  mutators) while external custody stays open.
-- Remote governance: GitHub branch protection on `main` is active with required
-  status checks `APGGE local structural validation (R6 hardening)` and
-  `APGGE local structural gate`, `strict=true`, force pushes/deletions disabled,
-  admin bypass retained (`enforce_admins=false`).
-- Real rights tool receipts: installed `OSV-Scanner 2.8.0` (`osv-scalibr
-  0.5.4`) online scan of `package-lock.json` reports 95 packages scanned, 0
-  packages with vulnerabilities, exit 0; installed `REUSE 6.3.0`
-  (`python -m reuse lint --json`) reports compliant=true, exit 0, every scanned
-  file with copyright/licensing info. Raw outputs + canonical-LF digest-bound
-  summaries live under `evidence/loop/r6/osv-online-*` and
-  `evidence/loop/r6/reuse-lint*`; `verify_rights.py` and `verify_r6.py`
-  validate them. Not claimed as legal opinion or continuous guarantee.
+1. **R58-0 Owner Decision Gate：** Owner 逐一簽 `workstreams/loop-r58/R58-OWNER-DECISIONS.md` 的 OD-01..10；未簽項目一律 HOLD。同步建立 `docs/R58/INTENT-CONTRACT.json`、`PG-REQUIRED-NA-TRIAGE.tsv`、`ART-CONTRACT.json`、`PROVIDER-AND-RIGHTS-POLICY.md`。
+2. **先做 M0 阻塞修補：** 重算 13 個 GLB 容器：實際 17,704 triangles，manifest 寫 13,868，Blender tower 實際 3,836 卻記 0；修正 `ASSET-MANIFEST.json` 並對 mismatch fail-closed。不要直接進 M1。
+3. **Truth migration：** 封存 R5 `AMBP/acceptance` 全綠表；quarantine 173 個 R6 provisional pass 與錯分類 `AC-BENCH-A/B`；只有 per-case raw artifact + immutable obligation matrix 重推導的 R58 truth 才能當 current truth。
+4. **M1 Art Vertical Slice（2 週）：** 只做 Breakwater 一個工業主場景、5–8 個具名 asset family；Blender／Material Maker／LYGIA（或通過 TRC 的候選）actual consume；3 位合格 non-maker blind reviewers、5-point absolute rubric 各軸 median >=4、無 critical defect；與舊版 pairwise 只做診斷。M1 FAIL 即 STOP M2–M5。
+5. **M2 完整玩法（3 週）：** 同一款 Breakwater 擴成 10–20 分鐘三區任務鏈、資源／升級／敵人／boss 或 extraction、失敗／重試／讀寫存檔／replay、音訊／動畫／game feel；5 位非施工 playtester、5/5 完成完整 journey、至少 4/5 在 600–1200 秒；fun/clarity/control/presentation 分軸門檻不過就 HOLD。
+6. **M3 Benchmark：** A 完整 600–1200s trace；B 保持 40/40 legacy 並做 3 zone art、具名 actor、NPR/PBR、動畫 VFX/UI、old/new paired review（禁止 palette-only）；C 只可經外部 custodian freeze/reveal，agent 不自簽。
+7. **控制面：** 先完成 `evidence/loop/r58/toolchain/TOOLCHAIN-LOCK.json` 的 release 身分決策；AES 1.0.0/r14 要補 r14 registry、plugin-dist runtime 版本一致與自身 loop 成功，CKRS 0.7.0 要 commit/tag 後才可稱 released。新工具導入一律 SBB → TRC。
 
-## Reproduce / verify
+## 可重播驗證
 
 ```powershell
-npm ci
-npm run build
+# R58 research / harness
+python -B workstreams\\loop-r58\\verify_r58_harness.py --root . --require-complete --out evidence\\loop\\r58\\harness-verify.json
+# 本地歷史基線（目前仍應綠）
 npm run test:unit
-npm run test:e2e
-node scripts\build_pg_consumption_r6.mjs
-python -B scripts\verify_ambp.py --root . --out evidence\loop\r6\verify-ambp-r5.json
-python -B scripts\verify_r6.py --root . --out evidence\loop\r6\verify-r6.json
-python -B scripts\test_product_mutations.py --root . --out evidence\loop\r6\product-mutations.json
-python -B scripts\verify_claims.py
-python -B scripts\verify_rights.py
-python -B scripts\secret_scan.py --root . --history --out evidence\loop\r6\secret-scan-history.json
-python -B scripts\build_visual_oracle_r6.py
-python -B scripts\build_manifest.py --root . --out DELIVERY-MANIFEST.json --verify
+python -B scripts\\verify_r6.py --root . --out evidence\\loop\\r58\\verify-r6-post.json
+python -B scripts\\verify_claims.py
+python -B scripts\\verify_rights.py
+python -B scripts\\secret_scan.py --root . --history --out evidence\\loop\\r58\\secret-scan-history-post.json
+# 交付 manifest（commit 前重建後驗證）
+python -B scripts\\build_manifest.py --root . --out DELIVERY-MANIFEST.json
+python -B scripts\\build_manifest.py --root . --out DELIVERY-MANIFEST.json --verify
 ```
 
-Hardware GTX 1080 ANGLE/D3D11 local capture/journey:
+## Remote / provenance
 
-```powershell
-node scripts\run_r6_capture.mjs
-python -B scripts\build_visual_oracle_r6.py
-node scripts\run_r6_journey.mjs
-node scripts\run_r6_sealed_journey.mjs
-```
-
-## Remaining open gates (not PASS, not HOLD-hidden)
-
-See `AMBP/r6/EXTERNAL-GATES.md`: independent blind visual/semantic review;
-external oracle anchor; authentic AES FSAR/trusted-runner/Mission Gate;
-external Benchmark C custodian; paired old/new human art review for Benchmark B;
-600-1200s Benchmark A journey; formal closure of the externally gated/partial
-raw cases (local 207-case records + exact gate union/evidence index are already
-rebuilt and digest-bound: 173 local structural pass, 3 local partial, 28
-external gate open, 3 external custody open); Owner GDD 60-PG required/N-A and
-provider triage. (Online OSV/REUSE is now closed by real tool receipts; external
-legal opinion/store remains optional nonblocking not claimed.)
-
-## Multi-subagent parallel execution
-
-The active thread GOAL already mandates 多子代理; the R6 operational GOAL-CARD
-(`orchestration/loop-r6/GOAL-CARD.json`), PLAN, task list, DAG and JIT routing
-explicitly require **多子代理並行協作**. Main launched four parallel subagent
-lanes concurrently via `multi_agent_v1__spawn_agent`:
-
-- A1 product/runtime audit → `workstreams/loop-r6/A1-product-runtime-audit.md`
-- A2 toolchain/governance audit → `workstreams/loop-r6/A2-toolchain-governance-audit.md`
-- A3 acceptance/oracle audit → `workstreams/loop-r6/A3-acceptance-oracle-audit.md`
-- A4 source drift audit → `workstreams/loop-r6/A4-source-drift-audit.md`
-
-Main integrated the lanes in `workstreams/loop-r6/CONSOLIDATED.md` and remained
-the single canonical writer.
-
-## Remote readback
-
-- Current release: **v0.3.0** at release commit
-  `d815803fbdefef80da62ef976fc018e65bd138a2`; GitHub Release id `494801755`
-  at `https://github.com/shw097-team/APGGE/releases/tag/v0.3.0`.
-- Assets uploaded and SHA-256 matched local deliverables:
-  `apgge-0.3.0-web.zip`, `apgge-0.3.0-source.zip`, `apgge-0.3.0-evidence.zip`,
-  `SHA256SUMS.txt` (`assets_match_local_sha256=true`).
-- GitHub Actions on release commit: runs `51368904032` and `51368909250`
-  both success. Remote `main` matched the release commit at readback.
-- Historical releases `v0.2.1`-`v0.2.9` are immutable; `v0.2.6` was the last
-  earlier green release and `v0.2.7` remains published with its Linux CI
-  failure explicitly recorded in `evidence/release/v0.2.7/ci-failure.json`
-  (tag object `170150f2a7ca267aa196574ae76db2224e8958b9`, peeled commit
-  `8483735d848cd772f2c32b8aa0bd2aaaef2f5971`, release id `494708508`;
-  historical tag refs preserved, fixed in `v0.2.8`; `v0.2.8` remains green
-  and immutable at release id `494734000`; `v0.2.9` remains green/immutable at
-  release id `494770063`; `v0.3.0` is the current release).
-- Remote branch protection is **active** (`protection_enabled=true`): required
-  checks `APGGE local structural validation (R6 hardening)` and
-  `APGGE local structural gate`, strict=true, force pushes/deletions disabled,
-  admin bypass kept (EXT-08 closed as remote protection active).
-- Full readback: `evidence/loop/r6/remote-readback.json` and
-  `evidence/release/v0.3.0/readback.json`; an evidence-only commit may advance
-  `main` without moving tag `v0.3.0`.
-- Historical CI drift-fix iterations: `v0.2.1`/`v0.2.2`/`v0.2.3` and the
-  `v0.2.7` Linux-CI failure remain immutable historical tags/releases;
-  `v0.3.0` is the current R6 release.
-
-## Promotion and local hygiene status
-
-- **Promoted to main / designated workspace:** all v0.2.5–v0.3.0 deliverables
-  (`dist/`, `deliverables/apgge-0.3.0-*.zip`, `DELIVERY-MANIFEST.json`,
-  `REUSE.toml`, `LICENSES/`, `evidence/loop/r6/*`, `AMBP/r6/*`,
-  `orchestration/loop-r6/*`, `workstreams/loop-r6/*`) are committed on `main`
-  and published; tags `v0.2.1`–`v0.3.0` and releases are on the remote.
-- **Correctly retained candidate layer (not promoted):**
-  `evidence/loop/r6/candidate-captures/` holds candidate visual captures and is
-  explicitly marked `independent_visual_acceptance=false` / not acceptance
-  golden; `benchmarks/sealed-holdout/custodian/` key material remains absent/
-  quarantined outside the repo; `evidence/loop/r6/benchmark-b-audit.json` is a
-  historical superseded audit kept as evidence, not current truth.
-- **Hygiene completed:** temporary OSV/REUSE diagnostic files
-  (`osv-online-info.txt`, `osv-online-raw.json`, `osv-online-stderr.txt`,
-  `reuse-lint-stderr.txt`) were removed; authoritative raw outputs are
-  `evidence/loop/r6/osv-online-scan.json` and
-  `evidence/loop/r6/reuse-lint-raw.json` with digest-bound summaries.
-  Pre-existing external uncommitted edit to `APGGE_0.2.5_一鍵啟動.html` is
-  preserved untouched and excluded from all release commits.
+- Repository: `https://github.com/shw097-team/APGGE`，branch `main`；tag `v0.3.0` 與歷史 `v0.1.0..v0.3.0` 全部不可動。
+- 本 session 遠端 readback 與 commit SHA 記錄在 `evidence/loop/r58/remote-readback.json`（由 docs readback commit 更新）。
+- 舊 v0.3.0 / R6 的原始 HANDOFF 已在 git 歷史 `6e95cea`，本檔保留其產品基線並新增 R58 continuation contract。

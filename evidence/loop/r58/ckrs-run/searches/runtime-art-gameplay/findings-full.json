@@ -1,0 +1,2960 @@
+{
+  "schema_version": 1,
+  "kind": "QueryFindingsFull",
+  "query": "procedural",
+  "findings_total": 246,
+  "findings": [
+    {
+      "excerpt": "因此 APGGE 目前主要仍是一套自行以 Three.js 實作程序化圖形的原型，而不是藍圖規劃的 **External-First、成熟工具驅動、Agentic Procedural Asset Production** 完整體系。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 255,
+        "column": 163
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "> **Agentic Procedural Graphics Game Engine × Agentic Engineering Stack**  ",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 3,
+        "column": 13
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| W1 | [Meow Solo Saltline 技術文 FAQ](https://www.meowsolo.com/blog/saltline-threejs-fps-procedural-assets)（11 月）；[ThreeNative Saltline game facts](https://threenative.com/games/saltline/) | A 作者自述 Three.js r180/WebGL2、runtime generated、bake/cache；B 不同站列為 Three.js 遊戲但不能獨立核證所有資產來源；完整技術/品質主張 UNVERIFIED | 新作品使用相同類型的圖形方法，非複製遊戲；WP04/17 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 107,
+        "column": 94
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "  D --> P[Procedural Graphics / Asset Pipeline]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 137,
+        "column": 11
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| procedural-graphics | Art contract/PG need→recipe+seed+GLB/material maps，使用外部算法而非重新造 kernel | geometry/visual/provenance 不合 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 157,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| procedural geometry | Greenware 0.1.5（候選 P0） | Blender Geometry Nodes/Rig（R P0）；Kiln（donor P1）、threejs-generator（P1）、GeoMeshy（P2） | pin wheel/tree/lock、compare contact sheets、seed change、bake/import、runtime consumption |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 174,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PBR | Material Maker（P0） | Blender nodes；Procedural Texture Lab/drusniel（P1） | reusable .ptex/node source、color space、maps、render sample 同圖 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 176,
+        "column": 50
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "  skills/{apgge,game-design,procedural-graphics,technical-art,gameplay-programming,audio-ui-game-feel,asset-pipeline,game-qa,autonomous-refinement}/SKILL.md",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 386,
+        "column": 29
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "skills/procedural-graphics/SKILL.md\tADD\tWP02\trecipes\tN0 §5\tMED\tNOT_RUN",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 849,
+        "column": 8
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG16 | Wear & Weathering | Procedural Masks | N0 L6424 | NOT_RUN |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 923,
+        "column": 30
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG47 | Procedural Motion | Code Recipes | N0 L6470 | NOT_RUN |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 954,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "- L1024–1267：Code-Native Procedural Game Production",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 1518,
+        "column": 30
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "- L9517–9574：五、正式重構方向：Procedural Graphics Foundation（PGF）",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 1811,
+        "column": 45
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "本次建議不再以 Procedural Geometry-first 作為所有美術資產的預設生產方法，而是改採：",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 703,
+        "column": 23
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| `cnpgp-procedural-assets` | 混合式生成、ComfyUI、Image-to-3D、投影及 SBB |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 1315,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "[![Let’s Learn Godot 4 by Making a Procedurally Generated Maze Game — Part 2: Player Setup & Movement💣 | by Christine Coomans | Medium](https://images.openai.com/static-rsc-4/t4Mo3Nj2sr02x_RN7-NkDIqDKqKD_dUP-hNMXcLC6EcasgV8dNqoZ5Gi84yCz9Ww2im3B5-Nz6BiAnAiE1XjXcIVMEYuE3a74il4leb9QL8qdhmvJYvAHkBCYWNeGRsN9hUaYUtW6YP1JTgTZ664_NH8ZJJF1En1RjNHGTECphIRwb9rk-4aQiFJ01Fkx-hH?purpose=fullsize)](https://christinec-dev.medium.com/lets-learn-godot-4-by-making-a-procedurally-generated-maze-game-part-2-player-setup-6ce4ceae8b10)",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 2035,
+        "column": 38
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| `cnpgp-procedural-assets` | 完整素材套件、Kitbash、Retexture、Provider 路由 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 2732,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "這七項責任可以全部整合至現有 `cnpgp-procedural-assets`、`cnpgp-experience` 與 `cnpgp-observatory-qa`，不需要新增七個外掛。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 3261,
+        "column": 51
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| `cnpgp-procedural-assets` | GPT 原生生成、圖片准入、資產改造 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 3688,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| [github.com](https://github.com/wakeofluna/godot-procedural-textures?utm_source=chatgpt.com) | 程序化紋理組合 | P1 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 4452,
+        "column": 52
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "GDQuest 已提供大量 Shader 與可執行 Demo，但 Godot 4 移植仍有版本注意事項；TerraVis 則提供現成圖像一致性評估實作及多種圖像指標。\\[[GitHub - gdquest-demos/godot-shaders: A large library of free and open-source shaders for the Godot game engine. Here, you'll get 2D and 3D shaders with playable demos.](https://github.com/gdquest-demos/godot-shaders?utm_source=chatgpt.com); [GitHub - ShyFoo/TerraVis: \\[NeurIPS 2026\\] Official code for TerraVis: Towards Evaluation of World-Grounded Visual Consistency in Text-to-Image Generation via MLLM Workflows. Also includes other widely used text-to-image evaluation metrics.](https://github.com/ShyFoo/TerraVis?utm_source=chatgpt.com); [MMRB2/evaluate/generate\\_judgements/evaluator\\_apis/llm\\_judges/evaluation\\_prompts.py at main · facebookresearch/MMRB2](https://github.com/facebookresearch/MMRB2/blob/",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 4460,
+        "column": 1179
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| `cnpgp-procedural-assets` | 基礎美術能力及候選 Code |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 5084,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| AVD04 | Visual-to-Code | Procedural Assets |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 6018,
+        "column": 28
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| AVD06 | 基礎能力及候選 Code | Procedural Assets |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 6020,
+        "column": 40
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| `skills/cnpgp-procedural-assets/` | 混合資產生產 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 6399,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| [meowsolo.com](https://www.meowsolo.com/blog/saltline-threejs-fps-procedural-assets?utm_source=chatgpt.com) | 渲染及資產架構 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 6779,
+        "column": 69
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "來源：[github.com](https://github.com/TholeG/saltline-field-archive/blob/main/README.md?utm_source=chatgpt.com)，本輪讀取 Blob SHA `87b9c11eebb9ab4b94dd62de74867be299693086`。\\[[GitHub - TholeG/saltline-field-archive: Procedural 3D geometry, mathematical formulas and synthesized sound from Saltline / Claude Fable 5.2. Trilingual Three.js and Web Audio catalog with WAV export.](https://github.com/TholeG/saltline-field-archive?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 6834,
+        "column": 228
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "[meowsolo.com](https://www.meowsolo.com/blog/saltline-threejs-fps-procedural-assets?utm_source=chatgpt.com)",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 6840,
+        "column": 67
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "這份資料完全符合本輪要求的時間範圍，並且直接提供 CNPGP 所缺少的程序化美術技術細節。\\[[Procedural game assets in Three.js](https://www.meowsolo.com/blog/saltline-threejs-fps-procedural-assets?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 6847,
+        "column": 125
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "## 4.1 程序化幾何：Procedural Modeling",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 6871,
+        "column": 26
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "## 4.2 程序化材質：Procedural PBR Material Synthesis",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 6901,
+        "column": 26
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "因此 CNPGP 應研究的是 **Procedural Asset Compilation＋Runtime Generation**，而不是要求所有資產都在每個 Frame 即時計算。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 6984,
+        "column": 32
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| 程序化內容生成 | Procedural Content Generation | 世界及內容 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7194,
+        "column": 27
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| 程序化建模 | Procedural Modeling | 角色及物件 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7195,
+        "column": 21
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| 程序化材質合成 | Procedural Material Synthesis | 表面美術 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7197,
+        "column": 27
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| 程序化紋理 | Procedural Texture Generation | 紋理細節 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7198,
+        "column": 21
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| 程序化動畫 | Procedural Animation | 動態表現 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7203,
+        "column": 21
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "其中最值得補入 CNPGP 的方法論，是 **Technical Art × Procedural Graphics × Demoscene Engineering**。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7208,
+        "column": 67
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "MIT · Godot · GLSL · Procedural PBR",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7254,
+        "column": 25
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "本輪搜尋快照顯示 GitHub 約 6,600 Stars，但這是累積熱度，不是近兩個月新增熱度。\\[[GitHub - RodZill4/material-maker: A procedural textures authoring and 3D model painting tool based on the Godot game engine](https://github.com/RodZill4/material-maker?utm_source=chatgpt.com); [Material Maker](https://www.materialmaker.org/?utm_source=chatgpt.com); [GitHub](https://github.com/RodZill4/material-maker?ref=winstall&utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7269,
+        "column": 147
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "  → Procedural Texture Generation",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7280,
+        "column": 7
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "官方文件已確認 `ArrayMesh` 與 `SurfaceTool` 支援直接由程式碼生成幾何。\\[[Using the SurfaceTool](https://docs.godotengine.org/en/stable/tutorials/3d/procedural_geometry/surfacetool.html?utm_source=chatgpt.com); [ArrayMesh](https://docs.godotengine.org/en/stable/classes/class_arraymesh.html?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7326,
+        "column": 170
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "GitHub 的 Procedural Graphics 主題索引中，還找到 2026 年 11 月 3 日更新的相關專案：",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7386,
+        "column": 12
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "來源：[github.com](https://github.com/topics/procedural-graphics?utm_source=chatgpt.com)。\\[[procedural-graphics · GitHub Topics](https://github.com/topics/procedural-graphics?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7394,
+        "column": 49
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| **Procedural Web 3D** | Three.js | Saltline 技術重建、快速視覺實驗、Web 遊戲 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7424,
+        "column": 5
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| **Procedural Native 3D** | Godot | 完整遊戲生產、複雜 Runtime、Steam |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7425,
+        "column": 5
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "應優先恢復及強化 Procedural Web 3D，直接研究 Saltline 的圖形技術。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7429,
+        "column": 26
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "## AAF-CN Procedural Graphics",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7457,
+        "column": 11
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "建議將其定位為現有 AAF-CN 與 GPCR 下的 **Procedural Graphics Recipes**。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7523,
+        "column": 54
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG21 | Procedural Terrain | 地形 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7561,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG31 | Procedural IK | 程序化肢體 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7576,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG35 | Procedural Decals | 表面細節 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7580,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG36 | Procedural UI | 介面圖形 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7581,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "[![Scratched Worn Metal (Procedural) | FREE metal materials | BlenderKit](https://images.openai.com/static-rsc-4/po1s8nKJYs-LhIPBh6n8OHdsL132lq4e8Q1IJkqEIpBJW7R2hMPK8WHj_rrWBUDEmvSfhP7oNpzYdi2TZin9lyzRf7-pt-lf0zVfzMAsJcrY7iEZ6FHAzn9ee90jmnM7DSOE76DohFu3hQaFYEcpk4CjD2GJocW9WOUq4W-1nScqDD0QLwQq1oTZYWuMq_WX?purpose=fullsize)](https://www.blenderkit.com/asset-gallery-detail/e53134f9-d6ab-4e64-aed6-99085ebf8456/)",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7601,
+        "column": 26
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**Saltline Procedural Graphics Technical Reconstruction**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7641,
+        "column": 12
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Procedural Metal | 多通道材質生成 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7678,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Procedural Concrete | 多尺度紋理 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7679,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Procedural Tarp | 幾何變形 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7681,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Procedural Decal Atlas | 標示及表面細節 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7682,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Procedural Sky | 天空及環境光 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7683,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Procedural Animation | IK 及動態 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7686,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Hand-painted Procedural Texture | 程序化手繪紋理 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7774,
+        "column": 16
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**CNPGP Procedural Graphics Foundation Upgrade**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7786,
+        "column": 9
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| `skills/cnpgp-procedural-assets/` | 增加高階程序化圖形方法 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7816,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| `profiles/` | Procedural Web／Native Profile |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7821,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Fully procedural runtime | 核心美術資產不依賴外部預製圖片、Mesh 或音訊 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7875,
+        "column": 9
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "4. **Procedural Golden Scene**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 7898,
+        "column": 6
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**Procedural Graphics Foundation × Adaptive Visual Director**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 8380,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**主軸 A：Procedural Graphics Foundation**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 8956,
+        "column": 14
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "Archive 記錄的音效庫包含 79 種聲音及 136 種變體，並提供 WAV 匯出功能。\\[[GitHub - TholeG/saltline-field-archive: Procedural 3D geometry, mathematical formulas and synthesized sound from Saltline / Claude Fable 5.2. Trilingual Three.js and Web Audio catalog with WAV export.](https://github.com/TholeG/saltline-field-archive?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9290,
+        "column": 138
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "這個專案將原本的 Claude Artifact 恢復成可在本地運行、具有 `src`、`docs`、`scripts` 及 Vite 配置的工程結構。\\[[GitHub - realskyrin/fps3ademo-saltline: A locally runnable, modularized procedural Three.js FPS game](https://github.com/realskyrin/fps3ademo-saltline?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9300,
+        "column": 214
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "技術文章：[meowsolo.com](https://www.meowsolo.com/blog/saltline-threejs-fps-procedural-assets?utm_source=chatgpt.com)",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9308,
+        "column": 82
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "\\[[How Saltline, a Three.js FPS, generates every asset in code](https://www.meowsolo.com/blog/saltline-threejs-fps-procedural-assets?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9332,
+        "column": 116
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "其中包含家具、材質、環境光照及動畫等不同主題。\\[[GitHub - yapitw/nodevember: Procedural art for Nodevember: Blender Geometry Nodes pieces, each built from a Python script](https://github.com/yapitw/nodevember?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9373,
+        "column": 101
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "[ewer22.itch.io](https://ewer22.itch.io/procedural-surfaces-godot?utm_source=chatgpt.com)",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9410,
+        "column": 41
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "這個材質包採用程式碼生成圖案，不使用第三方圖片素材，允許用於商業及免費遊戲，但不允許重新銷售或分發材質包本身。價格為 US\\$4.99 起。\\[[Procedural Surfaces: Textureless Material Shaders for Godot 4 by Ewer22](https://ewer22.itch.io/procedural-surfaces-godot?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9412,
+        "column": 194
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "# 五、正式重構方向：Procedural Graphics Foundation（PGF）",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9517,
+        "column": 30
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**L3 - Procedural Visual Recipes**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9533,
+        "column": 8
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Build-time Procedural | 高細節模型、UV、Rig、材質烘焙 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9557,
+        "column": 14
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Load-time Procedural | 場景建構、物件變體、關卡初始化 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9558,
+        "column": 13
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Runtime Procedural | 天氣、動態材質、動畫、VFX |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9559,
+        "column": 11
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| GPU Procedural | Noise、表面細節、光照、粒子 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9560,
+        "column": 7
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Cached Procedural | 重複使用且生成成本較高的內容 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9561,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG60 | Procedural Recipe Reuse | AAF-CN、GPCR、AIKD |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9675,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "Godot 官方亦已提供 ArrayMesh、SurfaceTool、MeshDataTool、ImmediateMesh 等程序化幾何 API，沒有必要另建通用 Mesh Engine。\\[[godot-docs/tutorials/3d/procedural\\_geometry/index.rst at master · godotengine/godot-docs](https://github.com/godotengine/godot-docs/blob/master/tutorials/3d/procedural_geometry/index.rst?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9703,
+        "column": 172
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "Infinigen 的程序化自然世界研究早在 CVPR 2023 就已展示 Blender Geometry Nodes、Shader Nodes 與 Python 的強大組合能力。\\[[Infinite Photorealistic Worlds Using Procedural Generation](https://openaccess.thecvf.com/content/CVPR2023/papers/Raistrick_Infinite_Photorealistic_Worlds_Using_Procedural_Generation_CVPR_2023_paper.pdf?utm_source=chatgpt.com#page=4)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9719,
+        "column": 184
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Procedural Character | Rig、Mesh、材質、動畫 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9761,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| `cnpgp-procedural-assets` | PGF 算法、配方及資產家族 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9964,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "- `cnpgp-procedural-assets`：負責真正產生專業程序化圖形。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 9972,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "不同公開版本本身已有不同檔案大小：原始實驗常見報告約 1.4 MB，而 Field Archive 收錄的完整發布檔約 3.55 MB。兩者並非同一統計口徑。\\[[Saltline Game \\| Free Browser FPS by Claude Fable 5.2](https://saltline.games/?utm_source=chatgpt.com); [GitHub - TholeG/saltline-field-archive: Procedural 3D geometry, mathematical formulas and synthesized sound from Saltline / Claude Fable 5.2. Trilingual Three.js and Web Audio catalog with WAV export.](https://github.com/TholeG/saltline-field-archive?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+        "line": 10027,
+        "column": 326
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**核心研究領域：Code-Native Procedural Graphics、Procedural Asset Generation、Procedural World Building、Real-Time Rendering、Visual Quality Assurance**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 58,
+        "column": 36
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Procedural Content Generation（PCG） | 生成地形、關卡、世界配置 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 72,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Procedural Asset Generation（PAG） | 生成具象模型、建築、植被、材質及動畫 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 73,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Procedural Graphics（PG） | 生成最終呈現在玩家眼前的圖形與視覺效果 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 74,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "2026 年 11 月 9 日，Anthropic 工程師 Felix Rieseberg 公開了以 Claude Fable 5.2 製作《Saltline》的實驗成果。11 月 10 日及 13 日的媒體報導，以及 11 月 11 日的第三方程式碼逆向分析，提供了具體的技術研究材料。\\[[Saltline is a playable FPS created by Anthropic's Fable 5.2 in 8 hours](https://www.tweaktown.com/news/114611/saltline-is-a-playable-fps-created-by-anthropics-fable-5-2-in-8-hours/index.html?utm_source=chatgpt.com); [ASCII.jp：Fable 5.2凄すぎ！　コードだけで本格3Dゲームを生成、容量はわずか1.4MB](https://ascii.jp/elem/000/004/451/4451507/?utm_source=chatgpt.com); [How Saltline, a Three.js FPS, generates every asset in code](https://www.meowsolo.com/blog/saltline-threejs-fps-procedural-assets?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 97,
+        "column": 773
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "該專案提供互動式模型預覽、Seed 調整、Wireframe 檢視、原始函數定位、數學公式及音效試聽等能力。\\[[GitHub - TholeG/saltline-field-archive: Procedural 3D geometry, mathematical formulas and synthesized sound from Saltline / Claude Fable 5.2. Trilingual Three.js and Web Audio catalog with WAV export.](https://github.com/TholeG/saltline-field-archive?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 178,
+        "column": 176
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**2026-11-11：[meowsolo.com](https://www.meowsolo.com/blog/saltline-threejs-fps-procedural-assets?utm_source=chatgpt.com)**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 188,
+        "column": 82
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "這些是第三方分析者的測量結果，不是本輪自行執行遊戲取得的數據。\\[[How Saltline, a Three.js FPS, generates every asset in code](https://www.meowsolo.com/blog/saltline-threejs-fps-procedural-assets?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 204,
+        "column": 209
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "Three.js Runtime × Procedural Asset Library",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 224,
+        "column": 21
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "Saltline 的技術分析顯示，其使用了 29 個程序化貼圖家族、48 個材質預設，以及 GPU 貼圖烘焙與多重材質通道。這正是它與只使用單一顏色 Shader 的工程原型存在巨大差異的原因之一。\\[[Procedural game assets in Three.js](https://www.meowsolo.com/blog/saltline-threejs-fps-procedural-assets?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 409,
+        "column": 243
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "CNPGP 應採用 **Designed Procedural World（設計導向程序化世界）**：",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 475,
+        "column": 28
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Procedural Sky | 天空、太陽、雲層 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 533,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Procedural Animation | 機械、植被、環境運動 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 561,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "interface ProceduralAssetRecipe {",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 1032,
+        "column": 11
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "interface ProceduralSurface {",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 1065,
+        "column": 11
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "PGF - Procedural Graphics Foundation",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 1450,
+        "column": 7
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "適合用來建立 CNPGP 的圖形技術能力清單，以及對應的驗收場景。\\[[How Saltline, a Three.js FPS, generates every asset in code](https://www.meowsolo.com/blog/saltline-threejs-fps-procedural-assets?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 1608,
+        "column": 201
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "[meowsolo.com](https://www.meowsolo.com/blog/saltline-threejs-fps-procedural-assets?utm_source=chatgpt.com)",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 1609,
+        "column": 67
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "- [meowsolo.com](https://www.meowsolo.com/blog/saltline-threejs-fps-procedural-assets?utm_source=chatgpt.com)",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 1872,
+        "column": 69
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "[meowsolo.com](https://www.meowsolo.com/blog/saltline-threejs-fps-procedural-assets?utm_source=chatgpt.com)（2026-11-11）已經提供相當深入的程序化圖形實作分析。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3079,
+        "column": 67
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "第三方拆解記錄顯示，其高畫質設定下的 1600×900 標題場景約有 307 draw calls、187 萬三角面、137 張紋理與 107 個 Shader programs；場景包含 298 個道具及 96 個圖集標籤。這些是外部研究者的觀測結果，不是本輪自行量測的數據。\\[[How Saltline, a Three.js FPS, generates every asset in code](https://www.meowsolo.com/blog/saltline-threejs-fps-procedural-assets?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3089,
+        "column": 408
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "### 3.4 Procedural Texture Lab：Runtime 程序化材質候選",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3160,
+        "column": 9
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "[![There is a new FREE procedural node texture material editor with tons of CC PBR materials ;) | GameDev.net](https://images.openai.com/static-rsc-4/EBOtpALbo2kcLnaHSi2duzBvU6EbZhmq1L7bcC3PEq1VP9kFBzO8xJpDxIGrOZqwutjU36pSxLAnZ5y6SW61GBDq5N5G16XDjGsqUOCti7iFkrASZVfTY3Ufo053FA2olYISUKD-v_YI_nAqIBTco2eHmfxpnQirWxzy6GOPXbvfR5Ktd2-YnMnCRpxwzXDb?purpose=fullsize)](https://gamedev.net/forums/topic/720069-there-is-a-new-free-procedural-node-texture-material-editor-with-tons-of-cc-pbr-materials/)",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3162,
+        "column": 24
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**Procedural Texture Lab（PTL）**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3164,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "[github.com](https://github.com/danielsobrado/drusniel-procedural-textures?utm_source=chatgpt.com)",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3166,
+        "column": 56
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "PTL 已提供 Three.js 材質整合、WebGPU／WebGL 後端、分層程序化表面、材質配方、烘焙與匯出能力。其 `.ptl.json` 配方形式尤其適合 Agent 直接修改。\\[[GitHub - danielsobrado/drusniel-procedural-textures: Material laboratory for building layered procedural textures](https://github.com/danielsobrado/drusniel-procedural-textures?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3170,
+        "column": 223
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| ThreeNative Procedural Assets | 現成環境與建築生成器 | P0 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3278,
+        "column": 15
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "對於複雜建築，外部已有將 Blender Geometry Nodes 移植至 TypeScript、使用 InstancedMesh 組裝建築的實作案例，例如 [github.com](https://github.com/achrefelouafi/BuildingGeneratorThreeJS?utm_source=chatgpt.com)。這種方法適合直接學習與改造，但其現行素材套件包含預製 GLB，不能直接算作純 Runtime 程序化生成。\\[[GitHub](https://github.com/achrefelouafi/BuildingGeneratorThreeJS?utm_source=chatgpt.com); [GitHub - achrefelouafi/ProceduralBuildingsThreeJS](https://github.com/achrefelouafi/ProceduralBuildingsThreeJS?utm_source=chatgpt.com); [GitHub](https://github.com/achrefelouafi/BasicProceduralBuilding?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3292,
+        "column": 490
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Procedural Texture Lab | Runtime 材質配方 | P1 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3304,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "MaterialCreator 已有即時 GPU 節點圖與 PBR 匯出能力，但目前公開版本為 v0.2，適合保留為新興工具候選，不應與 Material Maker 同時列為核心生產依賴。\\[[GitHub - Calla-Ji/materialcreator: A free, open-source, native node-based procedural material authoring tool in Rust.](https://github.com/Calla-Ji/materialcreator?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3310,
+        "column": 269
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "[![Infinite Lands: Node-Based Procedural World Generator](https://images.openai.com/static-rsc-4/WzEWznfl-HV70Jq8KLe8OnwniZVwPgw4PlumZltyT3YumReOiSADRtX-AD5ce2OoQ2RPQjz-OvYWNcMGa5Oo9h2xjPd6z_4GAnewbMSQJGhmIsK1mivofW6mz78PsZPlnj_pA9Qd839_enZOpLz_SP1QdCJIocEDm_SVjNyspwgMhDFIhiqOuoVhzempevhy?purpose=fullsize)](https://www.gameassetdeals.com/asset/276010/infinite-lands-node-based-procedural-world-generator)",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3415,
+        "column": 31
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**External-First Procedural Game Production Stack（EF-PGPS）**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3700,
+        "column": 18
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "│   ├── procedural-assets/",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 3778,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "其架構文件明確列出 `render`、`validation`、`geometry`、`requirements`、`qa`、`arena` 等模組。這些能力高度對應原文件 PGF L2-L4，以及 Verified Visual Capability 的多個欄位。\\[[GitHub - instruktlabs/kiln: Build and revise procedural 3D assets with your coding agent. Local MCP server, CLI and TypeScript engine with rendered review, editable source and GLB export.](https://github.com/instruktlabs/kiln?utm_source=chatgpt.com); [kiln/docs/architecture.md at main · instruktlabs/kiln](https://github.com/instruktlabs/kiln/blob/main/docs/architecture.md?utm_source=chatgpt.com); [kiln/docs/install.md at main · instruktlabs/kiln](https://github.com/instruktlabs/kiln/blob/main/docs/install.md?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 4337,
+        "column": 258
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "其專案資料聲稱有 200 多項程序化資產及 Agent 可搜尋能力，並提供遊戲 Starter Kits。效能與視覺優勢數據屬開發者自身報告，並非本輪獨立驗證。\\[[GitHub - ThreeNativeHQ/threenative-engine: ThreeNative — a small, vanilla-Three.js-first game framework for WebGPU games. Same source on web and native.](https://github.com/ThreeNativeHQ/threenative-engine/?utm_source=chatgpt.com); [@threenative/procedural-environment API](https://threenative.com/docs/api/procedural-environment/?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 4349,
+        "column": 442
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "此工具已提供可編輯 Three.js 程式、參數控制、視覺預覽、GLB 匯出、版本恢復，以及示範遊戲。其 Codex 連接仍標示為 experimental。\\[[GitHub - wearywas/threejs-generator: Generate editable Three.js assets from text, add procedural controls, and export to GLB.](https://github.com/wearywas/threejs-generator?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 4359,
+        "column": 259
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "  name: external_procedural_generator",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 4452,
+        "column": 18
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "- [meowsolo.com](https://www.meowsolo.com/blog/saltline-threejs-fps-procedural-assets?utm_source=chatgpt.com)。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 4757,
+        "column": 69
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**Agentic Game Development × Procedural Graphics × Autonomous Quality Improvement × End-to-End Game Delivery。**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 4857,
+        "column": 31
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Kiln | Agentic Procedural 3D Asset Generation | 程序化資產生成與審查 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 4882,
+        "column": 18
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Procedural Graphics | 程序化圖形 | 視覺生產核心 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5033,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Procedural Content Generation（PCG） | 程序化內容生成 | 世界、關卡、內容生成 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5034,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Procedural Modeling | 程序化建模 | 3D 模型生成 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5035,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Procedural Texturing | 程序化紋理生成 | 表面紋理生產 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5036,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "尤其要區分 PCG 與 Procedural Graphics：",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5054,
+        "column": 25
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "PCG 的範圍更廣，包含地圖、任務、規則、世界及內容；Procedural Graphics 則直接對應使用者最重視的模型、材質、光照、渲染與高品質畫面生產。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5056,
+        "column": 74
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "因此，**Procedural Graphics 應出現在新專案的主要名稱或正式技術副標題中。**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5058,
+        "column": 12
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "### Agentic Procedural Graphics Game Engine",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5066,
+        "column": 13
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "Procedural Graphics：核心圖形技術方向",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5074,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| **APGGE** | Agentic Procedural Graphics Game Engine | 最貼近使用者指定的引擎定位 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5082,
+        "column": 23
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| APGDE | Agentic Procedural Game Development Engine | 完整遊戲開發定位更強，但未突出 Graphics |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5083,
+        "column": 19
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| APGPE | Agentic Procedural Game Production Engine | 延續生產引擎概念 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5084,
+        "column": 19
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| APGDS | Agentic Procedural Game Development Stack | 技術定位精確，但產品引擎意象較弱 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5085,
+        "column": 19
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| APGSE | Agentic Procedural Game Synthesis Engine | 強調自動合成，較弱化工程與品質改善 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5086,
+        "column": 19
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**APGGE - Agentic Procedural Graphics Game Engine**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5090,
+        "column": 19
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "- 優先使用標準領域名稱，例如 `procedural-modeling`、`material-generation`、`playtesting`。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5106,
+        "column": 44
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "- 需要表達程序化性質時，加註 `procedural`。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5108,
+        "column": 44
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**02 - Procedural Graphics**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5210,
+        "column": 8
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "2026 年 11 月 11 日的 Saltline 技術拆解顯示，其以 Three.js r180、WebGL2 及 JavaScript 實現程式化幾何、GPU 材質生成、動態環境效果及合成音訊。\\[[How Saltline, a Three.js FPS, generates every asset in code](https://www.meowsolo.com/blog/saltline-threejs-fps-procedural-assets?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5274,
+        "column": 296
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| 程序化資產家族 | ThreeNative Procedural Environment |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5286,
+        "column": 39
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "本輪重新確認 Kiln 已具有 JavaScript 程序化資產生成、MCP、CLI、SDK、渲染審查及 GLB 匯出能力；其 2026 年 12 月 15 日 Roadmap 亦指出主要開發重心已移向 Greenware。\\[[GitHub - instruktlabs/kiln: Build and revise procedural 3D assets with your coding agent. Local MCP server, CLI and TypeScript engine with rendered review, editable source and GLB export.](https://github.com/instruktlabs/kiln?utm_source=chatgpt.com); [kiln/ROADMAP.md at main · instruktlabs/kiln](https://github.com/instruktlabs/kiln/blob/main/ROADMAP.md?utm_source=chatgpt.com)\\]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5300,
+        "column": 255
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PGF | Procedural Graphics | 抽取核心能力 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5362,
+        "column": 9
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PGF L3 | Procedural Recipes | 保留 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5363,
+        "column": 12
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| AAF-CN | Procedural Asset Pipeline | 重新實現 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5366,
+        "column": 12
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Verified Visual Capability | Validated Procedural Recipe | 保留准入條件 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5371,
+        "column": 42
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "│   ├── procedural-graphics/",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5545,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "## M2 - Procedural Graphics Production",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5613,
+        "column": 9
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "### Agentic Procedural Graphics Game Engine",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5744,
+        "column": 13
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "你必須整合本篇對話全部的「 鑑定、分析、評估、規劃 」，再進行「新世代產品架構提案 **APGGE × AES**  **Agentic Procedural Graphics Game Engine**   代理式程序化圖形遊戲引擎」的「研究分析 + 交叉比對 + 鑑定評估」，最後你必須提出完整展開、可執行的「**APGGE × AES**  代理式程序化圖形遊戲引擎」方案。\\",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5794,
+        "column": 149
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "**Agentic Procedural Graphics Game Engine**",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5850,
+        "column": 11
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| 圖形生產 | Code-Native Procedural Graphics |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5882,
+        "column": 30
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "[![Procedural Spaceship Generator | BlendAtlas](https://images.openai.com/static-rsc-4/Fstg0sHwu8vWRrePX_OY5mMOGcyPBzyneG95re3htPpkgkLYJIJANKKnKMz8CVXWcX8PnT8nT1BjrJnADDVy54lTHSO0HX5F4tYlkX0KNRo_VA87gp2xXY4Cbs8GoEOpNvzVdTQ5s_djoUqhP_eFPN-RDx9nY_EP5m3xn5ssCQSD6D-Zm-HTbE9AsUweFAzi?purpose=fullsize)](https://blendatlas.com/products/spaceship-generator)",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5936,
+        "column": 4
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "Agent-oriented Procedural 3D Asset Production",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5940,
+        "column": 16
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "[![Procedural Spaceship Generator | BlendAtlas](https://images.openai.com/static-rsc-4/Fstg0sHwu8vWRrePX_OY5mMOGcyPBzyneG95re3htPpkgkLYJIJANKKnKMz8CVXWcX8PnT8nT1BjrJnADDVy54lTHSO0HX5F4tYlkX0KNRo_VA87gp2xXY4Cbs8GoEOpNvzVdTQ5s_djoUqhP_eFPN-RDx9nY_EP5m3xn5ssCQSD6D-Zm-HTbE9AsUweFAzi?purpose=fullsize)](https://blendatlas.com/products/spaceship-generator)",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 5965,
+        "column": 4
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "- [meowsolo.com](https://www.meowsolo.com/blog/saltline-threejs-fps-procedural-assets?utm_source=chatgpt.com)",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6052,
+        "column": 69
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| [github.com](https://github.com/danielsobrado/drusniel-procedural-textures?utm_source=chatgpt.com) | 參數化 PBR 紋理工作台 | P1 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6098,
+        "column": 58
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Full Name | Agentic Procedural Graphics Game Engine |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6258,
+        "column": 23
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "Procedural Recipes",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6293,
+        "column": 1
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| `procedural-graphics` | 幾何、材質、世界、Shader | 可執行圖形配方 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6339,
+        "column": 4
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Procedural Graphics | 美術目標、資產需求 | Greenware、Blender、Three.js | 生成失敗、結構不合格 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6354,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "### A. Procedural Geometry &amp; Modeling",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6400,
+        "column": 8
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "### B. Procedural Materials &amp; Textures",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6415,
+        "column": 8
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG16 | Wear &amp; Weathering | Procedural Masks |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6424,
+        "column": 34
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "### C. Procedural World &amp; Environment",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6430,
+        "column": 8
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG47 | Procedural Motion | Code Recipes |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6470,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| Procedural Decals | 原創警示標籤、文字、編號 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6503,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "Asset Specification → Existing Recipe Search → Procedural Authoring → Multi-view Review → Structural Validation → Runtime Export → In-game Verification → Validated Asset Library。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6544,
+        "column": 52
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "## 7.3 Procedural Recipe Contract",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6613,
+        "column": 8
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "category: procedural-modeling",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 6621,
+        "column": 11
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "│   ├── procedural-graphics/",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 7312,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "Keep procedural source, parameters, seeds and provenance.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 7521,
+        "column": 6
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "├── Procedural Recipes/",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 7665,
+        "column": 11
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "### Agentic Procedural Graphics Game Engine",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 7734,
+        "column": 13
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "尤其本輪發現 Greenware 已開始提供相當完整的 Agentic Procedural Asset Production 能力，更加支持 External-First 路線。APGGE 應集中於外部工具尚未完整解決的遊戲領域整合、自主品質改善及端到端交付，而非重複建立這些工具已提供的功能。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_討論.md",
+        "line": 7762,
+        "column": 69
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "- `evidence/loop/r5/{oracle-freeze,visual-oracle,gpu-profile,benchmark-a,benchmark-b,benchmark-c,procedural-assets,toolchain-probes,compiler-provenance}.json`",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 52,
+        "column": 98
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| F-A4-11 | **HIGH** | Blueprint L167-188、L412-417、L459-461；`R3 RCA` L170-174、L231 | `oracle-freeze.json:12-18` 的 reference_art 只是 source 藍圖／報告／art-direction 文件 hash，沒有 licensed reference 圖片；target_art 只是 `docs/R5-ART-TARGET.md`；`golden_art` 在 `2026-12-23T10:40Z` 才 capture（freeze 為 10:21Z），status 是 `SEPARATE_POST_ACCEPTANCE_CAPTURE`；`procedural-assets.json` 只有 hash/triangles/vertices/material 名稱，沒有 UV/PBR/LOD/rig/animation/collision provenance；`benchmark-b.json` 無舊作 comparison | 反證：有 frozen target digest、golden 與 target 分開、12 個 stdlib GLB 的 rebuild hash identical、1 個 Blender GLB 與 4 遊戲的 runtime import；但「Reference = 文件／報告」不是已授權 Reference Art；「Golden = local capture」也不是經過獨立驗收的 Golden；WP08a/WP05/HG06 的環境仍缺完整 proof | 建立真正 licensed references、target visuals、approved Golden pack 與獨立 reviewer app",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 76,
+        "column": 401
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| HG06 Code-native | clean rebuild from recipe/seed/tool locks，no hidden asset；normalized output+provenance | `hard-gates.tsv:7` PASS_LOCAL | **MEDIUM/HIGH** — deterministic GLB 可重建，但 provenance 不完整 | 反證：12 GLB rebuild hash identical；Blender 5.3.1 bmesh GLB 有 argv/exit/hash；無第三方主體模型；問題：`procedural-assets.json` 沒有 UV/PBR/LOD/rig/animation/collision 完整驗證；Greenware fallback 未經 probe；tool locks/source recipe 不完整 | Greenware probe/fallback Owner 授權；license/rights reference | 補完 recipe/source/tool lock/UV/PBR/LOD/rig/collision normalization；fallback 需實證 unavailable/不合格，不能只說 unavailable |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 131,
+        "column": 347
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| O1 Structural | `oracles.tsv:2` glTF/recipe/measure/source/provenance | `procedural-assets.json`、`rights/*`、GLB hashes | **HIGH** — 有真實 GLB/契約，但 exact asset/raw provenance 不完整 | 反證：12 GLB deterministic rebuild identical、Blender GLB argv/exit/hash、SBOM exact-set；問題：缺 UV/PBR/LOD/rig/animation/collision provenance、原 raw/asset-source mapping 未完整、OSV/REUSE unavailable | 補 asset → recipe → seed → tool lock → manifest → runtime consumer 全鏈；required asset exact-set；raw case 存在 |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 151,
+        "column": 76
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "4. **反證與邊界**：Geometry PG01-10 是真 `BufferGeometry` builder；Environment/lighting/animation 部分是真的 Three.js mesh/light/bone/camera；`procedural-assets.json` 也有 12 個獨立 GLB。R5 並非「完全沒有程序化圖形」。但這些真實局部成果不能抵消 60 列被改寫成 required consumed、36 列沒有 scene consumer、以及 PG59/60 等以 RNG 冒充量測。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 174,
+        "column": 159
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "| PG47 | L954 | 48 | Procedural Motion | **C2**；curve spec only | HIGH |",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 233,
+        "column": 22
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- **R5 證據**：`benchmark-b.json` 是 `benches/windforge-godot` 新專案的 Godot 4.8 headless 10/10 checks：boot 3D、HUD、gather、repair、三波+Boss、lose/retry、save/load、corrupt save rejection、procedural meshes、deterministic replay；`procedural_mesh_vertices` 只有 `unique_vertex_total=810`、`unique_mesh_count=23`、`mesh_instance_count=34`。沒有原 CNPGP Windforge baseline/save 來源、沒有 old/new paired review 圖像、沒有雙 style profile、沒有原版角色/敵人/場景/UI art remake。Godot executable 是從 `CNPGP_Workspace\\.toolchain` 拿來執行，不代表使用 CNPGP 原遊戲。",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A4-source-drift-audit.md",
+        "line": 264,
+        "column": 213
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- Animation：`PG43` Skinning & Weighting、`PG44` Animation Clips、`PG45` Animation Blending、`PG46` IK & Attachment、`PG47` Procedural Motion、`PG48` Particle Effects、`PG49` Dynamic Weather、`PG50` Interaction Feedback VFX",
+      "locator": {
+        "kind": "review_artifacts",
+        "root_id": "apgge-r6-workstreams",
+        "family": "knowledge",
+        "path": "A1-product-runtime-audit.md",
+        "line": 256,
+        "column": 130
+      },
+      "origin_key": "knowledge:apgge-r6-workstreams"
+    },
+    {
+      "excerpt": "- **Deterministic GLB asset pipeline**: `scripts/build_procedural_assets.py` builds 12 valid deterministic GLBs (13,868 triangles); Blender 5.3.1 headless bmesh bakes `blender_hero_tower.glb`; `src/engine/assets.ts` imports generated GLBs into all four runtime worlds.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.2.0.md",
+        "line": 14,
+        "column": 56
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- **Benchmark B**: Godot 4.8 legacy-profile Windforge remake under `benches/windforge-godot/` with procedural 3D art, gather/repair/3-wave/boss/win/lose/retry/save-load/corrupt-save rejection/deterministic replay; 10/10 headless checks.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.2.0.md",
+        "line": 17,
+        "column": 100
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- **Code-native graphics**: geometry, procedural CanvasTexture materials, sky,",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.1.0.md",
+        "line": 23,
+        "column": 39
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "  delivered procedural capabilities.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "releases/v0.1.0.md",
+        "line": 28,
+        "column": 13
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "| No external-first asset pipeline / GLB | `scripts/build_procedural_assets.py` builds 12 deterministic valid GLBs; Blender 5.3.1 headless bakes `blender_hero_tower.glb`; `src/engine/assets.ts` imports GLBs into runtime scenes | `evidence/loop/r5/procedural-assets.json`, `evidence/loop/r5/toolchain-probes.json`, `ASSET-MANIFEST.json` |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R5-IMPLEMENTATION-REPORT.md",
+        "line": 14,
+        "column": 59
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "| Benchmark B missing Godot remake | `benches/windforge-godot/` Godot 4.8 project: procedural 3D art, gather/repair/3 waves/win/lose/save-load/corrupt rejection/deterministic replay; 10/10 headless checks | `evidence/loop/r5/benchmark-b.json`, `benches/windforge-godot/` |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R5-IMPLEMENTATION-REPORT.md",
+        "line": 17,
+        "column": 84
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- `pg-consumption.json`, `procedural-assets.json`, `toolchain-probes.json`.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "R5-IMPLEMENTATION-REPORT.md",
+        "line": 35,
+        "column": 27
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "python -B scripts\\build_procedural_assets.py",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "reproduction.md",
+        "line": 33,
+        "column": 25
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- `scripts/build_procedural_assets.py` creates 12 deterministic GLBs under `assets/generated/`; copy/asset manifest mirrors them to `public/assets/generated/`.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "reproduction.md",
+        "line": 42,
+        "column": 18
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- Generated assets (`assets/generated/*.glb`, `public/assets/generated/*.glb`): Code-Native outputs of `scripts/build_procedural_assets.py` and `scripts/blender_generate_r5.py`; no third-party art/model/texture/audio pack is imported (`ASSET-MANIFEST.json.imported_third_party_assets=[]`).",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "RIGHTS.md",
+        "line": 5,
+        "column": 119
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "APGGE 0.1.1 is a working Three.js/TypeScript procedural **reference slice** with",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "IMPLEMENTATION-REPORT.md",
+        "line": 8,
+        "column": 46
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "All three have real keyboard/mouse input, procedural Web Audio, HUD stats,",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "IMPLEMENTATION-REPORT.md",
+        "line": 21,
+        "column": 43
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- `src/engine/materials.ts` — 12 procedural CanvasTexture material families,",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "IMPLEMENTATION-REPORT.md",
+        "line": 29,
+        "column": 36
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- `src/engine/geometry.ts` — 10 reusable procedural model builders (containers,",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "IMPLEMENTATION-REPORT.md",
+        "line": 31,
+        "column": 44
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "  notices and procedural asset manifest.",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "IMPLEMENTATION-REPORT.md",
+        "line": 99,
+        "column": 15
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- Code-native procedural geometry with 12 CanvasTexture material families:",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "ART-DIRECTION.md",
+        "line": 8,
+        "column": 15
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- 10 reusable procedural builders: container, crate, barrel, breaker console,",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "ART-DIRECTION.md",
+        "line": 11,
+        "column": 15
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": "- Keyboard/mouse controls; Web Audio synthesis; procedural geometry and",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-docs",
+        "family": "knowledge",
+        "path": "GDD.md",
+        "line": 11,
+        "column": 49
+      },
+      "origin_key": "knowledge:apgge-docs"
+    },
+    {
+      "excerpt": " * Deterministic white-noise sample generator used by procedural audio buffers.",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/audio.ts",
+        "line": 4,
+        "column": 55
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "export class ProceduralAudio {",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/audio.ts",
+        "line": 27,
+        "column": 14
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": " * by `scripts/build_procedural_assets.py` from repository recipes; no external",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/assets.ts",
+        "line": 5,
+        "column": 22
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "      <h1>Procedural worlds.<br/>Playable prototype.</h1>",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "main-menu.ts",
+        "line": 48,
+        "column": 11
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "        procedural materials, world visuals and state machines are generated from source;",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "main-menu.ts",
+        "line": 51,
+        "column": 9
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "import { ProceduralAudio } from \"../../engine/audio\";",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "games/breakwater/world.ts",
+        "line": 2,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "  const audio = new ProceduralAudio();",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "games/breakwater/world.ts",
+        "line": 98,
+        "column": 21
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": " * APGGE 60-PG Executable Procedural Recipe Catalog (lane E1).",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/recipes.ts",
+        "line": 2,
+        "column": 27
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "    \"Procedural Motion\",",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/recipes.ts",
+        "line": 1132,
+        "column": 6
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "import { ProceduralAudio } from \"../../engine/audio\";",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "games/windforge/world.ts",
+        "line": 2,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "  const audio = new ProceduralAudio();",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "games/windforge/world.ts",
+        "line": 71,
+        "column": 21
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "export type ProceduralTextureKind =",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/materials.ts",
+        "line": 4,
+        "column": 13
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "const PALETTES: Record<ProceduralTextureKind, [string, string, string]> = {",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/materials.ts",
+        "line": 18,
+        "column": 24
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "export function createProceduralTexture(kind: ProceduralTextureKind, size = 256, seed = 1): THREE.CanvasTexture {",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/materials.ts",
+        "line": 33,
+        "column": 23
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "  if (!ctx) throw new Error(\"2D canvas unavailable for procedural texture\");",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/materials.ts",
+        "line": 38,
+        "column": 56
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "const MATERIAL_PARAMS: Record<ProceduralTextureKind, Partial<THREE.MeshStandardMaterialParameters>> = {",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/materials.ts",
+        "line": 139,
+        "column": 31
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "  kind: ProceduralTextureKind,",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/materials.ts",
+        "line": 155,
+        "column": 9
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "    map: createProceduralTexture(kind, 256, seed),",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/materials.ts",
+        "line": 160,
+        "column": 16
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "  mesh.name = \"procedural-sky\";",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/materials.ts",
+        "line": 213,
+        "column": 16
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "import { ProceduralAudio } from \"../../engine/audio\";",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "games/sealed/world.ts",
+        "line": 2,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "  const audio = new ProceduralAudio();",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "games/sealed/world.ts",
+        "line": 31,
+        "column": 21
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "  PG47: \"Procedural Motion\",",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/pg-runtime.ts",
+        "line": 134,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "    kind: \"procedural-motion-spec\",",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/pg-runtime.ts",
+        "line": 3429,
+        "column": 12
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "    summary: `procedural motion ${curves.length} curves, gait ${gaitCycle}, ${sampleTimes.length} samples each`",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/pg-runtime.ts",
+        "line": 3443,
+        "column": 15
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "  const namespace = pick(rng, [\"procedural-geometry\", \"procedural-material\", \"environment\", \"animation\", \"asset-library\"] as const);",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/pg-runtime.ts",
+        "line": 4019,
+        "column": 33
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "    group.userData.proceduralMotion = { curves: curves.length, gaitCycle: asNumber(spec.gaitCycle, 1), timeScale: asNumber(spec.timeScale, 1) };",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/pg-runtime.ts",
+        "line": 5220,
+        "column": 20
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "import { ProceduralAudio } from \"../../engine/audio\";",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "games/holdout/world.ts",
+        "line": 2,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "  const audio = new ProceduralAudio();",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "games/holdout/world.ts",
+        "line": 71,
+        "column": 21
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "  group.name = \"procedural-container\";",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/geometry.ts",
+        "line": 49,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "  group.name = \"procedural-crate\";",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/geometry.ts",
+        "line": 87,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "  group.name = \"procedural-barrel\";",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/geometry.ts",
+        "line": 104,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "  group.name = \"procedural-energy-cell\";",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/geometry.ts",
+        "line": 159,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "  group.name = \"procedural-mech\";",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/geometry.ts",
+        "line": 182,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "  group.name = \"procedural-drone\";",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/geometry.ts",
+        "line": 217,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "  group.name = \"procedural-ore\";",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/geometry.ts",
+        "line": 241,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    },
+    {
+      "excerpt": "  group.name = \"procedural-wind-turbine\";",
+      "locator": {
+        "kind": "repository",
+        "root_id": "apgge-runtime-src",
+        "family": "knowledge",
+        "path": "engine/geometry.ts",
+        "line": 281,
+        "column": 17
+      },
+      "origin_key": "knowledge:apgge-runtime-src"
+    }
+  ]
+}

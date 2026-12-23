@@ -1,0 +1,1649 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-23T15:37:20.401572+00:00",
+  "scope_id": "apgge-r58-fullstack-audit-remedy-2026-12-23",
+  "registry_ref": "search-registry.json",
+  "registry_basis": "caller_authorized_external_basename_only",
+  "query": "procedural",
+  "engine": "ripgrep",
+  "roots": [
+    {
+      "root_id": "apgge-source-docs",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "Owner APGGE source corpus",
+      "evidence_ref": "user-attached-directory",
+      "kind": "markdown_files",
+      "enabled": true,
+      "authorized": true,
+      "query": "procedural",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 184,
+      "locators": [
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+          "line": 255,
+          "column": 163
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 3,
+          "column": 13
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 107,
+          "column": 94
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 137,
+          "column": 11
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 157,
+          "column": 3
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 174,
+          "column": 3
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 176,
+          "column": 50
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 386,
+          "column": 29
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 849,
+          "column": 8
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 923,
+          "column": 30
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 954,
+          "column": 10
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 1518,
+          "column": 30
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 1811,
+          "column": 45
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 703,
+          "column": 23
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 1315,
+          "column": 10
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 2035,
+          "column": 38
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 2732,
+          "column": 10
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 3261,
+          "column": 51
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 3688,
+          "column": 10
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 4452,
+          "column": 52
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 184,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "apgge-r6-audit",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "APGGE R6 audit overlay",
+      "evidence_ref": "session-authorized-project-root",
+      "kind": "review_artifacts",
+      "enabled": true,
+      "authorized": true,
+      "query": "procedural",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "apgge-r6-workstreams",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "APGGE R6 lane reports",
+      "evidence_ref": "session-authorized-project-root",
+      "kind": "review_artifacts",
+      "enabled": true,
+      "authorized": true,
+      "query": "procedural",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 8,
+      "locators": [
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A4-source-drift-audit.md",
+          "line": 52,
+          "column": 98
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A4-source-drift-audit.md",
+          "line": 76,
+          "column": 401
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A4-source-drift-audit.md",
+          "line": 131,
+          "column": 347
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A4-source-drift-audit.md",
+          "line": 151,
+          "column": 76
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A4-source-drift-audit.md",
+          "line": 174,
+          "column": 159
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A4-source-drift-audit.md",
+          "line": 233,
+          "column": 22
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A4-source-drift-audit.md",
+          "line": 264,
+          "column": 213
+        },
+        {
+          "kind": "review_artifacts",
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "path": "A1-product-runtime-audit.md",
+          "line": 256,
+          "column": 130
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 8,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "apgge-docs",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "APGGE docs",
+      "evidence_ref": "session-authorized-project-root",
+      "kind": "markdown_files",
+      "enabled": true,
+      "authorized": true,
+      "query": "procedural",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 18,
+      "locators": [
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "releases/v0.2.0.md",
+          "line": 14,
+          "column": 56
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "releases/v0.2.0.md",
+          "line": 17,
+          "column": 100
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "releases/v0.1.0.md",
+          "line": 23,
+          "column": 39
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "releases/v0.1.0.md",
+          "line": 28,
+          "column": 13
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "R5-IMPLEMENTATION-REPORT.md",
+          "line": 14,
+          "column": 59
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "R5-IMPLEMENTATION-REPORT.md",
+          "line": 17,
+          "column": 84
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "R5-IMPLEMENTATION-REPORT.md",
+          "line": 35,
+          "column": 27
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "reproduction.md",
+          "line": 33,
+          "column": 25
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "reproduction.md",
+          "line": 42,
+          "column": 18
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "RIGHTS.md",
+          "line": 5,
+          "column": 119
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "IMPLEMENTATION-REPORT.md",
+          "line": 8,
+          "column": 46
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "IMPLEMENTATION-REPORT.md",
+          "line": 21,
+          "column": 43
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "IMPLEMENTATION-REPORT.md",
+          "line": 29,
+          "column": 36
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "IMPLEMENTATION-REPORT.md",
+          "line": 31,
+          "column": 44
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "IMPLEMENTATION-REPORT.md",
+          "line": 99,
+          "column": 15
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "ART-DIRECTION.md",
+          "line": 8,
+          "column": 15
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "ART-DIRECTION.md",
+          "line": 11,
+          "column": 15
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "path": "GDD.md",
+          "line": 11,
+          "column": 49
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 18,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "apgge-runtime-src",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "APGGE runtime source",
+      "evidence_ref": "session-authorized-project-root",
+      "kind": "repository",
+      "enabled": true,
+      "authorized": true,
+      "query": "procedural",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 36,
+      "locators": [
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "engine/audio.ts",
+          "line": 4,
+          "column": 55
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "engine/audio.ts",
+          "line": 27,
+          "column": 14
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "engine/assets.ts",
+          "line": 5,
+          "column": 22
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "main-menu.ts",
+          "line": 48,
+          "column": 11
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "main-menu.ts",
+          "line": 51,
+          "column": 9
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "games/breakwater/world.ts",
+          "line": 2,
+          "column": 10
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "games/breakwater/world.ts",
+          "line": 98,
+          "column": 21
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "engine/recipes.ts",
+          "line": 2,
+          "column": 27
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "engine/recipes.ts",
+          "line": 1132,
+          "column": 6
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "games/windforge/world.ts",
+          "line": 2,
+          "column": 10
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "games/windforge/world.ts",
+          "line": 71,
+          "column": 21
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "engine/materials.ts",
+          "line": 4,
+          "column": 13
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "engine/materials.ts",
+          "line": 18,
+          "column": 24
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "engine/materials.ts",
+          "line": 33,
+          "column": 23
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "engine/materials.ts",
+          "line": 38,
+          "column": 56
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "engine/materials.ts",
+          "line": 139,
+          "column": 31
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "engine/materials.ts",
+          "line": 155,
+          "column": 9
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "engine/materials.ts",
+          "line": 160,
+          "column": 16
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "engine/materials.ts",
+          "line": 213,
+          "column": 16
+        },
+        {
+          "kind": "repository",
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "path": "games/sealed/world.ts",
+          "line": 2,
+          "column": 10
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 36,
+      "locators_truncated": true
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 246,
+      "locators": [
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+          "line": 255,
+          "column": 163
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 3,
+          "column": 13
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 107,
+          "column": 94
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 137,
+          "column": 11
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 157,
+          "column": 3
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 174,
+          "column": 3
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 176,
+          "column": 50
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 386,
+          "column": 29
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 849,
+          "column": 8
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 923,
+          "column": 30
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 954,
+          "column": 10
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 1518,
+          "column": 30
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+          "line": 1811,
+          "column": 45
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 703,
+          "column": 23
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 1315,
+          "column": 10
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 2035,
+          "column": 38
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 2732,
+          "column": 10
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 3261,
+          "column": 51
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 3688,
+          "column": 10
+        },
+        {
+          "kind": "markdown_files",
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+          "line": 4452,
+          "column": 52
+        }
+      ],
+      "sources": [
+        {
+          "root_id": "apgge-source-docs",
+          "family": "knowledge",
+          "owner": "user",
+          "scope": "Owner APGGE source corpus",
+          "evidence_ref": "user-attached-directory",
+          "kind": "markdown_files",
+          "enabled": true,
+          "authorized": true,
+          "query": "procedural",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 184,
+          "locators": [
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+              "line": 255,
+              "column": 163
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+              "line": 3,
+              "column": 13
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+              "line": 107,
+              "column": 94
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+              "line": 137,
+              "column": 11
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+              "line": 157,
+              "column": 3
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+              "line": 174,
+              "column": 3
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+              "line": 176,
+              "column": 50
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+              "line": 386,
+              "column": 29
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+              "line": 849,
+              "column": 8
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+              "line": 923,
+              "column": 30
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+              "line": 954,
+              "column": 10
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+              "line": 1518,
+              "column": 30
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+              "line": 1811,
+              "column": 45
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 703,
+              "column": 23
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 1315,
+              "column": 10
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 2035,
+              "column": 38
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 2732,
+              "column": 10
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 3261,
+              "column": 51
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 3688,
+              "column": 10
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-source-docs",
+              "family": "knowledge",
+              "path": "CNPGP_PGF & AVD_重構升級_討論-1.md",
+              "line": 4452,
+              "column": 52
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 184,
+          "locators_truncated": true
+        },
+        {
+          "root_id": "apgge-r6-audit",
+          "family": "knowledge",
+          "owner": "user",
+          "scope": "APGGE R6 audit overlay",
+          "evidence_ref": "session-authorized-project-root",
+          "kind": "review_artifacts",
+          "enabled": true,
+          "authorized": true,
+          "query": "procedural",
+          "attempted": true,
+          "outcome": "NO_MATCH",
+          "result_count": 0,
+          "locators": [],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 0,
+          "locators_truncated": false
+        },
+        {
+          "root_id": "apgge-r6-workstreams",
+          "family": "knowledge",
+          "owner": "user",
+          "scope": "APGGE R6 lane reports",
+          "evidence_ref": "session-authorized-project-root",
+          "kind": "review_artifacts",
+          "enabled": true,
+          "authorized": true,
+          "query": "procedural",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 8,
+          "locators": [
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A4-source-drift-audit.md",
+              "line": 52,
+              "column": 98
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A4-source-drift-audit.md",
+              "line": 76,
+              "column": 401
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A4-source-drift-audit.md",
+              "line": 131,
+              "column": 347
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A4-source-drift-audit.md",
+              "line": 151,
+              "column": 76
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A4-source-drift-audit.md",
+              "line": 174,
+              "column": 159
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A4-source-drift-audit.md",
+              "line": 233,
+              "column": 22
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A4-source-drift-audit.md",
+              "line": 264,
+              "column": 213
+            },
+            {
+              "kind": "review_artifacts",
+              "root_id": "apgge-r6-workstreams",
+              "family": "knowledge",
+              "path": "A1-product-runtime-audit.md",
+              "line": 256,
+              "column": 130
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 8,
+          "locators_truncated": false
+        },
+        {
+          "root_id": "apgge-docs",
+          "family": "knowledge",
+          "owner": "user",
+          "scope": "APGGE docs",
+          "evidence_ref": "session-authorized-project-root",
+          "kind": "markdown_files",
+          "enabled": true,
+          "authorized": true,
+          "query": "procedural",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 18,
+          "locators": [
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "releases/v0.2.0.md",
+              "line": 14,
+              "column": 56
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "releases/v0.2.0.md",
+              "line": 17,
+              "column": 100
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "releases/v0.1.0.md",
+              "line": 23,
+              "column": 39
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "releases/v0.1.0.md",
+              "line": 28,
+              "column": 13
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "R5-IMPLEMENTATION-REPORT.md",
+              "line": 14,
+              "column": 59
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "R5-IMPLEMENTATION-REPORT.md",
+              "line": 17,
+              "column": 84
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "R5-IMPLEMENTATION-REPORT.md",
+              "line": 35,
+              "column": 27
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "reproduction.md",
+              "line": 33,
+              "column": 25
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "reproduction.md",
+              "line": 42,
+              "column": 18
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "RIGHTS.md",
+              "line": 5,
+              "column": 119
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "IMPLEMENTATION-REPORT.md",
+              "line": 8,
+              "column": 46
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "IMPLEMENTATION-REPORT.md",
+              "line": 21,
+              "column": 43
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "IMPLEMENTATION-REPORT.md",
+              "line": 29,
+              "column": 36
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "IMPLEMENTATION-REPORT.md",
+              "line": 31,
+              "column": 44
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "IMPLEMENTATION-REPORT.md",
+              "line": 99,
+              "column": 15
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "ART-DIRECTION.md",
+              "line": 8,
+              "column": 15
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "ART-DIRECTION.md",
+              "line": 11,
+              "column": 15
+            },
+            {
+              "kind": "markdown_files",
+              "root_id": "apgge-docs",
+              "family": "knowledge",
+              "path": "GDD.md",
+              "line": 11,
+              "column": 49
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 18,
+          "locators_truncated": false
+        },
+        {
+          "root_id": "apgge-runtime-src",
+          "family": "knowledge",
+          "owner": "user",
+          "scope": "APGGE runtime source",
+          "evidence_ref": "session-authorized-project-root",
+          "kind": "repository",
+          "enabled": true,
+          "authorized": true,
+          "query": "procedural",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 36,
+          "locators": [
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "engine/audio.ts",
+              "line": 4,
+              "column": 55
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "engine/audio.ts",
+              "line": 27,
+              "column": 14
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "engine/assets.ts",
+              "line": 5,
+              "column": 22
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "main-menu.ts",
+              "line": 48,
+              "column": 11
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "main-menu.ts",
+              "line": 51,
+              "column": 9
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "games/breakwater/world.ts",
+              "line": 2,
+              "column": 10
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "games/breakwater/world.ts",
+              "line": 98,
+              "column": 21
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "engine/recipes.ts",
+              "line": 2,
+              "column": 27
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "engine/recipes.ts",
+              "line": 1132,
+              "column": 6
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "games/windforge/world.ts",
+              "line": 2,
+              "column": 10
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "games/windforge/world.ts",
+              "line": 71,
+              "column": 21
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "engine/materials.ts",
+              "line": 4,
+              "column": 13
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "engine/materials.ts",
+              "line": 18,
+              "column": 24
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "engine/materials.ts",
+              "line": 33,
+              "column": 23
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "engine/materials.ts",
+              "line": 38,
+              "column": 56
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "engine/materials.ts",
+              "line": 139,
+              "column": 31
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "engine/materials.ts",
+              "line": 155,
+              "column": 9
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "engine/materials.ts",
+              "line": 160,
+              "column": 16
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "engine/materials.ts",
+              "line": 213,
+              "column": 16
+            },
+            {
+              "kind": "repository",
+              "root_id": "apgge-runtime-src",
+              "family": "knowledge",
+              "path": "games/sealed/world.ts",
+              "line": 2,
+              "column": 10
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 36,
+          "locators_truncated": true
+        }
+      ],
+      "locators_total": 246,
+      "locators_truncated": true
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ],
+  "session_attachments": [],
+  "findings": [
+    {
+      "excerpt": "因此 APGGE 目前主要仍是一套自行以 Three.js 實作程序化圖形的原型，而不是藍圖規劃的 **External-First、成熟工具驅動、Agentic Procedural Asset Production** 完整體系。",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 255,
+        "column": 163
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "> **Agentic Procedural Graphics Game Engine × Agentic Engineering Stack**  ",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 3,
+        "column": 13
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| W1 | [Meow Solo Saltline 技術文 FAQ](https://www.meowsolo.com/blog/saltline-threejs-fps-procedural-assets)（11 月）；[ThreeNative Saltline game facts](https://threenative.com/games/saltline/) | A 作者自述 Three.js r180/WebGL2、runtime generated、bake/cache；B 不同站列為 Three.js 遊戲但不能獨立核證所有資產來源；完整技術/品質主張 UNVERIFIED | 新作品使用相同類型的圖形方法，非複製遊戲；WP04/17 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 107,
+        "column": 94
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "  D --> P[Procedural Graphics / Asset Pipeline]",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 137,
+        "column": 11
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| procedural-graphics | Art contract/PG need→recipe+seed+GLB/material maps，使用外部算法而非重新造 kernel | geometry/visual/provenance 不合 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 157,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| procedural geometry | Greenware 0.1.5（候選 P0） | Blender Geometry Nodes/Rig（R P0）；Kiln（donor P1）、threejs-generator（P1）、GeoMeshy（P2） | pin wheel/tree/lock、compare contact sheets、seed change、bake/import、runtime consumption |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 174,
+        "column": 3
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PBR | Material Maker（P0） | Blender nodes；Procedural Texture Lab/drusniel（P1） | reusable .ptex/node source、color space、maps、render sample 同圖 |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 176,
+        "column": 50
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "  skills/{apgge,game-design,procedural-graphics,technical-art,gameplay-programming,audio-ui-game-feel,asset-pipeline,game-qa,autonomous-refinement}/SKILL.md",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 386,
+        "column": 29
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "skills/procedural-graphics/SKILL.md\tADD\tWP02\trecipes\tN0 §5\tMED\tNOT_RUN",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 849,
+        "column": 8
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG16 | Wear & Weathering | Procedural Masks | N0 L6424 | NOT_RUN |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 923,
+        "column": 30
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "| PG47 | Procedural Motion | Code Recipes | N0 L6470 | NOT_RUN |",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 954,
+        "column": 10
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    },
+    {
+      "excerpt": "- L1024–1267：Code-Native Procedural Game Production",
+      "locator": {
+        "kind": "markdown_files",
+        "root_id": "apgge-source-docs",
+        "family": "knowledge",
+        "path": "APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+        "line": 1518,
+        "column": 30
+      },
+      "origin_key": "knowledge:apgge-source-docs"
+    }
+  ],
+  "findings_total": 246,
+  "findings_returned": 12,
+  "findings_truncated": true,
+  "findings_ref": "findings-full.json",
+  "drilldown": {
+    "required": true,
+    "materialized": true,
+    "mode": "rerun_search_with_--drilldown",
+    "artifact_ref": "findings-full.json"
+  },
+  "conflicts": [],
+  "operation_status": "SUCCESS",
+  "retrieval_mode": "exact_lexical_ripgrep",
+  "scope_limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "drilldown: materialized 246 findings at findings-full.json; returned 12 in ledger"
+  ],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "drilldown: materialized 246 findings at findings-full.json; returned 12 in ledger"
+  ]
+}

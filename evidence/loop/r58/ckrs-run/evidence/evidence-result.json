@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "kind": "EvidenceVerificationResult",
+  "created_at": "2026-12-23T16:14:13.123393+00:00",
+  "scope_id": null,
+  "status": "LIMITED",
+  "research_status": "LIMITED",
+  "status_reason": "REQUIRED_CHANNEL_NOT_HIT",
+  "source_denominator": {
+    "schema_version": 1,
+    "kind": "SourceDenominator",
+    "source_records": 4,
+    "locator_count": 4,
+    "source_file_count": 3,
+    "independent_origin_count": 1,
+    "same_origin_collapsed_record_count": 3,
+    "merged_duplicate_count": 3,
+    "cardinality_note": "source_records are entries; same-origin collapse is not duplicate-content count",
+    "origins": [
+      {
+        "independence_group": "s_codeonly",
+        "member_source_ids": [
+          "s_intent",
+          "s_intent2",
+          "s_m1",
+          "s_codeonly"
+        ],
+        "locators": [
+          "file:blueprint.md:10",
+          "file:discussion.md:4799",
+          "file:discussion.md:7419",
+          "file:cnpgp-pgf-avd.md:223"
+        ],
+        "record_count": 4,
+        "same_origin_collapsed_records": 3,
+        "duplicate_or_mirror": true
+      }
+    ]
+  },
+  "query_ledger": {
+    "schema_version": 1,
+    "kind": "QueryLedger",
+    "queries": []
+  },
+  "snapshot_ledger": {
+    "schema_version": 1,
+    "kind": "SnapshotLedger",
+    "snapshots": [
+      {
+        "source_id": "s_intent",
+        "origin_key": "s_intent",
+        "digest": "12b36b20704e65eb7b1e1871e5c1a75c6723cd92fc8fed42c84ef85af4774e00",
+        "version": null,
+        "retrieved_at": null,
+        "published_at": null,
+        "locator": "file:blueprint.md:10",
+        "truncated": false,
+        "freshness": "2026-12-23",
+        "provenance_complete": true,
+        "provenance_reason": "FILE_SHA256_AND_LOCATOR_LINE",
+        "provenance_basis": "REAL_FILE_SHA256_AND_LINE"
+      },
+      {
+        "source_id": "s_intent2",
+        "origin_key": "s_intent2",
+        "digest": "ba9408359825954690cc0a637a79bce734cb09ece60138634a3b543e3299bd71",
+        "version": null,
+        "retrieved_at": null,
+        "published_at": null,
+        "locator": "file:discussion.md:4799",
+        "truncated": false,
+        "freshness": "2026-12-23",
+        "provenance_complete": true,
+        "provenance_reason": "FILE_SHA256_AND_LOCATOR_LINE",
+        "provenance_basis": "REAL_FILE_SHA256_AND_LINE"
+      },
+      {
+        "source_id": "s_m1",
+        "origin_key": "s_m1",
+        "digest": "ba9408359825954690cc0a637a79bce734cb09ece60138634a3b543e3299bd71",
+        "version": null,
+        "retrieved_at": null,
+        "published_at": null,
+        "locator": "file:discussion.md:7419",
+        "truncated": false,
+        "freshness": "2026-12-23",
+        "provenance_complete": true,
+        "provenance_reason": "FILE_SHA256_AND_LOCATOR_LINE",
+        "provenance_basis": "REAL_FILE_SHA256_AND_LINE"
+      },
+      {
+        "source_id": "s_codeonly",
+        "origin_key": "s_codeonly",
+        "digest": "f726ee473565b0de230094754bf2047472dc1fb5030faf7cfe789d4e38ea802d",
+        "version": null,
+        "retrieved_at": null,
+        "published_at": null,
+        "locator": "file:cnpgp-pgf-avd.md:223",
+        "truncated": false,
+        "freshness": "2026-12-23",
+        "provenance_complete": true,
+        "provenance_reason": "FILE_SHA256_AND_LOCATOR_LINE",
+        "provenance_basis": "REAL_FILE_SHA256_AND_LINE"
+      }
+    ]
+  },
+  "disposition_ledger": {
+    "schema_version": 1,
+    "kind": "DispositionLedger",
+    "entries": [
+      {
+        "claim_id": "C1_owner_intent_complete_playable_game",
+        "status": "INSUFFICIENT",
+        "reason": "SAME_ORIGIN_DUPLICATE"
+      },
+      {
+        "claim_id": "C2_m1_stop_loss_and_code_native_not_code_only",
+        "status": "INSUFFICIENT",
+        "reason": "SAME_ORIGIN_DUPLICATE"
+      }
+    ]
+  },
+  "cross_reference_ledger": [
+    {
+      "claim_id": "C1_owner_intent_complete_playable_game",
+      "status": "INSUFFICIENT",
+      "reason": "SAME_ORIGIN_DUPLICATE",
+      "agreement": {
+        "independent_support_origins": [
+          "s_codeonly"
+        ],
+        "independent_support_count": 1
+      },
+      "disagreement": {
+        "unresolved_contrary": false,
+        "contrary_origins": [],
+        "challenge_outcome": "NOT_TRIGGERED"
+      },
+      "overlap": {
+        "same_origin_records": 1,
+        "mirror_collapsed": 1
+      },
+      "authority": 0.2,
+      "freshness": 0.4,
+      "provenance": {
+        "valid": true,
+        "score": 0.5333
+      },
+      "evidence_refs": [
+        {
+          "source_id": "s_intent",
+          "locator": "file:blueprint.md:10",
+          "independence_group": "s_codeonly"
+        },
+        {
+          "source_id": "s_intent2",
+          "locator": "file:discussion.md:4799",
+          "independence_group": "s_codeonly"
+        }
+      ]
+    },
+    {
+      "claim_id": "C2_m1_stop_loss_and_code_native_not_code_only",
+      "status": "INSUFFICIENT",
+      "reason": "SAME_ORIGIN_DUPLICATE",
+      "agreement": {
+        "independent_support_origins": [
+          "s_codeonly"
+        ],
+        "independent_support_count": 1
+      },
+      "disagreement": {
+        "unresolved_contrary": false,
+        "contrary_origins": [],
+        "challenge_outcome": "NOT_TRIGGERED"
+      },
+      "overlap": {
+        "same_origin_records": 1,
+        "mirror_collapsed": 1
+      },
+      "authority": 0.2,
+      "freshness": 0.4,
+      "provenance": {
+        "valid": true,
+        "score": 0.5333
+      },
+      "evidence_refs": [
+        {
+          "source_id": "s_m1",
+          "locator": "file:discussion.md:7419",
+          "independence_group": "s_codeonly"
+        },
+        {
+          "source_id": "s_codeonly",
+          "locator": "file:cnpgp-pgf-avd.md:223",
+          "independence_group": "s_codeonly"
+        }
+      ]
+    }
+  ],
+  "tri_source_coverage_receipt": {
+    "schema_version": 1,
+    "kind": "TriSourceCoverageReceipt",
+    "channels": [],
+    "families": {
+      "knowledge": {
+        "family": "knowledge",
+        "outcome": "NOT_CONFIGURED",
+        "attempted": false,
+        "channels": []
+      },
+      "memory": {
+        "family": "memory",
+        "outcome": "NOT_CONFIGURED",
+        "attempted": false,
+        "channels": []
+      },
+      "web": {
+        "family": "web",
+        "outcome": "NOT_CONFIGURED",
+        "attempted": false,
+        "channels": []
+      }
+    },
+    "outcomes_seen": [],
+    "all_required_families_hit": false,
+    "zero_substitution_for_errors": false,
+    "coverage_validation_required": true
+  },
+  "claims": [
+    {
+      "claim_id": "C1_owner_intent_complete_playable_game",
+      "text": "Owner intent is a complete, professional, playable game demo delivered from natural-language creativity, not a framework/documentation deliverable.",
+      "material": true,
+      "status": "INSUFFICIENT",
+      "reason": "SAME_ORIGIN_DUPLICATE",
+      "substantive_status": "NOT_SUBSTANTIVELY_VERIFIED",
+      "revised_conclusion": null,
+      "selected_value": null,
+      "reasons": [
+        "SAME_ORIGIN_MIRROR_COLLAPSED",
+        "SEMANTIC_ALIGNMENT_NOT_PERFORMED"
+      ],
+      "axes": {
+        "provenance": {
+          "status": "VERIFIED_FILE_SHA256_AND_LOCATOR",
+          "valid_records": 2,
+          "invalid_records": 0,
+          "basis": "PROVENANCE_ONLY_NOT_SEMANTIC_ALIGNMENT"
+        },
+        "independence": {
+          "status": "ONE_ORIGIN",
+          "independent_support_count": 1,
+          "same_origin_collapsed_records": 1
+        },
+        "semantic_alignment": {
+          "status": "NOT_PERFORMED",
+          "basis": "SEMANTIC_ALIGNMENT_ABSENT_OR_NOT_PERFORMED",
+          "independent_check": false,
+          "not_deterministic_entailment": true
+        },
+        "challenge": {
+          "status": "NOT_TRIGGERED",
+          "triggered": false,
+          "required": false,
+          "ran": false,
+          "tested_candidates": 0,
+          "scanned_candidates": 0,
+          "vacuous": false,
+          "vacuous_reason": null,
+          "execution_basis": "NOT_TRIGGERED"
+        }
+      },
+      "support_refs": [
+        {
+          "source_id": "s_intent",
+          "origin": "s_codeonly",
+          "locator": "file:blueprint.md:10",
+          "freshness": "2026-12-23",
+          "authority": "owner_planning_source",
+          "truncated": false
+        },
+        {
+          "source_id": "s_intent2",
+          "origin": "s_codeonly",
+          "locator": "file:discussion.md:4799",
+          "freshness": "2026-12-23",
+          "authority": "owner_planning_source",
+          "truncated": false
+        }
+      ],
+      "contrary_refs": [],
+      "independent_support_count": 1,
+      "duplicate_support_records": 1,
+      "challenge": {
+        "ran": false,
+        "outcome": "NOT_TRIGGERED",
+        "triggered": false,
+        "execution_basis": "NOT_TRIGGERED",
+        "query": null,
+        "tested_candidates": 0,
+        "vacuous": false,
+        "vacuous_reason": null,
+        "matched_source_ids": [],
+        "receipt_ref": null,
+        "receipt_sha256": null
+      }
+    },
+    {
+      "claim_id": "C2_m1_stop_loss_and_code_native_not_code_only",
+      "text": "APGGE planning made M1 the early stop-loss and clarified that Code-Native does not mean Code-Only art.",
+      "material": true,
+      "status": "INSUFFICIENT",
+      "reason": "SAME_ORIGIN_DUPLICATE",
+      "substantive_status": "NOT_SUBSTANTIVELY_VERIFIED",
+      "revised_conclusion": null,
+      "selected_value": null,
+      "reasons": [
+        "SAME_ORIGIN_MIRROR_COLLAPSED",
+        "SEMANTIC_ALIGNMENT_NOT_PERFORMED"
+      ],
+      "axes": {
+        "provenance": {
+          "status": "VERIFIED_FILE_SHA256_AND_LOCATOR",
+          "valid_records": 2,
+          "invalid_records": 0,
+          "basis": "PROVENANCE_ONLY_NOT_SEMANTIC_ALIGNMENT"
+        },
+        "independence": {
+          "status": "ONE_ORIGIN",
+          "independent_support_count": 1,
+          "same_origin_collapsed_records": 1
+        },
+        "semantic_alignment": {
+          "status": "NOT_PERFORMED",
+          "basis": "SEMANTIC_ALIGNMENT_ABSENT_OR_NOT_PERFORMED",
+          "independent_check": false,
+          "not_deterministic_entailment": true
+        },
+        "challenge": {
+          "status": "NOT_TRIGGERED",
+          "triggered": false,
+          "required": false,
+          "ran": false,
+          "tested_candidates": 0,
+          "scanned_candidates": 0,
+          "vacuous": false,
+          "vacuous_reason": null,
+          "execution_basis": "NOT_TRIGGERED"
+        }
+      },
+      "support_refs": [
+        {
+          "source_id": "s_m1",
+          "origin": "s_codeonly",
+          "locator": "file:discussion.md:7419",
+          "freshness": "2026-12-23",
+          "authority": "owner_planning_source",
+          "truncated": false
+        },
+        {
+          "source_id": "s_codeonly",
+          "origin": "s_codeonly",
+          "locator": "file:cnpgp-pgf-avd.md:223",
+          "freshness": "2026-12-23",
+          "authority": "owner_planning_source",
+          "truncated": false
+        }
+      ],
+      "contrary_refs": [],
+      "independent_support_count": 1,
+      "duplicate_support_records": 1,
+      "challenge": {
+        "ran": false,
+        "outcome": "NOT_TRIGGERED",
+        "triggered": false,
+        "execution_basis": "NOT_TRIGGERED",
+        "query": null,
+        "tested_candidates": 0,
+        "vacuous": false,
+        "vacuous_reason": null,
+        "matched_source_ids": [],
+        "receipt_ref": null,
+        "receipt_sha256": null
+      }
+    }
+  ],
+  "legal_results_preserved": [
+    {
+      "outcome": "HIT",
+      "summary": "Owner intent and M1 stop-loss are explicit in the planning corpus; external-first and Code-Native != Code-Only are documented.",
+      "locator_count": 4
+    }
+  ],
+  "limitations": [
+    "Local deterministic evidence projection only; not formal qualification"
+  ]
+}

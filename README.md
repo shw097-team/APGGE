@@ -1,5 +1,7 @@
 # APGGE — Agentic Procedural Graphics Game Engine
 
+> **R58 audit session (2026-12-24):** product remains v0.3.0; no product code changed. Read `CLOSEOUT.md`, `HANDOFF.md`, `deliverables/APGGE-R58-ART-PLAYABILITY-RCA.md`, `deliverables/APGGE-R58-FULLSTACK-REMEDY.md`, and `workstreams/loop-r58/CONSOLIDATED.md` before continuing. Local receipts remain `TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY`; external gates stay OPEN.
+
 **Current product:** APGGE **0.3.0** — R6 full-stack audit and remediation hardening (real online OSV lookup + real REUSE 6.3.0 compliance receipts + Benchmark C real-keyboard browser journey + active remote branch protection + canonical-LF cross-OS evidence index + 多子代理並行協作 parallel audit lanes + Benchmark B legacy parity + failure/retry/save journey + honest 207 raw cases + exact R6 coverage overlays + QA/lifecycle/provenance)
 **AMBP base contract:** `2026.12.23-r5-apgge-ambp` (R6 audit overlay under `AMBP/r6/`)
 **Control plane:** AES `0.11.0` / AMBP `2026.12.22-r12`; CKRS `0.6.0` explicit readback

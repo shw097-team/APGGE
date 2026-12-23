@@ -1,5 +1,7 @@
 # APGGE Engineering Rules — v0.3.0 / AMBP R5 + R6 Audit Overlay
 
+> **Latest session:** R58 full-stack audit/remedy-design completed 2026-12-24 without changing product code or publishing a new version. Fresh sessions must read `HANDOFF.md`, `CLOSEOUT.md`, `deliverables/APGGE-R58-ART-PLAYABILITY-RCA.md`, `deliverables/APGGE-R58-FULLSTACK-REMEDY.md`, `orchestration/loop-r58/`, and `workstreams/loop-r58/`. Follow the M0→M1→M2→M3 gates in `workstreams/loop-r58/R58-ACCEPTANCE-CONTRACT.json`; external blind review/custodian/AES Mission gates remain OPEN.
+
 ## Current truth
 
 - **Product:** APGGE **0.3.0** — local audit/remediation hardening over R5 with real online OSV-Scanner lookup (95 locked packages, 0 vulnerabilities) and real REUSE 6.3.0 compliance receipts (compliant=true), Benchmark C real-keyboard browser journey (sealed=false, external custody open), active remote branch protection with required CI checks, canonical-LF cross-OS evidence-index digests, 多子代理並行協作 parallel audit lanes A1-A4, Benchmark B legacy parity, failure/retry/save journey, honest 207 raw case records, exact R6 gate/evidence overlays, QA debug gating, lifecycle disposal and Breakwater provenance.

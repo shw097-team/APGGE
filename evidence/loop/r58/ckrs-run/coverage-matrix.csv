@@ -1,0 +1,12 @@
+﻿dimension,status,summary,evidence
+original_intent,covered,source emotional/product intent and prior RCA,blueprint.md:8-29; discussion.md:4797-4799; A2 lane
+design_intent,covered,"External-First, Code-Native, M1 stop-loss, Reference/Target/Golden",blueprint.md:51-93; discussion.md:5256-5344; cnpgp-pgf-avd.md:195-237
+requirements,covered,"R6 gates, Benchmarks, owner/external obligations",blueprint.md:405-468; HANDOFF.md; EXTERNAL-GATES.md
+pain_points,covered,"art primitives, asset manifest mismatch, short gameplay, raw-record inflation, control drift",A1/A3/A4 lane reports; R58-GAP-LEDGER.tsv
+goals,covered,M1-M5 sequence and immediate work packages,deliverables/APGGE-R58-FULLSTACK-REMEDY.md
+comparison,covered,v0.3.0 vs plan vs post-2026-11 research,research-report.md Comparison; A5 lane
+counterevidence,covered,"R6 real fixes: 60 PG runtime, determinism, save, B parity, C local route, OSV/REUSE",research-report.md Counterevidence; A1/A4
+root_cause,covered,"M1 non-enforcement, adapter-first, oracle mismatch, scope/control drift",research-report.md Root Cause; GAP-LEDGER
+recommendation,covered,R58-0 through R58-5 executable stages,APGGE-R58-FULLSTACK-REMEDY.md; R58-ACCEPTANCE-CONTRACT.json
+evidence,covered,"local files, hashes, CKRS ledgers, external URLs",source-manifest.json; evidence-ledger.md; A5 lane
+limitations,covered,"operator-fed search, no external review/custodian/Mission acceptance, no product mutation",research-report.md Limitations; TOOLCHAIN-LOCK.json

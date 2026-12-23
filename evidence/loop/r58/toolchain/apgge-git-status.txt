@@ -1,0 +1,7 @@
+## main...origin/main
+ M "APGGE_0.2.5_\344\270\200\351\215\265\345\225\237\345\213\225.html"
+?? deliverables/APGGE-R58-ART-PLAYABILITY-RCA.md
+?? deliverables/APGGE-R58-FULLSTACK-REMEDY.md
+?? evidence/loop/r58/
+?? orchestration/loop-r58/
+?? workstreams/loop-r58/

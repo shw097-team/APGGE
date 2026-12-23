@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "kind": "APGGE_R58_HARNESS_CONTRACT",
+  "mission_id": "APGGE-LOOP-R58-FULLSTACK-AUDIT-REMEDY",
+  "owner": "user",
+  "main_canonical_writer": "Main",
+  "toolchain": {
+    "aes": {
+      "version": "1.0.0",
+      "ambp_revision": "2026.12.23-r14",
+      "source_checkout": "C:/Projects/Agent_Workspace/AES_Workspace/AES",
+      "invocation": "PYTHONPATH=C:/Projects/Agent_Workspace/AES_Workspace/AES/src python -B -m aes doctor --ckrs-root C:/Projects/Agent_Workspace/AES_Workspace/AES-CKRS/plugin-dist/ckrs",
+      "trust_state": "LOCAL_CANDIDATE_SOURCE_TREE_READBACK_ONLY_NOT_ACTIVATED"
+    },
+    "ckrs": {
+      "version": "0.7.0",
+      "plugin_dist": "C:/Projects/Agent_Workspace/AES_Workspace/AES-CKRS/plugin-dist/ckrs",
+      "plugin_tree_sha256": "4da41ade1fded274b1a0486b0e331278256cd9f3d360d1b74e11ca7688faed39",
+      "invocation": "python -B C:/Projects/Agent_Workspace/AES_Workspace/AES-CKRS/plugin-dist/ckrs/scripts/ckrs.py",
+      "trust_state": "LOCAL_CANDIDATE_PLUGIN_TREE_EXECUTED_CKRS_BRIEF_JIT_SEARCH"
+    }
+  },
+  "lanes": [
+    "A1", "A2", "A3", "A4", "A5", "R1"
+  ],
+  "isolation": {
+    "product_write_allowed": false,
+    "canonical_product_evidence_write_allowed": false,
+    "child_lane_write_scope": "assigned file under workstreams/loop-r58 only",
+    "main_integration_scope": [
+      "orchestration/loop-r58/",
+      "workstreams/loop-r58/",
+      "evidence/loop/r58/",
+      "deliverables/APGGE-R58-*"
+    ]
+  },
+  "claim_ceiling": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY",
+  "aes_activation": "NOT_ACTIVATED_PORTABLE_GOAL_ONLY",
+  "executable_checks": [
+    "workstreams/loop-r58/verify_r58_harness.py",
+    "evidence/loop/r58/toolchain/aes-goal-card-validation.json",
+    "evidence/loop/r58/toolchain/TOOLCHAIN-LOCK.json",
+    "evidence/loop/r58/baseline/SUBJECT-SNAPSHOT.json",
+    "evidence/loop/r58/ckrs-run/report-audit.json",
+    "evidence/loop/r58/ckrs-run/delivery-manifest.json"
+  ],
+  "round_policy": {
+    "max_main_integration_loops": 5,
+    "max_delivery_rounds": 3,
+    "max_strategies_per_root_cause": 2,
+    "unknown_effect_retry": false
+  }
+}

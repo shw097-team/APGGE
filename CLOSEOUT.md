@@ -1,121 +1,60 @@
-# CLOSEOUT — APGGE 0.3.0 R6 Full-Stack Audit & Remediation
+# CLOSEOUT — APGGE v0.3.0 + R58 全棧審查修補 SESSION
 
-Date: 2026-12-23
+Date: 2026-12-24 (Asia/Taipei)
 Repository: `https://github.com/shw097-team/APGGE`
-Workspace: `C:\Projects\Agent_Workspace\APGGE_Workspace`
-Product: **APGGE 0.3.0** (R6 hardening over APGGE 0.2.0 / AMBP
-`2026.12.23-r5-apgge-ambp`)
-Prior immutable releases: `v0.2.0`, `v0.1.1`, `v0.1.0`, and all published
-`v0.2.1`-`v0.3.0` iteration tags/releases/assets
+Product baseline: APGGE **0.3.0** / tag `v0.3.0` (`d815803`) / start HEAD `6e95cea`; AMBP `2026.12.23-r5-apgge-ambp`
+Session scope: **audit / research / executable remedy design — no product code release**
 
-## Session result
+## Session outcome
 
-This session started from the R5 handoff and both APGGE x AES assessment/
-acceptance reports, executed **多子代理並行協作** by launching four parallel
-read-only audit lanes concurrently (A1 product runtime, A2 toolchain/governance,
-A3 oracle/evidence, A4 source drift), then had Main integrate and repair
-locally-fixable gaps while recording remaining Owner/external gates.
+R58 完成原創規劃、APGGE 0.2.8 低美術／低可玩性 RCA、v0.3.0/R6 修補/HANDOFF 審查、2026-11-01 後外部研究、五路並行稽核與 R1 紅隊審查，並完成 Goal/PLAN/TASKS、CKRS dynamic JIT、HARNESS 與 local delivery manifest。
 
-R6 conclusion: R5's full-scope/formal acceptance claim was **not supported**.
-R6 fixes local code/evidence defects and reports the remaining gates honestly;
-it does not claim formal AES Mission acceptance, independent blind visual
-acceptance, external Benchmark C custody or external paired human art review.
-R6 also rebuilt Benchmark B as a Godot 4.8 legacy-parity implementation with
-40/40 WF contract cases for both procedural art profiles.
+高信心度裁決：**R6/v0.3.0 是真的本地修補與誠實移交，但不是專業美術、完整玩法、A/B/C 原始目的或正式接受。** 0.2.8 的核心問題是 M1 professional scene 未被執行為停止門檻、External-First 被 adapter-first 取代、proxy evidence 當品質、short smoke 當完整玩法；AES 控制面被當成文件／收據合規而非產品品質否決權。
 
-## R6 local verification snapshot
+## Delivered artifacts
 
-- Build PASS; unit tests **44 passed / 8 files**; E2E **68 assertions / 9
-  screenshots** (SwiftShader smoke).
-- R6 PG runtime evidence: **60/60** live world objects, 10 per group, zero
-  anchor-only (generated from actual TS through Vite SSR).
-- R6 hardware capture: GTX 1080 ANGLE/D3D11 WebGL2; 74/74 local structural
-  visual self-checks; independent visual acceptance false.
-- R6 Benchmark A: real-keyboard 15-waypoint journey, won + keyboard restart,
-  instrumented mutator audit all zero (31.85s; duration gap remains open).
-- Benchmark B legacy parity: Godot 4.8 `LegacyState` 40/40 WF cases + scene
-  boot for painted-frontier and inked-myth; old/new human paired art review
-  remains external.
-- Benchmark C audit: `LOCAL_SIMULATION_ONLY_NOT_SEALED_ACCEPTANCE`; tracked key
-  removed/quarantined; builder requires external custodian inputs; 5 Sealed
-  unit tests pass; real-keyboard production browser journey wins turn 12/26
-  (4 shards, 3 relays, hazard -8 then X rest +4 x2 → stability 100, HUD
-  save/restart/load, R replay, 47 key events, 0 production mutators/errors)
-  while `sealed=false` and external custody remains open.
-- Product mutations **8/8** rejected; R5 structural gate remains historical;
-  R6 verifier result in `evidence/loop/r6/verify-r6.json`.
-- Secret scan with history + deny-file input: CLEAN; SBOM/assets regenerated
-  for v0.2.9; claims/rights lints pass local structural checks.
-- v0.2.7 Linux CI failure RCA (R6-R1): `EVIDENCE-INDEX.tsv` hashed CRLF
-  working-tree bytes; builder and verifier now hash canonical LF bytes and the
-  index was rebuilt (207 cases / 57 requirements). v0.2.7 tag/release is
-  preserved immutable with failed CI recorded; v0.2.8 was the replacement
-  release and must pass Linux CI before closeout readback is final.
-- v0.2.9 local gap closure: Benchmark C real-keyboard browser journey evidence
-  `evidence/loop/r6/benchmark-c-browser-journey.json`; R6 verifier extended to
-  **102/102** checks; remote `main` branch protection enabled (required verify
-  + aggregate CI checks, strict, no force-push/deletion, admin bypass kept).
-- v0.3.0 real rights receipts: OSV-Scanner 2.8.0 online lookup of
-  `package-lock.json` scanned 95 packages with 0 vulnerable packages (exit 0);
-  REUSE 6.3.0 lint exits 0 compliant=true with copyright/licensing info on
-  every scanned file (`REUSE.toml`, `LICENSES/MIT.txt`,
-  `LICENSES/LicenseRef-Owner-Controlled-Input.txt`); R6 verifier extended to
-  **106/106** checks; raw outputs and digests under `evidence/loop/r6/`.
+- `deliverables/APGGE-R58-ART-PLAYABILITY-RCA.md`（產品主 RCA）
+- `deliverables/APGGE-R58-FULLSTACK-REMEDY.md`（全域可執行方案）
+- `orchestration/loop-r58/{GOAL-CARD.json,PLAN.md,task-list.tsv,DAG.tsv,harness-contract.json,RESULTS.md}`
+- `workstreams/loop-r58/A1..A5`、`R1-red-team-review.md`、`CONSOLIDATED.md`、`R58-*` contracts/registers/disposition
+- `evidence/loop/r58/{baseline,toolchain,ckrs-run,harness-verify.json,secret-scan-history-post.json}`
+- `HANDOFF.md` and `CLOSEOUT.md` updated for fresh-session continuation
 
-## Remaining gaps
+## Verification evidence
 
-`AMBP/r6/EXTERNAL-GATES.md` is authoritative. Highlights: independent blind
-visual/semantic review; external oracle anchor; authentic AES FSAR/Mission
-Gate; external Benchmark C custodian; paired old/new human art review for
-Benchmark B; 600-1200s Benchmark A complete journey; formal closure of
-externally gated/partial raw cases (local 207-case evidence and exact gate
-union/index are rebuilt and digest-bound); Owner GDD/provider triage. (Online
-OSV/REUSE is closed in v0.3.0 by real tool receipts; remote branch protection
-is active; Benchmark C local browser route is closed while external custody
-remains open.)
+- `workstreams/loop-r58/verify_r58_harness.py --require-complete`: **ok=true**, 11/11 tasks DONE, CKRS JIT COMPLETE, errors=[] (`evidence/loop/r58/harness-verify.json`)
+- CKRS 0.7.0: JIT O0–O8 **COMPLETE**; report-audit strict **ok=true**; query-summary computed; evidence-verify **LIMITED / INSUFFICIENT** (single Owner-corpus origin); delivery manifest **34 files** verified (`evidence/loop/r58/ckrs-run/`)
+- Baseline checks: unit **44/44**, tsc exit 0, `verify_r6.py` **106/106** structural, `verify_claims.py` PASS_LOCAL, `verify_rights.py` PASS_LOCAL_STRUCTURAL_NOT_LEGAL_CERT
+- Secret history scan: **CLEAN**, 993 files, 40 commits scanned
+- AES 1.0.0/r14 + CKRS 0.7.0 identities recorded in `evidence/loop/r58/toolchain/TOOLCHAIN-LOCK.json`; AES activation remains `NOT_ACTIVATED_PORTABLE_GOAL_ONLY`
+- Manifest rebuilt and verified after all session files
 
-## Boundary
+## Key findings retained
 
-All local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
-`formal_qualification=false`, `host_authenticity_verified=false`,
-`can_accept_mission=false`. Prior tags/releases/assets remain immutable.
+1. Original plan already named correct external tools, M1 stop-loss, 10–20 min Benchmark A, B art remake, C sealed unseen, blind visual review and hard gates. Failure was execution/acceptance, not absence of awareness.
+2. 13 GLBs actual container total **17,704 triangles** vs manifest **13,868**; Blender tower **3,836** vs manifest **0**.
+3. 60/60 PG objects are a fixed sample/showcase grid, not 60 shipped production features.
+4. Benchmark A is 31.08s success + 25.36s failure/retry/save, not 600–1200s; B is 40/40 gameplay/save parity but palette-only art profiles (no paired art remake); C is local `sealed=false` fixture.
+5. 207 `raw/` records are disposition records, not case-specific raw artifacts: 173 local passes share 3 summaries; only 10 unique refs overall.
+6. R5 canonical tables still show blanket 207/207, 57/57, 15/15 PASS_LOCAL and conflict with R6 overlay; R6 provisional passes must not be directly canonicalized.
+7. `evidence-verify` is LIMITED/INSUFFICIENT; external gates remain OPEN.
 
-## Remote release readback
+## Local engineering hygiene
 
-- Current release: **v0.3.0**; release commit
-  `d815803fbdefef80da62ef976fc018e65bd138a2`; GitHub Release id `494801755`
-  at `https://github.com/shw097-team/APGGE/releases/tag/v0.3.0`.
-- Assets uploaded and SHA-256 matched local deliverables
-  (`assets_match_local_sha256=true`): `apgge-0.3.0-web.zip`,
-  `apgge-0.3.0-source.zip`, `apgge-0.3.0-evidence.zip`, `SHA256SUMS.txt`.
-- CI on release commit: runs `51368904032` and `51368909250` both success.
-- Historical `v0.2.6` was the last earlier green release; `v0.2.7` remains
-  immutable with its failed Linux CI recorded at
-  `evidence/release/v0.2.7/ci-failure.json`; `v0.2.8` remains green/immutable
-  at release id `494734000`; `v0.2.9` remains green/immutable at release id
-  `494770063`; `v0.3.0` is the current release.
-- Branch protection is active (`protection_enabled=true`): required verify +
-  aggregate checks, strict, force-push/deletion disabled, admin bypass kept.
-- Readback evidence: `evidence/loop/r6/remote-readback.json`,
-  `evidence/release/v0.3.0/readback.json`,
-  `evidence/release/v0.3.0/github-release.json`,
-  `evidence/release/v0.3.0/assets-readback.json`.
+- Removed failed zero-byte probe `evidence/loop/r58/reuse-lint-post.json`.
+- Kept `evidence/loop/r58/ckrs-run/source-view/` as exact reproducible CKRS audit projection with `projection-manifest.json`; no `.tmp`, cache, `__pycache__`, `.pytest_cache` or secret files in R58 directories.
+- Pre-existing dirty `APGGE_0.2.5_一鍵啟動.html` is not part of R58 and was not committed.
+- Product source, canonical R5/R6 evidence, historical tags and release ZIPs were not modified.
+- `DELIVERY-MANIFEST.json` rebuilt after all added files; `build_manifest.py --verify` must be green before commit.
 
-## Promotion, hygiene and continuation notes
+## Remaining work for next session
 
-- All approved session output is promoted to canonical `main` and local
-  `APGGE_Workspace`; release tag `v0.3.0` and assets are pushed/read back, CI
-  on release commit and closeout main is green. No approved artifact remains
-  only in a candidate/discard layer.
-- Intentionally non-promoted: `evidence/loop/r6/candidate-captures/`
-  (candidate-only captures, not independent acceptance), quarantined Benchmark
-  C custodian material outside repo, and historical superseded audit files
-  retained for provenance. Temporary OSV/REUSE diagnostics were removed.
-- Uncommitted external edit to `APGGE_0.2.5_一鍵啟動.html` is intentionally
-  preserved in the working tree (not committed/released).
-- New-session start: read `HANDOFF.md`, `AMBP/r6/EXTERNAL-GATES.md`,
-  `AMBP/r6/FINDINGS.tsv`, `AMBP/r6/R6-AUDIT-RCA.md`, and
-  `evidence/loop/r6/verify-r6.json`; remaining work is the listed
-  Owner/external gates, not hidden local PASS claims. Claim boundary stays
-  `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`, `formal_qualification=false`,
-  `host_authenticity_verified=false`, `can_accept_mission=false`.
+1. Owner signs R58-0 decisions (OD-01..10); create `docs/R58` intent/PG-triage/art/provider policy.
+2. Fix `ASSET-MANIFEST.json` via pinned GLB parser and fail-closed mismatch check (M0 blocker).
+3. Execute truth migration: archive R5, quarantine R6 provisional, derive R58 current truth from per-case raw artifacts + obligation matrix.
+4. Pass M1 Art Vertical Slice, then M2 complete 10–20 minute Breakwater loop, then M3 A/B/C, M4 cross-game reuse, M5 external acceptance.
+5. Close AES/CKRS toolchain identity before calling AES full-stack activated/released; external blind review/custodian/AES Mission remain OPEN.
+
+## Claim boundary
+
+Local receipts remain `TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY`; `formal_qualification=false`, `host_authenticity_verified=false`, `can_accept_mission=false`. No product release, external visual acceptance, external custody, authentic AES FSAR/Mission Gate or legal certification is claimed. Remote readback to be appended by docs(readback) commit.

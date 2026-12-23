@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "kind": "EvidenceCase",
+  "prior_conclusion": "APGGE v0.3.0/R6 是可信的本地原型與證據硬化，但原 Owner 產品目標仍 OPEN；R58 必須以 M1 Art Vertical Slice 先過再擴張。",
+  "findings": [
+    {
+      "outcome": "HIT",
+      "summary": "Owner intent and M1 stop-loss are explicit in the planning corpus; external-first and Code-Native != Code-Only are documented.",
+      "locator_count": 4
+    }
+  ],
+  "sources": [
+    {
+      "id": "s_intent",
+      "source_id": "s_intent",
+      "locator": "file:blueprint.md:10",
+      "excerpt": "非遊戲專業 Owner 僅需以自然語言表達創意、玩法、視覺偏好及必要限制，Agent 便自主交付**完整可玩、具專業質感、可操控、具完整視聽回饋的原創 DEMO**；不要求 Owner 編寫 GDD、工具命令、Shader 或驗收腳本。APGGE 是「遊戲生產引擎」而非另寫渲染、物理、模型訓練、Agent 框架。Saltline 是技術品質參照，不是再製其內容、關卡、名稱、程式或素材的授權。[N0 §1.1–1.2, §6–13；U]",
+      "digest": "12b36b20704e65eb7b1e1871e5c1a75c6723cd92fc8fed42c84ef85af4774e00",
+      "independence_group": "owner_apgge_planning_corpus",
+      "authority": "owner_planning_source",
+      "freshness": "2026-12-23"
+    },
+    {
+      "id": "s_intent2",
+      "source_id": "s_intent2",
+      "locator": "file:discussion.md:4799",
+      "excerpt": "但你依然要保持用戶原始意圖和需求：「非遊戲專業的用戶，只需要提出對遊戲的創意和想法，AI AGENT就會產出完整可玩的高品質圖像、可玩性、視聽性、操作性的完整遊戲DEMO」。",
+      "digest": "ba9408359825954690cc0a637a79bce734cb09ece60138634a3b543e3299bd71",
+      "independence_group": "owner_apgge_planning_corpus",
+      "authority": "owner_planning_source",
+      "freshness": "2026-12-23"
+    },
+    {
+      "id": "s_m1",
+      "source_id": "s_m1",
+      "locator": "file:discussion.md:7419",
+      "excerpt": "**M1 是最重要的早期止損里程碑。**",
+      "digest": "ba9408359825954690cc0a637a79bce734cb09ece60138634a3b543e3299bd71",
+      "independence_group": "owner_apgge_planning_corpus",
+      "authority": "owner_planning_source",
+      "freshness": "2026-12-23"
+    },
+    {
+      "id": "s_codeonly",
+      "source_id": "s_codeonly",
+      "locator": "file:cnpgp-pgf-avd.md:223",
+      "excerpt": "**Code-Native 應限制的是生產控制方式，而不是美術資產的來源媒介。**",
+      "digest": "f726ee473565b0de230094754bf2047472dc1fb5030faf7cfe789d4e38ea802d",
+      "independence_group": "owner_apgge_planning_corpus",
+      "authority": "owner_planning_source",
+      "freshness": "2026-12-23"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "C1_owner_intent_complete_playable_game",
+      "text": "Owner intent is a complete, professional, playable game demo delivered from natural-language creativity, not a framework/documentation deliverable.",
+      "material": true,
+      "support_refs": [
+        "s_intent",
+        "s_intent2"
+      ],
+      "contrary_refs": [],
+      "contrary_disposition": "NONE",
+      "semantic_alignment": {
+        "aligned": true,
+        "source_id": "s_intent",
+        "quote": "完整可玩、具專業質感、可操控、具完整視聽回饋的原創 DEMO"
+      }
+    },
+    {
+      "claim_id": "C2_m1_stop_loss_and_code_native_not_code_only",
+      "text": "APGGE planning made M1 the early stop-loss and clarified that Code-Native does not mean Code-Only art.",
+      "material": true,
+      "support_refs": [
+        "s_m1",
+        "s_codeonly"
+      ],
+      "contrary_refs": [],
+      "contrary_disposition": "NONE",
+      "semantic_alignment": {
+        "aligned": true,
+        "source_id": "s_m1",
+        "quote": "M1 是最重要的早期止損里程碑"
+      }
+    }
+  ]
+}

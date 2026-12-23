@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "scope_id": "apgge-r58-fullstack-audit-remedy-2026-12-23",
+  "allowed_base": "C:/Projects/Agent_Workspace/APGGE_Workspace",
+  "roots": [
+    {
+      "scope": "Owner APGGE source corpus",
+      "path": "source",
+      "root_id": "apgge-source-docs",
+      "kind": "markdown_files",
+      "evidence_ref": "user-attached-directory",
+      "owner": "user",
+      "enabled": true,
+      "authorized": true,
+      "family": "knowledge"
+    },
+    {
+      "scope": "APGGE R6 audit overlay",
+      "path": "AMBP/r6",
+      "root_id": "apgge-r6-audit",
+      "kind": "review_artifacts",
+      "evidence_ref": "session-authorized-project-root",
+      "owner": "user",
+      "enabled": true,
+      "authorized": true,
+      "family": "knowledge"
+    },
+    {
+      "scope": "APGGE R6 lane reports",
+      "path": "workstreams/loop-r6",
+      "root_id": "apgge-r6-workstreams",
+      "kind": "review_artifacts",
+      "evidence_ref": "session-authorized-project-root",
+      "owner": "user",
+      "enabled": true,
+      "authorized": true,
+      "family": "knowledge"
+    },
+    {
+      "scope": "APGGE docs",
+      "path": "docs",
+      "root_id": "apgge-docs",
+      "kind": "markdown_files",
+      "evidence_ref": "session-authorized-project-root",
+      "owner": "user",
+      "enabled": true,
+      "authorized": true,
+      "family": "knowledge"
+    },
+    {
+      "scope": "APGGE runtime source",
+      "path": "src",
+      "root_id": "apgge-runtime-src",
+      "kind": "repository",
+      "evidence_ref": "session-authorized-project-root",
+      "owner": "user",
+      "enabled": true,
+      "authorized": true,
+      "family": "knowledge"
+    }
+  ]
+}
