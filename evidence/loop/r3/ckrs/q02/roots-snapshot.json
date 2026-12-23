@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-23T06:08:32.643469+00:00",
+  "scope_id": "apgge-loop-r3-2026-12-23",
+  "query": "Blueprint Compiler 0.5.0",
+  "roots": [
+    {
+      "root_id": "apgge-authorized-repo",
+      "family": "knowledge",
+      "owner": "user-authorized",
+      "scope": "APGGE repository and Owner source materials for R3 RCA",
+      "evidence_ref": "current user AES/CKRS LOOP request",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "Blueprint Compiler 0.5.0",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 25,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/MASTER-BLUEPRINT.md",
+          "line": 160,
+          "column": 76
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r1/REGRESSION-REPORT.md",
+          "line": 8,
+          "column": 49
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/RESIDUAL-HOLDS.md",
+          "line": 18,
+          "column": 13
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/bundle/packs/03-architecture-contracts.md",
+          "line": 30,
+          "column": 11
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/acceptance/toolchain-coverage.tsv",
+          "line": 4,
+          "column": 16
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r1/CONFLICTS-AND-BLOCKERS.md",
+          "line": 23,
+          "column": 10
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/blueprint/03-architecture-contracts.md",
+          "line": 9,
+          "column": 28
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/blueprint/03-architecture-contracts.md",
+          "line": 61,
+          "column": 11
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/blueprint/03-architecture-contracts.md",
+          "line": 117,
+          "column": 28
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/README.md",
+          "line": 11,
+          "column": 47
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/sources.json",
+          "line": 364,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/trc-ledger.json",
+          "line": 17,
+          "column": 16
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "HANDOFF.md",
+          "line": 90,
+          "column": 3
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "scripts/build_ambp_artifacts.py",
+          "line": 5,
+          "column": 42
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "scripts/build_ambp_artifacts.py",
+          "line": 289,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "scripts/build_ambp_artifacts.py",
+          "line": 402,
+          "column": 15
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A8-toolchain-governance-audit.md",
+          "line": 15,
+          "column": 45
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A8-toolchain-governance-audit.md",
+          "line": 108,
+          "column": 87
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A8-toolchain-governance-audit.md",
+          "line": 250,
+          "column": 12
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A8-toolchain-governance-audit.md",
+          "line": 346,
+          "column": 18
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A8-toolchain-governance-audit.md",
+          "line": 436,
+          "column": 3
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A6-source-ambp-audit.md",
+          "line": 347,
+          "column": 51
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A6-source-ambp-audit.md",
+          "line": 499,
+          "column": 8
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/A4-aes-toolchain.md",
+          "line": 27,
+          "column": 3
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "task-list.tsv",
+          "line": 2,
+          "column": 42
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 25,
+      "locators_truncated": false
+    }
+  ]
+}

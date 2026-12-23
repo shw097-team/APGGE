@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-12-23T06:24:04.816196+00:00",
+  "evidence_environment": "TEST_ENV_ONLY",
+  "host_authenticity_verified": false,
+  "can_accept_mission": false,
+  "build": {
+    "exit": 0,
+    "log": "evidence/loop/r3/build.txt",
+    "warning": "chunk hud > 500 kB after minification"
+  },
+  "unit": {
+    "files_passed": 5,
+    "tests_passed": 26,
+    "log": "evidence/loop/r3/unit.txt"
+  },
+  "e2e": {
+    "verdict": "PASS",
+    "assertions": 68,
+    "screenshots": 9,
+    "console_errors": 0,
+    "page_errors": 0,
+    "games": {
+      "breakwater": {
+        "status": "won",
+        "fps": 3.6
+      },
+      "windforge": {
+        "status": "won",
+        "fps": 1.9
+      },
+      "holdout": {
+        "status": "won",
+        "fps": 3
+      }
+    },
+    "log": "evidence/loop/r3/e2e.txt",
+    "report": "evidence/loop/r3/qa/qa-report.json"
+  },
+  "structural_verifier": {
+    "verdict": "STRUCTURAL_PASS_ONLY",
+    "checks_total": 1252,
+    "checks_passed": 1252,
+    "can_accept_mission": false,
+    "host_authenticity_verified": false
+  },
+  "structural_mutations": {
+    "verdict": "STRUCTURAL_PASS_ONLY",
+    "total": 49,
+    "rejected": 49
+  },
+  "product_mutations": {
+    "verdict": "PRODUCT_MUTATIONS_REJECTED_LOCAL",
+    "total": 5,
+    "rejected": 5
+  },
+  "claims": {
+    "schema_version": 1,
+    "verdict": "PASS_LOCAL",
+    "errors": [],
+    "claim_boundary": "Local consistency lint only; not acceptance or legal qualification."
+  },
+  "rights": {
+    "schema_version": 1,
+    "verdict": "LOCAL_STRUCTURAL_PASS_WITH_LICENSE_HOLD",
+    "errors": [],
+    "claim_boundary": "Not a legal opinion, OSV scan, REUSE audit, or HG07 formal pass."
+  },
+  "secret_scan": {
+    "verdict": "CLEAN",
+    "scanned_text_files": 266,
+    "findings": []
+  },
+  "rebuild_parity": {
+    "verdict": "REBUILD_REGRESSION_CONFIRMED",
+    "canonical_tool_rows": 60,
+    "generated_tool_rows": 50,
+    "changed_shared_row_count": 14,
+    "missing_after_rebuild": [
+      "EXTRA-01",
+      "EXTRA-02",
+      "EXTRA-03",
+      "EXTRA-04",
+      "EXTRA-05",
+      "EXTRA-06",
+      "EXTRA-07",
+      "EXTRA-08",
+      "EXTRA-09",
+      "EXTRA-10"
+    ]
+  },
+  "aes_doctor": {
+    "explicit_0_6_0": "VERIFIED_READBACK",
+    "default_without_ckrs_root": "CKRS_NOT_PROVIDED",
+    "explicit_0_7_0": "BINDING_MISMATCH",
+    "evidence": [
+      "evidence/loop/r3/aes-doctor.json",
+      "evidence/loop/r3/aes-doctor-default.json",
+      "evidence/loop/r3/aes-doctor-ckrs07-mismatch.json"
+    ]
+  },
+  "secret_scan_final": {
+    "verdict": "CLEAN",
+    "scanned_text_files": 312,
+    "findings": [],
+    "evidence": "evidence/loop/r3/secret-scan-after-r3.json"
+  }
+}

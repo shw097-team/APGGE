@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "mission_id": "APGGE-LOOP-R3-RCA",
+  "mode": "JIT_RESEARCH_RCA",
+  "capabilities": [
+    {
+      "id": "aes-governance-readback",
+      "trigger": "enforced for the complete research mission",
+      "status": "INVOKED",
+      "owner": "Main",
+      "evidence": "evidence/loop/r3/aes-version.json;evidence/loop/r3/aes-doctor.json"
+    },
+    {
+      "id": "ckrs-scoped-search",
+      "trigger": "local authorized corpus needs locator-preserving lexical retrieval",
+      "status": "INVOKED",
+      "owner": "Main",
+      "evidence": "evidence/loop/r3/ckrs/q01..q03/query-ledger.json"
+    },
+    {
+      "id": "native-subagent-parallel-rca",
+      "trigger": "three independent review questions require disjoint read-only lanes",
+      "status": "INVOKED",
+      "owner": "A1,A2,A3",
+      "evidence": "workstreams/loop-r3/A1-product-runtime-rca.md;A2-toolchain-governance-rca.md;A3-acceptance-evidence-rca.md"
+    },
+    {
+      "id": "local-product-and-structural-regression",
+      "trigger": "verify actual repository gates rather than trusting README claims",
+      "status": "INVOKED",
+      "owner": "Main",
+      "evidence": "evidence/loop/r3/build.txt;unit.txt;e2e.txt;verify-raw.json;destructive-gap-tests.json;product-mutations.json"
+    },
+    {
+      "id": "external-provider-qualification",
+      "trigger": "requires authorized install/probe of Greenware/Blender/Material Maker/LYGIA/DeepSeek",
+      "status": "NOT_TRIGGERED",
+      "owner": "WP00/WP03/WP05/WP06",
+      "evidence": "explicit residual hold; not counted as consumed"
+    },
+    {
+      "id": "physical-target-gpu-measurement",
+      "trigger": "requires approved physical target GPU/browser profile",
+      "status": "BLOCKED",
+      "owner": "WP13a/WP21",
+      "evidence": "SwiftShader local smoke only; HG12 remains open"
+    },
+    {
+      "id": "formal-aes-fsar-mission-gate",
+      "trigger": "requires authentic trusted runner, independent FSAR and same-digest Mission acceptance",
+      "status": "NOT_TRIGGERED",
+      "owner": "WP22/AES authority",
+      "evidence": "local receipts remain TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY"
+    }
+  ]
+}

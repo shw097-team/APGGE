@@ -1,0 +1,615 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-23T06:08:12.975357+00:00",
+  "scope_id": "apgge-loop-r3-2026-12-23",
+  "query": "NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY",
+  "roots": [
+    {
+      "root_id": "apgge-authorized-repo",
+      "family": "knowledge",
+      "owner": "user-authorized",
+      "scope": "APGGE repository and Owner source materials for R3 RCA",
+      "evidence_ref": "current user AES/CKRS LOOP request",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 73,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/ACCEPTANCE-RECONCILIATION.md",
+          "line": 43,
+          "column": 2
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/SELF-CHECK-REPORT.md",
+          "line": 46,
+          "column": 37
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "ASSET-MANIFEST.json",
+          "line": 22,
+          "column": 16
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "evidence/loop/r2/destructive-gap-tests.json",
+          "line": 728,
+          "column": 66
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "evidence/loop/r2/verify-raw.json",
+          "line": 6094,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "evidence/loop/r3/destructive-gap-tests.json",
+          "line": 728,
+          "column": 66
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "evidence/loop/r3/verify-raw.json",
+          "line": 6094,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 2,
+          "column": 36
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 3,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 4,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 5,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 6,
+          "column": 19
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 7,
+          "column": 20
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 8,
+          "column": 30
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 9,
+          "column": 26
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 10,
+          "column": 33
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 11,
+          "column": 35
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 12,
+          "column": 32
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 13,
+          "column": 31
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 14,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 15,
+          "column": 33
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 16,
+          "column": 32
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 17,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 18,
+          "column": 28
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 19,
+          "column": 31
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 20,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 21,
+          "column": 32
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 22,
+          "column": 25
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 23,
+          "column": 23
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 24,
+          "column": 27
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 25,
+          "column": 32
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 26,
+          "column": 28
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 27,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 28,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 29,
+          "column": 19
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 30,
+          "column": 33
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 31,
+          "column": 38
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 32,
+          "column": 33
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 33,
+          "column": 27
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 34,
+          "column": 23
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 35,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 36,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 37,
+          "column": 31
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 38,
+          "column": 26
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 39,
+          "column": 35
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 40,
+          "column": 30
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 41,
+          "column": 34
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 42,
+          "column": 36
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 43,
+          "column": 25
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 44,
+          "column": 27
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 45,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 46,
+          "column": 25
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 47,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 48,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 49,
+          "column": 23
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 50,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 51,
+          "column": 31
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 52,
+          "column": 28
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 53,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 54,
+          "column": 32
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 55,
+          "column": 26
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 56,
+          "column": 20
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 57,
+          "column": 31
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 58,
+          "column": 30
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 59,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 60,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 61,
+          "column": 32
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "scripts/build_r2_status.py",
+          "line": 114,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "scripts/verify_ambp.py",
+          "line": 503,
+          "column": 31
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "source/AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+          "line": 233,
+          "column": 125
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "scripts/verify_claims.py",
+          "line": 58,
+          "column": 36
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "source/AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+          "line": 172,
+          "column": 28
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "scripts/test_mutations.py",
+          "line": 261,
+          "column": 42
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 73,
+      "locators_truncated": false
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "scope_id": "apgge-loop-r3-2026-12-23",
+  "allowed_base": "C:/Projects/Agent_Workspace/APGGE_Workspace",
+  "roots": [
+    {
+      "root_id": "apgge-authorized-repo",
+      "family": "knowledge",
+      "kind": "directory",
+      "path": ".",
+      "enabled": true,
+      "authorized": true,
+      "scope": "APGGE repository and Owner source materials for R3 RCA",
+      "owner": "user-authorized",
+      "evidence_ref": "current user AES/CKRS LOOP request"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+task_id	depends_on	stage	owner	write_scope	expected
+R3-00		L0	Main	orchestration/loop-r3/,evidence/loop/r3/	mounted toolchain, handoffs and source hashes
+R3-01	R3-00	L1	A1	workstreams/loop-r3/A1-product-runtime-rca.md	product/runtime/PG/Benchmark RCA
+R3-02	R3-00	L1	A2	workstreams/loop-r3/A2-toolchain-governance-rca.md	toolchain/governance/rights RCA
+R3-03	R3-00	L1	A3	workstreams/loop-r3/A3-acceptance-evidence-rca.md	acceptance/evidence/report audit
+R3-04	R3-00	L2	Main	evidence/loop/r3/	fresh local gates and incident evidence
+R3-05	R3-01,R3-02,R3-03,R3-04	L2	Main	AMBP/r3/FINDINGS.tsv,orchestration/loop-r3/	cross-validated causal findings
+R3-06	R3-05	L3	Main	docs/R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md,AMBP/r3/	complete remediation research report
+R3-07	R3-06	L3	Main	evidence/loop/r3/,DELIVERY-MANIFEST.json	verified evidence and manifests
+R3-08	R3-07	L4	Main	evidence/loop/r3/	publication hygiene and secret checks
+R3-09	R3-08	L4	Main	Git state,evidence/github/r3-remote-readback.json	pushed and remote readback matched
+R3-10	R3-09	L4	Main	orchestration/loop-r3/RESULTS.md	final consistency and closure

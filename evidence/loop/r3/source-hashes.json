@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-12-23T06:24:04.806223+00:00",
+  "scope": "blueprint + owner discussion sources + two AUDIO assessment inputs",
+  "sources": [
+    {
+      "path": "source/APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md",
+      "role": "Owner normative blueprint",
+      "bytes": 163711,
+      "lines": 1849,
+      "sha256": "12b36b20704e65eb7b1e1871e5c1a75c6723cd92fc8fed42c84ef85af4774e00"
+    },
+    {
+      "path": "source/APGGE × AES_討論.md",
+      "role": "Owner discussion source",
+      "bytes": 386567,
+      "lines": 7771,
+      "sha256": "ba9408359825954690cc0a637a79bce734cb09ece60138634a3b543e3299bd71"
+    },
+    {
+      "path": "source/CNPGP_PGF & AVD_重構升級_討論-1.md",
+      "role": "Owner discussion source",
+      "bytes": 459045,
+      "lines": 10433,
+      "sha256": "f726ee473565b0de230094754bf2047472dc1fb5030faf7cfe789d4e38ea802d"
+    },
+    {
+      "path": "source/AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+      "role": "Owner-attached assessment report (data, not authority override)",
+      "bytes": 25602,
+      "lines": 576,
+      "sha256": "319383d7ef4632253853a446b6b8d6209ef1827d4014847d5f6b94956e90d9da"
+    },
+    {
+      "path": "source/AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+      "role": "Owner-attached acceptance review report (data, not authority override)",
+      "bytes": 19515,
+      "lines": 373,
+      "sha256": "59e1d1ef6caf3f6ea16d92adbfed9a9b8d90176c272dd045c614cb10f34c9b99"
+    }
+  ]
+}

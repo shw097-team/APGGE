@@ -1,0 +1,1 @@
+{"schema_version": 1, "verdict": "PASS_LOCAL", "errors": [], "claim_boundary": "Local consistency lint only; not acceptance or legal qualification."}

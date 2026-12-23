@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "finding_id": "R3-F26",
+  "title": "Concurrent structural and product mutation suites race on repo-local temp directories",
+  "evidence_environment": "TEST_ENV_ONLY",
+  "observed_at": "2026-12-23T14:03:00+08:00",
+  "commands_run_concurrently": [
+    "python -B scripts/test_mutations.py --root . --out evidence/loop/r3/destructive-gap-tests.json",
+    "python -B scripts/test_product_mutations.py --root . --out evidence/loop/r3/product-mutations.json"
+  ],
+  "observed": {
+    "structural_suite_exit": 1,
+    "product_suite_exit": 0,
+    "product_suite_verdict": "PRODUCT_MUTATIONS_REJECTED_LOCAL",
+    "structural_error_type": "shutil.Error",
+    "structural_error_source_examples": [
+      ".product-mut-P05-n4ljhtic/src/engine/input.ts",
+      ".product-mut-P05-n4ljhtic/src/games/holdout",
+      ".product-mut-P05-n4ljhtic/tsconfig.json"
+    ],
+    "root_cause_locators": [
+      "scripts/test_mutations.py:326-331 copy_repo copies entire root and ignores only named baseline dirs",
+      "scripts/test_product_mutations.py:90-107 creates .product-mut-* temp dirs under ROOT and deletes them after each case"
+    ]
+  },
+  "green_after_serial_rerun": {
+    "structural_mutations": "49/49 rejected with expected reason",
+    "product_mutations": "5/5 rejected with expected reason",
+    "evidence": [
+      "evidence/loop/r3/destructive-gap-tests.json",
+      "evidence/loop/r3/product-mutations.json"
+    ]
+  },
+  "verdict": "CONCURRENT_EXECUTION_RACE_CONFIRMED",
+  "claim_boundary": "TEST_ENV_ONLY local reproduction; not a product correctness failure of game logic."
+}

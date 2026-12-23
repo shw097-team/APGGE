@@ -1,0 +1,2741 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-23T06:08:12.975357+00:00",
+  "scope_id": "apgge-loop-r3-2026-12-23",
+  "registry_ref": "authorized-registry.json",
+  "registry_basis": "caller_authorized_external_basename_only",
+  "query": "NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY",
+  "engine": "ripgrep",
+  "roots": [
+    {
+      "root_id": "apgge-authorized-repo",
+      "family": "knowledge",
+      "owner": "user-authorized",
+      "scope": "APGGE repository and Owner source materials for R3 RCA",
+      "evidence_ref": "current user AES/CKRS LOOP request",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 73,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/ACCEPTANCE-RECONCILIATION.md",
+          "line": 43,
+          "column": 2
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/SELF-CHECK-REPORT.md",
+          "line": 46,
+          "column": 37
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "ASSET-MANIFEST.json",
+          "line": 22,
+          "column": 16
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "evidence/loop/r2/destructive-gap-tests.json",
+          "line": 728,
+          "column": 66
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "evidence/loop/r2/verify-raw.json",
+          "line": 6094,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "evidence/loop/r3/destructive-gap-tests.json",
+          "line": 728,
+          "column": 66
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "evidence/loop/r3/verify-raw.json",
+          "line": 6094,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 2,
+          "column": 36
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 3,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 4,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 5,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 6,
+          "column": 19
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 7,
+          "column": 20
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 8,
+          "column": 30
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 9,
+          "column": 26
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 10,
+          "column": 33
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 11,
+          "column": 35
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 12,
+          "column": 32
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 13,
+          "column": 31
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 14,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 15,
+          "column": 33
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 16,
+          "column": 32
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 17,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 18,
+          "column": 28
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 19,
+          "column": 31
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 20,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 21,
+          "column": 32
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 22,
+          "column": 25
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 23,
+          "column": 23
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 24,
+          "column": 27
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 25,
+          "column": 32
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 26,
+          "column": 28
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 27,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 28,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 29,
+          "column": 19
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 30,
+          "column": 33
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 31,
+          "column": 38
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 32,
+          "column": 33
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 33,
+          "column": 27
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 34,
+          "column": 23
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 35,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 36,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 37,
+          "column": 31
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 38,
+          "column": 26
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 39,
+          "column": 35
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 40,
+          "column": 30
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 41,
+          "column": 34
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 42,
+          "column": 36
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 43,
+          "column": 25
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 44,
+          "column": 27
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 45,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 46,
+          "column": 25
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 47,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 48,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 49,
+          "column": 23
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 50,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 51,
+          "column": 31
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 52,
+          "column": 28
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 53,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 54,
+          "column": 32
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 55,
+          "column": 26
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 56,
+          "column": 20
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 57,
+          "column": 31
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 58,
+          "column": 30
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 59,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 60,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 61,
+          "column": 32
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "scripts/build_r2_status.py",
+          "line": 114,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "scripts/verify_ambp.py",
+          "line": 503,
+          "column": 31
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "source/AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+          "line": 233,
+          "column": 125
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "scripts/verify_claims.py",
+          "line": 58,
+          "column": 36
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "source/AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+          "line": 172,
+          "column": 28
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "scripts/test_mutations.py",
+          "line": 261,
+          "column": 42
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 73,
+      "locators_truncated": false
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 73,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/ACCEPTANCE-RECONCILIATION.md",
+          "line": 43,
+          "column": 2
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/SELF-CHECK-REPORT.md",
+          "line": 46,
+          "column": 37
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "ASSET-MANIFEST.json",
+          "line": 22,
+          "column": 16
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "evidence/loop/r2/destructive-gap-tests.json",
+          "line": 728,
+          "column": 66
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "evidence/loop/r2/verify-raw.json",
+          "line": 6094,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "evidence/loop/r3/destructive-gap-tests.json",
+          "line": 728,
+          "column": 66
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "evidence/loop/r3/verify-raw.json",
+          "line": 6094,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 2,
+          "column": 36
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 3,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 4,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 5,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 6,
+          "column": 19
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 7,
+          "column": 20
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 8,
+          "column": 30
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 9,
+          "column": 26
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 10,
+          "column": 33
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 11,
+          "column": 35
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 12,
+          "column": 32
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 13,
+          "column": 31
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 14,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 15,
+          "column": 33
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 16,
+          "column": 32
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 17,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 18,
+          "column": 28
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 19,
+          "column": 31
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 20,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 21,
+          "column": 32
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 22,
+          "column": 25
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 23,
+          "column": 23
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 24,
+          "column": 27
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 25,
+          "column": 32
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 26,
+          "column": 28
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 27,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 28,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 29,
+          "column": 19
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 30,
+          "column": 33
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 31,
+          "column": 38
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 32,
+          "column": 33
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 33,
+          "column": 27
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 34,
+          "column": 23
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 35,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 36,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 37,
+          "column": 31
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 38,
+          "column": 26
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 39,
+          "column": 35
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 40,
+          "column": 30
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 41,
+          "column": 34
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 42,
+          "column": 36
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 43,
+          "column": 25
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 44,
+          "column": 27
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 45,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 46,
+          "column": 25
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 47,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 48,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 49,
+          "column": 23
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 50,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 51,
+          "column": 31
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 52,
+          "column": 28
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 53,
+          "column": 22
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 54,
+          "column": 32
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 55,
+          "column": 26
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 56,
+          "column": 20
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 57,
+          "column": 31
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 58,
+          "column": 30
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 59,
+          "column": 29
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 60,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/pg-status.tsv",
+          "line": 61,
+          "column": 32
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "scripts/build_r2_status.py",
+          "line": 114,
+          "column": 24
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "scripts/verify_ambp.py",
+          "line": 503,
+          "column": 31
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "source/AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+          "line": 233,
+          "column": 125
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "scripts/verify_claims.py",
+          "line": 58,
+          "column": 36
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "source/AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+          "line": 172,
+          "column": 28
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "scripts/test_mutations.py",
+          "line": 261,
+          "column": 42
+        }
+      ],
+      "sources": [
+        {
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "owner": "user-authorized",
+          "scope": "APGGE repository and Owner source materials for R3 RCA",
+          "evidence_ref": "current user AES/CKRS LOOP request",
+          "kind": "directory",
+          "enabled": true,
+          "authorized": true,
+          "query": "NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 73,
+          "locators": [
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/ACCEPTANCE-RECONCILIATION.md",
+              "line": 43,
+              "column": 2
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/SELF-CHECK-REPORT.md",
+              "line": 46,
+              "column": 37
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "ASSET-MANIFEST.json",
+              "line": 22,
+              "column": 16
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "evidence/loop/r2/destructive-gap-tests.json",
+              "line": 728,
+              "column": 66
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "evidence/loop/r2/verify-raw.json",
+              "line": 6094,
+              "column": 29
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "evidence/loop/r3/destructive-gap-tests.json",
+              "line": 728,
+              "column": 66
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "evidence/loop/r3/verify-raw.json",
+              "line": 6094,
+              "column": 29
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 2,
+              "column": 36
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 3,
+              "column": 22
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 4,
+              "column": 24
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 5,
+              "column": 22
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 6,
+              "column": 19
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 7,
+              "column": 20
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 8,
+              "column": 30
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 9,
+              "column": 26
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 10,
+              "column": 33
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 11,
+              "column": 35
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 12,
+              "column": 32
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 13,
+              "column": 31
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 14,
+              "column": 24
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 15,
+              "column": 33
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 16,
+              "column": 32
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 17,
+              "column": 24
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 18,
+              "column": 28
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 19,
+              "column": 31
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 20,
+              "column": 29
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 21,
+              "column": 32
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 22,
+              "column": 25
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 23,
+              "column": 23
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 24,
+              "column": 27
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 25,
+              "column": 32
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 26,
+              "column": 28
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 27,
+              "column": 29
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 28,
+              "column": 29
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 29,
+              "column": 19
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 30,
+              "column": 33
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 31,
+              "column": 38
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 32,
+              "column": 33
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 33,
+              "column": 27
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 34,
+              "column": 23
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 35,
+              "column": 24
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 36,
+              "column": 22
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 37,
+              "column": 31
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 38,
+              "column": 26
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 39,
+              "column": 35
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 40,
+              "column": 30
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 41,
+              "column": 34
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 42,
+              "column": 36
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 43,
+              "column": 25
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 44,
+              "column": 27
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 45,
+              "column": 22
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 46,
+              "column": 25
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 47,
+              "column": 22
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 48,
+              "column": 24
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 49,
+              "column": 23
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 50,
+              "column": 22
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 51,
+              "column": 31
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 52,
+              "column": 28
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 53,
+              "column": 22
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 54,
+              "column": 32
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 55,
+              "column": 26
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 56,
+              "column": 20
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 57,
+              "column": 31
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 58,
+              "column": 30
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 59,
+              "column": 29
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 60,
+              "column": 24
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/pg-status.tsv",
+              "line": 61,
+              "column": 32
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "scripts/build_r2_status.py",
+              "line": 114,
+              "column": 24
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "scripts/verify_ambp.py",
+              "line": 503,
+              "column": 31
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "source/AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+              "line": 233,
+              "column": 125
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "scripts/verify_claims.py",
+              "line": 58,
+              "column": 36
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "source/AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+              "line": 172,
+              "column": 28
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "scripts/test_mutations.py",
+              "line": 261,
+              "column": 42
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 73,
+          "locators_truncated": false
+        }
+      ],
+      "locators_total": 73,
+      "locators_truncated": false
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ],
+  "session_attachments": [],
+  "findings": [
+    {
+      "excerpt": "`NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY`. `PASS_LOCAL` never means formal",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/ACCEPTANCE-RECONCILIATION.md",
+        "line": 43,
+        "column": 2
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "- `pg-status.tsv`: 60 rows — all `NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY`.",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/SELF-CHECK-REPORT.md",
+        "line": 46,
+        "column": 37
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "    \"status\": \"NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\",",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "ASSET-MANIFEST.json",
+        "line": 22,
+        "column": 16
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "        \"loopr2.pg-status.tsv.unconsumed: statuses=['CONSUMED', 'NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY']\"",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "evidence/loop/r2/destructive-gap-tests.json",
+        "line": 728,
+        "column": 66
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "      \"detail\": \"statuses=['NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY']\"",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "evidence/loop/r2/verify-raw.json",
+        "line": 6094,
+        "column": 29
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "        \"loopr2.pg-status.tsv.unconsumed: statuses=['CONSUMED', 'NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY']\"",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "evidence/loop/r3/destructive-gap-tests.json",
+        "line": 728,
+        "column": 66
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "      \"detail\": \"statuses=['NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY']\"",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "evidence/loop/r3/verify-raw.json",
+        "line": 6094,
+        "column": 29
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG01\tParametric Primitive Modeling\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 2,
+        "column": 36
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG02\tBevel & Chamfer\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 3,
+        "column": 22
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG03\tExtrusion & Inset\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 4,
+        "column": 24
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG04\tLathe & Revolve\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 5,
+        "column": 22
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG05\tSweep & Loft\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 6,
+        "column": 19
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG06\tBoolean & CSG\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 7,
+        "column": 20
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG07\tSDF & Implicit Modeling\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 8,
+        "column": 30
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG08\tSurface Deformation\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 9,
+        "column": 26
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG09\tUV Generation & Projection\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 10,
+        "column": 33
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG10\tTopology & Mesh Optimization\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 11,
+        "column": 35
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG11\tPBR Material Construction\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 12,
+        "column": 32
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG12\tNoise & Fractal Patterns\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 13,
+        "column": 31
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG13\tAlbedo Generation\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 14,
+        "column": 24
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG14\tNormal & Height Generation\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 15,
+        "column": 33
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG15\tRoughness／Metallic／AO\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 16,
+        "column": 32
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG16\tWear & Weathering\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 17,
+        "column": 24
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG17\tRust／Dirt／Wetness\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 18,
+        "column": 28
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG18\tDecal & Label Generation\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 19,
+        "column": 31
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG19\tTexture Atlas & Tiling\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 20,
+        "column": 29
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG20\tNPR & Painterly Materials\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 21,
+        "column": 32
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG21\tTerrain Generation\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 22,
+        "column": 25
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG22\tBiome Generation\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 23,
+        "column": 23
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG23\tModular Architecture\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 24,
+        "column": 27
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG24\tIndustrial Asset Families\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 25,
+        "column": 32
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG25\tVegetation Generation\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 26,
+        "column": 28
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG26\tScatter & Distribution\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 27,
+        "column": 29
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG27\tRoad & Path Generation\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 28,
+        "column": 29
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG28\tLevel Layout\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 29,
+        "column": 19
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG29\tEnvironmental Storytelling\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 30,
+        "column": 33
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG30\tCollision & Navigation Geometry\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 31,
+        "column": 38
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG31\tDirect & Indirect Lighting\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 32,
+        "column": 33
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG32\tEnvironment Lighting\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 33,
+        "column": 27
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG33\tShadow Rendering\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 34,
+        "column": 23
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG34\tAmbient Occlusion\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 35,
+        "column": 24
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG35\tAtmospheric Sky\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 36,
+        "column": 22
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG36\tFog & Volumetric Effects\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 37,
+        "column": 31
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG37\tWater & Reflections\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 38,
+        "column": 26
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG38\tTone Mapping & Color Grading\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 39,
+        "column": 35
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG39\tBloom & Post-processing\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 40,
+        "column": 30
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG40\tCamera & Visual Composition\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 41,
+        "column": 34
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG41\tParametric Character Modeling\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 42,
+        "column": 36
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG42\tSkeleton & Rigging\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 43,
+        "column": 25
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG43\tSkinning & Weighting\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 44,
+        "column": 27
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG44\tAnimation Clips\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 45,
+        "column": 22
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG45\tAnimation Blending\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 46,
+        "column": 25
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG46\tIK & Attachment\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 47,
+        "column": 22
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG47\tProcedural Motion\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 48,
+        "column": 24
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG48\tParticle Effects\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 49,
+        "column": 23
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG49\tDynamic Weather\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 50,
+        "column": 22
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG50\tInteraction Feedback VFX\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 51,
+        "column": 31
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG51\tInstancing & Batching\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 52,
+        "column": 28
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG52\tLevel of Detail\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 53,
+        "column": 22
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG53\tCulling & Spatial Queries\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 54,
+        "column": 32
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG54\tTexture Compression\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 55,
+        "column": 26
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG55\tAsset Caching\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 56,
+        "column": 20
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG56\tDeterministic Generation\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 57,
+        "column": 31
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG57\tMulti-view Asset Review\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 58,
+        "column": 30
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG58\tRuntime Visual Capture\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 59,
+        "column": 29
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG59\tVisual Regression\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 60,
+        "column": 24
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "PG60\tGPU Performance Profiling\tNOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\tsrc/engine/recipes.ts; src/main-menu.ts\tNumeric compute(seed) calculator exists; no runtime asset/evidence consumption; AMBP pg state remains NOT_RUN",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/pg-status.tsv",
+        "line": 61,
+        "column": 32
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "            \"status\": \"NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\",",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "scripts/build_r2_status.py",
+        "line": 114,
+        "column": 24
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "                statuses == {\"NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\"},",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "scripts/verify_ambp.py",
+        "line": 503,
+        "column": 31
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "2. [AMBP/r2/pg-status.tsv](https://github.com/shw097-team/APGGE/blob/main/AMBP/r2/pg-status.tsv) 將全部 60 項標記為 `NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY`。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "source/AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+        "line": 233,
+        "column": 125
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "        if any(r.get(\"status\") != \"NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\" for r in rows):",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "scripts/verify_claims.py",
+        "line": 58,
+        "column": 36
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "全部 60 項均記錄為 `NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY`。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "source/AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+        "line": 172,
+        "column": 28
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "        rs(r / \"AMBP/r2/pg-status.tsv\", \"NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY\", \"CONSUMED\", 1)",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "scripts/test_mutations.py",
+        "line": 261,
+        "column": 42
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    }
+  ],
+  "findings_total": 73,
+  "findings_returned": 73,
+  "findings_truncated": false,
+  "findings_ref": null,
+  "drilldown": {
+    "required": false,
+    "materialized": false,
+    "mode": "rerun_search_with_--drilldown",
+    "artifact_ref": null
+  },
+  "conflicts": [],
+  "operation_status": "SUCCESS",
+  "retrieval_mode": "exact_lexical_ripgrep",
+  "scope_limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07"
+  ],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07"
+  ]
+}

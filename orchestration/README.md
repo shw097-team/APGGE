@@ -15,6 +15,12 @@
   task-list, DAG, JIT routing, HARNESS) with three fresh internal lanes
   A6/A7/A8 under `workstreams/loop-r2/`; it does not replace the earlier
   projections or create a second scheduler.
+- `loop-r3/` is the post-v0.1.1 deep-RCA and full-scope solution research
+  control pack with three fresh internal lanes A1/A2/A3 under
+  `workstreams/loop-r3/`; its findings and remediation waves live in
+  `AMBP/r3/` and `docs/R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md`. Historical
+  `loop-r2/` execution notes remain provenance and are not the current
+  remediation plan.
 - The only authoritative accept state would be an authentic AES r12 full-scope
   Mission receipt. No such receipt is created by these files or by the local
   structural verifier.

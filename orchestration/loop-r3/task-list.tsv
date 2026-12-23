@@ -1,0 +1,12 @@
+task_id	stage	title	depends_on	owner	write_scope	expected	state
+R3-00	L0	Mount AES/CKRS, read cross-session HANDOFFs and lock blueprint/report/source hashes		Main	orchestration/loop-r3/,evidence/loop/r3/	AES/CKRS/source identities read back; hashes match	DONE
+R3-01	L1	Independent product/runtime/PG/Benchmark RCA	R3-00	A1	workstreams/loop-r3/A1-product-runtime-rca.md	code-level capabilities, PG gap, A/B/C and test semantics mapped with locators	DONE
+R3-02	L1	Independent toolchain/governance/rights/CI RCA	R3-00	A2	workstreams/loop-r3/A2-toolchain-governance-rca.md	TRC/binding/rights/CI/control-plane gaps identified	DONE
+R3-03	L1	Independent acceptance/evidence/report adversarial RCA	R3-00	A3	workstreams/loop-r3/A3-acceptance-evidence-rca.md	REQ/HG/PG/evidence/report claims cross-checked	DONE
+R3-04	L2	Run fresh local gates and preserve red/green evidence	R3-00	Main	evidence/loop/r3/	build/unit/E2E/verifier/mutations/claims/rights/secret evidenced	DONE
+R3-05	L2	Cross-validate reports, blueprint, repository truth and fresh evidence	R3-01,R3-02,R3-03,R3-04	Main	AMBP/r3/FINDINGS.tsv,orchestration/loop-r3/	every finding has cause, severity, evidence, oracle and disposition	DONE
+R3-06	L3	Write complete R3 RCA and full-scope solution research report	R3-05	Main	docs/R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md,AMBP/r3/	implementation-preserving phased remediation with closure gates	DONE
+R3-07	L3	Build R3 evidence/report manifest and update delivery manifest	R3-06	Main	evidence/loop/r3/,DELIVERY-MANIFEST.json	all artifact hashes and manifest verified	DONE
+R3-08	L4	Pre-publication hygiene, claims/rights/secret and git diff checks	R3-07	Main	evidence/loop/r3/	no secret, no tag move, only intended additive evidence	DONE
+R3-09	L4	Commit and push to shw097-team/APGGE main with authorized credential	R3-08	Main	Git state,evidence/github/r3-remote-readback.json	remote SHA/tree/worktree readback matches	IN_PROGRESS
+R3-10	L4	Close R3 control pack and final consistency check	R3-09	Main	orchestration/loop-r3/RESULTS.md	report/evidence/remote state consistent and claim boundary intact	PENDING

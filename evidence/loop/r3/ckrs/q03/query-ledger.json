@@ -1,0 +1,1589 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-23T06:08:32.587197+00:00",
+  "scope_id": "apgge-loop-r3-2026-12-23",
+  "registry_ref": "authorized-registry.json",
+  "registry_basis": "caller_authorized_external_basename_only",
+  "query": "teleport",
+  "engine": "ripgrep",
+  "roots": [
+    {
+      "root_id": "apgge-authorized-repo",
+      "family": "knowledge",
+      "owner": "user-authorized",
+      "scope": "APGGE repository and Owner source materials for R3 RCA",
+      "evidence_ref": "current user AES/CKRS LOOP request",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "teleport",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 41,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/hard-gates-status.tsv",
+          "line": 4,
+          "column": 169
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/ACCEPTANCE-RECONCILIATION.md",
+          "line": 60,
+          "column": 12
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/requirements-status.tsv",
+          "line": 19,
+          "column": 315
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "dist/assets/breakwater-De6iatI1.js.map",
+          "line": 1,
+          "column": 29927
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "dist/assets/windforge-CnCniZYF.js.map",
+          "line": 1,
+          "column": 31935
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "dist/assets/holdout-aZueREsz.js.map",
+          "line": 1,
+          "column": 35310
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "dist/assets/holdout-aZueREsz.js",
+          "line": 1,
+          "column": 13468
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "dist/assets/breakwater-De6iatI1.js",
+          "line": 1,
+          "column": 11993
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "dist/assets/windforge-CnCniZYF.js",
+          "line": 1,
+          "column": 11653
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "src/games/holdout/world.ts",
+          "line": 449,
+          "column": 7
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "src/games/holdout/world.ts",
+          "line": 453,
+          "column": 12
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "source/AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+          "line": 152,
+          "column": 90
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "src/games/breakwater/world.ts",
+          "line": 487,
+          "column": 7
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "src/games/windforge/world.ts",
+          "line": 326,
+          "column": 7
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 80,
+          "column": 76
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 83,
+          "column": 100
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 84,
+          "column": 84
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 90,
+          "column": 88
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 91,
+          "column": 103
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 92,
+          "column": 121
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 147,
+          "column": 733
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 282,
+          "column": 114
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 283,
+          "column": 93
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 300,
+          "column": 126
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 312,
+          "column": 90
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 371,
+          "column": 174
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 451,
+          "column": 56
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 214,
+          "column": 54
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 224,
+          "column": 54
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 248,
+          "column": 54
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 263,
+          "column": 54
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 266,
+          "column": 54
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 269,
+          "column": 54
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 277,
+          "column": 54
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 280,
+          "column": 54
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 283,
+          "column": 54
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 340,
+          "column": 68
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 348,
+          "column": 68
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 357,
+          "column": 66
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "scripts/build_r2_status.py",
+          "line": 35,
+          "column": 150
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "scripts/build_r2_status.py",
+          "line": 58,
+          "column": 97
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 41,
+      "locators_truncated": false
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 41,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/hard-gates-status.tsv",
+          "line": 4,
+          "column": 169
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/ACCEPTANCE-RECONCILIATION.md",
+          "line": 60,
+          "column": 12
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "AMBP/r2/requirements-status.tsv",
+          "line": 19,
+          "column": 315
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "dist/assets/breakwater-De6iatI1.js.map",
+          "line": 1,
+          "column": 29927
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "dist/assets/windforge-CnCniZYF.js.map",
+          "line": 1,
+          "column": 31935
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "dist/assets/holdout-aZueREsz.js.map",
+          "line": 1,
+          "column": 35310
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "dist/assets/holdout-aZueREsz.js",
+          "line": 1,
+          "column": 13468
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "dist/assets/breakwater-De6iatI1.js",
+          "line": 1,
+          "column": 11993
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "dist/assets/windforge-CnCniZYF.js",
+          "line": 1,
+          "column": 11653
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "src/games/holdout/world.ts",
+          "line": 449,
+          "column": 7
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "src/games/holdout/world.ts",
+          "line": 453,
+          "column": 12
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "source/AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+          "line": 152,
+          "column": 90
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "src/games/breakwater/world.ts",
+          "line": 487,
+          "column": 7
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "src/games/windforge/world.ts",
+          "line": 326,
+          "column": 7
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 80,
+          "column": 76
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 83,
+          "column": 100
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 84,
+          "column": 84
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 90,
+          "column": 88
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 91,
+          "column": 103
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 92,
+          "column": 121
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 147,
+          "column": 733
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 282,
+          "column": 114
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 283,
+          "column": 93
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 300,
+          "column": 126
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 312,
+          "column": 90
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 371,
+          "column": 174
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+          "line": 451,
+          "column": 56
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 214,
+          "column": 54
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 224,
+          "column": 54
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 248,
+          "column": 54
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 263,
+          "column": 54
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 266,
+          "column": 54
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 269,
+          "column": 54
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 277,
+          "column": 54
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 280,
+          "column": 54
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 283,
+          "column": 54
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 340,
+          "column": 68
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 348,
+          "column": 68
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "tests/qa/e2e.mjs",
+          "line": 357,
+          "column": 66
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "scripts/build_r2_status.py",
+          "line": 35,
+          "column": 150
+        },
+        {
+          "kind": "directory",
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "path": "scripts/build_r2_status.py",
+          "line": 58,
+          "column": 97
+        }
+      ],
+      "sources": [
+        {
+          "root_id": "apgge-authorized-repo",
+          "family": "knowledge",
+          "owner": "user-authorized",
+          "scope": "APGGE repository and Owner source materials for R3 RCA",
+          "evidence_ref": "current user AES/CKRS LOOP request",
+          "kind": "directory",
+          "enabled": true,
+          "authorized": true,
+          "query": "teleport",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 41,
+          "locators": [
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/hard-gates-status.tsv",
+              "line": 4,
+              "column": 169
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/ACCEPTANCE-RECONCILIATION.md",
+              "line": 60,
+              "column": 12
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "AMBP/r2/requirements-status.tsv",
+              "line": 19,
+              "column": 315
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "dist/assets/breakwater-De6iatI1.js.map",
+              "line": 1,
+              "column": 29927
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "dist/assets/windforge-CnCniZYF.js.map",
+              "line": 1,
+              "column": 31935
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "dist/assets/holdout-aZueREsz.js.map",
+              "line": 1,
+              "column": 35310
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "dist/assets/holdout-aZueREsz.js",
+              "line": 1,
+              "column": 13468
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "dist/assets/breakwater-De6iatI1.js",
+              "line": 1,
+              "column": 11993
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "dist/assets/windforge-CnCniZYF.js",
+              "line": 1,
+              "column": 11653
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "src/games/holdout/world.ts",
+              "line": 449,
+              "column": 7
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "src/games/holdout/world.ts",
+              "line": 453,
+              "column": 12
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "source/AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+              "line": 152,
+              "column": 90
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "src/games/breakwater/world.ts",
+              "line": 487,
+              "column": 7
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "src/games/windforge/world.ts",
+              "line": 326,
+              "column": 7
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+              "line": 80,
+              "column": 76
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+              "line": 83,
+              "column": 100
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+              "line": 84,
+              "column": 84
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+              "line": 90,
+              "column": 88
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+              "line": 91,
+              "column": 103
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+              "line": 92,
+              "column": 121
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+              "line": 147,
+              "column": 733
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+              "line": 282,
+              "column": 114
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+              "line": 283,
+              "column": 93
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+              "line": 300,
+              "column": 126
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+              "line": 312,
+              "column": 90
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+              "line": 371,
+              "column": 174
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+              "line": 451,
+              "column": 56
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "tests/qa/e2e.mjs",
+              "line": 214,
+              "column": 54
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "tests/qa/e2e.mjs",
+              "line": 224,
+              "column": 54
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "tests/qa/e2e.mjs",
+              "line": 248,
+              "column": 54
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "tests/qa/e2e.mjs",
+              "line": 263,
+              "column": 54
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "tests/qa/e2e.mjs",
+              "line": 266,
+              "column": 54
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "tests/qa/e2e.mjs",
+              "line": 269,
+              "column": 54
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "tests/qa/e2e.mjs",
+              "line": 277,
+              "column": 54
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "tests/qa/e2e.mjs",
+              "line": 280,
+              "column": 54
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "tests/qa/e2e.mjs",
+              "line": 283,
+              "column": 54
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "tests/qa/e2e.mjs",
+              "line": 340,
+              "column": 68
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "tests/qa/e2e.mjs",
+              "line": 348,
+              "column": 68
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "tests/qa/e2e.mjs",
+              "line": 357,
+              "column": 66
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "scripts/build_r2_status.py",
+              "line": 35,
+              "column": 150
+            },
+            {
+              "kind": "directory",
+              "root_id": "apgge-authorized-repo",
+              "family": "knowledge",
+              "path": "scripts/build_r2_status.py",
+              "line": 58,
+              "column": 97
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 41,
+          "locators_truncated": false
+        }
+      ],
+      "locators_total": 41,
+      "locators_truncated": false
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ],
+  "session_attachments": [],
+  "findings": [
+    {
+      "excerpt": "HG03\tPARTIAL\tfull core loop success + failure/retry, state transitions asserted via observed action\ttests/qa/e2e.mjs; tests/unit/*\tWin/retry and real key paths tested; teleport positioning remains in A/B; no formal raw journey",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/hard-gates-status.tsv",
+        "line": 4,
+        "column": 169
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "   uses QA teleport and is recorded as a boundary.",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/ACCEPTANCE-RECONCILIATION.md",
+        "line": 60,
+        "column": 12
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "REQ-APGGE-018\tPARTIAL\tActual input, controls, HUD/UI, audio, animation and feedback are synchronized and verified through a complete observed game journey, not decorative strings or static screenshots.\ttests/qa/e2e.mjs; evidence/implementation/qa-report.json\tReal keyboard/HUD paths exercised; A/B still use debug teleport for positioning; no O5 trace/video",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "AMBP/r2/requirements-status.tsv",
+        "line": 19,
+        "column": 315
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "{\"version\":3,\"file\":\"breakwater-De6iatI1.js\",\"names\":[\"THREE.Group\",\"THREE.Mesh\",\"THREE.BoxGeometry\",\"THREE.PlaneGeometry\",\"THREE.PointLight\",\"THREE.Scene\",\"THREE.FogExp2\",\"THREE.PerspectiveCamera\",\"THREE.HemisphereLight\",\"THREE.DirectionalLight\",\"THREE.MeshStandardMaterial\",\"THREE.CylinderGeometry\",\"THREE.SphereGeometry\",\"THREE.RingGeometry\",\"THREE.MeshBasicMaterial\",\"THREE.TorusGeometry\",\"THREE.BufferGeometry\",\"THREE.BufferAttribute\",\"THREE.Points\",\"THREE.PointsMaterial\",\"THREE.Vector3\",\"FogExp2\",\"PointLight\",\"BoxGeometry\",\"MeshBasicMaterial\",\"Scene\",\"PointsMaterial\",\"MeshStandardMaterial\",\"TorusGeometry\",\"SphereGeometry\",\"HemisphereLight\",\"CylinderGeometry\",\"Mesh\",\"PerspectiveCamera\",\"ProceduralAudio\",\"BufferGeometry\",\"Points\",\"RingGeometry\",\"Vector3\",\"clamp\",\"createContainer\",\"safeStor",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "dist/assets/breakwater-De6iatI1.js.map",
+        "line": 1,
+        "column": 29927
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "{\"version\":3,\"file\":\"windforge-CnCniZYF.js\",\"names\":[\"THREE.Group\",\"THREE.Mesh\",\"THREE.CylinderGeometry\",\"THREE.IcosahedronGeometry\",\"THREE.TorusGeometry\",\"THREE.PointLight\",\"THREE.Scene\",\"THREE.FogExp2\",\"THREE.PerspectiveCamera\",\"THREE.CircleGeometry\",\"THREE.MeshBasicMaterial\",\"THREE.HemisphereLight\",\"THREE.DirectionalLight\",\"THREE.BoxGeometry\",\"THREE.ConeGeometry\",\"THREE.BufferGeometry\",\"THREE.BufferAttribute\",\"THREE.Points\",\"THREE.PointsMaterial\",\"THREE.RingGeometry\",\"clamp\",\"FogExp2\",\"PointLight\",\"BoxGeometry\",\"ConeGeometry\",\"CircleGeometry\",\"MeshBasicMaterial\",\"Scene\",\"PointsMaterial\",\"TorusGeometry\",\"HemisphereLight\",\"IcosahedronGeometry\",\"CylinderGeometry\",\"Mesh\",\"PerspectiveCamera\",\"ProceduralAudio\",\"BufferGeometry\",\"Points\",\"RingGeometry\",\"clamp$1\",\"safeStorageGet\",\"createWindTurb",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "dist/assets/windforge-CnCniZYF.js.map",
+        "line": 1,
+        "column": 31935
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "{\"version\":3,\"file\":\"holdout-aZueREsz.js\",\"names\":[\"THREE.Vector3\",\"THREE.Group\",\"THREE.Mesh\",\"THREE.IcosahedronGeometry\",\"THREE.TorusGeometry\",\"THREE.OctahedronGeometry\",\"THREE.CylinderGeometry\",\"THREE.PointLight\",\"THREE.Scene\",\"THREE.FogExp2\",\"THREE.PerspectiveCamera\",\"THREE.HemisphereLight\",\"THREE.SpotLight\",\"THREE.BufferGeometry\",\"THREE.BufferAttribute\",\"THREE.Points\",\"THREE.PointsMaterial\",\"THREE.BoxGeometry\",\"THREE.MeshBasicMaterial\",\"THREE.RingGeometry\",\"THREE.Raycaster\",\"THREE.Vector2\",\"FogExp2\",\"PointLight\",\"BoxGeometry\",\"MeshBasicMaterial\",\"Scene\",\"PointsMaterial\",\"TorusGeometry\",\"OctahedronGeometry\",\"HemisphereLight\",\"IcosahedronGeometry\",\"CylinderGeometry\",\"Mesh\",\"PerspectiveCamera\",\"ProceduralAudio\",\"BufferGeometry\",\"Raycaster\",\"Points\",\"RingGeometry\",\"Vector3\",\"Vector2\",\"clam",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "dist/assets/holdout-aZueREsz.js.map",
+        "line": 1,
+        "column": 35310
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "import\"./styles-DyK7b_ux.js\";import{A as e,B as t,C as n,F as r,G as i,H as a,J as o,L as s,M as c,N as l,O as u,P as d,R as f,S as p,T as m,U as ee,V as te,W as ne,X as re,Y as ie,_ as h,b as ae,d as oe,g as se,h as g,j as ce,m as _,n as le,p as ue,q as de,s as et,t as tt,v as nt,w as rt,x as it,y as at}from\"./hud-CZIwyDjS.js\";function v(e){let t=e>>>0;return()=>{t=t+0x6d2b79f5|0;let e=Math.imul(t^t>>>15,1|t);return(((e=e+Math.imul(e^e>>>7,61|e)^e)^e>>>14)>>>0)/4294967296}}function y(e,t){let n=[...e];for(let e=n.length-1;e>0;--e){let r=Math.floor(t()*(e+1));[n[e],n[r]]=[n[r],n[e]]}return n}function b(e,t){return e.x===t.x&&e.y===t.y}function x(e,t){return Number.isInteger(e)&&Number.isInteger(t)&&e>=0&&e<5&&t>=0&&t<5}function S(e,t){return Math.abs(e.x-t.x)+Math.abs(e.y-t.y)}function C(e",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "dist/assets/holdout-aZueREsz.js",
+        "line": 1,
+        "column": 13468
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "import\"./styles-DyK7b_ux.js\";import{A as e,B as t,C as n,F as r,G as i,H as a,I as o,J as s,K as c,M as l,O as u,P as d,R as f,S as p,T as m,V as ee,W as te,X as h,_ as g,a as ne,b as re,c as ie,g as ae,h as _,i as oe,j as v,k as se,m as y,n as ce,o as le,p as ue,r as de,t as et,v as tt,w as nt,x as rt,y as it,z as b}from\"./hud-CZIwyDjS.js\";import{t as at}from\"./input-7RGIIwuX.js\";function x(e){return{status:e.status,stability:e.stability,timeRemaining:e.timeRemaining,cells:e.cells,breakers:[e.breakers[0],e.breakers[1],e.breakers[2]],gateOpen:e.gateOpen,score:e.score,steps:e.steps,seed:e.seed,events:[...e.events]}}function S(e){return Number.isFinite(e)&&e>0?e:0}function ot(e=1){return{status:`playing`,stability:100,timeRemaining:300,cells:0,breakers:[!1,!1,!1],gateOpen:!1,score:0,steps:0,",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "dist/assets/breakwater-De6iatI1.js",
+        "line": 1,
+        "column": 11993
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "import\"./styles-DyK7b_ux.js\";import{A as e,B as t,C as n,D as r,E as i,F as a,G as o,H as s,J as c,M as l,N as u,O as d,P as f,R as p,S as ee,T as te,V as ne,W as re,_ as m,b as ie,f as ae,g as oe,h,j as g,k as se,l as ce,m as _,n as le,s as ue,t as de,u as et,v as tt,w as nt,x as rt,y as it}from\"./hud-CZIwyDjS.js\";import{t as at}from\"./input-7RGIIwuX.js\";var v=12,y=0,b=0,x=100,S=2,C=1.5,w=26,T=1.8,E=(e,t,n)=>Math.min(n,Math.max(t,e)),D=e=>{let t=Math.round(e*1e6)/1e6;return Object.is(t,-0)?0:t};function O(e){let t=e>>>0;return()=>{t=t+0x6d2b79f5|0;let e=Math.imul(t^t>>>15,1|t);return(((e=e+Math.imul(e^e>>>7,61|e)^e)^e>>>14)>>>0)/4294967296}}function k(e,t){return t.length===0?[...e]:[...e,...t].slice(-32)}function A(e){let t=O(e^0xa511e9b3),n=[];for(let e=0;e<v;e++){let r=e/v*Math.PI*2+t(",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "dist/assets/windforge-CnCniZYF.js",
+        "line": 1,
+        "column": 11653
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "      teleport: (x: unknown, y: unknown) => {",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "src/games/holdout/world.ts",
+        "line": 449,
+        "column": 7
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "        // Teleport is a QA-only helper; move action is a no-op for the same cell,",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "src/games/holdout/world.ts",
+        "line": 453,
+        "column": 12
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "但我進一步檢查了 `tests/qa/e2e.mjs`，發現它仍使用 `window.__APGGE__.debug.teleport(...)` 幫助完成 Breakwater 與 Windforge 的場景定位；測試中的真實按鍵操作也確實存在。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "source/AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+        "line": 152,
+        "column": 90
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "      teleport: (x: unknown, z: unknown) => {",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "src/games/breakwater/world.ts",
+        "line": 487,
+        "column": 7
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "      teleport: (x: unknown, z: unknown) => {",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "src/games/windforge/world.ts",
+        "line": 326,
+        "column": 7
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "### F-A7-04 — BLOCKER — E2E \"wins\" are driven by debug state injection/teleport, not observed real input; HG03's must-reject condition is met",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+        "line": 80,
+        "column": 76
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "  - Breakwater: after one real `W` key test (lines 175-180), every objective is achieved by `debug.teleport(x,z)` + `debug.interact()`: cell at 196-199, breakers at 210-217, remaining cell/breakers/gate at 221-230. `teleport` writes `player.x/z` directly (`src/games/breakwater/world.ts:444-449`), bypassing movement, collision, navigation and hazard traversal. The assertion message at line 229 says \"Breakwater reaches won state through real interactions\".",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+        "line": 83,
+        "column": 100
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "  - Windforge: one real `D` key test (243-247), then the win loop calls `api.debug.teleport(x,z); api.debug.pulse()` / `api.debug.collect()` (lines 269-283). `teleport` assigns `state.player` directly (`src/games/windforge/world.ts:322-325`).",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+        "line": 84,
+        "column": 84
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "- RCA: The QA script was written to finish quickly under SwiftShader (~1.4–4.2 fps); teleport was the pragmatic shortcut, and the assertion labels were not corrected. No negative test asserts that state injection is disallowed or that real input is required.",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+        "line": 90,
+        "column": 88
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "- Repair: keep debug hooks, but add at least one real-input full journey per game (or explicitly mark teleport-driven assertions as `DEBUG_HARNESS_ONLY` and do not count them as HG03 evidence). For Holdout, use `page.mouse.click` on projected tile centres and keyboard arrows/Space/Enter; for Windforge/Breakwater use real WASD/E/F/R/Space plus mouse look; assert movement, collision block, and state changes from real events. Record `input_source` per assertion in `qa-report.json`.",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+        "line": 91,
+        "column": 103
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "- Same-Oracle regression: new E2E assertions that (a) a real key/pointer journey reaches `won` in each game, (b) `debug.teleport` is never used in the journey block (lint the script), (c) an injected-state-only run is labelled non-acceptance.",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+        "line": 92,
+        "column": 121
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "- Observed: `qa-report.json` metrics: Breakwater fps 4.2 / 45 frames / 4.41 s; Windforge 1.4 fps / 97 frames / 8.36 s; Holdout 3.0 fps / 45 frames / 4.04 s, all under SwiftShader (`--use-angle=swiftshader`, `tests/qa/e2e.mjs:143-152`). No target hardware/browser/GPU profile is defined; no p50/p95/p99, cold/hot load, memory or crash metrics; E2E performance assertions are only `frames>5`, `triangles>500`, `calls>5` (`e2e.mjs:233,303,392`). `src/main-menu.ts:49` renders \"60 FPS RENDER LOOP\". `src/engine/runtime.ts:55` clamps `dt` to 0.12 s; at 1.4–4.2 fps real frame time is ~240–700 ms, so game time advances at ~0.24–0.5× wall-clock on software rendering (timers, wave spawns, hazard damage). The hazard E2E assertion (teleport into hazard, wait 1400 ms, expect stability<100; `e2e.mjs:191-194`",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+        "line": 147,
+        "column": 733
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "| Breakwater Protocol (A) | PARTIAL — state machine complete/unit-tested; real WASD+E code exists; E2E win via teleport+interact (F-A7-04) | PARTIAL — W key tested once; mouse look/pointer-lock/Shift/E untested; no pause | PARTIAL — WebAudio synth/ambience implemented, never asserted | PARTIAL — procedural geometry/materials/sky/rain; screenshots + proxy metrics only; no visual judge | PARTIAL — win tested; lose only unit-tested; no browser loss | **FAIL** — PLAY AGAIN/RESTART dead (F-A7-01) | PARTIAL — HUD save/load tested once; cell-visual heuristic bug (F-A7-14) | PARTIAL — plausible original A-style demo; smaller than blueprint candidate (F-A7-24) |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+        "line": 282,
+        "column": 114
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "| Windforge: Ember Line | PARTIAL — distinct 3D defense; D key tested once; win via debug teleport+collect/pulse | PARTIAL — E/R/F/Space handlers exist untested; no pause | PARTIAL — implemented, untested; pulse VFX on no-op (F-A7-16) | PARTIAL — procedural desert/forge/turbines/drones; proxy metrics only | PARTIAL — win via debug; lose only unit-tested | **FAIL** — dead (F-A7-01) | PARTIAL — HUD save/load code exists untested; weak deserializer (F-A7-12) | **FAIL** — not Godot legacy remake / not authorized Windforge preservation (F-A7-03) |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+        "line": 283,
+        "column": 93
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "| O2 Functional | PARTIAL | 24 unit tests + E2E green; but only ~14 behavioural assertions, 2 real key tests, wins via debug teleport/API, no loss/retry/mute/pause/mouse/holdout real input/negative (F-A7-04/06) |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+        "line": 300,
+        "column": 126
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "| HG03 Full loop success + failure/retry via observed action | **FAIL** | wins via debug teleport/state injection; no failure/retry in browser; retry buttons dead; meets must-reject \"direct state injection/scenario skip\" (F-A7-01/04) |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+        "line": 312,
+        "column": 90
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "| E2E (Chrome/WebGL) | PARTIAL (smoke) / **FAIL** (as acceptance evidence) | 62 assertions = 36 screenshot heuristics + ~14 behaviour; only 2 real key tests; wins via debug teleport/API; no loss/retry/mute/pause/mouse/controller/audio/holdout real input/negative/perf thresholds; HG03 must-reject met (F-A7-04/06) |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+        "line": 371,
+        "column": 174
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "6. Breakwater real key: `KeyE` on a cell; hazard loss: teleport into hazard and wait until `status===\"lost\"` (with timeout) → assert end overlay `.hud-end.lost` visible → click PLAY AGAIN → playing.",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "workstreams/loop-r2/A7-product-acceptance-audit.md",
+        "line": 451,
+        "column": 56
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "    await page.evaluate(() => window.__APGGE__.debug.teleport(-11, -1));",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "tests/qa/e2e.mjs",
+        "line": 214,
+        "column": 54
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "    await page.evaluate(() => window.__APGGE__.debug.teleport(0, 10));",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "tests/qa/e2e.mjs",
+        "line": 224,
+        "column": 54
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "    await page.evaluate(() => window.__APGGE__.debug.teleport(-12, 6));",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "tests/qa/e2e.mjs",
+        "line": 248,
+        "column": 54
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "    await page.evaluate(() => window.__APGGE__.debug.teleport(-8, -5));",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "tests/qa/e2e.mjs",
+        "line": 263,
+        "column": 54
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "    await page.evaluate(() => window.__APGGE__.debug.teleport(12, 5));",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "tests/qa/e2e.mjs",
+        "line": 266,
+        "column": 54
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "    await page.evaluate(() => window.__APGGE__.debug.teleport(8, -6));",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "tests/qa/e2e.mjs",
+        "line": 269,
+        "column": 54
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "    await page.evaluate(() => window.__APGGE__.debug.teleport(0, 10));",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "tests/qa/e2e.mjs",
+        "line": 277,
+        "column": 54
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "    await page.evaluate(() => window.__APGGE__.debug.teleport(0, -12));",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "tests/qa/e2e.mjs",
+        "line": 280,
+        "column": 54
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "    await page.evaluate(() => window.__APGGE__.debug.teleport(0, -18));",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "tests/qa/e2e.mjs",
+        "line": 283,
+        "column": 54
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "          await page.evaluate(({ x, z }) => window.__APGGE__.debug.teleport(x, z), {",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "tests/qa/e2e.mjs",
+        "line": 340,
+        "column": 68
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "          await page.evaluate(({ x, z }) => window.__APGGE__.debug.teleport(x, z), {",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "tests/qa/e2e.mjs",
+        "line": 348,
+        "column": 68
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "        await page.evaluate(({ x, z }) => window.__APGGE__.debug.teleport(x, z), {",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "tests/qa/e2e.mjs",
+        "line": 357,
+        "column": 66
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "    \"REQ-APGGE-018\": (\"PARTIAL\", \"tests/qa/e2e.mjs; evidence/implementation/qa-report.json\", \"Real keyboard/HUD paths exercised; A/B still use debug teleport for positioning; no O5 trace/video\"),",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "scripts/build_r2_status.py",
+        "line": 35,
+        "column": 150
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    },
+    {
+      "excerpt": "    \"HG03\": (\"PARTIAL\", \"tests/qa/e2e.mjs; tests/unit/*\", \"Win/retry and real key paths tested; teleport positioning remains in A/B; no formal raw journey\"),",
+      "locator": {
+        "kind": "directory",
+        "root_id": "apgge-authorized-repo",
+        "family": "knowledge",
+        "path": "scripts/build_r2_status.py",
+        "line": 58,
+        "column": 97
+      },
+      "origin_key": "knowledge:apgge-authorized-repo"
+    }
+  ],
+  "findings_total": 41,
+  "findings_returned": 41,
+  "findings_truncated": false,
+  "findings_ref": null,
+  "drilldown": {
+    "required": false,
+    "materialized": false,
+    "mode": "rerun_search_with_--drilldown",
+    "artifact_ref": null
+  },
+  "conflicts": [],
+  "operation_status": "SUCCESS",
+  "retrieval_mode": "exact_lexical_ripgrep",
+  "scope_limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07"
+  ],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07"
+  ]
+}
