@@ -93,18 +93,18 @@ admin; online OSV/REUSE.
 
 ## Remote readback
 
-- Current release: **v0.2.5** at release commit
-  `676d3e2e5aac977ae98d677a1f3db23a7552b9bd`; GitHub Release id `494677707`
-  (`https://github.com/shw097-team/APGGE/releases/tag/v0.2.5`).
+- Current release: **v0.2.6** at release commit
+  `e26c49036312e2fda67252f059add2adf8cc17f3`; GitHub Release id `494696889`
+  (`https://github.com/shw097-team/APGGE/releases/tag/v0.2.6`).
 - Assets uploaded and SHA-256 matched local deliverables:
-  `apgge-0.2.5-web.zip`, `apgge-0.2.5-source.zip`, `apgge-0.2.5-evidence.zip`,
+  `apgge-0.2.6-web.zip`, `apgge-0.2.6-source.zip`, `apgge-0.2.6-evidence.zip`,
   `SHA256SUMS.txt`.
-- GitHub Actions on release commit: main run `51350648406` success; tag run
-  `51350653190` success.
+- GitHub Actions on release commit: main run `51353404673` success; tag run
+  `51353411574` success.
 - Remote branch protection remains `protected=false` — ruleset administration
   is an open external admin gate (see `AMBP/r6/EXTERNAL-GATES.md`).
 - Full readback: `evidence/loop/r6/remote-readback.json` and
-  `evidence/release/v0.2.5/readback.json`; an evidence-only commit may advance
-  `main` without moving tag `v0.2.5`.
+  `evidence/release/v0.2.6/readback.json`; an evidence-only commit may advance
+  `main` without moving tag `v0.2.6`.
 - Historical CI drift-fix iterations: `v0.2.1`/`v0.2.2`/`v0.2.3` remain as
-  immutable historical tags/releases; `v0.2.5` is the current R6 release.
+  immutable historical tags/releases; `v0.2.6` is the current R6 release.
