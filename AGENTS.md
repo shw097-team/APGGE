@@ -1,8 +1,8 @@
-# APGGE Engineering Rules — v0.2.3 / AMBP R5 + R6 Audit Overlay
+# APGGE Engineering Rules — v0.2.4 / AMBP R5 + R6 Audit Overlay
 
 ## Current truth
 
-- **Product:** APGGE **0.2.3** — local audit/remediation hardening over R5 with cross-OS deterministic packaging/parity.
+- **Product:** APGGE **0.2.4** — local audit/remediation hardening over R5 with cross-OS deterministic parity and CI hygiene.
 - **AMBP base contract:** `2026.12.23-r5-apgge-ambp`; R6 findings and external
   gates live in `AMBP/r6/`. R6 does not erase R5 history.
 - **Canonical repo/branch:** `https://github.com/shw097-team/APGGE`, `main`.

@@ -2,7 +2,7 @@
   "schema_version": 2,
   "kind": "APGGE_R6_ASSET_MANIFEST",
   "revision": "2026.12.23-r5-apgge-ambp/r6-hardening",
-  "project": "APGGE 0.2.3 R6 hardening over AMBP R5",
+  "project": "APGGE 0.2.4 R6 hardening over AMBP R5",
   "license_status": "OWNER_AUTHORIZED_MIT_LOCAL_NOT_LEGAL_CERT",
   "license_ref": "LICENSE",
   "imported_third_party_assets": [],

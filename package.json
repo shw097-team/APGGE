@@ -1,9 +1,9 @@
 {
   "name": "apgge",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "private": true,
   "type": "module",
-  "description": "APGGE — Agentic Procedural Graphics Game Engine (v0.2.3 R6 audit/remediation hardening plus cross-OS deterministic packaging/parity; local structural claims only)",
+  "description": "APGGE — Agentic Procedural Graphics Game Engine (v0.2.4 R6 audit/remediation hardening plus cross-OS deterministic parity and CI release hygiene; local structural claims only)",
   "engines": {
     "node": ">=22.12.0"
   },

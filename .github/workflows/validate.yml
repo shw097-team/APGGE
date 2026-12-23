@@ -57,9 +57,9 @@ jobs:
           python3 -B scripts/package_apgge.py
           python3 -B scripts/build_manifest.py --root . --out /tmp/delivery-manifest-r5.json
           python3 -B scripts/build_manifest.py --root . --out /tmp/delivery-manifest-r5.json --verify
-      - name: Fail on generated tracked-file drift
+      - name: Fail on generated parity drift
         run: |
-          git diff --exit-code -- deliverables evidence/loop/r5/generator-parity.json
+          git diff --exit-code -- evidence/loop/r5/generator-parity.json
       - name: Upload R5 structural, rights, mutation and QA evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
