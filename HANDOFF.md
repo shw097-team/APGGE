@@ -18,6 +18,9 @@ git tag -n
 
 Canonical branch: `main`; current release tag: `v0.1.1`; previous immutable
 release: `v0.1.0`; repository: `https://github.com/shw097-team/APGGE`.
+Current release commit: `a8e9d66a5d93d67010e3dcc06700b3a24e74218e`; GitHub
+Release ID: `493839990`; release URL:
+`https://github.com/shw097-team/APGGE/releases/tag/v0.1.1`.
 
 ## Current truth
 
@@ -90,6 +93,9 @@ Chrome path can be overridden with `CHROME_PATH`; local default is
   print, pass in argv, or include in logs/manifests.
 - Local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; no formal J5 or
   host attestation is claimed.
+- CI status at release: main run `51215958178` success; tag run `51215997687`
+  rerun attempt 2 success after initial SwiftShader timing flake. Tag `v0.1.1`
+  is immutable; do not move it.
 
 ## Open holds and next actions
 

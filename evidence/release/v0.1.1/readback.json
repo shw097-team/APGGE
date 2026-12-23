@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "repository": "shw097-team/APGGE",
+  "visibility": "public",
+  "default_branch": "main",
+  "promotion_state": "MAIN_PRIMARY_RELEASED_V0_1_1",
+  "release_tag": "v0.1.1",
+  "release_id": 493839990,
+  "release_html_url": "https://github.com/shw097-team/APGGE/releases/tag/v0.1.1",
+  "tag_target_commit_sha": "a8e9d66a5d93d67010e3dcc06700b3a24e74218e",
+  "main_sha_at_release": "a8e9d66a5d93d67010e3dcc06700b3a24e74218e",
+  "assets": {
+    "apgge-0.1.1-web.zip": {
+      "size": 868766,
+      "sha256": "7053c85d57e5bd41fd0975bc55af6e8f38520b2795e570a1ca09202ca78e695c",
+      "match": true
+    },
+    "apgge-0.1.1-source.zip": {
+      "size": 220788,
+      "sha256": "aee89464e5b69fc2bd5c6fbeba34dbdf5b08e5beb1ca5140d3103564cf5d4e56",
+      "match": true
+    },
+    "apgge-0.1.1-evidence.zip": {
+      "size": 5456560,
+      "sha256": "c3c2d4fd07643515f4cedb6dfc0d53ade9b064775bef55ee825c0048fe3efcce",
+      "match": true
+    },
+    "SHA256SUMS.txt": {
+      "size": 269,
+      "sha256": "5ad051960ae80324cc2da53ba065f90070411f0e28094d796b75a518f2cc6e89",
+      "match": true
+    }
+  },
+  "ci": {
+    "main_run_id": 51215958178,
+    "main_run_conclusion": "success",
+    "tag_run_id": 51215997687,
+    "tag_run_attempt": 2,
+    "tag_run_conclusion": "success",
+    "tag_initial_attempt_note": "attempt 1 failed on SwiftShader timing flake at Breakwater W-key movement; rerun attempt 2 succeeded; tag immutable"
+  },
+  "note": "Readback performed after release publication. A subsequent evidence-only commit may advance main; tag v0.1.1 remains at the release commit."
+}

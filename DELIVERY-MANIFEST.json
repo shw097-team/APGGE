@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "root_label": "APGGE",
-  "file_count": 286,
-  "total_bytes": 25459777,
+  "file_count": 289,
+  "total_bytes": 25476617,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
@@ -261,8 +261,8 @@
     },
     {
       "path": "AMBP/r2/ACCEPTANCE-RECONCILIATION.md",
-      "bytes": 3840,
-      "sha256": "3d211048506d7f251b35e2fb05369fc4af8f5db15f5917375fcd467248ea6916"
+      "bytes": 3960,
+      "sha256": "d1a2f1fa4ba041e67cf1629deab5ca198016b46316bebeb91ce5e9653b1a9589"
     },
     {
       "path": "AMBP/r2/hard-gates-status.tsv",
@@ -271,8 +271,8 @@
     },
     {
       "path": "AMBP/r2/HYGIENE-AUDIT.md",
-      "bytes": 2285,
-      "sha256": "88566bbcac0bc2ef3874171501d8f82600ff40c1eef51cc83c18587c92f5c45b"
+      "bytes": 2616,
+      "sha256": "d025ea3e08745c7320cdea91db9015c84d42b3ce44affccbd8a6e4f329d7a0d2"
     },
     {
       "path": "AMBP/r2/INDEPENDENT-REVIEW.md",
@@ -295,19 +295,24 @@
       "sha256": "4819784c733b478d224b2f9ede08cc06e0bc2779e5755db0b2e4824bfb5f1091"
     },
     {
+      "path": "AMBP/r2/RELEASE-PROMOTION-0.1.1.md",
+      "bytes": 1605,
+      "sha256": "8f21d81e2468b189e1f97d31a7b7443feaec08e80e2f9d381db2fb588493a8aa"
+    },
+    {
       "path": "AMBP/r2/requirements-status.tsv",
       "bytes": 10559,
       "sha256": "312310eb02e65b4ceb90ead5867de1fb92966f4a7389660dfcdb744b8df70cd0"
     },
     {
       "path": "AMBP/r2/RESIDUAL-HOLDS.md",
-      "bytes": 3025,
-      "sha256": "76d32f6c9c7033758a04ed85b4338f2f51f710d1cb5422ab1fe308d1af5fd352"
+      "bytes": 3089,
+      "sha256": "3c61b339e50ac3bc3d9a5ff860f6eae7266a772b682f122976033ee8d6cb514c"
     },
     {
       "path": "AMBP/r2/SELF-CHECK-REPORT.md",
-      "bytes": 2298,
-      "sha256": "8da1189259c2ef072552328e78153a9b8ead1a21d536c4651277429227565482"
+      "bytes": 2619,
+      "sha256": "45ee04516b3b14823f1e323f27acb0a33570f6a284d91074569cda116e6ccf76"
     },
     {
       "path": "AMBP/r2/SOURCE-REVERSE-SUPPLEMENT.md",
@@ -351,8 +356,8 @@
     },
     {
       "path": "CLOSEOUT.md",
-      "bytes": 3648,
-      "sha256": "8291593905ef52e5a25d0bcee61168f73687b3688236b58861820c1d8cd0a741"
+      "bytes": 3966,
+      "sha256": "ebfeec3776859328aa0716a87cbf8e745d202f76cdd298f44b11077da778925d"
     },
     {
       "path": "DAG.tsv",
@@ -832,7 +837,7 @@
     {
       "path": "evidence/loop/r2/secret-scan.json",
       "bytes": 101,
-      "sha256": "014cb404cb6ea959ff9487ceae04d79c3cda142c73da1f8ce035f9fc50deff28"
+      "sha256": "fee060e75fa9e5b1f92521cbc86b67200ef8e5f667f9b4f4c701afb5596d1441"
     },
     {
       "path": "evidence/loop/r2/source-hashes.json",
@@ -885,9 +890,19 @@
       "sha256": "af09438ad46a58ea603b1823451f527b08f71334b6bb9afa194e738abf747534"
     },
     {
+      "path": "evidence/release/v0.1.1/github-release.json",
+      "bytes": 12081,
+      "sha256": "4cc384775f30f8307ec84a4c27040229f5859f30692035b780df8f400d0bac6d"
+    },
+    {
+      "path": "evidence/release/v0.1.1/readback.json",
+      "bytes": 1638,
+      "sha256": "2482ef95a937aa039858f1597fe20b6ee64aa4af287096e8a857002e8cc0de46"
+    },
+    {
       "path": "evidence/secret-scan.json",
       "bytes": 101,
-      "sha256": "014cb404cb6ea959ff9487ceae04d79c3cda142c73da1f8ce035f9fc50deff28"
+      "sha256": "fee060e75fa9e5b1f92521cbc86b67200ef8e5f667f9b4f4c701afb5596d1441"
     },
     {
       "path": "evidence/source/source-inventory.json",
@@ -976,8 +991,8 @@
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 4542,
-      "sha256": "a1b1e98b988a578ee2f9388e7cad79c8a7842c753e0b745df9cd3166d3b319d6"
+      "bytes": 4904,
+      "sha256": "aaa319b6656cc354ce797c5abff5e87c642b83baebc5ad6bfb4d0ab9abc114f7"
     },
     {
       "path": "holdout.html",
@@ -1435,5 +1450,5 @@
       "sha256": "73c45ea5d4d4362b400344f62c401e830de1d1c44cf42cf10775bcdcfcdc2e9d"
     }
   ],
-  "manifest_digest": "28af6168c4cf365e7c1b9fc9b4b3c4566c1ed424b3a139b484f350e4bc5a0039"
+  "manifest_digest": "f6ed417325f8dc6dd937c80265e6d72b46e80bb63b394695835d3ce773b1a345"
 }

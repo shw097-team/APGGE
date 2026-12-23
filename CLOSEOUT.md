@@ -6,6 +6,8 @@ Canonical local folder: `C:\Projects\Agent_Workspace\APGGE_Workspace`
 Promotion state: `MAIN_PRIMARY_RELEASED_V0_1_1`  
 Release tag: `v0.1.1`  
 GitHub Release: `https://github.com/shw097-team/APGGE/releases/tag/v0.1.1`  
+Release ID: `493839990`  
+Release commit: `a8e9d66a5d93d67010e3dcc06700b3a24e74218e`  
 Previous immutable release: `v0.1.0`
 
 ## 1. Session result
@@ -52,6 +54,10 @@ is an ignored local cache. See `AMBP/r2/HYGIENE-AUDIT.md`.
   `evidence/loop/r2/` and `evidence/implementation/`.
 - Remote readback, release assets and CI evidence are recorded under
   `evidence/release/v0.1.1/` and `evidence/github/`.
+- Main CI run `51215958178`: success. Tag CI run `51215997687`: initial
+  attempt hit a SwiftShader timing flake; rerun attempt 2 succeeded; tag was not
+  moved.
+- Release asset SHA-256 readback: all four assets match local files.
 - Local receipts remain `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; no formal J5,
   host attestation, physical target-GPU 60 FPS, blind visual acceptance or AES
   Mission Gate is claimed.

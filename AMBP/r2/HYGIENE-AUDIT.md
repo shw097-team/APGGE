@@ -41,3 +41,11 @@ The canonical local folder for this session remains:
 `C:\Projects\Agent_Workspace\APGGE_Workspace`
 
 No alternate local candidate folder was found for APGGE.
+
+## Release state
+
+`v0.1.1` was published from commit
+`a8e9d66a5d93d67010e3dcc06700b3a24e74218e`; release ID `493839990`. Main CI
+`51215958178` succeeded; tag CI `51215997687` succeeded on rerun attempt 2 after
+an initial SwiftShader timing flake. Release asset hashes match local files in
+`evidence/release/v0.1.1/readback.json`.

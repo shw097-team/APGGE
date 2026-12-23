@@ -18,7 +18,8 @@
 - Claims lint: `PASS_LOCAL`, 0 errors.
 - Rights/SBOM lint: local structural pass with Owner license HOLD.
 - Secret scan: CLEAN, 0 findings.
-- Local commits: `6b50c28`, `39f1c8b`, `b033261` (plus final evidence commit).
+- Local commits: `6b50c28`, `39f1c8b`, `b033261`, `20e266a`, `a8e9d66`
+  (plus post-release evidence commit).
 - Remote push/readback: commit `b0332615c70e3237594d3b728f04d9a242dc4e71`
   pushed to `shw097-team/APGGE` `main`; GitHub API readback verdict
   `REMOTE_MATCH`, 280 remote blobs, bundle byte/digest match, manifest
@@ -26,8 +27,13 @@
   `evidence/github/r2-remote-readback.json`. A later evidence-only commit may
   advance `main` without changing the verified commit.
 - Remote CI finding: Actions run `51208593020` failed on `b033261` because
-  product-layer mutation ran before `npm ci`; local workflow/script fix is in
-  the follow-up commit, and remote CI rerun remains pending push approval.
+  product-layer mutation ran before `npm ci`; fixed in `20e266a`, and follow-up
+  CI run `51213577303` succeeded.
+- Release promotion `v0.1.1`: release commit
+  `a8e9d66a5d93d67010e3dcc06700b3a24e74218e`, GitHub Release ID `493839990`;
+  main CI `51215958178` success; tag CI `51215997687` success on attempt 2
+  after initial SwiftShader timing flake; all four release assets match local
+  SHA-256 in `evidence/release/v0.1.1/readback.json`.
 - Bundle digest unchanged from frozen AMBP r1:
   `dbaaca94bb25715f06743ec4b27a254375dc3eab26deb426e9d367610dedc5f0`.
 

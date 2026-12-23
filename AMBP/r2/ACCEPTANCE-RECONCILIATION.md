@@ -15,7 +15,9 @@ forging acceptance.
 
 ## 2. Current truthful state
 
-- APGGE 0.1.0 is a real, buildable, playable **Three.js reference slice** with
+- APGGE 0.1.0 was the first product release; APGGE 0.1.1 is the current
+  R2-hardened `MAIN_PRIMARY_RELEASED_V0_1_1` release.
+- APGGE is a real, buildable, playable **Three.js reference slice** with
   three original web prototypes.
 - It is **not** a full-scope AMBP implementation and does **not** satisfy the
   complete A/B/C benchmark definition, 60 consumed PG capabilities, six Oracle
