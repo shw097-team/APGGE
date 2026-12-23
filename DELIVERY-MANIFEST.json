@@ -3,7 +3,7 @@
   "root_label": "APGGE",
   "hash_policy": "text_lf_binary_raw",
   "file_count": 428,
-  "total_bytes": 37641353,
+  "total_bytes": 37641767,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
@@ -2185,8 +2185,8 @@
     },
     {
       "path": "scripts/build_r2_status.py",
-      "bytes": 10079,
-      "sha256": "f0222e517cdd857f56e3f4eaf2255d33517caec401816702edaccbdf3c5c9fdf",
+      "bytes": 10493,
+      "sha256": "10be31777d2be46a9d84c1733777f2f83b9bc1cbb277861f17c3075e493756e2",
       "hash_mode": "text_lf"
     },
     {
@@ -2574,5 +2574,5 @@
       "hash_mode": "text_lf"
     }
   ],
-  "manifest_digest": "ed318a9fe05c4fcf7ad1df47cee54e5eddae5ed11c321c627c9d7a98a6dbcbd8"
+  "manifest_digest": "ab7b1cef24759cebe785d2e36ff19eeaf771eb9471766f9f0bb0b55a9a23ab4e"
 }

@@ -85,9 +85,14 @@ def write_tsv(path: Path, rows: list[dict[str, str]], fields: list[str]) -> None
 
 
 def main() -> int:
-    reqs = read_tsv(ACC / "requirements.tsv")
-    gates = read_tsv(ACC / "hard-gates.tsv")
+    # R2 is a historical 35-requirement projection. R4 adds REQ-APGGE-036..043;
+    # they are validated in the R4 overlay and must not be silently injected
+    # into the frozen R2 status files.
+    reqs = [row for row in read_tsv(ACC / "requirements.tsv") if row["id"] in REQ_STATUS]
+    gates = [row for row in read_tsv(ACC / "hard-gates.tsv") if row["id"] in HG_STATUS]
     pgs = read_tsv(ACC / "pg-capabilities.tsv")
+    if len(reqs) != 35 or len(gates) != 15 or len(pgs) != 60:
+        raise SystemExit("AMBP R2 projection source count mismatch")
 
     req_rows = []
     for row in reqs:
