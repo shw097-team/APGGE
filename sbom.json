@@ -5,7 +5,7 @@
   "project": {
     "name": "APGGE",
     "package": "apgge",
-    "version": "0.2.6",
+    "version": "0.2.7",
     "license": "MIT",
     "license_basis": "Owner-authorized local implementation hardening; source/ referenced documents excluded from relicensing; local engineering record not legal certification"
   },

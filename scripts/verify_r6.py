@@ -69,6 +69,10 @@ def verify(run_dir: Path) -> Audit:
         "AMBP/r6/FINDINGS.tsv",
         "AMBP/r6/EXTERNAL-GATES.md",
         "AMBP/r6/R6-AUDIT-RCA.md",
+        "AMBP/r6/TRC-DELTA.tsv",
+        "AMBP/r6/CANONICAL-TRUTH-NOTES.md",
+        "AMBP/r6/GATE-UNION.tsv",
+        "AMBP/r6/EVIDENCE-INDEX.tsv",
     ):
         p = root / rel
         a.check(f"control.{rel}.exists", p.is_file() and p.stat().st_size > 100, rel)
@@ -139,6 +143,43 @@ def verify(run_dir: Path) -> Audit:
         a.check("r6.raw.files_and_digests", not raw_errors, str(raw_errors[:5]))
         counts = ridx.get("status_counts") or {}
         a.check("r6.raw.honest_statuses", counts.get("EXTERNAL_GATE_OPEN", 0) > 0 and counts.get("EXTERNAL_CUSTODY_OPEN", 0) > 0 and counts.get("LOCAL_PARTIAL", 0) > 0 and sum(int(v) for v in counts.values()) == 207, str(counts))
+    # R6 exact gate union + 207-case evidence index (computed from cases.tsv).
+    cases_path = root / "AMBP/acceptance/cases.tsv"
+    if cases_path.is_file():
+        cases = parse_tsv(cases_path)
+        by_gate: dict[str, list[str]] = {}
+        for row in cases:
+            by_gate.setdefault(row["gate"], []).append(row["case_id"])
+        union_path = root / "AMBP/r6/GATE-UNION.tsv"
+        if union_path.is_file():
+            union = parse_tsv(union_path)
+            union_ok = len(union) == 15 and all(
+                set(x.strip() for x in row["mandatory_cases"].split(",") if x.strip()) == set(by_gate.get(row["gate_id"], []))
+                and int(row["exact_case_count"]) == len(by_gate.get(row["gate_id"], []))
+                for row in union
+            ) and {r["gate_id"] for r in union} == set(by_gate)
+            a.check("r6.gate_union.exact", union_ok, f"rows={len(union)}")
+        idx_path = root / "AMBP/r6/EVIDENCE-INDEX.tsv"
+        if idx_path.is_file():
+            ev = parse_tsv(idx_path)
+            req_rows = parse_tsv(root / "AMBP/acceptance/requirements.tsv")
+            req_ids = {r["id"] for r in req_rows}
+            ev_reqs = {x.strip() for row in ev for x in row["requirement_ids"].split(",") if x.strip()}
+            bad_ev = []
+            for row in ev:
+                p = root / row["path"]
+                if not p.is_file() or sha(p) != row["sha256"] or p.stat().st_size != int(row["bytes"]):
+                    bad_ev.append(row["case_id"])
+                if row["status"] not in {"LOCAL_STRUCTURAL_PASS", "LOCAL_PARTIAL", "EXTERNAL_GATE_OPEN", "EXTERNAL_CUSTODY_OPEN"}:
+                    bad_ev.append("status:" + row["case_id"])
+            a.check(
+                "r6.evidence_index.exact",
+                len(ev) == 207
+                and {r["case_id"] for r in ev} == {c["case_id"] for c in cases}
+                and ev_reqs == req_ids
+                and not bad_ev,
+                f"rows={len(ev)} reqs={len(ev_reqs)} bad={bad_ev[:5]}",
+            )
     # PG runtime evidence.
     pg = load(a, r6 / "pg-consumption.json", "r6.pg")
     if isinstance(pg, dict):

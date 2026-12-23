@@ -1,0 +1,1 @@
+{"gates": 15, "cases": 207, "requirements_covered": 57, "raw_status_counts": {"EXTERNAL_CUSTODY_OPEN": 3, "EXTERNAL_GATE_OPEN": 28, "LOCAL_PARTIAL": 3, "LOCAL_STRUCTURAL_PASS": 173}}

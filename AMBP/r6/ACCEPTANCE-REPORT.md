@@ -12,12 +12,14 @@ receipts. Remaining Owner/external obligations are explicitly open in
 
 ## Acceptance basis
 
-- R6 verifier: 93/93 `STRUCTURAL_PASS_ONLY` (see `evidence/loop/r6/verify-r6.json`).
+- R6 verifier: 99/99 `STRUCTURAL_PASS_ONLY` (see `evidence/loop/r6/verify-r6.json`).
 - R6 destructive mutations: 8/8 rejected (`evidence/loop/r6/r6-mutations.json`).
 - Product mutations: 8/8 rejected (`evidence/loop/r6/product-mutations.json`).
 - Unit 44 passed; E2E 68 assertions / 9 screenshots; build PASS.
 - Honest raw case records: 207 digest-bound files under `raw/` with external
   and partial obligations explicitly marked (not blanket PASS).
+- R6 evidence index covers 207 cases / 57 requirements with file digests; R6
+  gate union is recomputed exactly from `cases.tsv` and R5 deltas recorded.
 - PG runtime: 60/60 live objects, 10 per group, zero anchor-only.
 - Hardware capture: GTX 1080 ANGLE/D3D11; 74/74 local structural visual checks;
   independent visual acceptance false.

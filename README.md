@@ -1,6 +1,6 @@
 # APGGE — Agentic Procedural Graphics Game Engine
 
-**Current product:** APGGE **0.2.6** — R6 full-stack audit and remediation hardening (Benchmark B legacy parity + failure/retry/save journey + honest raw cases + QA/lifecycle/provenance)
+**Current product:** APGGE **0.2.7** — R6 full-stack audit and remediation hardening (Benchmark B legacy parity + failure/retry/save journey + honest 207 raw cases + exact R6 coverage overlays + QA/lifecycle/provenance)
 **AMBP base contract:** `2026.12.23-r5-apgge-ambp` (R6 audit overlay under `AMBP/r6/`)
 **Control plane:** AES `0.11.0` / AMBP `2026.12.22-r12`; CKRS `0.6.0` explicit readback
 **Claim ceiling:** local `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; `formal_qualification=false`, `host_authenticity_verified=false`, `can_accept_mission=false`
@@ -61,6 +61,9 @@ generated GLB assets and real hardware-GPU capture support.
 - **Honest raw case records:** `raw/INDEX.json` + 207 digest-bound per-case
   records generated from `cases.tsv`; external/partial obligations remain
   `EXTERNAL_GATE_OPEN` / `EXTERNAL_CUSTODY_OPEN` / `LOCAL_PARTIAL`.
+- **Exact R6 coverage overlays:** `AMBP/r6/GATE-UNION.tsv` assigns all 207 cases
+  exactly by gate; `AMBP/r6/GATE-UNION-GAPS.tsv` records R5 deltas;
+  `AMBP/r6/EVIDENCE-INDEX.tsv` covers 207 cases / 57 requirements with SHA-256.
 
 ## Current test / evidence status
 

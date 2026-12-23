@@ -1,9 +1,9 @@
-# CLOSEOUT — APGGE 0.2.6 R6 Full-Stack Audit & Remediation
+# CLOSEOUT — APGGE 0.2.7 R6 Full-Stack Audit & Remediation
 
 Date: 2026-12-23
 Repository: `https://github.com/shw097-team/APGGE`
 Workspace: `C:\Projects\Agent_Workspace\APGGE_Workspace`
-Product: **APGGE 0.2.6** (R6 hardening over APGGE 0.2.0 / AMBP
+Product: **APGGE 0.2.7** (R6 hardening over APGGE 0.2.0 / AMBP
 `2026.12.23-r5-apgge-ambp`)
 Prior immutable releases: `v0.2.0`, `v0.1.1`, `v0.1.0`
 
@@ -40,7 +40,7 @@ R6 also rebuilt Benchmark B as a Godot 4.8 legacy-parity implementation with
 - Product mutations **8/8** rejected; R5 structural gate remains historical;
   R6 verifier result in `evidence/loop/r6/verify-r6.json`.
 - Secret scan with history + deny-file input: CLEAN; SBOM/assets regenerated
-  for v0.2.6; claims/rights lints pass local structural checks.
+  for v0.2.7; claims/rights lints pass local structural checks.
 
 ## Remaining gaps
 

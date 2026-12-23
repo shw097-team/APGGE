@@ -1,6 +1,6 @@
 # APGGE R6 Self-Check Report
 
-> Product: APGGE 0.2.6 (R6 audit/remediation hardening)  
+> Product: APGGE 0.2.7 (R6 audit/remediation hardening)  
 > AMBP base: `2026.12.23-r5-apgge-ambp`  
 > Claim ceiling: `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
 > `formal_qualification=false`, `host_authenticity_verified=false`,
@@ -14,7 +14,7 @@
 | `npm run test:unit` | 44 passed / 8 files |
 | `npm run test:e2e` | 68 assertions / 9 screenshots / 0 console-page errors |
 | `node scripts/build_pg_consumption_r6.mjs` | 60/60 live runtime world objects; 10 per group; 0 anchor-only |
-| `python scripts/verify_r6.py` | **93/93** checks, `STRUCTURAL_PASS_ONLY`, errors 0 |
+| `python scripts/verify_r6.py` | **99/99** checks, `STRUCTURAL_PASS_ONLY`, errors 0 |
 | `python scripts/verify_ambp.py` | historical R5 structural contract: **1986/1986**, errors 0 |
 | `python scripts/test_r6_mutations.py` | **8/8** R6 evidence tamper mutations rejected |
 | `python scripts/test_product_mutations.py` | **8/8** product mutations rejected |
@@ -28,6 +28,7 @@
 | R6 Benchmark A failure/retry/save | hazard loss → KeyR retry → F5/F9 checkpoint; production exposed mutators=[] |
 | R6 Benchmark B legacy parity | Godot 4.8 40/40 WF cases + scene boot; both art profiles |
 | R6 honest raw cases | 207 digest-bound records in `raw/` (173 local structural, 3 local partial, 28 external gate open, 3 external custody open) |
+| R6 exact coverage | `AMBP/r6/GATE-UNION.tsv` 15 gates/207 cases exact; `AMBP/r6/EVIDENCE-INDEX.tsv` 207 cases/57 requirements digest-bound |
 | Benchmark C Sealed tests | 5/5 local tests; audit `sealed=false` |
 
 ## Fixed in R6
@@ -46,7 +47,7 @@
 - QA debug mutators gated behind explicit QA mode; named listeners removed on
   unload; scene geometries/materials/textures disposed; Breakwater collected-cell
   provenance validated against indexed events and save wrapper.
-- SBOM/assets regenerated for version 0.2.6; v0.2.1-v0.2.3 were superseded while closing CRLF/LF, absolute-path, and cross-OS bundle/zip metadata differences exposed by the CI drift gate.
+- SBOM/assets regenerated for version 0.2.7; v0.2.1-v0.2.3 were superseded while closing CRLF/LF, absolute-path, and cross-OS bundle/zip metadata differences exposed by the CI drift gate.
 
 ## Open gates (not claimed as PASS)
 

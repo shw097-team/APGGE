@@ -3,8 +3,8 @@
   "kind": "APGGE_R6_VERIFIER_RESULT",
   "loop_revision": "APGGE-LOOP-R6-FULLSTACK-AUDIT-REMEDIATION",
   "verdict": "STRUCTURAL_PASS_ONLY",
-  "checks_total": 93,
-  "checks_passed": 93,
+  "checks_total": 99,
+  "checks_passed": 99,
   "errors": [],
   "checks": [
     {
@@ -78,6 +78,26 @@
       "detail": "AMBP/r6/R6-AUDIT-RCA.md"
     },
     {
+      "name": "control.AMBP/r6/TRC-DELTA.tsv.exists",
+      "ok": true,
+      "detail": "AMBP/r6/TRC-DELTA.tsv"
+    },
+    {
+      "name": "control.AMBP/r6/CANONICAL-TRUTH-NOTES.md.exists",
+      "ok": true,
+      "detail": "AMBP/r6/CANONICAL-TRUTH-NOTES.md"
+    },
+    {
+      "name": "control.AMBP/r6/GATE-UNION.tsv.exists",
+      "ok": true,
+      "detail": "AMBP/r6/GATE-UNION.tsv"
+    },
+    {
+      "name": "control.AMBP/r6/EVIDENCE-INDEX.tsv.exists",
+      "ok": true,
+      "detail": "AMBP/r6/EVIDENCE-INDEX.tsv"
+    },
+    {
       "name": "control.dag.ids",
       "ok": true,
       "detail": "11"
@@ -136,6 +156,16 @@
       "name": "r6.raw.honest_statuses",
       "ok": true,
       "detail": "{'EXTERNAL_CUSTODY_OPEN': 3, 'EXTERNAL_GATE_OPEN': 28, 'LOCAL_PARTIAL': 3, 'LOCAL_STRUCTURAL_PASS': 173}"
+    },
+    {
+      "name": "r6.gate_union.exact",
+      "ok": true,
+      "detail": "rows=15"
+    },
+    {
+      "name": "r6.evidence_index.exact",
+      "ok": true,
+      "detail": "rows=207 reqs=57 bad=[]"
     },
     {
       "name": "r6.pg.exists",
@@ -415,7 +445,7 @@
     {
       "name": "r6.secret.history",
       "ok": true,
-      "detail": "{'deny_file_requested': True, 'deny_file_used': True, 'scanned': 874, 'skipped_too_large': 0, 'skipped_unreadable': 0, 'token_rules': ['aws_access_key', 'github_classic_pat', 'github_fine_grained_pat', 'google_api_key_like', 'jwt_like', 'openai_key_like', 'private_key_block', 'slack_token_like'], 'suffixes': ['.cfg', '.cjs', '.css', '.gitattributes', '.gitignore', '.html', '.js', '.json', '.md', '.mjs', '.ps1', '.py', '.toml', '.ts', '.tsv', '.tsx', '.txt', '.yaml', '.yml'], 'history_scan_performed': True, 'history_commits_scanned': 31}"
+      "detail": "{'deny_file_requested': True, 'deny_file_used': True, 'scanned': 888, 'skipped_too_large': 1, 'skipped_unreadable': 0, 'token_rules': ['aws_access_key', 'github_classic_pat', 'github_fine_grained_pat', 'google_api_key_like', 'jwt_like', 'openai_key_like', 'private_key_block', 'slack_token_like'], 'suffixes': ['.cfg', '.cjs', '.css', '.gitattributes', '.gitignore', '.html', '.js', '.json', '.md', '.mjs', '.ps1', '.py', '.toml', '.ts', '.tsv', '.tsx', '.txt', '.yaml', '.yml'], 'history_scan_performed': True, 'history_commits_scanned': 33}"
     },
     {
       "name": "r6.product_mutations.exists",

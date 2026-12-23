@@ -2,8 +2,8 @@
   "schema_version": 1,
   "root_label": "APGGE",
   "hash_policy": "text_lf_binary_raw",
-  "file_count": 1020,
-  "total_bytes": 209911061,
+  "file_count": 1034,
+  "total_bytes": 232705557,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
@@ -19,8 +19,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 6129,
-      "sha256": "aa20df8ca8ae7e7c92c538958281ae9753ac8c19c45333d3c3acffb01fdd3172",
+      "bytes": 6162,
+      "sha256": "9b536a1279fc9d0bfd9fb047b0a056b4e0c60d8b781ecef8bc3fb8e90f595620",
       "hash_mode": "text_lf"
     },
     {
@@ -835,8 +835,20 @@
     },
     {
       "path": "AMBP/r6/ACCEPTANCE-REPORT.md",
-      "bytes": 2142,
-      "sha256": "f28b9eb84dae2318f742964c71b2c63673c9410880aedc57b36b2d0d68fa7893",
+      "bytes": 2295,
+      "sha256": "5a7e698c5316cec4bfec44651cfb5f274a6f2bcd16360514611e7f16ad14637c",
+      "hash_mode": "text_lf"
+    },
+    {
+      "path": "AMBP/r6/CANONICAL-TRUTH-NOTES.md",
+      "bytes": 1666,
+      "sha256": "58152fbf22dfd732ea9706363df2fbc6cde2155da6a8e5c72e66480bd0fcdcc5",
+      "hash_mode": "text_lf"
+    },
+    {
+      "path": "AMBP/r6/EVIDENCE-INDEX.tsv",
+      "bytes": 47556,
+      "sha256": "326d78152248d481cf8fef0c3205c2411e84fc3f47f8e994bd65701e224b76f9",
       "hash_mode": "text_lf"
     },
     {
@@ -847,8 +859,20 @@
     },
     {
       "path": "AMBP/r6/FINDINGS.tsv",
-      "bytes": 7653,
-      "sha256": "4e906cf8406e7209e4ac430935e4921fd907e2f06a9b1a23b113690e5fbe75be",
+      "bytes": 7714,
+      "sha256": "a2e20e9760f224cd0bbba169e6fd9c1510c8d658389ba964fd87c75e4cf8cc1d",
+      "hash_mode": "text_lf"
+    },
+    {
+      "path": "AMBP/r6/GATE-UNION-GAPS.tsv",
+      "bytes": 2472,
+      "sha256": "05a27c99cbf75debacc008aa01ac2ce558e329af4fc132443cb498c0361bc5d5",
+      "hash_mode": "text_lf"
+    },
+    {
+      "path": "AMBP/r6/GATE-UNION.tsv",
+      "bytes": 2206,
+      "sha256": "7c876a24d2917adb2163af52c623437e795812049d926184bf959428b59b3f05",
       "hash_mode": "text_lf"
     },
     {
@@ -859,8 +883,14 @@
     },
     {
       "path": "AMBP/r6/SELF-CHECK-REPORT.md",
-      "bytes": 3774,
-      "sha256": "decff1a831f62b3d96eeee33e8e3e5342e5c8c7b034c57b8ec0096293357aa8d",
+      "bytes": 3917,
+      "sha256": "8f53cdcd899afa482bb0807fd469f5c5cc4d0ed534138a289efb75ab8fd27739",
+      "hash_mode": "text_lf"
+    },
+    {
+      "path": "AMBP/r6/TRC-DELTA.tsv",
+      "bytes": 1510,
+      "sha256": "cfda94cdd3a1fa9b1add533567d0252e8cebdfea37327211a4d4913f66206199",
       "hash_mode": "text_lf"
     },
     {
@@ -884,7 +914,7 @@
     {
       "path": "ASSET-MANIFEST.json",
       "bytes": 7132,
-      "sha256": "3534ddd3f73311bbcc0e864be6208549c79a62fe8b0220d582a54cce2ba8a8a8",
+      "sha256": "1a4a478220bc5717a7b37ba47b40e7656171f0decba961856ed2de3407e4032a",
       "hash_mode": "text_lf"
     },
     {
@@ -1052,7 +1082,7 @@
     {
       "path": "CLOSEOUT.md",
       "bytes": 3568,
-      "sha256": "21d00c21ce4b31777bbbd6c191bb3b544ec7f3cda2dcbf4f58517d48f9de8dc0",
+      "sha256": "212f0e5fb8ea302c293fae37e16ae209941d0888b9a3e8c9d45e852d4c0dc0cd",
       "hash_mode": "text_lf"
     },
     {
@@ -1224,6 +1254,24 @@
       "hash_mode": "raw_binary"
     },
     {
+      "path": "deliverables/apgge-0.2.7-evidence.zip",
+      "bytes": 19763929,
+      "sha256": "d584450e10e365f6f3642a38d87c47c306e18ae1dacbe555473ac0df66f2ff74",
+      "hash_mode": "raw_binary"
+    },
+    {
+      "path": "deliverables/apgge-0.2.7-source.zip",
+      "bytes": 1546962,
+      "sha256": "d754dfd1fc5c2f393e6f27fe8c9592c034b54d695b429e2e79ec3b086273d01e",
+      "hash_mode": "raw_binary"
+    },
+    {
+      "path": "deliverables/apgge-0.2.7-web.zip",
+      "bytes": 1416298,
+      "sha256": "4f3894b60fe5f66e5265a68057626dba25a0c39f7101a2ff54f675da26e87ec9",
+      "hash_mode": "raw_binary"
+    },
+    {
       "path": "deliverables/SHA256SUMS-v0.2.0.txt",
       "bytes": 266,
       "sha256": "d2d680d8adc8f771433607325127bc7e6cae7f3418474f77330691eb589a5591",
@@ -1260,9 +1308,15 @@
       "hash_mode": "text_lf"
     },
     {
-      "path": "deliverables/SHA256SUMS.txt",
+      "path": "deliverables/SHA256SUMS-v0.2.6.txt",
       "bytes": 266,
       "sha256": "61de95661cd93fd8fef905974442346be93edc5f0e66ecae040fdb4a3cc59966",
+      "hash_mode": "text_lf"
+    },
+    {
+      "path": "deliverables/SHA256SUMS.txt",
+      "bytes": 266,
+      "sha256": "0f9a786977556ada5cef04c6827034753dfa5de5bbcca4b9ddacf344abb247f2",
       "hash_mode": "text_lf"
     },
     {
@@ -1581,6 +1635,12 @@
       "path": "docs/releases/v0.2.6.md",
       "bytes": 504,
       "sha256": "28dcd70a75ca56153e3e0ea963dc6f53a8ddaac2ad9db862fe422f6287f8bbba",
+      "hash_mode": "text_lf"
+    },
+    {
+      "path": "docs/releases/v0.2.7.md",
+      "bytes": 507,
+      "sha256": "5dbee9ed9723164a3da16952e4bc23729a85ca96609d4f921a806c691cda8d68",
       "hash_mode": "text_lf"
     },
     {
@@ -3212,7 +3272,7 @@
     {
       "path": "evidence/loop/r6/build-r6.txt",
       "bytes": 1792,
-      "sha256": "31ab9f0c057a68df61f3010e122ce7803b0b03eebef1257831430b7a44edc2a0",
+      "sha256": "b612225bbd5cfe56a40747fc18d6cc4875b509fca9609248f066cf6312c0369b",
       "hash_mode": "text_lf"
     },
     {
@@ -3330,6 +3390,12 @@
       "hash_mode": "text_lf"
     },
     {
+      "path": "evidence/loop/r6/gate-union-index-build.txt",
+      "bytes": 183,
+      "sha256": "c23e6f07d2aaf207ab53053911a25ccb95b44aa3815eaec56a36ab566d3a654e",
+      "hash_mode": "text_lf"
+    },
+    {
       "path": "evidence/loop/r6/gpu-profile.json",
       "bytes": 8780,
       "sha256": "dc2bfb0ce4d877dd032ed0d11e56d0c9a55c99a72727767dc9524cd2be98539c",
@@ -3362,7 +3428,7 @@
     {
       "path": "evidence/loop/r6/package-r6.txt",
       "bytes": 1329,
-      "sha256": "e3ca081fd0fb1aa2a84e797322b610432b316bd2a451c647375e36ba6ecba7e4",
+      "sha256": "290439b83164fdba9a9e872c015978329390ec23f0eecc3f483fcc9722de1303",
       "hash_mode": "text_lf"
     },
     {
@@ -3434,13 +3500,13 @@
     {
       "path": "evidence/loop/r6/secret-scan-history.json",
       "bytes": 867,
-      "sha256": "d31c7e443c4eecdfcb55a8f3045779c44b95b4d988e001a524a434088b23411f",
+      "sha256": "c942cde96c2ebe0dea7625e5ce07256da3ef7c1d5fc018a529a860ba03cdfc61",
       "hash_mode": "text_lf"
     },
     {
       "path": "evidence/loop/r6/secret-scan-history.txt",
       "bytes": 641,
-      "sha256": "10c3462222807047c2464345284d3403cdbe22e485f8628079ba877ec2fc9a47",
+      "sha256": "887ecfb44dcca869079a1f068195a17517486905fb13f5f59a32ec49493b61d5",
       "hash_mode": "text_lf"
     },
     {
@@ -3475,14 +3541,14 @@
     },
     {
       "path": "evidence/loop/r6/verify-r6.json",
-      "bytes": 14783,
-      "sha256": "5a065112574f6ff298e7be2cdbbc19edca6daa3304e9b5476f57765aed0aaffe",
+      "bytes": 15525,
+      "sha256": "7745131b65d47abb8e8f8244f61b9d9a5de4d51fec2e626cea5f7e0f00fbfba9",
       "hash_mode": "text_lf"
     },
     {
       "path": "evidence/loop/r6/verify-r6.txt",
       "bytes": 91,
-      "sha256": "c4218bb1c815fbe8c16cdb555b57e50073eae18adef43e259d19d4dabffb7b1a",
+      "sha256": "7b98970a6357bdf3653c73e67941806f5bb7a0025f61ea4e72b9dfdc2511f66a",
       "hash_mode": "text_lf"
     },
     {
@@ -3648,6 +3714,12 @@
       "hash_mode": "text_lf"
     },
     {
+      "path": "evidence/release/v0.2.7/package-receipt.json",
+      "bytes": 1515,
+      "sha256": "6f6bd72f1f2f1079150d10dd21985b7b6bc7a2db460ec85c852f308d6845627b",
+      "hash_mode": "text_lf"
+    },
+    {
       "path": "evidence/secret-scan.json",
       "bytes": 95,
       "sha256": "2cab626706020deafce7d5797dbb8d8ea74de14995c371eb2fff73a0eb595616",
@@ -3757,8 +3829,8 @@
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 5627,
-      "sha256": "d293604ae750fb05d8a3e311aff82de506a19c3e2d3deea15d92f707254e6d5d",
+      "bytes": 5682,
+      "sha256": "e890bbe15aaeebf7b9b6221db1954be19506b859120a3ead1c11c6ae5441795c",
       "hash_mode": "text_lf"
     },
     {
@@ -4064,13 +4136,13 @@
     {
       "path": "package-lock.json",
       "bytes": 53475,
-      "sha256": "fee06a256f505f78eb863e475a955231adac5ca4aad65d1e7ba74fa8b5d924db",
+      "sha256": "aac0bbe1f95519bdc6e95d928843363cd62ba00437bec4927d426b6d2190e7cd",
       "hash_mode": "text_lf"
     },
     {
       "path": "package.json",
-      "bytes": 1004,
-      "sha256": "64beab66c0f133aa88dbc2ff78dbdeecd01769a1287fd59ab1e4c027f0a03994",
+      "bytes": 1023,
+      "sha256": "64af6611691c3484422527548ffa1367b4eba97bd43caae3967b65c46563a795",
       "hash_mode": "text_lf"
     },
     {
@@ -5419,8 +5491,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10194,
-      "sha256": "b25a042b2ca8a3b6f1a86e701f31d96f68f003283c7f4480d789d0af3635532f",
+      "bytes": 10456,
+      "sha256": "b27eee7c649a94f688588d18f51457edf9705cc566d3e4ef7e4c8fb504040bfb",
       "hash_mode": "text_lf"
     },
     {
@@ -5478,9 +5550,15 @@
       "hash_mode": "text_lf"
     },
     {
+      "path": "RELEASE-v0.2.7.md",
+      "bytes": 2462,
+      "sha256": "1d0561ba44fb41730a5c5d5895fa7dce5b5a566ab7f51ab5d88590b1dbd4ee6c",
+      "hash_mode": "text_lf"
+    },
+    {
       "path": "sbom.json",
       "bytes": 33619,
-      "sha256": "3cee086bf80b5c7467a18c180756b7218a8115dce460dcaf56d2b4e90a0ebed7",
+      "sha256": "561af98e354f5514c69a0340115f0f7cc1125c55f9bc8b26d5a0079610540e33",
       "hash_mode": "text_lf"
     },
     {
@@ -5556,6 +5634,12 @@
       "hash_mode": "text_lf"
     },
     {
+      "path": "scripts/build_r6_gate_union_index.py",
+      "bytes": 3280,
+      "sha256": "b211aaa77a8f4b2fc569730ae181ae06113e96f7618a21957bd5d7486db8c1de",
+      "hash_mode": "text_lf"
+    },
+    {
       "path": "scripts/build_r6_raw_cases.py",
       "bytes": 5902,
       "sha256": "a373684ee283688101a6d869f156efdb63d5771bb6f2ded60e513aa6a71209b5",
@@ -5611,8 +5695,8 @@
     },
     {
       "path": "scripts/package_apgge.py",
-      "bytes": 7093,
-      "sha256": "56fe534a0bdf4a219f5f9d33789ede41b8ebdcb0285f47e443654337271deb7a",
+      "bytes": 7135,
+      "sha256": "22342053f21a792be49e1a6ec793b395d4c7a128017ba2c03fffaf38d2aca33b",
       "hash_mode": "text_lf"
     },
     {
@@ -5689,8 +5773,8 @@
     },
     {
       "path": "scripts/verify_r6.py",
-      "bytes": 19715,
-      "sha256": "9bc3232ad00edeec722d517d2447097c28af25dbfafba7702c79a7d3ab929510",
+      "bytes": 21889,
+      "sha256": "2fe130853d471d66efa16271be1e864b1c8dddb00645437487d631b2364a4962",
       "hash_mode": "text_lf"
     },
     {
@@ -6126,5 +6210,5 @@
       "hash_mode": "text_lf"
     }
   ],
-  "manifest_digest": "37d7705d921bcdd1a847a71efece719252116a2fe9f7e288645f150313ba6b0d"
+  "manifest_digest": "3a00d382b9f94914ebbdde08bbf373a53e762b1c9951f2135bfbbff18b262631"
 }

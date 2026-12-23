@@ -1,8 +1,8 @@
-# APGGE Engineering Rules — v0.2.6 / AMBP R5 + R6 Audit Overlay
+# APGGE Engineering Rules — v0.2.7 / AMBP R5 + R6 Audit Overlay
 
 ## Current truth
 
-- **Product:** APGGE **0.2.6** — local audit/remediation hardening over R5 with Benchmark B legacy parity, failure/retry/save journey, honest 207 raw case records, QA debug gating, lifecycle disposal and Breakwater provenance.
+- **Product:** APGGE **0.2.7** — local audit/remediation hardening over R5 with Benchmark B legacy parity, failure/retry/save journey, honest 207 raw case records, exact R6 gate/evidence overlays, QA debug gating, lifecycle disposal and Breakwater provenance.
 - **AMBP base contract:** `2026.12.23-r5-apgge-ambp`; R6 findings and external
   gates live in `AMBP/r6/`. R6 does not erase R5 history.
 - **Canonical repo/branch:** `https://github.com/shw097-team/APGGE`, `main`.
