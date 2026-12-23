@@ -1,0 +1,57 @@
+{
+  "all_match": true,
+  "assets": [
+    {
+      "browser_download_url": "https://github.com/shw097-team/APGGE/releases/download/v0.2.0/apgge-0.2.0-web.zip",
+      "bytes": 1372640,
+      "local_path": "deliverables/apgge-0.2.0-web.zip",
+      "local_sha256": "43435a9d9dde2815af206c1e6a454fd1d4d65ec7718e6771f955f764dd2e93af",
+      "match": true,
+      "name": "apgge-0.2.0-web.zip",
+      "remote_bytes": 1372640,
+      "remote_digest": "sha256:43435a9d9dde2815af206c1e6a454fd1d4d65ec7718e6771f955f764dd2e93af",
+      "remote_id": 927866142,
+      "remote_state": "uploaded"
+    },
+    {
+      "browser_download_url": "https://github.com/shw097-team/APGGE/releases/download/v0.2.0/apgge-0.2.0-source.zip",
+      "bytes": 1335982,
+      "local_path": "deliverables/apgge-0.2.0-source.zip",
+      "local_sha256": "c323eb861697000fd80dfa17f68066c0be8be94ddf0a1676678870a792a41582",
+      "match": true,
+      "name": "apgge-0.2.0-source.zip",
+      "remote_bytes": 1335982,
+      "remote_digest": "sha256:c323eb861697000fd80dfa17f68066c0be8be94ddf0a1676678870a792a41582",
+      "remote_id": 927866291,
+      "remote_state": "uploaded"
+    },
+    {
+      "browser_download_url": "https://github.com/shw097-team/APGGE/releases/download/v0.2.0/apgge-0.2.0-evidence.zip",
+      "bytes": 11745773,
+      "local_path": "deliverables/apgge-0.2.0-evidence.zip",
+      "local_sha256": "62c7ee2b8baa9e928d691acdd95de75ebba967515e6e1972b81a839919044385",
+      "match": true,
+      "name": "apgge-0.2.0-evidence.zip",
+      "remote_bytes": 11745773,
+      "remote_digest": "sha256:62c7ee2b8baa9e928d691acdd95de75ebba967515e6e1972b81a839919044385",
+      "remote_id": 927866429,
+      "remote_state": "uploaded"
+    },
+    {
+      "browser_download_url": "https://github.com/shw097-team/APGGE/releases/download/v0.2.0/SHA256SUMS.txt",
+      "bytes": 269,
+      "local_path": "deliverables/SHA256SUMS.txt",
+      "local_sha256": "836296f6947128372042729f317d7ade9c3d5e00e28be614b906013d9d9d5660",
+      "match": true,
+      "name": "SHA256SUMS.txt",
+      "remote_bytes": 269,
+      "remote_digest": "sha256:836296f6947128372042729f317d7ade9c3d5e00e28be614b906013d9d9d5660",
+      "remote_id": 927866771,
+      "remote_state": "uploaded"
+    }
+  ],
+  "kind": "APGGE_V0_2_0_ASSETS_READBACK",
+  "release_id": 494537493,
+  "schema_version": 1,
+  "tag": "v0.2.0"
+}

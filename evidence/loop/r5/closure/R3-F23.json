@@ -11,7 +11,7 @@
     "evidence/loop/r5/compiler-provenance.json": "4ff6b641f4c750607352e6144d476cc7fbab29abe17c24ab6db65e510dc0083d"
   },
   "gate_refs": "HG14",
-  "generated_at": "2026-12-23T12:16:49Z",
+  "generated_at": "2026-12-23T12:23:36Z",
   "input_digest": "bbd4b31d48900548354d4ba139af6be7d27591010241bdfd9e7f97619fd172b8",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F23",

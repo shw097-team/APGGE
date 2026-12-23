@@ -13,7 +13,7 @@
     "evidence/loop/r5/rights/rights-register.json": "254bc653dd629f729724923934667b34e9a1aff2f7359be0b7e61fe559e661e8"
   },
   "gate_refs": "HG12,HG14",
-  "generated_at": "2026-12-23T12:16:49Z",
+  "generated_at": "2026-12-23T12:23:36Z",
   "input_digest": "a03b2e07c0ed3b8af3c5ae30875744c2bdf4d0a619ff085e4a7076a6ffefc267",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F28",

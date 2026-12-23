@@ -11,7 +11,7 @@
     "evidence/loop/r5/generator-parity.json": "e63a98380ea123dba000b6e3f0918229c688f6c10ae37749103cbb855079e3bc"
   },
   "gate_refs": "HG06,HG07,HG14",
-  "generated_at": "2026-12-23T12:16:49Z",
+  "generated_at": "2026-12-23T12:23:36Z",
   "input_digest": "0ca106024db7cb314a3dd555c2cb4ad86805267ba429e788c5fc00d99072ded8",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F16",

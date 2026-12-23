@@ -13,7 +13,7 @@
     "evidence/loop/r5/oracle-freeze.json": "7e55951c2b58fe6ab2f6537ac548af57fbaf62579a2c04aca6b89a67ac84b57b"
   },
   "gate_refs": "HG01,HG15",
-  "generated_at": "2026-12-23T12:16:49Z",
+  "generated_at": "2026-12-23T12:23:36Z",
   "input_digest": "b4b75d1cc7ed1bb12c6e362ea545b72772f61cedd729516ebb79dffaa58aaff8",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F01",

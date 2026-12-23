@@ -17,7 +17,7 @@
     "evidence/loop/r5/verify-rights.json": "1e3b9b9c9ce4165feb2c17630a54fcd98928a2f581ab0a03d1480961de5a1e9e"
   },
   "gate_refs": "HG07",
-  "generated_at": "2026-12-23T12:16:49Z",
+  "generated_at": "2026-12-23T12:23:36Z",
   "input_digest": "764f8708c957fd9d4abbdaf2d8f6b8f413aed3cef2b77e7332feec2ebdf43fbb",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F07",

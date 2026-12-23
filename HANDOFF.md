@@ -76,3 +76,11 @@ If a future session performs any core change, repeat the full local gates, updat
 - Local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; `formal_qualification=false`, `host_authenticity_verified=false`, `can_accept_mission=false`.
 - Credentials: only process memory/environment from `C:\Projects\Agent_Workspace\API KEY\GITHUB-REPO_SHW097-4.txt`; never in repo, argv, logs or manifests.
 - Never move/delete tags `v0.1.0`, `v0.1.1`, `v0.2.0` or their release assets; never rewrite historical `AMBP/r1..r4` archives.
+
+
+## Release Readback Snapshot
+
+- APGGE 0.2.0 GitHub Release id `494537493` — https://github.com/shw097-team/APGGE/releases/tag/v0.2.0; tag `v0.2.0` targets release commit `d983a8afeb014d09f32650c70a0dd092e98e3d98`.
+- All four release assets match local SHA-256 (`evidence/release/v0.2.0/assets-readback.json`); CI runs on main `51330471841` and tag `51330478320` both completed `success`.
+- `main` advanced after the tag with post-release readback/closeout evidence only; the tag and release assets remain immutable.
+- Full readback: `evidence/release/v0.2.0/readback.json`; release promotion: `AMBP/r5/RELEASE-PROMOTION-v0.2.0.json`.

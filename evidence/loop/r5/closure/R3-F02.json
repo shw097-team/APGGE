@@ -11,7 +11,7 @@
     "evidence/loop/r5/procedural-assets.json": "2e6b36c851b8726b1e6fdf8f35a388815b491100482aee9492c4d746258afff8"
   },
   "gate_refs": "HG05,HG08",
-  "generated_at": "2026-12-23T12:16:49Z",
+  "generated_at": "2026-12-23T12:23:36Z",
   "input_digest": "d54194397a3f2d83a4e990aa73d47f27237c35b4acbdea491335e253ec49445f",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F02",

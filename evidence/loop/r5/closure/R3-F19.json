@@ -11,7 +11,7 @@
     "evidence/loop/r5/ckrs-drift-0.7.0.json": "71abfb9552c4a74b09cbb7a8c13540f58b6de80f49f862b332c6c03b76ebe2ad"
   },
   "gate_refs": "HG14",
-  "generated_at": "2026-12-23T12:16:49Z",
+  "generated_at": "2026-12-23T12:23:36Z",
   "input_digest": "7f4274994bdf97654968a7a9c80ccd292ff65801e76f57696e9ea3b7270c0a95",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F19",

@@ -1,0 +1,125 @@
+{
+  "all_assets_match": true,
+  "am_mbp_revision": "2026.12.23-r5-apgge-ambp",
+  "assets": [
+    {
+      "browser_download_url": "https://github.com/shw097-team/APGGE/releases/download/v0.2.0/apgge-0.2.0-web.zip",
+      "bytes": 1372640,
+      "local_path": "deliverables/apgge-0.2.0-web.zip",
+      "local_sha256": "43435a9d9dde2815af206c1e6a454fd1d4d65ec7718e6771f955f764dd2e93af",
+      "match": true,
+      "name": "apgge-0.2.0-web.zip",
+      "remote_bytes": 1372640,
+      "remote_digest": "sha256:43435a9d9dde2815af206c1e6a454fd1d4d65ec7718e6771f955f764dd2e93af",
+      "remote_id": 927866142,
+      "remote_state": "uploaded"
+    },
+    {
+      "browser_download_url": "https://github.com/shw097-team/APGGE/releases/download/v0.2.0/apgge-0.2.0-source.zip",
+      "bytes": 1335982,
+      "local_path": "deliverables/apgge-0.2.0-source.zip",
+      "local_sha256": "c323eb861697000fd80dfa17f68066c0be8be94ddf0a1676678870a792a41582",
+      "match": true,
+      "name": "apgge-0.2.0-source.zip",
+      "remote_bytes": 1335982,
+      "remote_digest": "sha256:c323eb861697000fd80dfa17f68066c0be8be94ddf0a1676678870a792a41582",
+      "remote_id": 927866291,
+      "remote_state": "uploaded"
+    },
+    {
+      "browser_download_url": "https://github.com/shw097-team/APGGE/releases/download/v0.2.0/apgge-0.2.0-evidence.zip",
+      "bytes": 11745773,
+      "local_path": "deliverables/apgge-0.2.0-evidence.zip",
+      "local_sha256": "62c7ee2b8baa9e928d691acdd95de75ebba967515e6e1972b81a839919044385",
+      "match": true,
+      "name": "apgge-0.2.0-evidence.zip",
+      "remote_bytes": 11745773,
+      "remote_digest": "sha256:62c7ee2b8baa9e928d691acdd95de75ebba967515e6e1972b81a839919044385",
+      "remote_id": 927866429,
+      "remote_state": "uploaded"
+    },
+    {
+      "browser_download_url": "https://github.com/shw097-team/APGGE/releases/download/v0.2.0/SHA256SUMS.txt",
+      "bytes": 269,
+      "local_path": "deliverables/SHA256SUMS.txt",
+      "local_sha256": "836296f6947128372042729f317d7ade9c3d5e00e28be614b906013d9d9d5660",
+      "match": true,
+      "name": "SHA256SUMS.txt",
+      "remote_bytes": 269,
+      "remote_digest": "sha256:836296f6947128372042729f317d7ade9c3d5e00e28be614b906013d9d9d5660",
+      "remote_id": 927866771,
+      "remote_state": "uploaded"
+    }
+  ],
+  "branch_protected": false,
+  "branch_protection_note": "OPTIONAL_NONBLOCKING external administration; not HOLD/blocker/PASS claim",
+  "bundle_digest": "cd6e599615315e72ef9937130ca94eea56b590104327ea963db0cd3da4d040fd",
+  "can_accept_mission": false,
+  "captured_at": "2026-12-23T12:23:02Z",
+  "ci_all_success": true,
+  "ci_runs": [
+    {
+      "conclusion": "success",
+      "event": "push",
+      "head_branch": "v0.2.0",
+      "head_sha": "d983a8afeb014d09f32650c70a0dd092e98e3d98",
+      "html_url": "https://github.com/shw097-team/APGGE/actions/runs/51330478320",
+      "id": 51330478320,
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "event": "push",
+      "head_branch": "main",
+      "head_sha": "d983a8afeb014d09f32650c70a0dd092e98e3d98",
+      "html_url": "https://github.com/shw097-team/APGGE/actions/runs/51330471841",
+      "id": 51330471841,
+      "status": "completed"
+    }
+  ],
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "default_branch": "main",
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "immutable_previous_tags": {
+    "v0.1.0": "f30c5e88d0d890b7a64473f34d7fb307e9aa2eb9",
+    "v0.1.1": "e45e57017cf466e57a16accc90f693ff352003dd"
+  },
+  "kind": "APGGE_V0_2_0_RELEASE_READBACK",
+  "local_head_at_capture": "d983a8afeb014d09f32650c70a0dd092e98e3d98",
+  "main_commit_at_capture": "d983a8afeb014d09f32650c70a0dd092e98e3d98",
+  "main_matches_local": true,
+  "optional_nonblocking_external": [
+    "external independent evaluation",
+    "J5/host signature/attestation",
+    "OSS license legal opinion",
+    "GitHub ruleset/branch-protection administration",
+    "store submission",
+    "online OSV lookup"
+  ],
+  "package_receipt_sha256": "48f8046edc67423a6e4b5d52d725f13d9a0c95186fe48b98d98b6dd5e7fd51cb",
+  "r4_archive_digest": "3ee7ef39a581888aea359fb3d97fba99f92519b22c2a6eb9acf0b667ced3ac8c",
+  "refs": {
+    "refs/heads/main": "d983a8afeb014d09f32650c70a0dd092e98e3d98",
+    "refs/tags/v0.1.0": "f30c5e88d0d890b7a64473f34d7fb307e9aa2eb9",
+    "refs/tags/v0.1.1": "e45e57017cf466e57a16accc90f693ff352003dd",
+    "refs/tags/v0.2.0": "b223a8ef39a3601145b1a250feff2bf27802d2e0",
+    "refs/tags/v0.2.0^{}": "d983a8afeb014d09f32650c70a0dd092e98e3d98"
+  },
+  "release": {
+    "created_at": "2026-12-23T12:18:52Z",
+    "draft": false,
+    "html_url": "https://github.com/shw097-team/APGGE/releases/tag/v0.2.0",
+    "id": 494537493,
+    "name": "APGGE 0.2.0 — R5 Full-Scope Local Implementation Release",
+    "prerelease": false,
+    "published_at": "2026-12-23T12:19:26Z",
+    "tag_name": "v0.2.0",
+    "target_commitish": "d983a8afeb014d09f32650c70a0dd092e98e3d98"
+  },
+  "release_commit": "d983a8afeb014d09f32650c70a0dd092e98e3d98",
+  "repository": "shw097-team/APGGE",
+  "repository_url": "https://github.com/shw097-team/APGGE",
+  "schema_version": 1,
+  "verdict": "RELEASE_VERIFIED_REMOTE"
+}

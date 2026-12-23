@@ -1,0 +1,70 @@
+{
+  "bundle_digest": "cd6e599615315e72ef9937130ca94eea56b590104327ea963db0cd3da4d040fd",
+  "can_accept_mission": false,
+  "canonical_revision": "2026.12.23-r5-apgge-ambp",
+  "ci_runs": [
+    {
+      "branch": "v0.2.0",
+      "conclusion": "success",
+      "id": 51330478320,
+      "url": "https://github.com/shw097-team/APGGE/actions/runs/51330478320"
+    },
+    {
+      "branch": "main",
+      "conclusion": "success",
+      "id": 51330471841,
+      "url": "https://github.com/shw097-team/APGGE/actions/runs/51330471841"
+    }
+  ],
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "immutable_previous_tags": [
+    "v0.1.0",
+    "v0.1.1"
+  ],
+  "kind": "APGGE_R5_RELEASE_PROMOTION_V0_2_0",
+  "optional_nonblocking_external": [
+    "external independent evaluation",
+    "J5/host signature/attestation",
+    "OSS license legal opinion",
+    "GitHub ruleset/branch-protection administration",
+    "store submission",
+    "online OSV lookup"
+  ],
+  "owner_authorization_ref": "AMBP/r5/OWNER-AUTHORITY-RELEASE-v0.2.0.md",
+  "product_version": "0.2.0",
+  "r4_archive_digest": "3ee7ef39a581888aea359fb3d97fba99f92519b22c2a6eb9acf0b667ced3ac8c",
+  "release_assets": [
+    {
+      "bytes": 1372640,
+      "name": "apgge-0.2.0-web.zip",
+      "sha256": "43435a9d9dde2815af206c1e6a454fd1d4d65ec7718e6771f955f764dd2e93af",
+      "uploaded": true
+    },
+    {
+      "bytes": 1335982,
+      "name": "apgge-0.2.0-source.zip",
+      "sha256": "c323eb861697000fd80dfa17f68066c0be8be94ddf0a1676678870a792a41582",
+      "uploaded": true
+    },
+    {
+      "bytes": 11745773,
+      "name": "apgge-0.2.0-evidence.zip",
+      "sha256": "62c7ee2b8baa9e928d691acdd95de75ebba967515e6e1972b81a839919044385",
+      "uploaded": true
+    },
+    {
+      "bytes": 269,
+      "name": "SHA256SUMS.txt",
+      "sha256": "836296f6947128372042729f317d7ade9c3d5e00e28be614b906013d9d9d5660",
+      "uploaded": true
+    }
+  ],
+  "release_commit": "d983a8afeb014d09f32650c70a0dd092e98e3d98",
+  "release_id": 494537493,
+  "release_tag": "v0.2.0",
+  "release_url": "https://github.com/shw097-team/APGGE/releases/tag/v0.2.0",
+  "schema_version": 1,
+  "status": "MAIN_PRIMARY_RELEASED_V0_2_0"
+}

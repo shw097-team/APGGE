@@ -11,7 +11,7 @@
     "evidence/loop/r5/unit.txt": "f055ae8a8789b85b8a6cf75287d3489763bffd509454335c859955bc9cb95263"
   },
   "gate_refs": "HG03,HG13",
-  "generated_at": "2026-12-23T12:16:49Z",
+  "generated_at": "2026-12-23T12:23:36Z",
   "input_digest": "1376621fb4f340ff5c8ecb9c900b28e8ead712813caa85d18bd148becc2affa6",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F13",

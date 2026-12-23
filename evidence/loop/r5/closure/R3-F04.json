@@ -9,7 +9,7 @@
     "evidence/loop/r5/benchmark-c.json": "231d0ec57adb03a2e4552b496615a14414e5edc8c141a0ec5c638627300e8546"
   },
   "gate_refs": "HG01,HG15",
-  "generated_at": "2026-12-23T12:16:49Z",
+  "generated_at": "2026-12-23T12:23:36Z",
   "input_digest": "e78f73cc1954256660690dd7acd07dff326e2dead8658e44e0a699b0ee869be0",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F04",

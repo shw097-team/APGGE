@@ -11,7 +11,7 @@
     "evidence/loop/r5/secret-scan.json": "308564bf78f5108464086fca344759aa39f842d4c39dcc486e42f045e7d1d224"
   },
   "gate_refs": "HG14",
-  "generated_at": "2026-12-23T12:16:49Z",
+  "generated_at": "2026-12-23T12:23:36Z",
   "input_digest": "6a5e643a9fcb3b84fae4d3a29b8d05268860543b92a777d4462409c7934c4e2f",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F17",

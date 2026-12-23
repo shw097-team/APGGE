@@ -11,7 +11,7 @@
     "evidence/loop/r5/verify-claims.json": "28bf612c4db40b63ea63696df9b6d2be87d9a3ec4ea98f7346e680f8c784eb3b"
   },
   "gate_refs": "HG01,HG14",
-  "generated_at": "2026-12-23T12:16:49Z",
+  "generated_at": "2026-12-23T12:23:36Z",
   "input_digest": "5a1b5121d8881618caf887a65eb93c378441b065e371929ba5316a3bbd7009e8",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F15",

@@ -11,7 +11,7 @@
     "evidence/loop/r5/gpu-profile.json": "c814a75daf7f6b3d86f0e74904ecab133a144d07f537b36a48ddee180bb5ff04"
   },
   "gate_refs": "HG02,HG03,HG05,HG10",
-  "generated_at": "2026-12-23T12:16:49Z",
+  "generated_at": "2026-12-23T12:23:36Z",
   "input_digest": "801ca3933d2c6da446e26326e730a43b38504ba0c22fa3a835c2b229c55c4bbf",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F11",

@@ -13,7 +13,7 @@
     "evidence/loop/r5/visual-oracle.json": "d08630e09944b74f484e232e069ef89c58e609173673e2567ce625d8a665680d"
   },
   "gate_refs": "HG08,HG09,HG10",
-  "generated_at": "2026-12-23T12:16:49Z",
+  "generated_at": "2026-12-23T12:23:36Z",
   "input_digest": "a80de1840ff769c1f68915541cdd198203656cb86d1a34a1858825c3c705e97b",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F05",

@@ -11,7 +11,7 @@
     "evidence/loop/r5/toolchain-probes.json": "96d04301494c577be752a66a14788603eafda129ec9c1acfa86826a028db6be7"
   },
   "gate_refs": "HG07",
-  "generated_at": "2026-12-23T12:16:49Z",
+  "generated_at": "2026-12-23T12:23:36Z",
   "input_digest": "68f0feb33951f5f18c69f5552547b47ce866814cffb0ff460f0c8f8166610eb3",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F24",

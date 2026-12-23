@@ -60,3 +60,14 @@ Remaining optional nonblocking Owner/external items (not HOLD, not blockers, not
 6. Online OSV vulnerability database lookup (local sandbox DNS unavailable; local SBOM/license audit passed; re-run online when network permitted).
 
 Immutable: `v0.1.0`, `v0.1.1`, `v0.2.0` tags/releases/assets and archived R1–R4 AMBP data must never be moved or rewritten. A post-release evidence-only commit may advance `main` with readback/closeout without moving `v0.2.0`.
+
+
+## 6. Final Release Readback (recorded after publication)
+
+- Release commit / tag target: `d983a8afeb014d09f32650c70a0dd092e98e3d98`; tag `v0.2.0` pushed; prior tags untouched: `v0.1.0`=`f30c5e88d0d890b7a64473f34d7fb307e9aa2eb9`, `v0.1.1`=`e45e57017cf466e57a16accc90f693ff352003dd`.
+- GitHub Release: id `494537493`, URL `https://github.com/shw097-team/APGGE/releases/tag/v0.2.0`, state draft=`False`, prerelease=`False`.
+- Assets uploaded and SHA-256 matched local deliverables: `apgge-0.2.0-web.zip, apgge-0.2.0-source.zip, apgge-0.2.0-evidence.zip, SHA256SUMS.txt` (`all_assets_match=true`).
+- GitHub Actions on release commit: main run `51330471841` success; tag run `51330478320` success.
+- Readback: `evidence/release/v0.2.0/readback.json`, `assets-readback.json`, `github-release.json`, `package-receipt.json`; verdict `RELEASE_VERIFIED_REMOTE`.
+- Branch protection remains `protected=false` — remote ruleset/branch-protection administration is recorded as `OPTIONAL_NONBLOCKING` external admin item, not HOLD/blocker, not claimed PASS.
+- A post-release evidence/closeout commit may advance `main` with this readback without moving tag `v0.2.0` or release assets.
