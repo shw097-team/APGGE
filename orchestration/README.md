@@ -11,6 +11,10 @@
   claim AES grant/lease activation.
 - The five A1–A5 research agents were native host read-only lanes with
   disjoint `workstreams/` files; Main remained the sole canonical writer.
+- `loop-r2/` is the second independent LOOP control pack (GoalCard, PLAN,
+  task-list, DAG, JIT routing, HARNESS) with three fresh internal lanes
+  A6/A7/A8 under `workstreams/loop-r2/`; it does not replace the earlier
+  projections or create a second scheduler.
 - The only authoritative accept state would be an authentic AES r12 full-scope
   Mission receipt. No such receipt is created by these files or by the local
   structural verifier.

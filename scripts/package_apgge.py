@@ -53,6 +53,7 @@ def main() -> int:
         "holdout.html", "README.md", "AGENTS.md", "IMPLEMENTATION-GOAL.md",
         "IMPLEMENTATION-PLAN.md", "IMPLEMENTATION-TASKS.tsv", "IMPLEMENTATION-DAG.tsv",
         "RELEASE-v0.1.0.md", "CLOSEOUT.md", "HANDOFF.md", "LICENSE-PENDING.md",
+        "THIRD_PARTY_NOTICES.md", "sbom.json", "ASSET-MANIFEST.json",
     ):
         p = ROOT / name
         if p.is_file():
@@ -63,6 +64,8 @@ def main() -> int:
         ("tests", ("*",)),
         ("scripts", ("*.py",)),
         ("docs", ("*.md",)),
+        ("AMBP/r2", ("*",)),
+        ("orchestration/loop-r2", ("*",)),
     ):
         base = ROOT / folder
         if base.is_dir():
@@ -79,7 +82,7 @@ def main() -> int:
         p = ROOT / name
         if p.is_file():
             evidence_items.append(p)
-    for folder in ("evidence/implementation", "AMBP/r1"):
+    for folder in ("evidence/implementation", "AMBP/r1", "AMBP/r2", "evidence/loop/r2", "orchestration/loop-r2", "workstreams/loop-r2"):
         base = ROOT / folder
         if base.is_dir():
             for p in sorted(base.rglob("*")):
@@ -89,8 +92,11 @@ def main() -> int:
                     continue
                 evidence_items.append(p)
     for name in ("evidence/loop/verify-raw.json", "evidence/loop/bundle-info.txt",
+                 "evidence/loop/r2/verify-raw.json", "evidence/loop/r2/destructive-gap-tests.json",
+                 "evidence/loop/r2/secret-scan.json",
                  "evidence/secret-scan.json", "docs/IMPLEMENTATION-REPORT.md",
-                 "docs/releases/v0.1.0.md"):
+                 "docs/GDD.md", "docs/ART-DIRECTION.md", "docs/releases/v0.1.0.md",
+                 "evidence/oracle-freeze.json"):
         p = ROOT / name
         if p.is_file():
             evidence_items.append(p)

@@ -76,7 +76,7 @@ describe("Windforge Ember Line state machine", () => {
       ...base,
       coreIntegrity: 1,
       enemies: [{ id: "e-hit", x: 0, z: 0, hp: 99, active: true }],
-      player: { x: 20, z: 20 }
+      player: { x: 18, z: 18 }
     };
     s = applyWindforgeAction(s, { type: "tick", seconds: 1 });
     expect(s.status).toBe("lost");
@@ -85,5 +85,37 @@ describe("Windforge Ember Line state machine", () => {
     const reset = applyWindforgeAction(s, { type: "restart" });
     expect(reset.status).toBe("playing");
     expect(reset.coreIntegrity).toBe(100);
+  });
+
+  it("rejects semantically invalid save payloads fail-closed", () => {
+    const valid = JSON.parse(serializeWindforge(createWindforgeState(3)));
+    const malformed = [
+      { ...valid, energy: -1 },
+      { ...valid, energy: 1.5 },
+      { ...valid, coreIntegrity: -1 },
+      { ...valid, coreIntegrity: 101 },
+      { ...valid, coreIntegrity: null },
+      { ...valid, wave: 0 },
+      { ...valid, wave: 4 },
+      { ...valid, wavesCleared: -1 },
+      { ...valid, wavesCleared: 4 },
+      { ...valid, maxWaves: 0 },
+      { ...valid, elapsed: -1 },
+      { ...valid, spawnCooldown: -1 },
+      { ...valid, score: -1 },
+      { ...valid, seed: null },
+      { ...valid, player: { x: 999, z: 0 } },
+      { ...valid, ore: [{ id: "", x: 0, z: 0, collected: false }] },
+      { ...valid, ore: [{ id: "ore-1", x: null, z: 0, collected: false }] },
+      { ...valid, enemies: [{ id: "enemy-1", x: 0, z: 0, hp: -1, active: true }] },
+      { ...valid, enemies: [{ id: "enemy-1", x: 0, z: 0, hp: 1, active: "yes" }] },
+      { ...valid, events: ["ok", 7] },
+      { ...valid, status: "won", wavesCleared: 0, wave: 1 },
+      { ...valid, status: "playing", coreIntegrity: 0 },
+      { ...valid, status: "lost", coreIntegrity: 100 }
+    ];
+    for (const payload of malformed) {
+      expect(() => deserializeWindforge(JSON.stringify(payload))).toThrow();
+    }
   });
 });

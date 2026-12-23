@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "mission_id": "APGGE-LOOP-R2",
+  "mode": "M2_ADAPTIVE_CROSS_CORE",
+  "capabilities": [
+    {
+      "id": "aes-governance",
+      "trigger": "required for every task",
+      "status": "INVOKED",
+      "owner": "Main",
+      "evidence": "evidence/loop/r2/aes-*"
+    },
+    {
+      "id": "ckrs-source-audit",
+      "trigger": "three large owner sources and historical claims require locator-preserving reverse audit",
+      "status": "INVOKED",
+      "owner": "A6",
+      "evidence": "workstreams/loop-r2/A6-*"
+    },
+    {
+      "id": "blueprint-contract-audit",
+      "trigger": "AMBP bundle, four PACKs, acceptance tables and OpenSpec projection must be checked",
+      "status": "INVOKED",
+      "owner": "A6",
+      "evidence": "workstreams/loop-r2/A6-*"
+    },
+    {
+      "id": "product-native-qa",
+      "trigger": "APGGE 0.1.0 claims playable games, 60 recipes and browser evidence",
+      "status": "INVOKED",
+      "owner": "A7/Main",
+      "evidence": "evidence/loop/r2/,evidence/implementation/"
+    },
+    {
+      "id": "toolchain-trc-audit",
+      "trigger": "every tool, technology, workflow and open-source item requires named disposition and anti-degradation",
+      "status": "INVOKED",
+      "owner": "A8",
+      "evidence": "workstreams/loop-r2/A8-*"
+    },
+    {
+      "id": "external-gpu-physical-qualification",
+      "trigger": "requires approved physical target GPU/browser not present in local environment",
+      "status": "BLOCKED",
+      "owner": "WP00/WP13a/WP21",
+      "evidence": "explicit limitation only; not counted as PASS"
+    },
+    {
+      "id": "external-provider-qualification",
+      "trigger": "Blender/Greenware/Material Maker/DeepSeek are optional or deferred unless scope explicitly activates them",
+      "status": "NOT_TRIGGERED",
+      "owner": "WP00/WP03/WP12",
+      "evidence": "documented in AMBP/r2 without installation claim"
+    },
+    {
+      "id": "formal-host-j5",
+      "trigger": "requires independent host authority; absent in local-only run",
+      "status": "NOT_TRIGGERED",
+      "owner": "Owner/external authority",
+      "evidence": "claim boundary only"
+    }
+  ]
+}

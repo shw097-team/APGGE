@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "mission_id": "APGGE-LOOP-R2",
+  "claim_ceiling": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY",
+  "tools": [
+    {
+      "name": "AES 0.11.0 / AMBP 2026.12.22-r12",
+      "state": "ACTIVE_LOCAL_CONTROL_PLANE",
+      "evidence": ["evidence/loop/r2/aes-version.json", "evidence/loop/r2/aes-profile.json"]
+    },
+    {
+      "name": "CKRS 0.6.0",
+      "state": "LIVE_BINDING_VERIFIED_LOCAL",
+      "evidence": ["evidence/loop/r2/ckrs-version.json", "evidence/loop/r2/aes-doctor-ckrs.json"]
+    },
+    {
+      "name": "Blueprint Compiler 0.5.0 skill + pa-ases 0.1.0 runtime",
+      "state": "SKILL_CONTRACT_WITH_RUNTIME_DRIFT",
+      "evidence": ["evidence/toolchain/blueprint-compiler-manifest.json", "evidence/toolchain/pa-ases-runtime-version.txt"]
+    },
+    {
+      "name": "Three.js 0.188.0",
+      "state": "CONSUMED_LOCAL_TEST_ENV",
+      "evidence": ["package-lock.json", "evidence/loop/r2/build-after-code-fixes.txt", "tests/qa/e2e.mjs"]
+    },
+    {
+      "name": "TypeScript 7.1.2",
+      "state": "CONSUMED_LOCAL_TEST_ENV",
+      "evidence": ["package-lock.json", "evidence/loop/r2/build-after-code-fixes.txt"]
+    },
+    {
+      "name": "Vite 8.4.5",
+      "state": "CONSUMED_LOCAL_TEST_ENV",
+      "evidence": ["package-lock.json", "evidence/loop/r2/build-after-code-fixes.txt"]
+    },
+    {
+      "name": "Vitest 5.1.2",
+      "state": "CONSUMED_LOCAL_TEST_ENV",
+      "evidence": ["package-lock.json", "evidence/loop/r2/unit-after-code-fixes.txt"]
+    },
+    {
+      "name": "playwright-core 1.66.1 + system Chrome",
+      "state": "PARTIAL_CONSUMED_LOCAL_TEST_ENV",
+      "evidence": ["evidence/implementation/qa-report.json", "evidence/toolchain/environment.json"]
+    },
+    {
+      "name": "Web Audio API (native only)",
+      "state": "PARTIAL_CONSUMED_LOCAL_TEST_ENV",
+      "evidence": ["src/engine/audio.ts", "tests/qa/e2e.mjs"]
+    },
+    {
+      "name": "WebGL2 via SwiftShader",
+      "state": "CONSUMED_LOCAL_SWIFTSHADER_ONLY",
+      "evidence": ["evidence/implementation/qa-report.json"]
+    },
+    {
+      "name": "ZzFX / Tone.js / Trace Viewer / Godot / Greenware / Blender / Material Maker / DeepSeek",
+      "state": "NOT_CONSUMED",
+      "evidence": ["AMBP/r2/TOOLCHAIN-DELTA.md", "AMBP/r2/RESIDUAL-HOLDS.md"]
+    }
+  ]
+}

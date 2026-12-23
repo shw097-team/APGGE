@@ -247,21 +247,51 @@ export function deserializeBreakwater(serialized: string): BreakwaterState {
   }
 
   const breakers = candidate.breakers as boolean[];
+  const stability = candidate.stability as number;
+  const timeRemaining = candidate.timeRemaining as number;
+  const cells = candidate.cells as number;
+  const score = candidate.score as number;
+  const steps = candidate.steps as number;
+  const seed = candidate.seed as number;
+  const gateOpen = candidate.gateOpen;
+  const status = candidate.status as BreakwaterStatus;
+  const gateConsistent = gateOpen === breakers.every(Boolean);
+  const statusConsistent =
+    (status === "playing" && stability > 0 && timeRemaining > 0) ||
+    (status === "won" && gateOpen && stability > 0 && timeRemaining > 0) ||
+    (status === "lost" && (stability <= 0 || timeRemaining <= 0));
+
+  if (
+    stability < 0 ||
+    stability > 100 ||
+    timeRemaining < 0 ||
+    !Number.isInteger(cells) ||
+    cells < 0 ||
+    cells > BREAKWATER_TOTAL_BREAKERS ||
+    score < 0 ||
+    !Number.isInteger(steps) ||
+    steps < 0 ||
+    !Number.isFinite(seed) ||
+    !gateConsistent ||
+    !statusConsistent
+  ) {
+    throw new TypeError("Invalid Breakwater state payload: semantic invariant failed");
+  }
 
   return {
-    status: candidate.status as BreakwaterStatus,
-    stability: candidate.stability as number,
-    timeRemaining: candidate.timeRemaining as number,
-    cells: candidate.cells as number,
+    status,
+    stability,
+    timeRemaining,
+    cells,
     breakers: [
       breakers[0],
       breakers[1],
       breakers[2]
     ],
-    gateOpen: candidate.gateOpen,
-    score: candidate.score as number,
-    steps: candidate.steps as number,
-    seed: candidate.seed as number,
+    gateOpen,
+    score,
+    steps,
+    seed,
     events: [...(candidate.events as string[])]
   };
 }

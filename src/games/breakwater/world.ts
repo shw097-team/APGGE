@@ -1,6 +1,6 @@
 import * as THREE from "three";
 import { ProceduralAudio } from "../../engine/audio";
-import { clamp, publishDebug, safeStorageGet, safeStorageSet } from "../../engine/core";
+import { clamp, createSeededRandom, publishDebug, safeStorageGet, safeStorageSet } from "../../engine/core";
 import {
   createBarrel,
   createBreakerConsole,
@@ -24,7 +24,8 @@ import {
   type BreakwaterState
 } from "./state";
 
-const SAVE_KEY = "apgge.breakwater.save.v1";
+const SAVE_KEY = "apgge.breakwater.save.v2";
+const LEGACY_SAVE_KEY = "apgge.breakwater.save.v1";
 const CELL_POSITIONS: Array<[number, number]> = [[-12, 6], [12, 5], [0, 10]];
 const CONSOLE_POSITIONS: Array<[number, number]> = [[-8, -5], [8, -6], [0, -12]];
 const HAZARDS: Array<{ x: number; z: number; radius: number; label: string }> = [
@@ -271,10 +272,11 @@ export function createBreakwaterApp(canvas: HTMLCanvasElement, hudRoot: HTMLElem
   // Rain.
   const rainCount = 1200;
   const rainPositions = new Float32Array(rainCount * 3);
+  const rainRng = createSeededRandom(seed ^ 0x7a1f3c);
   for (let i = 0; i < rainCount; i++) {
-    rainPositions[i * 3] = (Math.random() - 0.5) * 70;
-    rainPositions[i * 3 + 1] = Math.random() * 26;
-    rainPositions[i * 3 + 2] = (Math.random() - 0.5) * 70;
+    rainPositions[i * 3] = (rainRng() - 0.5) * 70;
+    rainPositions[i * 3 + 1] = rainRng() * 26;
+    rainPositions[i * 3 + 2] = (rainRng() - 0.5) * 70;
   }
   const rainGeo = new THREE.BufferGeometry();
   rainGeo.setAttribute("position", new THREE.BufferAttribute(rainPositions, 3));
@@ -382,28 +384,76 @@ export function createBreakwaterApp(canvas: HTMLCanvasElement, hudRoot: HTMLElem
   }
 
   hud.setObjective("Find <b>3 energy cells</b>, restore the three <b>grid breakers</b>, then cross the extraction gate. Avoid orange hazard rings and the rising storm timer.");
-  hud.on("save", () => {
-    const ok = safeStorageSet(SAVE_KEY, serializeBreakwater(state));
-    hud.toast(ok ? "SIMULATION CHECKPOINT SAVED" : "SAVE UNAVAILABLE");
-  });
-  hud.on("load", () => {
-    const raw = safeStorageGet(SAVE_KEY);
-    if (!raw) {
-      hud.toast("NO CHECKPOINT FOUND");
-      return;
+  function serializeBreakwaterSave(): string {
+    return JSON.stringify({
+      version: 2,
+      state: JSON.parse(serializeBreakwater(state)),
+      cellActive: [...cellActive]
+    });
+  }
+
+  function parseBreakwaterSave(raw: string): { state: BreakwaterState; cellActive: boolean[] } {
+    const parsed: unknown = JSON.parse(raw);
+    if (
+      parsed !== null &&
+      typeof parsed === "object" &&
+      !Array.isArray(parsed) &&
+      (parsed as Record<string, unknown>).version === 2
+    ) {
+      const wrapper = parsed as Record<string, unknown>;
+      const flags = wrapper.cellActive;
+      if (
+        !Array.isArray(flags) ||
+        flags.length !== 3 ||
+        !flags.every((value) => typeof value === "boolean")
+      ) {
+        throw new Error("Invalid Breakwater save: malformed cellActive");
+      }
+      const loadedState = deserializeBreakwater(JSON.stringify(wrapper.state));
+      const expectedActive = 3 - (loadedState.breakers.filter(Boolean).length + loadedState.cells);
+      if (flags.filter(Boolean).length !== expectedActive) {
+        throw new Error("Invalid Breakwater save: cellActive/state mismatch");
+      }
+      return { state: loadedState, cellActive: [...(flags as boolean[])] };
     }
+    const legacyState = deserializeBreakwater(raw);
+    const consumed = legacyState.breakers.filter(Boolean).length + legacyState.cells;
+    return {
+      state: legacyState,
+      cellActive: [0, 1, 2].map((index) => index >= consumed)
+    };
+  }
+
+  function applyLoadedBreakwaterSave(raw: string): boolean {
     try {
-      state = deserializeBreakwater(raw);
-      // Cell visuals are inverse of carried + repaired count only for a fresh run;
-      // saved mid-run cells are reconstructed from the repaired breaker count.
-      const consumed = state.breakers.filter(Boolean).length + state.cells;
-      for (let i = 0; i < cellActive.length; i++) cellActive[i] = i >= consumed;
+      const loaded = parseBreakwaterSave(raw);
+      state = loaded.state;
+      loaded.cellActive.forEach((active, index) => {
+        cellActive[index] = active;
+      });
       finishedShown = false;
       hud.hideEnd();
       hud.showPlayHud();
       applyVisualState();
-      hud.toast("CHECKPOINT LOADED");
+      return true;
     } catch {
+      return false;
+    }
+  }
+
+  hud.on("save", () => {
+    const ok = safeStorageSet(SAVE_KEY, serializeBreakwaterSave());
+    hud.toast(ok ? "SIMULATION CHECKPOINT SAVED" : "SAVE UNAVAILABLE");
+  });
+  hud.on("load", () => {
+    const raw = safeStorageGet(SAVE_KEY) ?? safeStorageGet(LEGACY_SAVE_KEY);
+    if (!raw) {
+      hud.toast("NO CHECKPOINT FOUND");
+      return;
+    }
+    if (applyLoadedBreakwaterSave(raw)) {
+      hud.toast("CHECKPOINT LOADED");
+    } else {
       hud.toast("CHECKPOINT INVALID");
     }
   });
@@ -428,19 +478,12 @@ export function createBreakwaterApp(canvas: HTMLCanvasElement, hudRoot: HTMLElem
     ready: false,
     getState: () => state,
     getMetrics: () => runtime.metrics(),
-    save: () => serializeBreakwater(state),
-    load: (payload: string) => {
-      try {
-        state = deserializeBreakwater(payload);
-        applyVisualState();
-        return true;
-      } catch {
-        return false;
-      }
-    },
+    save: () => serializeBreakwaterSave(),
+    load: (payload: string) => applyLoadedBreakwaterSave(payload),
     restart: resetRuntime,
     debug: {
       position: () => ({ x: player.x, z: player.z, yaw }),
+      cellVisuals: () => [...cellActive],
       teleport: (x: unknown, z: unknown) => {
         player.x = clamp(Number(x), -21, 21);
         player.z = clamp(Number(z), -21, 21);

@@ -6,48 +6,48 @@ const games = [
   {
     id: "breakwater",
     href: "./breakwater.html",
-    number: "01 / BENCHMARK A",
+    number: "01 / ORIGINAL WEB DEMO",
     title: "Breakwater Protocol",
     accent: "#58e0c1",
-    tags: ["FPS EXPLORATION", "STRICT CODE-NATIVE", "STORM LOOP"],
+    tags: ["FPS EXPLORATION", "CODE-NATIVE PROTOTYPE", "STORM LOOP"],
     text: "A rain-lashed industrial breakwater. Recover three energy cells, restore the grid breakers, fight exposure inside the hazard rings, and cross the extraction gate before the storm timer expires."
   },
   {
     id: "windforge",
     href: "./windforge.html",
-    number: "02 / BENCHMARK B",
+    number: "02 / EXTRA WEB PROTOTYPE",
     title: "Windforge: Ember Line",
     accent: "#ffb15c",
-    tags: ["THIRD-PERSON DEFENSE", "PROCEDURAL WORKSHOP", "3 WAVES"],
-    text: "A brass-and-ember desert workshop under drone siege. Harvest ember shards, pulse hostile drones, patch the forge core, and keep the line alive through three escalating waves."
+    tags: ["THIRD-PERSON DEFENSE", "ORIGINAL WEB GAME", "NOT BENCHMARK B"],
+    text: "An original brass-and-ember desert workshop defense prototype. It does not implement the authorized Godot legacy Windforge remake required by AMBP Benchmark B."
   },
   {
     id: "holdout",
     href: "./holdout.html",
-    number: "03 / BENCHMARK C",
+    number: "03 / IN-REPO TACTICS PROTOTYPE",
     title: "Signal Vault",
     accent: "#a68cff",
-    tags: ["2.5D TACTICS", "SEALED HOLDOUT", "TURN-BASED"],
-    text: "A sealed-grid holdout with a different camera, genre and art direction. Spend action points to move, strike adjacent wardens and capture three relays before the turn window closes."
+    tags: ["2.5D TACTICS", "IN-REPO PROTOTYPE", "NOT SEALED HOLDOUT"],
+    text: "An in-repository 2.5D tactics prototype with a different camera, genre and palette. It was authored in the same repository and is not an externally sealed unseen Benchmark C."
   }
 ];
 
 app.innerHTML = `
   <main class="menu-shell">
     <section class="menu-hero">
-      <div class="menu-eyebrow">APGGE × AES 0.11.0 / r12 · PLAYABLE REFERENCE BUILD</div>
-      <h1>Procedural worlds.<br/>Playable now.</h1>
+      <div class="menu-eyebrow">APGGE × AES 0.11.0 / r12 · PLAYABLE REFERENCE SLICE</div>
+      <h1>Procedural worlds.<br/>Playable prototype.</h1>
       <p>
-        One code-native engine, three complete original games. Every mesh, material, sound,
-        enemy, objective and state machine is generated from source and seed at runtime —
-        no imported art, no hidden asset pack, no placeholder scene.
+        One code-native Three.js engine and three original playable web prototypes. Geometry,
+        procedural materials, world visuals and state machines are generated from source;
+        audio is synthesized at runtime. This is a local reference slice, not full AMBP acceptance.
       </p>
       <div class="menu-meta">
-        <span>${RECIPE_CATALOG.length} PG RECIPES ONLINE</span>
+        <span>${RECIPE_CATALOG.length} PG NUMERIC RECIPES · NOT CONSUMED</span>
         <span>CATALOG ${CATALOG_HASH}</span>
         <span>THREE.JS · TYPESCRIPT · VITE</span>
-        <span>60 FPS RENDER LOOP</span>
-        <span>REAL CHROME/WEBGL E2E</span>
+        <span>SWIFTSHADER E2E · NO GPU 60FPS CLAIM</span>
+        <span>LOCAL CHROME/WEBGL SMOKE EVIDENCE</span>
       </div>
     </section>
     <section class="menu-grid">
@@ -62,8 +62,8 @@ app.innerHTML = `
       `).join("")}
     </section>
     <footer class="menu-foot">
-      APGGE reference implementation · 3 games · 60 executable procedural recipes · six-oracle evidence pipeline ·
-      keyboard and mouse controls. All game code is original and reproducible from this repository.
+      APGGE reference slice · 3 original web prototypes · 60 PG numeric recipe calculators (not yet consumed by runtime) ·
+      local structural/smoke evidence only · keyboard controls. Full-scope AMBP gates and external qualification remain open.
     </footer>
   </main>
 `;
@@ -87,8 +87,13 @@ document.querySelectorAll<HTMLElement>(".menu-card").forEach((card) => {
 window.__APGGE__ = {
   id: "menu",
   ready: true,
-  getState: () => ({ games: games.map((g) => g.id), recipes: RECIPE_CATALOG.length, catalogHash: CATALOG_HASH }),
-  getMetrics: () => ({ fps: 60, frames: 1, elapsed: 0, triangles: 0, calls: 0, points: 0, lines: 0, width: window.innerWidth, height: window.innerHeight }),
+  getState: () => ({
+    games: games.map((g) => g.id),
+    recipes: RECIPE_CATALOG.length,
+    recipeStatus: "NOT_CONSUMED",
+    catalogHash: CATALOG_HASH
+  }),
+  getMetrics: () => ({ fps: 0, frames: 1, elapsed: 0, triangles: 0, calls: 0, points: 0, lines: 0, width: window.innerWidth, height: window.innerHeight }),
   save: () => "",
   load: () => false,
   restart: () => undefined

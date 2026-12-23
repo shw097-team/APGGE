@@ -3,6 +3,7 @@ name: APGGE AMBP validation
 on:
   push:
   pull_request:
+  merge_group:
   workflow_dispatch:
 
 permissions:
@@ -23,8 +24,17 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
-          node-version: "24"
+          node-version: "24.19.0"
           cache: npm
+      - name: Build R2 truthful status projections
+        run: |
+          python3 -B scripts/build_r2_status.py
+          python3 -B scripts/generate_sbom.py
+      - name: Verify claims, rights metadata, and secrets
+        run: |
+          python3 -B scripts/verify_claims.py
+          python3 -B scripts/verify_rights.py
+          python3 -B scripts/secret_scan.py --root . --out /tmp/secret-scan-ci.json
       - name: Verify AMBP exact set
         run: |
           python3 -B scripts/verify_ambp.py --root . --out /tmp/apgge-verify.json
@@ -39,6 +49,11 @@ jobs:
         run: npm run test:unit
       - name: Chrome WebGL E2E
         run: npm run test:e2e
+      - name: Package deliverable and verify manifest generation
+        run: |
+          python3 -B scripts/package_apgge.py
+          python3 -B scripts/build_manifest.py --root . --out /tmp/delivery-manifest-ci.json
+          python3 -B scripts/build_manifest.py --root . --out /tmp/delivery-manifest-ci.json --verify
       - name: Upload structural, QA, and visual evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -46,6 +61,8 @@ jobs:
           name: apgge-evidence
           path: |
             /tmp/apgge-verify.json
+            /tmp/secret-scan-ci.json
+            /tmp/delivery-manifest-ci.json
             AMBP/r1/DESTRUCTIVE-GAP-TESTS.json
             evidence/implementation/
           if-no-files-found: error

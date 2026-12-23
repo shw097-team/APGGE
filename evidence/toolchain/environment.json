@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-12-23T08:07:24.3887475+08:00",
+  "platform": "Microsoft Windows 10.0.26200",
+  "python": "Python 3.11.9",
+  "node": "v24.19.0",
+  "npm": "11.17.0",
+  "git": "git version 2.53.0.windows.1",
+  "chrome": "159.0.8154.113",
+  "claim_boundary": "LOCAL_ENVIRONMENT_READBACK_ONLY; no host attestation"
+}

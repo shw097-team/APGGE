@@ -245,6 +245,28 @@ def mutations() -> list[tuple[str, str, str, str, callable]]:
     def m38(r):
         rs(r / "DAG.tsv", "T18\tT17\t", "T18\tT18\t")
 
+    def m44(r):
+        (r / "AMBP/r2/ACCEPTANCE-RECONCILIATION.md").unlink()
+
+    def m45(r):
+        rs(r / "orchestration/loop-r2/DAG.tsv", "R2-00\t\t", "R2-00\tR2-08\t")
+
+    def m46(r):
+        p = r / "orchestration/loop-r2/harness-contract.json"
+        h = json.loads(p.read_text(encoding="utf-8"))
+        h["lane_contracts"][1]["write_scope"] = list(h["lane_contracts"][0]["write_scope"])
+        p.write_text(json.dumps(h, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    def m47(r):
+        rs(r / "AMBP/r2/pg-status.tsv", "NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY", "CONSUMED", 1)
+
+    def m48(r):
+        (r / "sbom.json").unlink()
+
+    def m49(r):
+        p = r / "src/games/breakwater/world.ts"
+        p.write_text(p.read_text(encoding="utf-8") + "\n// Math.random()\n", encoding="utf-8")
+
     return [
         ("M01", "delete PACK01", "AMBP/bundle/packs/01-intent-outcomes.md", "bundle.file.packs/01-intent-outcomes.md.exists", m01),
         ("M02", "tamper PACK01 bytes without manifest update", "AMBP/bundle/packs/01-intent-outcomes.md", "bundle.file.packs/01-intent-outcomes.md.sha256", m02),
@@ -288,6 +310,12 @@ def mutations() -> list[tuple[str, str, str, str, callable]]:
         ("M40", "remove REQ-APGGE-034 from master", "AMBP/MASTER-BLUEPRINT.md", "master.req.REQ-APGGE-034", m40),
         ("M42", "duplicate curated tool id", "AMBP/acceptance/toolchain-coverage.tsv", "acceptance.tools.unique", m42),
         ("M43", "blank requirement text", "AMBP/acceptance/requirements.tsv", "acceptance.req.REQ-APGGE-001.fields", m43),
+        ("M44", "delete R2 acceptance reconciliation", "AMBP/r2/ACCEPTANCE-RECONCILIATION.md", "loopr2.r2.ACCEPTANCE-RECONCILIATION.md.exists", m44),
+        ("M45", "introduce loop-r2 DAG cycle", "orchestration/loop-r2/DAG.tsv", "loopr2.dag.acyclic", m45),
+        ("M46", "duplicate loop-r2 lane write scope", "orchestration/loop-r2/harness-contract.json", "loopr2.harness.disjoint", m46),
+        ("M47", "claim PG consumption without evidence", "AMBP/r2/pg-status.tsv", "loopr2.pg-status.tsv.unconsumed", m47),
+        ("M48", "delete SBOM artifact", "sbom.json", "loopr2.deliverable.sbom.json.exists", m48),
+        ("M49", "inject Math.random into deterministic game world", "src/games/breakwater/world.ts", "loopr2.determinism.src/games/breakwater/world.ts", m49),
     ]
 
 

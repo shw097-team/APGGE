@@ -1,5 +1,8 @@
 # PLAN — APGGE × AES Full-Stack LOOP
 
+> Historical AMBP-compilation plan. The R2 audit plan/task-list/DAG is under
+> `orchestration/loop-r2/`; current status is in `AMBP/r2/`.
+
 ## 0. 方法
 
 採 `JIT orchestration + HARNESS + LOOP + 動態 DAG`：

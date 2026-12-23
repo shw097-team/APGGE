@@ -1,19 +1,28 @@
-# APGGE — Playable Procedural Worlds
+# APGGE — Playable Procedural Worlds (Reference Slice)
 
-**APGGE 0.1.0** is a complete, buildable, playable reference implementation of
-the Agentic Procedural Graphics Game Engine blueprint. It runs three original
-games from one deterministic Three.js + TypeScript + Vite codebase. Every mesh,
-material texture, sound effect, enemy, objective and state transition is
-generated from source and seed at runtime — there are no imported art assets,
-external asset packs, API calls or placeholder scenes.
+**APGGE 0.1.0** is a buildable, playable **Three.js reference slice** for the
+Agentic Procedural Graphics Game Engine blueprint. It contains one launcher
+and three original web prototypes built from one deterministic TypeScript +
+Vite codebase. Geometry, CanvasTexture materials, world visuals and gameplay
+state machines are generated from source and seeds; sound is synthesized with
+Web Audio at runtime. No imported art asset, model, texture, audio pack, remote
+API or agent runtime is required to play.
 
-## Release status
+## Status and claim boundary
 
-Owner-authorized promotion on 2026-12-23: **`MAIN_PRIMARY_RELEASED_V0_1_0`**.
-The tested implementation is merged on `main`, tagged `v0.1.0`, and published
-at `https://github.com/shw097-team/APGGE/releases/tag/v0.1.0`.
-Release notes: `RELEASE-v0.1.0.md`; closeout/handoff: `CLOSEOUT.md` and
-`HANDOFF.md`.
+- Owner-authorized product promotion: `MAIN_PRIMARY_RELEASED_V0_1_0` on
+  `main`, tag `v0.1.0`, release
+  <https://github.com/shw097-team/APGGE/releases/tag/v0.1.0>.
+- This is a **product release of a reference slice**, not full-scope AMBP
+  acceptance. See `AMBP/r2/ACCEPTANCE-RECONCILIATION.md`,
+  `AMBP/r2/requirements-status.tsv`, `AMBP/r2/hard-gates-status.tsv` and
+  `AMBP/r2/RESIDUAL-HOLDS.md`.
+- Local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; no external J5,
+  host attestation, target-GPU 60 FPS, blind art review or AES Mission Gate is
+  claimed.
+- The three web prototypes are **not** AMBP Benchmark B (authorized Godot
+  legacy Windforge remake) or Benchmark C (externally sealed unseen holdout).
+  Signal Vault is an in-repository tactics prototype.
 
 ## Play now
 
@@ -25,40 +34,37 @@ npm run preview
 
 Open `http://127.0.0.1:4173/` for the launcher, or open the built pages:
 
-- `/breakwater.html` — **Breakwater Protocol** (Benchmark A, benchmark-scale
-  first-person industrial exploration): collect three energy cells, repair
-  three grid breakers, avoid orange hazard zones, beat the storm timer, open
-  the extraction gate.
-- `/windforge.html` — **Windforge: Ember Line** (Benchmark B, distinct desert
-  workshop defense): harvest ember ore, pulse hostile drones, protect and
-  repair the forge core through three waves.
-- `/holdout.html` — **Signal Vault** (Benchmark C, sealed unseen 2.5D tactics):
-  a different camera, genre and purple/cyan holographic art direction; spend
-  action points to move, strike adjacent wardens and capture three relays.
+- `/breakwater.html` — **Breakwater Protocol** (original industrial web demo):
+  collect three energy cells, repair three grid breakers, avoid hazard rings,
+  reach the extraction gate before storm time/stability expires.
+- `/windforge.html` — **Windforge: Ember Line** (extra original web prototype):
+  harvest ember ore, pulse drones, repair the forge core and survive three
+  waves. Not the Godot Benchmark B remake.
+- `/holdout.html` — **Signal Vault** (in-repo 2.5D tactics prototype): spend AP
+  to move, strike adjacent wardens and capture three relays. Not an externally
+  sealed Benchmark C.
 
-Controls are shown in each game's HUD and in `public/PLAYABLE-README.txt`.
-Games support win/lose, retry, HUD Save/Load checkpoints, audio mute, and an
-in-browser `window.__APGGE__` state/metrics debug surface used by real Chrome
-E2E tests.
+Controls are shown in each HUD and in `public/PLAYABLE-README.txt`. All three
+prototypes support win/lose, HUD Save/Load, Sound mute, Restart and Play Again.
 
 ## What is implemented
 
-- **Engine** (`src/engine/`): deterministic RNG and hashing, procedural Canvas
-  PBR-ish material factory, sky shader, 11 procedural model builders
-  (containers, crates, barrels, breaker consoles, energy cells, mech, drones,
-  ore, relays, wind turbines), Web Audio synthesizer/ambience, pointer-lock
-  input, Three.js runtime, HUD component and responsive CSS.
-- **60 executable PG recipes** (`src/engine/recipes.ts`): every PG01–PG60
-  capability from the AMBP is a real deterministic `compute(seed)` function
-  with group/timing/provenance, not a label or placeholder.
-- **Three playable games** (`src/games/`): pure TypeScript state machines
-  (unit-tested) plus full Three.js world/rendering/input/audio/HUD adapters.
-- **Chrome/WebGL E2E** (`tests/qa/e2e.mjs`): launches Vite preview and real
-  Chrome via Playwright Core, asserts 62 behaviours, completes all three
-  games, captures 9 PNG screenshots and programmatic palette/edge/luminance
-  visual metrics.
-- **Delivery** (`scripts/package_apgge.py`, `deliverables/`): servable web ZIP,
-  reproducible source ZIP, QA/evidence ZIP and `SHA256SUMS.txt`.
+- **Engine** (`src/engine/`): seeded RNG/hash, 12 CanvasTexture material
+  families, sky shader, 10 reusable procedural geometry builders, Web Audio
+  synthesis/ambience, pointer/keyboard input, Three.js runtime metrics and
+  responsive HUD.
+- **60 PG numeric recipe calculators** (`src/engine/recipes.ts`): each PG01–PG60
+  has a deterministic `compute(seed)` numeric function. They are **not**
+  consumed by game geometry/material/runtime and are **not** counted as 60
+  delivered procedural graphics capabilities; status is `NOT_CONSUMED`.
+- **Three playable web prototypes** (`src/games/`): pure TypeScript state
+  machines with unit tests plus Three.js world/render/input/audio/HUD adapters.
+- **Chrome/WebGL E2E** (`tests/qa/e2e.mjs`): real browser smoke journey with
+  real keyboard/HUD input for core actions, 9 screenshots and proxy
+  palette/luminance/edge checks. It is local smoke evidence, not a full
+  independent six-Oracle acceptance suite.
+- **Delivery** (`scripts/package_apgge.py`, `deliverables/`): web/source/evidence
+  ZIPs and `SHA256SUMS.txt`.
 
 ## Verify
 
@@ -66,37 +72,34 @@ E2E tests.
 npm run build
 npm run test:unit
 npm run test:e2e
+python -B scripts\build_r2_status.py
+python -B scripts\generate_sbom.py
+python -B scripts\verify_rights.py
+python -B scripts\verify_claims.py
+python -B scripts\verify_ambp.py --root . --out evidence\loop\r2\verify-raw.json
+python -B scripts\test_mutations.py --root . --out evidence\loop\r2\destructive-gap-tests.json
+python -B scripts\secret_scan.py --root . --out evidence\loop\r2\secret-scan.json
 python -B scripts\package_apgge.py
-python -B scripts\verify_ambp.py --root . --out evidence\loop\verify-raw.json
-python -B scripts\test_mutations.py --root . --out AMBP\r1\DESTRUCTIVE-GAP-TESTS.json
-python -B scripts\secret_scan.py --root . --out evidence\secret-scan.json
 python -B scripts\build_manifest.py --root . --out DELIVERY-MANIFEST.json
+python -B scripts\build_manifest.py --root . --out DELIVERY-MANIFEST.json --verify
 ```
-
-Evidence lives in `evidence/implementation/` (unit/build/E2E raw logs,
-`qa-report.json`, screenshots, package receipt, review) and
-`evidence/loop/` (AMBP verifier and mutation receipts).
 
 ## Design authority and traceability
 
-- `IMPLEMENTATION-GOAL.md`, `IMPLEMENTATION-PLAN.md`,
-  `IMPLEMENTATION-TASKS.tsv`, `IMPLEMENTATION-DAG.tsv` are the construction
-  goal/plan/task/DAG for this implementation loop.
-- `AMBP/MASTER-BLUEPRINT.md` and `AMBP/acceptance/` remain the full-scope
-  design contract (16 intents, 35 requirements, 122 baseline cases, 15 Hard
-  Gates, 24 WPs, 60 PG recipes, six Oracles, risk register and toolchain map).
-- `docs/IMPLEMENTATION-REPORT.md` maps the shipped implementation to the AMBP
-  requirements, records verification evidence, RCA history and delivery
-  instructions.
-- `AGENTS.md`, `GOAL.md`, `PLAN.md` and the earlier AMBP/OpenSpec/self-check
-  artifacts remain available for audit and future work.
+- `AMBP/MASTER-BLUEPRINT.md` and `AMBP/acceptance/` remain the full-scope design
+  contract; `AMBP/r1/` is the frozen construction-baseline audit.
+- `AMBP/r2/` is the current post-release truthful reconciliation overlay.
+- `orchestration/loop-r2/` holds the R2 GoalCard/PLAN/task-list/DAG/JIT/HARNESS
+  control pack.
+- `workstreams/loop-r2/A6..A8` are fresh internal subagent audit lanes.
+- `docs/IMPLEMENTATION-REPORT.md` maps implemented evidence and open gaps;
+  `docs/GDD.md`, `docs/ART-DIRECTION.md`, `THIRD_PARTY_NOTICES.md`, `sbom.json`
+  and `ASSET-MANIFEST.json` document the slice and its limits.
 
-## Status boundary
+## Open holds
 
-This repository delivers a working local/private-reference product build and
-reproducible evidence. Local receipts are `TEST_ENV_ONLY`; the build does not
-claim an external J5/host signature. Main Web Runtime is stock Three.js +
-TypeScript + Vite + WebGL2. The legacy Godot profile from the AMBP is not used
-by these three web-reference games; their distinct benchmark profiles are
-implemented as separate Three.js worlds and state machines so the complete
-playable suite runs from one build.
+Owner license selection, formal rights/OSV/REUSE, Godot Benchmark B, external
+sealed Benchmark C, 60 PG runtime consumption, frozen Target/Golden art,
+calibrated blind visual review, physical target-GPU performance, external
+provider qualification and AES FSAR/Mission Gate remain open. They are listed
+in `AMBP/r2/RESIDUAL-HOLDS.md` and must not be reported as PASS.

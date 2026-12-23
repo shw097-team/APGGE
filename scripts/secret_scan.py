@@ -17,7 +17,11 @@ TOKEN_PATTERNS = {
     "private_key_block": re.compile(r"-----BEGIN (?:RSA |OPENSSH |EC |DSA )?PRIVATE KEY-----"),
     "slack_token_like": re.compile(r"xox[baprs]-[A-Za-z0-9-]{20,}"),
 }
-TEXT_SUFFIXES = {".md", ".txt", ".json", ".tsv", ".py", ".yml", ".yaml", ".ps1", ".js", ".mjs", ".toml", ".cfg", ".gitignore", ".gitattributes"}
+TEXT_SUFFIXES = {
+    ".md", ".txt", ".json", ".tsv", ".py", ".yml", ".yaml", ".ps1",
+    ".js", ".mjs", ".cjs", ".ts", ".tsx", ".html", ".css", ".toml",
+    ".cfg", ".gitignore", ".gitattributes",
+}
 
 
 def is_text_candidate(path: Path) -> bool:

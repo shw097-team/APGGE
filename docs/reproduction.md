@@ -9,6 +9,10 @@ npm ci
 npm run build
 npm run test:unit
 npm run test:e2e
+python -B scripts\build_r2_status.py
+python -B scripts\generate_sbom.py
+python -B scripts\verify_rights.py
+python -B scripts\verify_claims.py
 python -B scripts\package_apgge.py
 ```
 
@@ -26,9 +30,11 @@ palette/edge/luminance checks under `evidence/implementation/`.
   `C:\Projects\Agent_Workspace\AES_Workspace\AES-PA-ASES\src`, used under the
   mounted Blueprint Compiler `0.5.0` skill contract. This runtime drift is
   explicit and must not be described as a 0.5.0 executable.
-- CKRS mounted `0.7.0`; AES r12 live binding still expects product pin `0.6.0`.
-  Doctor mismatch is recorded; WP00 owns resolution.
-- Python `3.11.9`, Git `2.53.0`.
+- CKRS `0.6.0` is the pinned live binding verified by AES r12 doctor
+  (`ckrs_live_binding=VERIFIED_READBACK`); `0.7.0` is also present in plugin
+  cache but is not selected/bound for this mission.
+- Python `3.11.9`, Git `2.53.0`, Node `24.19.0` (observed; AES pin 24.24.0
+  remains a recorded drift), Chrome `159.0.8154.113` local.
 
 ## 2. Read-only control-plane evidence
 
@@ -77,6 +83,8 @@ read back by `bundle-info` and never edit hashes by hand.
 ```powershell
 python -B scripts\verify_ambp.py --root . --out evidence\loop\verify-raw.json
 python -B scripts\test_mutations.py --root . --out evidence\loop\mutations.json
+python -B scripts\verify_claims.py
+python -B scripts\verify_rights.py
 ```
 
 Pass criteria:
@@ -91,6 +99,7 @@ Pass criteria:
 ```powershell
 python -B scripts\build_manifest.py --root . --out DELIVERY-MANIFEST.json
 python -B scripts\secret_scan.py --root . --out evidence\secret-scan.json
+python -B scripts\build_manifest.py --root . --out DELIVERY-MANIFEST.json --verify
 ```
 
 Do not place credentials in the repository, command output, logs or manifest.

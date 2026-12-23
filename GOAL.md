@@ -1,5 +1,9 @@
 # APGGE × AES Full-Stack LOOP Goal
 
+> Historical AMBP-compilation goal from the earlier session. Current post-release
+> status and open holds are in `AMBP/r2/ACCEPTANCE-RECONCILIATION.md` and
+> `AMBP/r2/RESIDUAL-HOLDS.md`; R2 control pack is `orchestration/loop-r2/`.
+
 ## Mission
 
 以《APGGE × AES_代理式程序化圖形遊戲引擎_藍圖》為主軸，整合

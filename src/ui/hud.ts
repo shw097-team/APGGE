@@ -28,7 +28,7 @@ export class Hud {
           <div class="hud-buttons">
             <button data-hud="save" type="button">SAVE</button>
             <button data-hud="load" type="button">LOAD</button>
-            <button data-hud="mute" type="button">SOUND</button>
+            <button data-hud="mute" type="button" aria-pressed="false">SOUND</button>
             <button data-hud="restart" type="button">RESTART</button>
           </div>
         </header>
@@ -49,13 +49,19 @@ export class Hud {
     this.endEl = this.root.querySelector('[data-hud="end"]') as HTMLElement;
     if (options.accent) this.root.style.setProperty("--accent", options.accent);
     this.root.querySelector('[data-hud="restart"]')?.addEventListener("click", () => {
-      this.root.dispatchEvent(new CustomEvent("apgge:restart"));
+      window.dispatchEvent(new CustomEvent("apgge:restart"));
     });
   }
 
   on(action: "save" | "load" | "mute", handler: () => void, host: EventTarget = window): void {
     const button = this.root.querySelector(`[data-hud="${action}"]`);
-    button?.addEventListener("click", handler);
+    button?.addEventListener("click", () => {
+      handler();
+      if (action === "mute" && button instanceof HTMLButtonElement) {
+        button.setAttribute("aria-pressed", String(button.getAttribute("aria-pressed") !== "true"));
+      }
+      if (button instanceof HTMLButtonElement) button.blur();
+    });
     if (host !== window) host.addEventListener(`apgge:${action}`, handler);
   }
 
@@ -91,7 +97,7 @@ export class Hud {
       </div>
     `;
     this.endEl.querySelector('[data-end="restart"]')?.addEventListener("click", () => {
-      this.root.dispatchEvent(new CustomEvent("apgge:restart"));
+      window.dispatchEvent(new CustomEvent("apgge:restart"));
     });
   }
 

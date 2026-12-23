@@ -1,0 +1,16 @@
+id	status	gate	evidence	gap
+HG01	PARTIAL	OIRP atoms→active requirements→case/task exact coverage；no omitted required feature	AMBP/r2/requirements-status.tsv; AMBP/r2/SOURCE-REVERSE-SUPPLEMENT.md	ID coverage structural; discovery refs and raw cases incomplete
+HG02	PARTIAL	clean host boot, actual input, no fatal console, menu	tests/qa/e2e.mjs; evidence/implementation/qa-report.json	Local Chrome/SwiftShader smoke PASS; no formal clean-host raw case
+HG03	PARTIAL	full core loop success + failure/retry, state transitions asserted via observed action	tests/qa/e2e.mjs; tests/unit/*	Win/retry and real key paths tested; teleport positioning remains in A/B; no formal raw journey
+HG04	PARTIAL	actual focus/key/mouse/controller as scoped, pause/resume and UI target	tests/qa/e2e.mjs; src/ui/hud.ts	Keyboard/HUD restart/mute tested; no controller/pause/formal focus audit
+HG05	PARTIAL	required IDs all loaded/visible/interactable, GLB source mapping, collision/LOD	src/engine/geometry.ts; evidence/implementation/screenshots	Runtime assets loaded/interactable locally; no GLB/collision/LOD acceptance
+HG06	PARTIAL	clean rebuild from complete recipe/seed/tool locks/no hidden imported main geometry/texture; verify normalized outputs and provenance	src/engine/*; package-lock.json	Clean code-native rebuild; PG consumption/provenance incomplete
+HG07	FAIL	every used dep/asset has verified permission/attribution/distribution terms; SBOM & asset manifest exact-set	LICENSE-PENDING.md; sbom.json; THIRD_PARTY_NOTICES.md	Owner license pending; SBOM/notices not formal rights qualification
+HG08	FAIL	semantic positive/negative recognition by locked judge & independent review, required asset/scene coverage	tests/unit/*; evidence/implementation/qa-report.json	No locked blind semantic judge; palette/edge proxies insufficient
+HG09	NOT_VERIFIED	fixed view + full journey/multi-view/video, no unresolved severity blocker	evidence/implementation/screenshots	No independent multi-view/full-journey severe-defect review
+HG10	NOT_VERIFIED	locked target dimensions and Owner preference, blind paired review and calibrated threshold	docs/ART-DIRECTION.md; evidence/oracle-freeze.json	No frozen Owner target/Golden or blind paired review
+HG11	PARTIAL	animation/action/feedback/visible state sync, control/mute, event log/video/audio	src/engine/audio.ts; src/games/*/world.ts	Audio/VFX feedback fixed and synthesized; no trace/video/audio sync evidence
+HG12	FAIL	actual target hardware profile agreed bounds; p50/p95/p99, cold/hot load, memory, no crash	evidence/implementation/qa-report.json	SwiftShader only; no target GPU profile or p50/p95/p99
+HG13	PARTIAL	required old active behaviors incl saved schema & added/removed requirements correct, exact suites	tests/unit/*; tests/qa/e2e.mjs; evidence/loop/r2/red/*	Local regression/save validation green; legacy compatibility not tested
+HG14	PARTIAL	immutable build/oracle/active requirements/source/run/runner/evidence manifest digest; no equivocation	evidence/loop/r2/*; DELIVERY-MANIFEST.json	Local digests/manifest only; no immutable formal raw runner
+HG15	FAIL	AES authentic full-scope FSAR/trusted runner registration and same-digest acceptance binding, owner authority and successful Mission Gate receipt	evidence/loop/r2/*	No authentic AES FSAR/Mission Gate receipt

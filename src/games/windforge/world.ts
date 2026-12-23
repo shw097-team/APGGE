@@ -1,6 +1,6 @@
 import * as THREE from "three";
 import { ProceduralAudio } from "../../engine/audio";
-import { clamp, publishDebug, safeStorageGet, safeStorageSet } from "../../engine/core";
+import { clamp, createSeededRandom, publishDebug, safeStorageGet, safeStorageSet } from "../../engine/core";
 import {
   createDrone,
   createMech,
@@ -157,10 +157,11 @@ export function createWindforgeApp(canvas: HTMLCanvasElement, hudRoot: HTMLEleme
   // Sand particles.
   const dustCount = 800;
   const dustPositions = new Float32Array(dustCount * 3);
+  const dustRng = createSeededRandom(seed ^ 0x5d12a7);
   for (let i = 0; i < dustCount; i++) {
-    dustPositions[i * 3] = (Math.random() - 0.5) * 64;
-    dustPositions[i * 3 + 1] = Math.random() * 11;
-    dustPositions[i * 3 + 2] = (Math.random() - 0.5) * 64;
+    dustPositions[i * 3] = (dustRng() - 0.5) * 64;
+    dustPositions[i * 3 + 1] = dustRng() * 11;
+    dustPositions[i * 3 + 2] = (dustRng() - 0.5) * 64;
   }
   const dustGeo = new THREE.BufferGeometry();
   dustGeo.setAttribute("position", new THREE.BufferAttribute(dustPositions, 3));
@@ -254,8 +255,10 @@ export function createWindforgeApp(canvas: HTMLCanvasElement, hudRoot: HTMLEleme
       hud.toast("NO ENERGY — COLLECT EMBER ORE");
       return;
     }
+    const beforeEnergy = state.energy;
     state = applyWindforgeAction(state, { type: "pulse" });
-    pulseEffect();
+    if (state.energy < beforeEnergy) pulseEffect();
+    else hud.toast("NO DRONE IN PULSE RANGE");
   }
 
   hud.setObjective("Harvest ember ore to charge the mech. Repel three drone waves with pulse bursts and keep the forge core above zero integrity.");
@@ -291,6 +294,7 @@ export function createWindforgeApp(canvas: HTMLCanvasElement, hudRoot: HTMLEleme
   });
   window.addEventListener("apgge:restart", resetRuntime);
   window.addEventListener("keydown", (event) => {
+    if (event.repeat) return;
     if (event.code === "KeyE") {
       audio.unlock();
       doCollect();

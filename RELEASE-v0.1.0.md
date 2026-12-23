@@ -1,5 +1,14 @@
 # APGGE 0.1.0 — MAIN_PRIMARY Public Release
 
+> **Post-release R2 correction (current truth):** Tag `v0.1.0` remains immutable
+> as the Owner-authorized product release of a **Three.js reference slice**.
+> R2 audit found and corrected overclaims: the three games are original web
+> prototypes, not AMBP Benchmark B/C; the 60 PG catalog is numeric calculators
+> not consumed by runtime; Chrome E2E is local smoke evidence, not six-Oracle
+> acceptance; license, SBOM/OSV, target-GPU performance and AES Mission Gate
+> remain open. See `AMBP/r2/ACCEPTANCE-RECONCILIATION.md` and
+> `AMBP/r2/RESIDUAL-HOLDS.md`.
+
 ## Promotion decision
 
 On 2026-12-23, the Owner explicitly authorized using the repository credential
@@ -27,15 +36,16 @@ post-release evidence commit may follow on `main` without moving the tag.
 
 ## Included product
 
-- One launcher and three original playable games: Breakwater Protocol,
-  Windforge: Ember Line, Signal Vault.
+- One launcher and three original playable web prototypes: Breakwater Protocol,
+  Windforge: Ember Line (not Benchmark B), Signal Vault (not sealed Benchmark C).
 - Procedural Three.js/TypeScript engine with 12 CanvasTexture material
-  families, 11 geometry builders, sky shader, Web Audio synthesis, HUD and
+  families, 10 reusable geometry builders, sky shader, Web Audio synthesis, HUD and
   deterministic gameplay state machines.
-- 60 executable PG01–PG60 procedural recipes.
-- Unit tests (24), Chrome/WebGL E2E (62 assertions), nine screenshot
-  captures with programmatic visual metrics, save/load checks, negative
-  payload checks and runtime metrics.
+- 60 deterministic PG01–PG60 numeric recipe calculators (NOT_CONSUMED; not
+  counted as delivered procedural capabilities).
+- Unit tests (26 at R2), Chrome/WebGL E2E (68 assertions at R2), nine screenshot
+  captures with proxy visual metrics, save/load checks, negative payload checks
+  and runtime metrics.
 - Reproducible source/package archives, checksums, delivery manifest,
   secret-scan result, AMBP verifier/mutation receipts and implementation
   review report.
@@ -43,7 +53,8 @@ post-release evidence commit may follow on `main` without moving the tag.
 ## Evidence and claim boundary
 
 The promotion is based on local deterministic verification and GitHub Actions
-CI (`success`). It is a product/version release decision by the Owner. It is
-not an external J5/host attestation and does not claim target physical-GPU
-60 FPS, external DeepSeek/Blender/Greenware qualification or Godot legacy
-runtime execution. Those are recorded as explicit follow-ups in `HANDOFF.md`.
+CI (`success`). It is a product/version release decision by the Owner for the
+web reference slice. It is not an external J5/host attestation and does not
+claim target physical-GPU 60 FPS, full-scope AMBP acceptance, external
+DeepSeek/Blender/Greenware qualification or Godot legacy runtime execution.
+Those are recorded in `AMBP/r2/RESIDUAL-HOLDS.md` and `HANDOFF.md`.

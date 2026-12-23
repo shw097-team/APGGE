@@ -1,6 +1,6 @@
 import * as THREE from "three";
 import { ProceduralAudio } from "../../engine/audio";
-import { clamp, publishDebug, safeStorageGet, safeStorageSet } from "../../engine/core";
+import { clamp, createSeededRandom, publishDebug, safeStorageGet, safeStorageSet } from "../../engine/core";
 import { createDrone, createRelay, limitPointLights } from "../../engine/geometry";
 import { createEmissiveMaterial, createMaterial, createSkyDome } from "../../engine/materials";
 import { GameRuntime } from "../../engine/runtime";
@@ -89,10 +89,11 @@ export function createHoldoutApp(canvas: HTMLCanvasElement, hudRoot: HTMLElement
   // Floating starfield.
   const starCount = 900;
   const starPositions = new Float32Array(starCount * 3);
+  const starRng = createSeededRandom(seed ^ 0x3c9a55);
   for (let i = 0; i < starCount; i++) {
-    const r = 26 + Math.random() * 48;
-    const theta = Math.random() * Math.PI * 2;
-    const phi = Math.acos(2 * Math.random() - 1);
+    const r = 26 + starRng() * 48;
+    const theta = starRng() * Math.PI * 2;
+    const phi = Math.acos(2 * starRng() - 1);
     starPositions[i * 3] = r * Math.sin(phi) * Math.cos(theta);
     starPositions[i * 3 + 1] = r * Math.cos(phi) * 0.75 + 8;
     starPositions[i * 3 + 2] = r * Math.sin(phi) * Math.sin(theta);
@@ -317,9 +318,15 @@ export function createHoldoutApp(canvas: HTMLCanvasElement, hudRoot: HTMLElement
       return;
     }
     audio.unlock();
+    const before = state.relays.filter((r) => r.captured).length;
     state = applyHoldoutAction(state, { type: "capture" });
-    audio.chord([392, 523, 784], 0.3, "sine", 0.09);
-    hud.toast(`RELAY CAPTURED · ${state.relays.filter((r) => r.captured).length}/3`);
+    const after = state.relays.filter((r) => r.captured).length;
+    if (after > before) {
+      audio.chord([392, 523, 784], 0.3, "sine", 0.09);
+      hud.toast(`RELAY CAPTURED · ${after}/3`);
+    } else {
+      hud.toast("CAPTURE UNAVAILABLE — NEED 1 AP");
+    }
     refreshAfterAction();
   }
 
@@ -395,6 +402,7 @@ export function createHoldoutApp(canvas: HTMLCanvasElement, hudRoot: HTMLElement
   });
 
   window.addEventListener("keydown", (event) => {
+    if (event.repeat) return;
     if (state.status !== "playing") return;
     if (event.code === "Enter") {
       endTurn();

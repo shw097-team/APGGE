@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "mission_id": "APGGE-LOOP-R2",
+  "single_owner": "user",
+  "single_canonical_writer": "Main",
+  "canonical_merge_rule": "Only Main may merge workstream findings into AMBP, source, tests, docs, evidence or repository state.",
+  "lane_contracts": [
+    {
+      "lane_id": "A6",
+      "role": "reviewer",
+      "write_scope": ["workstreams/loop-r2/A6-*"],
+      "must_not_write": ["AMBP/", "src/", "tests/", "scripts/", "docs/", "evidence/", ".git/"]
+    },
+    {
+      "lane_id": "A7",
+      "role": "reviewer",
+      "write_scope": ["workstreams/loop-r2/A7-*"],
+      "must_not_write": ["AMBP/", "src/", "tests/", "scripts/", "docs/", "evidence/", ".git/"]
+    },
+    {
+      "lane_id": "A8",
+      "role": "reviewer",
+      "write_scope": ["workstreams/loop-r2/A8-*"],
+      "must_not_write": ["AMBP/", "src/", "tests/", "scripts/", "docs/", "evidence/", ".git/"]
+    }
+  ],
+  "effect_policy": {
+    "unknown_effect": "BLOCK_AND_RECONCILE",
+    "max_same_root_cause_strategies": 2,
+    "require_red_before_repair": true,
+    "require_same_oracle_regression": true,
+    "local_claim_ceiling": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY"
+  }
+}

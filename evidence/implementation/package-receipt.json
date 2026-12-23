@@ -5,29 +5,29 @@
     {
       "kind": "playable-web-build",
       "path": "deliverables/apgge-0.1.0-web.zip",
-      "bytes": 864749,
-      "sha256": "2059d1b162131925cd72dca4e481bb4e64e74dfb190c2a82f6a45273451e2ef5",
+      "bytes": 868766,
+      "sha256": "5012ba0a1f65945d6b3a7849191b65fa17c6715553250dc1bdfd791bce957f60",
       "files": 20
     },
     {
       "kind": "reproducible-source",
       "path": "deliverables/apgge-0.1.0-source.zip",
-      "bytes": 153470,
-      "sha256": "12c236f2cab3b9515d8bb49101e81e2143aa13ce3ce9b44966212a3ab5740224",
-      "files": 60
+      "bytes": 208530,
+      "sha256": "ccc1b2fb4a6935f000180f4c63e799118a285afe53f8936e4ef702264b2c815c",
+      "files": 90
     },
     {
       "kind": "test-evidence-bundle",
       "path": "deliverables/apgge-0.1.0-evidence.zip",
-      "bytes": 5288615,
-      "sha256": "ed2dad0a30f1696f42b12a01cb13a847e4a724295f14c646d74f93216aefb068",
-      "files": 38
+      "bytes": 5464085,
+      "sha256": "fe2465e2d46da2066e7c603fcb6f68baabdfd4b552c225a625fc3b4f2afcd32c",
+      "files": 104
     },
     {
       "kind": "sha256-checksums",
       "path": "deliverables/SHA256SUMS.txt",
       "bytes": 269,
-      "sha256": "a8e3021bdf330beaea678df639933f90198fadf0013330141444590bc352fdc9",
+      "sha256": "55e650c664832fe3b81a71acf0ce326ba84babe04a5b0db77146996bef431643",
       "files": 1
     }
   ],

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "captured_for": "APGGE-LOOP-R2",
+  "mounted": [
+    {
+      "name": "aes",
+      "version": "0.11.0",
+      "role": "sole engineering control plane",
+      "binding": "runtime/aes-joint"
+    },
+    {
+      "name": "ckrs",
+      "version": "0.6.0",
+      "role": "authorized research/knowledge/RCA",
+      "binding": "pinned by AES profile and verified by doctor"
+    },
+    {
+      "name": "ckrs",
+      "version": "0.7.0",
+      "role": "also present in cache; not selected for this mission",
+      "binding": "NOT_BOUND"
+    },
+    {
+      "name": "pa-ases-blueprint-compiler",
+      "version": "0.5.0",
+      "role": "DISCOVERY/COMPILE/REVISE skill contract",
+      "binding": "skill-only; executable 0.5.0 runtime not found"
+    },
+    {
+      "name": "pa-ases-fde-stack",
+      "version": "0.4.0",
+      "role": "execute/assure/deliver/RCA skills",
+      "binding": "mounted skill contract"
+    }
+  ],
+  "claim_boundary": "LOCAL_READBACK_ONLY; no host attestation"
+}

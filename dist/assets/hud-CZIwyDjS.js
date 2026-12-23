@@ -4400,7 +4400,7 @@ void main() {
           <div class="hud-buttons">
             <button data-hud="save" type="button">SAVE</button>
             <button data-hud="load" type="button">LOAD</button>
-            <button data-hud="mute" type="button">SOUND</button>
+            <button data-hud="mute" type="button" aria-pressed="false">SOUND</button>
             <button data-hud="restart" type="button">RESTART</button>
           </div>
         </header>
@@ -4413,7 +4413,7 @@ void main() {
         <footer class="hud-controls">${t.controls.map(e=>`<span>${e}</span>`).join(``)}</footer>
         <div class="hud-end hidden" data-hud="end"></div>
       </div>
-    `,this.topEl=this.root.querySelector(`.hud-top`),this.objectiveEl=this.root.querySelector(`[data-hud="objective"]`),this.statsEl=this.root.querySelector(`[data-hud="stats"]`),this.toastEl=this.root.querySelector(`[data-hud="toast"]`),this.endEl=this.root.querySelector(`[data-hud="end"]`),t.accent&&this.root.style.setProperty(`--accent`,t.accent),this.root.querySelector(`[data-hud="restart"]`)?.addEventListener(`click`,()=>{this.root.dispatchEvent(new CustomEvent(`apgge:restart`))})}on(e,t,n=window){this.root.querySelector(`[data-hud="${e}"]`)?.addEventListener(`click`,t),n!==window&&n.addEventListener(`apgge:${e}`,t)}setObjective(e){this.objectiveEl.innerHTML!==e&&(this.objectiveEl.innerHTML=e)}setStats(e){let t=e.map(e=>`${e.label}:${e.value}:${e.tone??``}`).join(`|`);this.statsEl.dataset.signature!==t&&(this.statsEl.dataset.signature=t,this.statsEl.innerHTML=e.map(e=>`<div class="stat ${e.tone??`normal`}"><span>${e.label}</span><strong>${e.value}</strong></div>`).join(``))}toast(e,t=1600){this.toastEl.textContent=e,this.toastEl.classList.add(`show`),window.setTimeout(()=>this.toastEl.classList.remove(`show`),t)}showEnd(e,t,n){this.endEl.className=`hud-end ${e}`,this.endEl.innerHTML=`
+    `,this.topEl=this.root.querySelector(`.hud-top`),this.objectiveEl=this.root.querySelector(`[data-hud="objective"]`),this.statsEl=this.root.querySelector(`[data-hud="stats"]`),this.toastEl=this.root.querySelector(`[data-hud="toast"]`),this.endEl=this.root.querySelector(`[data-hud="end"]`),t.accent&&this.root.style.setProperty(`--accent`,t.accent),this.root.querySelector(`[data-hud="restart"]`)?.addEventListener(`click`,()=>{window.dispatchEvent(new CustomEvent(`apgge:restart`))})}on(e,t,n=window){let r=this.root.querySelector(`[data-hud="${e}"]`);r?.addEventListener(`click`,()=>{t(),e===`mute`&&r instanceof HTMLButtonElement&&r.setAttribute(`aria-pressed`,String(r.getAttribute(`aria-pressed`)!==`true`)),r instanceof HTMLButtonElement&&r.blur()}),n!==window&&n.addEventListener(`apgge:${e}`,t)}setObjective(e){this.objectiveEl.innerHTML!==e&&(this.objectiveEl.innerHTML=e)}setStats(e){let t=e.map(e=>`${e.label}:${e.value}:${e.tone??``}`).join(`|`);this.statsEl.dataset.signature!==t&&(this.statsEl.dataset.signature=t,this.statsEl.innerHTML=e.map(e=>`<div class="stat ${e.tone??`normal`}"><span>${e.label}</span><strong>${e.value}</strong></div>`).join(``))}toast(e,t=1600){this.toastEl.textContent=e,this.toastEl.classList.add(`show`),window.setTimeout(()=>this.toastEl.classList.remove(`show`),t)}showEnd(e,t,n){this.endEl.className=`hud-end ${e}`,this.endEl.innerHTML=`
       <div class="end-card">
         <div class="end-kicker">${e===`won`?`MISSION COMPLETE`:`SIGNAL LOST`}</div>
         <h1>${t}</h1>
@@ -4422,5 +4422,5 @@ void main() {
           <button type="button" data-end="restart">PLAY AGAIN</button>
         </div>
       </div>
-    `,this.endEl.querySelector(`[data-end="restart"]`)?.addEventListener(`click`,()=>{this.root.dispatchEvent(new CustomEvent(`apgge:restart`))})}hideEnd(){this.endEl.className=`hud-end hidden`,this.endEl.innerHTML=``}hidePlayHud(){this.topEl.classList.add(`hidden`)}showPlayHud(){this.topEl.classList.remove(`hidden`)}};export{fr as A,ll as B,to as C,eu as D,tu as E,of as F,ud as G,dh as H,sd as I,V as J,cm as K,om as L,od as M,fc as N,pm as O,fs as P,cd as R,gl as S,_l as T,ld as U,il as V,ri as W,H as Y,s6 as _,tb as a,d6 as b,ab as c,lb as d,ub as f,_6 as g,h6 as h,ib as i,fp as j,ni as k,ob as l,g6 as m,fb as n,nb as o,db as p,dd as q,rb as r,sb as s,pb as t,cb as u,l6 as v,es as w,o6 as x,u6 as y,um as z};
-//# sourceMappingURL=hud-BWbT1ya6.js.map
+    `,this.endEl.querySelector(`[data-end="restart"]`)?.addEventListener(`click`,()=>{window.dispatchEvent(new CustomEvent(`apgge:restart`))})}hideEnd(){this.endEl.className=`hud-end hidden`,this.endEl.innerHTML=``}hidePlayHud(){this.topEl.classList.add(`hidden`)}showPlayHud(){this.topEl.classList.remove(`hidden`)}};export{ni as A,um as B,gl as C,tu as D,_l as E,fs as F,ri as G,il as H,of as I,dd as J,ud as K,sd as L,fp as M,od as N,eu as O,fc as P,om as R,o6 as S,es as T,dh as U,ll as V,ld as W,H as X,V as Y,s6 as _,tb as a,u6 as b,ab as c,lb as d,ub as f,_6 as g,h6 as h,ib as i,fr as j,pm as k,ob as l,g6 as m,fb as n,nb as o,db as p,cm as q,rb as r,sb as s,pb as t,cb as u,c6 as v,to as w,d6 as x,l6 as y,cd as z};
+//# sourceMappingURL=hud-CZIwyDjS.js.map

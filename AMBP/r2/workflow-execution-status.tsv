@@ -1,0 +1,19 @@
+id	workflow	status	evidence	gap
+WF-01	OIRP	PARTIAL_LOCAL	AMBP/r2/requirements-status.tsv; AMBP/r2/SOURCE-REVERSE-SUPPLEMENT.md	ID mapping exists; discovery refs and raw OIRP cases incomplete
+WF-02	AIKD / knowledge reuse	PARTIAL_LOCAL	evidence/loop/r2/ckrs-version.json; workstreams/loop-r2/A6-source-ambp-audit.md	CKRS 0.6.0 readback verified; full query ledger not run
+WF-03	AMBP Blueprint Compiler	PARTIAL_LOCAL	AMBP/bundle/bundle.json; evidence/toolchain/pa-ases-runtime-version.txt	Bundle digest valid; compiler runtime 0.1.0 drift remains
+WF-04	SBB-LI	PARTIAL_LOCAL	AMBP/r2/TOOLCHAIN-DELTA.md	Source tool crosswalk expanded; no fresh external research transport
+WF-05	TRC	PARTIAL_LOCAL	AMBP/r2/trc-ledger.json	Used tools locally consumed; formal per-tool rollback receipts incomplete
+WF-06	JIT orchestration	INVOKED_LOCAL	orchestration/loop-r2/jit-routing.json	Capability routing recorded; no AES state-db lease
+WF-07	RCC closure	PARTIAL_LOCAL	AMBP/r2/requirements-status.tsv	Local status projection only; no AES closure receipt
+WF-08	FSCL / FSOC	PARTIAL_LOCAL	orchestration/loop-r2/GOAL-CARD.json; evidence/oracle-freeze.json	Goal/scope recorded; Target/Oracle not frozen
+WF-09	Oracle Lock	HOLD	evidence/oracle-freeze.json	Status NOT_FROZEN; Owner Target/Golden absent
+WF-10	EDL / dual LOOP	INVOKED_LOCAL	evidence/loop/r2/red/*; AMBP/r2/REGRESSION-REPORT.md	Local red→green loop; no formal EDL/LKG receipt
+WF-11	FSAR	PARTIAL_LOCAL	AMBP/r2/INDEPENDENT-REVIEW.md; workstreams/loop-r2/A6..A8	Fresh internal subagent lanes only; not external FSAR
+WF-12	LKG / rollback	NOT_RUN	AMBP/r2/RESIDUAL-HOLDS.md	No install/rollback LKG exercise performed
+WF-13	Mission Gate	HOLD	AMBP/r2/RESIDUAL-HOLDS.md	No authentic AES Mission Gate receipt
+WF-14	CEE	NOT_TRIGGERED	AMBP/r2/RESIDUAL-HOLDS.md	Descriptive comparison only; no superiority claim
+WF-15	HARNESS	INVOKED_LOCAL	orchestration/loop-r2/harness-contract.json	Single Main writer and disjoint A6/A7/A8 scopes recorded
+WF-16	Dynamic DAG	INVOKED_LOCAL	orchestration/loop-r2/DAG.tsv	9-node R2 DAG validated acyclic/no orphan
+WF-17	E0-E12 transaction	NOT_RUN	AMBP/r2/RESIDUAL-HOLDS.md	No formal transaction receipt
+WF-18	CI / protected check	PARTIAL_LOCAL	.github/workflows/validate.yml	Workflow updated; remote CI/ruleset readback unverified offline

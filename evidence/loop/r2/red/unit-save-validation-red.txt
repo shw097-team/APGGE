@@ -1,0 +1,59 @@
+
+> apgge@0.1.0 test:unit
+> vitest run
+
+
+ RUN  v5.1.2 C:/Projects/Agent_Workspace/APGGE_Workspace
+
+ ✓ tests/unit/holdout-state.test.ts (6 tests) 7ms
+ ✓ tests/unit/core.test.ts (4 tests) 5ms
+ ❯ tests/unit/windforge-state.test.ts (6 tests | 1 failed) 12ms
+   ❯ Windforge Ember Line state machine (6)
+     ✓ creates a playable baseline with ore and intact core 2ms
+     ✓ collects ore and repairs core 0ms
+     ✓ pulse kills an enemy and consumes energy 0ms
+     ✓ can complete three waves through real actions 1ms
+     ✓ loses when the core is destroyed and supports restart/serialization 2ms
+     × rejects semantically invalid save payloads fail-closed 4ms
+ ✓ tests/unit/recipes.test.ts (4 tests) 15ms
+ ❯ tests/unit/breakwater-state.test.ts (6 tests | 1 failed) 9ms
+   ❯ Breakwater Protocol state machine (6)
+     ✓ creates a clean playable baseline 2ms
+     ✓ collects cells, repairs three breakers, opens gate and wins on extraction 0ms
+     ✓ does not repair without a cell 0ms
+     ✓ loses when time runs out or stability reaches zero 0ms
+     ✓ restarts and round-trips serialized state 0ms
+     × rejects semantically invalid save payloads fail-closed 4ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/unit/breakwater-state.test.ts > Breakwater Protocol state machine > rejects semantically invalid save payloads fail-closed
+AssertionError: expected [Function] to throw an error
+ ❯ tests/unit/breakwater-state.test.ts:79:68
+     77|     ];
+     78|     for (const payload of malformed) {
+     79|       expect(() => deserializeBreakwater(JSON.stringify(payload))).toT…
+       |                                                                    ^
+     80|     }
+     81|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  tests/unit/windforge-state.test.ts > Windforge Ember Line state machine > rejects semantically invalid save payloads fail-closed
+AssertionError: expected [Function] to throw an error
+ ❯ tests/unit/windforge-state.test.ts:118:67
+    116|     ];
+    117|     for (const payload of malformed) {
+    118|       expect(() => deserializeWindforge(JSON.stringify(payload))).toTh…
+       |                                                                   ^
+    119|     }
+    120|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  2 failed | 3 passed (5)
+      Tests  2 failed | 24 passed (26)
+   Start at  07:57:54
+   Duration  311ms (transform 41%, import 33%, tests 14%, worker 12%)
+

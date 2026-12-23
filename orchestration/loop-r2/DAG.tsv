@@ -1,0 +1,10 @@
+task_id	depends_on	stage	owner	write_scope	expected
+R2-00		L0	Main	evidence/loop/r2/,orchestration/loop-r2/	mount and source lock readback
+R2-01	R2-00	L1	A6	workstreams/loop-r2/A6-*	source reverse and AMBP drift audit
+R2-02	R2-00	L1	A7	workstreams/loop-r2/A7-*	implementation and acceptance audit
+R2-03	R2-00	L1	A8	workstreams/loop-r2/A8-*	toolchain, owner and residual-state audit
+R2-04	R2-01,R2-02,R2-03	L2	Main	scripts/,evidence/loop/r2/	adversarial destructive-gap audit
+R2-05	R2-04	L2	Main	AMBP/r2/,evidence/loop/r2/	findings integrated with RCA
+R2-06	R2-05	L3	Main	src/,tests/,scripts/,AMBP/,docs/,orchestration/	minimal canonical repair
+R2-07	R2-06	L3	Main	evidence/loop/r2/,evidence/implementation/	full regression green
+R2-08	R2-07	L4	Main	AMBP/r2/,docs/,DELIVERY-MANIFEST.json,evidence/github/	publish and remote readback

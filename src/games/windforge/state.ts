@@ -393,30 +393,119 @@ export function serializeWindforge(state: WindforgeState): string {
 
 /** Deserialize and validate a Windforge save string. */
 export function deserializeWindforge(serialized: string): WindforgeState {
+  if (typeof serialized !== "string") {
+    throw new TypeError("Windforge state must be a JSON string");
+  }
   const parsed: unknown = JSON.parse(serialized);
   if (parsed === null || typeof parsed !== "object" || Array.isArray(parsed)) {
     throw new Error("Invalid Windforge save: expected a state object");
   }
-  const candidate = parsed as Partial<WindforgeState>;
+  const candidate = parsed as Record<string, unknown>;
+  const finite = (value: unknown): value is number =>
+    typeof value === "number" && Number.isFinite(value);
+  const record = (value: unknown): value is Record<string, unknown> =>
+    value !== null && typeof value === "object" && !Array.isArray(value);
+  const inArena = (value: unknown): value is number =>
+    finite(value) && value >= -WINDFORGE_ARENA_HALF && value <= WINDFORGE_ARENA_HALF;
   if (
     (candidate.status !== "playing" && candidate.status !== "won" && candidate.status !== "lost") ||
-    typeof candidate.seed !== "number" ||
-    typeof candidate.energy !== "number" ||
-    typeof candidate.coreIntegrity !== "number" ||
-    typeof candidate.wave !== "number" ||
-    typeof candidate.wavesCleared !== "number" ||
-    typeof candidate.maxWaves !== "number" ||
-    typeof candidate.elapsed !== "number" ||
-    typeof candidate.spawnCooldown !== "number" ||
-    typeof candidate.score !== "number" ||
-    !candidate.player ||
-    typeof candidate.player.x !== "number" ||
-    typeof candidate.player.z !== "number" ||
+    !finite(candidate.seed) ||
+    !Number.isInteger(candidate.seed) ||
+    !Number.isInteger(candidate.energy) ||
+    (candidate.energy as number) < 0 ||
+    !finite(candidate.coreIntegrity) ||
+    candidate.coreIntegrity < 0 ||
+    candidate.coreIntegrity > 100 ||
+    !Number.isInteger(candidate.wave) ||
+    !Number.isInteger(candidate.wavesCleared) ||
+    !Number.isInteger(candidate.maxWaves) ||
+    (candidate.maxWaves as number) < 1 ||
+    (candidate.maxWaves as number) > 10 ||
+    (candidate.wave as number) < 1 ||
+    (candidate.wave as number) > (candidate.maxWaves as number) ||
+    (candidate.wavesCleared as number) < 0 ||
+    (candidate.wavesCleared as number) > (candidate.maxWaves as number) ||
+    (candidate.wavesCleared as number) > (candidate.wave as number) ||
+    !finite(candidate.elapsed) ||
+    candidate.elapsed < 0 ||
+    !finite(candidate.spawnCooldown) ||
+    candidate.spawnCooldown < 0 ||
+    !finite(candidate.score) ||
+    candidate.score < 0 ||
+    !record(candidate.player) ||
+    !inArena(candidate.player.x) ||
+    !inArena(candidate.player.z) ||
     !Array.isArray(candidate.ore) ||
+    candidate.ore.length < 1 ||
+    candidate.ore.length > 64 ||
     !Array.isArray(candidate.enemies) ||
+    candidate.enemies.length > 64 ||
     !Array.isArray(candidate.events)
   ) {
     throw new Error("Invalid Windforge save: missing or malformed fields");
   }
-  return candidate as WindforgeState;
+
+  const ore: WindforgeOre[] = candidate.ore.map((entry, index) => {
+    if (
+      !record(entry) ||
+      typeof entry.id !== "string" ||
+      entry.id.length === 0 ||
+      !inArena(entry.x) ||
+      !inArena(entry.z) ||
+      typeof entry.collected !== "boolean"
+    ) {
+      throw new Error(`Invalid Windforge save: malformed ore[${index}]`);
+    }
+    return { id: entry.id, x: entry.x, z: entry.z, collected: entry.collected };
+  });
+  const enemies: WindforgeEnemy[] = candidate.enemies.map((entry, index) => {
+    if (
+      !record(entry) ||
+      typeof entry.id !== "string" ||
+      entry.id.length === 0 ||
+      !inArena(entry.x) ||
+      !inArena(entry.z) ||
+      !finite(entry.hp) ||
+      entry.hp < 0 ||
+      typeof entry.active !== "boolean"
+    ) {
+      throw new Error(`Invalid Windforge save: malformed enemies[${index}]`);
+    }
+    return { id: entry.id, x: entry.x, z: entry.z, hp: entry.hp, active: entry.active };
+  });
+  const events = candidate.events.map((event, index) => {
+    if (typeof event !== "string") {
+      throw new Error(`Invalid Windforge save: malformed events[${index}]`);
+    }
+    return event;
+  });
+
+  const status = candidate.status as WindforgeStatus;
+  const coreIntegrity = candidate.coreIntegrity as number;
+  const wavesCleared = candidate.wavesCleared as number;
+  const maxWaves = candidate.maxWaves as number;
+  if (
+    (status === "won" && wavesCleared < maxWaves) ||
+    (status === "playing" && coreIntegrity <= 0) ||
+    (status === "lost" && coreIntegrity > 0)
+  ) {
+    throw new Error("Invalid Windforge save: status invariant failed");
+  }
+
+  return {
+    status,
+    seed: candidate.seed as number,
+    player: { x: candidate.player.x as number, z: candidate.player.z as number },
+    energy: candidate.energy as number,
+    coreIntegrity,
+    wave: candidate.wave as number,
+    wavesCleared,
+    maxWaves,
+    elapsed: candidate.elapsed as number,
+    spawnCooldown: candidate.spawnCooldown as number,
+    ore,
+    enemies,
+    score: candidate.score as number,
+    events
+  };
 }

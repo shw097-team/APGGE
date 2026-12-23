@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "project": "APGGE 0.1.0",
+  "license_status": "OWNER_LICENSE_PENDING",
+  "imported_third_party_assets": [],
+  "procedural_material_families": [
+    "steel", "rust", "concrete", "wet", "paint", "glass",
+    "brass", "sand", "obsidian", "circuit", "hull", "gold"
+  ],
+  "procedural_geometry_builders": [
+    "createContainer", "createCrate", "createBarrel", "createBreakerConsole",
+    "createEnergyCell", "createMech", "createDrone", "createOre",
+    "createRelay", "createWindTurbine"
+  ],
+  "audio": {
+    "source": "Web Audio API synthesis in src/engine/audio.ts",
+    "imported_audio_assets": []
+  },
+  "pg_recipe_catalog": {
+    "source": "src/engine/recipes.ts",
+    "count": 60,
+    "status": "NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY",
+    "note": "Not claimed as 60 consumed procedural graphics capabilities."
+  },
+  "limitations": [
+    "No Owner-approved license is present.",
+    "No formal SBOM certification, OSV scan, or external legal review was performed.",
+    "No third-party visual/audio asset pack is imported; procedural code-native output only."
+  ]
+}

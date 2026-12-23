@@ -1,0 +1,10 @@
+task_id	stage	title	depends_on	owner	write_scope	expected	state
+R2-00	L0	Mount AES full stack, read APGGE HANDOFF and lock sources		Main	evidence/loop/r2/,orchestration/loop-r2/	AES/CKRS/compiler identity and source hashes read back	DONE
+R2-01	L1	Independent source reverse and AMBP drift audit	R2-00	A6	workstreams/loop-r2/A6-*	every obligation and source locator audited; gaps listed	DONE
+R2-02	L1	Independent APGGE 0.1.0 implementation and acceptance audit	R2-00	A7	workstreams/loop-r2/A7-*	AMBP requirement-to-code/test/evidence gaps identified	DONE
+R2-03	L1	Toolchain, TRC, owner, blocker and residual-state audit	R2-00	A8	workstreams/loop-r2/A8-*	named anti-degradation and governance gaps identified	DONE
+R2-04	L2	Adversarial destructive-gap and mutation audit	R2-01,R2-02,R2-03	Main	scripts/,evidence/loop/r2/	all mandatory mutations rejected; new gaps covered	DONE
+R2-05	L2	Integrate findings, RCA and disposition	R2-04	Main	AMBP/r2/,evidence/loop/r2/	each finding has RCA, severity, owner and disposition	DONE
+R2-06	L3	Minimal canonical repair of verified gaps	R2-05	Main	src/,tests/,scripts/,AMBP/,docs/,orchestration/	verified gaps fixed without scope shrinkage	DONE
+R2-07	L3	Full regression: build/unit/E2E/verify/mutations/secret/manifest	R2-06	Main	evidence/loop/r2/,evidence/implementation/	zero failures; fresh raw evidence	DONE
+R2-08	L4	Fresh acceptance, publish and remote readback	R2-07	Main	AMBP/r2/,docs/,DELIVERY-MANIFEST.json,evidence/github/	remote SHA/tree/digest match local	IN_PROGRESS

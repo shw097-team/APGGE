@@ -18,6 +18,7 @@
 | `contracts/` | JSON Schema 2020-12 domain contracts |
 | `openspec/` | OpenSpec change proposal/design/tasks/spec |
 | `r1/` | Self-check, destructive tests, reverse/drift/feasibility review |
+| `r2/` | Post-release truthful acceptance reconciliation, status projections, independent internal review lanes, toolchain delta and residual holds |
 
 ## Compiler Boundary
 
@@ -32,3 +33,10 @@ silently stripping a compiler-generated member.
 
 Structural receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY` and cannot
 replace product implementation evidence or formal AES Mission acceptance.
+
+## Current-state overlay
+
+`r1/` remains the frozen pre-implementation construction baseline. The
+post-release current state is in `r2/ACCEPTANCE-RECONCILIATION.md`,
+`r2/requirements-status.tsv`, `r2/hard-gates-status.tsv`, `r2/pg-status.tsv`
+and `r2/RESIDUAL-HOLDS.md`. R2 does not claim full-scope AMBP acceptance.

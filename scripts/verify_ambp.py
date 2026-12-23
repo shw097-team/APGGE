@@ -434,6 +434,121 @@ def validate_docs_and_contracts(a: Audit, root: Path) -> None:
     a.check("ci.workflow.exists", wf.is_file() and wf.stat().st_size > 100, str(wf))
 
 
+def validate_loop_r2(a: Audit, root: Path) -> None:
+    """Validate the additive R2 control pack and truthful status overlay."""
+    control = root / "orchestration" / "loop-r2"
+    for name in (
+        "GOAL-CARD.json", "PLAN.md", "task-list.tsv", "DAG.tsv",
+        "jit-routing.json", "harness-contract.json", "README.md",
+    ):
+        p = control / name
+        a.check(f"loopr2.control.{name}.exists", p.is_file() and p.stat().st_size > 40, str(p))
+    if (control / "DAG.tsv").is_file():
+        validate_dag(a, control / "DAG.tsv", "loopr2.dag", [f"R2-0{i}" for i in range(9)])
+    if (control / "harness-contract.json").is_file():
+        try:
+            harness = json.loads((control / "harness-contract.json").read_text(encoding="utf-8"))
+            a.check("loopr2.harness.writer", harness.get("single_canonical_writer") == "Main", str(harness.get("single_canonical_writer")))
+            lanes = harness.get("lane_contracts", [])
+            a.check("loopr2.harness.lanes", len(lanes) == 3, f"lanes={len(lanes)}")
+            scopes = [tuple(sorted(lane.get("write_scope", []))) for lane in lanes]
+            a.check("loopr2.harness.disjoint", len(scopes) == len(set(scopes)) and all(scopes), "duplicate/empty lane write scope")
+        except Exception as exc:
+            a.fail("loopr2.harness.parse", str(exc))
+    if (control / "jit-routing.json").is_file():
+        try:
+            jit = json.loads((control / "jit-routing.json").read_text(encoding="utf-8"))
+            caps = jit.get("capabilities", [])
+            allowed = {"INVOKED", "NOT_TRIGGERED", "BLOCKED", "SKIPPED_BY_POLICY"}
+            a.check("loopr2.jit.caps", bool(caps), "empty capability list")
+            a.check(
+                "loopr2.jit.fields",
+                all(c.get("status") in allowed and c.get("owner") and c.get("evidence") and c.get("trigger") for c in caps),
+                "invalid JIT capability status/owner/evidence",
+            )
+            a.check("loopr2.jit.invoked", any(c.get("status") == "INVOKED" for c in caps), "no invoked capability")
+        except Exception as exc:
+            a.fail("loopr2.jit.parse", str(exc))
+
+    r2 = root / "AMBP" / "r2"
+    for name in (
+        "ACCEPTANCE-RECONCILIATION.md", "RESIDUAL-HOLDS.md", "INDEPENDENT-REVIEW.md",
+        "TOOLCHAIN-DELTA.md", "SOURCE-REVERSE-SUPPLEMENT.md",
+        "REGRESSION-REPORT.md", "SELF-CHECK-REPORT.md",
+        "requirements-status.tsv", "hard-gates-status.tsv", "pg-status.tsv",
+        "trc-ledger.json", "plugin-mount-manifest.json", "workflow-execution-status.tsv",
+    ):
+        p = r2 / name
+        a.check(f"loopr2.r2.{name}.exists", p.is_file() and p.stat().st_size > 80, str(p))
+
+    def check_status_table(name: str, expected_count: int, allow_status: set[str], pg: bool = False) -> None:
+        p = r2 / name
+        if not p.is_file():
+            return
+        try:
+            rows = tsv(p)
+        except Exception as exc:
+            a.fail(f"loopr2.{name}.parse", str(exc))
+            return
+        a.check(f"loopr2.{name}.count", len(rows) == expected_count, f"count={len(rows)}")
+        a.check(
+            f"loopr2.{name}.fields",
+            all(r.get("id") and r.get("evidence") and r.get("gap") for r in rows),
+            "empty id/evidence/gap",
+        )
+        statuses = {r.get("status", "") for r in rows}
+        if pg:
+            a.check(
+                f"loopr2.{name}.unconsumed",
+                statuses == {"NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY"},
+                f"statuses={sorted(statuses)}",
+            )
+        else:
+            a.check(f"loopr2.{name}.statuses", statuses.issubset(allow_status), f"statuses={sorted(statuses)}")
+            a.check(f"loopr2.{name}.no_bare_pass", "PASS" not in statuses, "bare PASS forbidden")
+
+    check_status_table("requirements-status.tsv", 35, {"PASS_LOCAL", "PARTIAL", "FAIL", "NOT_VERIFIED"})
+    check_status_table("hard-gates-status.tsv", 15, {"PASS_LOCAL", "PARTIAL", "FAIL", "NOT_VERIFIED"})
+    check_status_table("pg-status.tsv", 60, set(), pg=True)
+
+    reconciliation = r2 / "ACCEPTANCE-RECONCILIATION.md"
+    if reconciliation.is_file():
+        text = reconciliation.read_text(encoding="utf-8")
+        for token in ("TEST_ENV_ONLY", "STRUCTURAL_PASS_ONLY", "host_authenticity_verified=false", "NOT_CONSUMED"):
+            a.check(f"loopr2.reconciliation.token.{token}", token in text, "missing claim-boundary token")
+
+    for rel in (
+        "docs/GDD.md", "docs/ART-DIRECTION.md", "sbom.json",
+        "THIRD_PARTY_NOTICES.md", "ASSET-MANIFEST.json", "evidence/oracle-freeze.json",
+    ):
+        p = root / rel
+        a.check(f"loopr2.deliverable.{rel}.exists", p.is_file() and p.stat().st_size > 80, str(p))
+    freeze = root / "evidence" / "oracle-freeze.json"
+    if freeze.is_file():
+        try:
+            obj = json.loads(freeze.read_text(encoding="utf-8"))
+            a.check("loopr2.oracle_freeze.truthful", obj.get("status") == "NOT_FROZEN", str(obj.get("status")))
+        except Exception as exc:
+            a.fail("loopr2.oracle_freeze.parse", str(exc))
+
+    games_dir = root / "src" / "games"
+    if games_dir.is_dir():
+        for p in sorted(games_dir.rglob("*.ts")):
+            a.check(
+                f"loopr2.determinism.{p.relative_to(root).as_posix()}",
+                "Math.random" not in p.read_text(encoding="utf-8", errors="ignore"),
+                "Math.random found in game-world source",
+            )
+
+    tools_path = root / "AMBP" / "acceptance" / "toolchain-coverage.tsv"
+    if tools_path.is_file():
+        tools = tsv(tools_path)
+        a.check("loopr2.tools.count", len(tools) >= 60, f"count={len(tools)}")
+        names = " | ".join(r.get("name", "") for r in tools).lower()
+        for extra in ("effigy", "spiffy asset studio", "assetfurnace", "dream loop", "optuna", "pymoo", "threejs-generator", "procedural texture lab", "poly haven", "godot gut"):
+            a.check(f"loopr2.tools.extra.{extra.replace(' ', '_')}", extra in names, "missing EXTRA tool disposition")
+
+
 def verify(root: Path) -> dict:
     a = Audit()
     root = root.resolve()
@@ -442,6 +557,7 @@ def verify(root: Path) -> dict:
     validate_governance(a, root)
     validate_sources(a, root)
     validate_docs_and_contracts(a, root)
+    validate_loop_r2(a, root)
     return {
         "schema_version": 1,
         "verdict": "STRUCTURAL_PASS_ONLY" if not a.errors else "FAIL_CLOSED",

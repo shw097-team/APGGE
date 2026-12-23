@@ -1,20 +1,35 @@
-# HANDOFF — APGGE 0.1.0 to a Fresh Session
+# HANDOFF — APGGE 0.1.0 + R2 Audit to a Fresh Session
 
 ## Start here
 
 1. Open `C:\Projects\Agent_Workspace\APGGE_Workspace`.
-2. Read `AGENTS.md`, `README.md`, `RELEASE-v0.1.0.md`, `CLOSEOUT.md`, then
-   `docs/IMPLEMENTATION-REPORT.md`.
+2. Read `README.md`, `AMBP/r2/ACCEPTANCE-RECONCILIATION.md`,
+   `AMBP/r2/RESIDUAL-HOLDS.md`, `docs/IMPLEMENTATION-REPORT.md` and
+   `AMBP/r2/SELF-CHECK-REPORT.md`.
 3. Check repository state:
 
 ```powershell
 git fetch --all --tags
 git status --short --branch
-git log --oneline --decorate -5
+git log --oneline --decorate -8
 ```
 
-Expected canonical branch: `main`; release tag: `v0.1.0`; repository:
+Canonical branch: `main`; immutable release tag: `v0.1.0`; repository:
 `https://github.com/shw097-team/APGGE`.
+
+## Current truth
+
+- APGGE 0.1.0 is a buildable, playable **Three.js reference slice** with three
+  original web prototypes, not a full-scope AMBP implementation.
+- Owner-authorized product release: `MAIN_PRIMARY_RELEASED_V0_1_0`, tag
+  `v0.1.0`. This is not formal AES Mission acceptance, J5 or host attestation.
+- Benchmark B (Godot legacy Windforge remake) and Benchmark C (externally
+  sealed unseen holdout) are **not** satisfied by the two extra web prototypes.
+- The 60 PG catalog is deterministic numeric calculators and is **not consumed**
+  by game runtime; PG status remains `NOT_CONSUMED`.
+- Owner license, formal rights/OSV/REUSE, frozen Target/Golden art, calibrated
+  blind visual review, physical target-GPU 60 FPS, external provider
+  qualification and AES FSAR/Mission Gate remain open holds.
 
 ## Reproduce / verify
 
@@ -23,59 +38,51 @@ npm ci
 npm run build
 npm run test:unit
 npm run test:e2e
+python -B scripts\build_r2_status.py
+python -B scripts\generate_sbom.py
+python -B scripts\verify_rights.py
+python -B scripts\verify_claims.py
+python -B scripts\verify_ambp.py --root . --out evidence\loop\r2\verify-raw.json
+python -B scripts\test_mutations.py --root . --out evidence\loop\r2\destructive-gap-tests.json
+python -B scripts\secret_scan.py --root . --out evidence\loop\r2\secret-scan.json
 python -B scripts\package_apgge.py
-python -B scripts\verify_ambp.py --root . --out evidence\loop\verify-raw.json
-python -B scripts\test_mutations.py --root . --out AMBP\r1\DESTRUCTIVE-GAP-TESTS.json
-python -B scripts\secret_scan.py --root . --out evidence\secret-scan.json
 python -B scripts\build_manifest.py --root . --out DELIVERY-MANIFEST.json
 python -B scripts\build_manifest.py --root . --out DELIVERY-MANIFEST.json --verify
 ```
 
-Chrome path can be overridden with `CHROME_PATH`; on this workstation the
-default detected path is `C:\Program Files\Google\Chrome\Application\chrome.exe`.
-The E2E script launches Vite preview on `127.0.0.1:4173` and writes fresh
-`evidence/implementation/qa-report.json` and screenshots.
+Chrome path can be overridden with `CHROME_PATH`; local default is
+`C:\Program Files\Google\Chrome\Application\chrome.exe`.
 
-Play locally with `npm run preview`, then open
-`http://127.0.0.1:4173/`.
-
-## Authority and ownership
-
-- Owner: user; single canonical writer for future sessions must remain Main.
-- Engineering control plane: AES 0.11.0 / AMBP 2026.12.22-r12.
-- APGGE product code is a thin game-domain layer; do not introduce a second
-  scheduler, task store, mission state machine or fourth runtime.
-- Credentials are read only into process memory/environment. Never commit,
-  print, pass in argv, or include them in logs/manifests.
-- Local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; no formal J5 or
-  host attestation has been claimed.
-
-## Current delivery / evidence map
+## Evidence map
 
 | Item | Path |
 |---|---|
-| Product entry | `index.html`, `breakwater.html`, `windforge.html`, `holdout.html` |
+| Playable prototypes | `index.html`, `breakwater.html`, `windforge.html`, `holdout.html` |
 | Product source | `src/engine/`, `src/games/`, `src/ui/`, `src/main-menu.ts` |
 | Unit tests | `tests/unit/` |
 | Chrome E2E | `tests/qa/e2e.mjs` |
 | QA report + screenshots | `evidence/implementation/` |
+| R2 control pack | `orchestration/loop-r2/` |
+| R2 independent lanes | `workstreams/loop-r2/A6..A8` |
+| R2 reconciliation/status | `AMBP/r2/` |
+| R2 raw evidence | `evidence/loop/r2/` |
+| R2 SBOM/notices/assets | `sbom.json`, `THIRD_PARTY_NOTICES.md`, `ASSET-MANIFEST.json` |
+| R2 GDD/art direction | `docs/GDD.md`, `docs/ART-DIRECTION.md` |
 | Release/promotion record | `RELEASE-v0.1.0.md`, `evidence/release/v0.1.0/` |
-| AMBP design/contract | `AMBP/` and `docs/IMPLEMENTATION-REPORT.md` |
-| Packages/checksums | `deliverables/` |
-| Raw non-canonical research | `workstreams/README.md` + A1–A5 drafts |
 | Final manifest | `DELIVERY-MANIFEST.json` |
 
-## Open follow-ups
+## Authority and ownership
 
-See `CLOSEOUT.md` §5. In priority order: Owner license choice; physical GPU
-performance measurement; optional Godot legacy profile; optional external
-provider qualifications; optional external independent evaluation/J5.
-Do not fabricate any of these or downgrade the AMBP gates to claim them.
+- Owner: user; single Main canonical writer for future sessions.
+- Engineering control plane: AES 0.11.0 / AMBP 2026.12.22-r12.
+- CKRS live binding verified with pinned 0.6.0; 0.7.0 is also present in cache
+  but not selected/bound.
+- Credentials are read into process memory/environment only; never commit,
+  print, pass in argv, or include in logs/manifests.
+- Local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; no formal J5 or
+  host attestation is claimed.
 
-## Rollback / recovery
+## Open holds
 
-If a future change breaks `main`, revert to the release commit by checking out
-tag `v0.1.0` or reverting the offending commit; the release ZIPs remain in
-`deliverables/` and on the GitHub Release. Re-run `npm run test:unit`,
-`npm run test:e2e`, `scripts/verify_ambp.py`, secret scan and manifest verify
-before claiming recovery.
+Read `AMBP/r2/RESIDUAL-HOLDS.md` before planning any follow-up. Do not relabel
+open holds as PASS and do not move or overwrite tag `v0.1.0`.

@@ -159,7 +159,7 @@ async function run() {
     await waitReady(page);
     const menu = await getState(page);
     assert(menu.games.length === 3, "menu exposes three games");
-    assert(menu.recipes === 60, "menu exposes 60 executable PG recipes");
+    assert(menu.recipes === 60 && menu.recipeStatus === "NOT_CONSUMED", "menu exposes 60 PG recipe calculators with unconsumed status");
     assert((await page.locator(".menu-card").count()) === 3, "menu renders three cards");
     await screenshot(page, "01-menu.png");
 
@@ -171,6 +171,22 @@ async function run() {
     await waitReady(page);
     assert((await page.evaluate(() => window.__APGGE__.id)) === "breakwater", "breakwater entry active");
     await screenshot(page, "02-breakwater-initial.png");
+
+    await page.click('[data-hud="mute"]');
+    const muted = await page.evaluate(() => ({
+      pressed: document.querySelector('[data-hud="mute"]')?.getAttribute("aria-pressed"),
+      toast: document.querySelector('[data-hud="toast"]')?.textContent
+    }));
+    await page.click('[data-hud="mute"]');
+    const unmuted = await page.evaluate(() => ({
+      pressed: document.querySelector('[data-hud="mute"]')?.getAttribute("aria-pressed"),
+      toast: document.querySelector('[data-hud="toast"]')?.textContent
+    }));
+    assert(
+      muted.pressed === "true" && muted.toast === "AUDIO MUTED" &&
+      unmuted.pressed === "false" && unmuted.toast === "AUDIO ONLINE",
+      "Breakwater mute button toggles audio state and aria-pressed"
+    );
 
     const startPos = await page.evaluate(() => window.__APGGE__.debug.position());
     await page.keyboard.down("w");
@@ -193,10 +209,36 @@ async function run() {
     const hazardState = await getState(page);
     assert(hazardState.stability < 100, "Breakwater hazard damages stability through live update loop");
 
+    // Collect the third cell first so save/load must preserve exact cell identity, not an order-based guess.
+    await page.evaluate(() => window.__APGGE__.debug.teleport(0, 10));
+    await page.keyboard.press("e");
+    await page.waitForFunction(() => window.__APGGE__.getState().cells === 1, null, { timeout: 5000 });
+    await page.click('[data-hud="save"]');
+    await page.click('[data-hud="restart"]');
+    await page.waitForTimeout(150);
+    const afterHudRestart = await getState(page);
+    assert(afterHudRestart.cells === 0, "Breakwater HUD restart resets a mid-run checkpoint");
+    await page.click('[data-hud="load"]');
+    await page.waitForTimeout(150);
+    const loadedCellState = await page.evaluate(() => ({
+      state: window.__APGGE__.getState(),
+      visuals: window.__APGGE__.debug.cellVisuals()
+    }));
+    assert(
+      loadedCellState.state.cells === 1 &&
+      loadedCellState.visuals[2] === false &&
+      loadedCellState.visuals[0] === true &&
+      loadedCellState.visuals[1] === true,
+      "Breakwater HUD load preserves exact collected-cell visuals"
+    );
+    await page.click('[data-hud="restart"]');
+    await page.waitForTimeout(150);
+
     await page.evaluate(() => window.__APGGE__.debug.teleport(-12, 6));
-    await page.evaluate(() => window.__APGGE__.debug.interact());
+    await page.keyboard.press("e");
+    await page.waitForFunction(() => window.__APGGE__.getState().cells === 1, null, { timeout: 5000 });
     let bw = await getState(page);
-    assert(bw.cells === 1, "Breakwater collects first energy cell");
+    assert(bw.cells === 1, "Breakwater real E key collects first energy cell");
 
     await page.evaluate(() => document.querySelector('[data-hud="save"]').click());
     const savedBw = await getState(page);
@@ -208,30 +250,43 @@ async function run() {
     assert(bw.cells === savedBw.cells && bw.stability === savedBw.stability, "Breakwater HUD save/load restores checkpoint");
 
     await page.evaluate(() => window.__APGGE__.debug.teleport(-8, -5));
-    await page.evaluate(() => window.__APGGE__.debug.interact());
+    await page.keyboard.press("e");
+    await page.waitForFunction(() => window.__APGGE__.getState().breakers[0] === true, null, { timeout: 5000 });
     await page.evaluate(() => window.__APGGE__.debug.teleport(12, 5));
-    await page.evaluate(() => window.__APGGE__.debug.interact());
+    await page.keyboard.press("e");
+    await page.waitForFunction(() => window.__APGGE__.getState().cells === 1, null, { timeout: 5000 });
     await page.evaluate(() => window.__APGGE__.debug.teleport(8, -6));
-    await page.evaluate(() => window.__APGGE__.debug.interact());
+    await page.keyboard.press("e");
+    await page.waitForFunction(() => window.__APGGE__.getState().breakers[1] === true, null, { timeout: 5000 });
     bw = await getState(page);
     assert(bw.breakers[0] && bw.breakers[1] && !bw.breakers[2], "Breakwater repairs two grid breakers");
     await page.waitForTimeout(300);
     await screenshot(page, "03-breakwater-mid.png");
 
     await page.evaluate(() => window.__APGGE__.debug.teleport(0, 10));
-    await page.evaluate(() => window.__APGGE__.debug.interact());
+    await page.keyboard.press("e");
+    await page.waitForFunction(() => window.__APGGE__.getState().cells === 1, null, { timeout: 5000 });
     await page.evaluate(() => window.__APGGE__.debug.teleport(0, -12));
-    await page.evaluate(() => window.__APGGE__.debug.interact());
+    await page.keyboard.press("e");
+    await page.waitForFunction(() => window.__APGGE__.getState().breakers[2] === true, null, { timeout: 5000 });
     await page.evaluate(() => window.__APGGE__.debug.teleport(0, -18));
-    await page.evaluate(() => window.__APGGE__.debug.interact());
+    await page.keyboard.press("e");
+    await page.waitForFunction(() => window.__APGGE__.getState().status === "won", null, { timeout: 5000 });
     await page.waitForTimeout(300);
     bw = await getState(page);
-    assert(bw.status === "won", "Breakwater reaches won state through real interactions");
+    assert(bw.status === "won", "Breakwater reaches won state through real E-key interactions");
     assert(bw.gateOpen === true && bw.breakers.every(Boolean), "Breakwater all breakers repaired and gate opened");
     await screenshot(page, "04-breakwater-win.png");
     const bwMetrics = await getMetrics(page);
     assert(bwMetrics.triangles > 500 && bwMetrics.calls > 5 && bwMetrics.frames > 5, "Breakwater renders real Three.js geometry");
     report.games.breakwater = { state: bw, metrics: bwMetrics };
+    await page.click('[data-end="restart"]');
+    await page.waitForTimeout(180);
+    const bwReplay = await getState(page);
+    assert(
+      bwReplay.status === "playing" && bwReplay.cells === 0 && bwReplay.breakers.every((value) => value === false),
+      "Breakwater PLAY AGAIN button resets the completed run"
+    );
 
     // ---------- Windforge Ember Line ----------
     await page.goto("http://127.0.0.1:4173/windforge.html", { waitUntil: "networkidle" });
@@ -264,24 +319,30 @@ async function run() {
       if (active.length > 0) {
         if (wf.energy > 0) {
           const target = active[0];
-          wf = await page.evaluate(({ x, z }) => {
-            const api = window.__APGGE__;
-            api.debug.teleport(x, z);
-            return api.debug.pulse();
-          }, { x: target.x, z: target.z });
+          await page.evaluate(({ x, z }) => window.__APGGE__.debug.teleport(x, z), {
+            x: target.x,
+            z: target.z
+          });
+          await page.keyboard.press("f");
+          await page.waitForTimeout(90);
+          wf = await getState(page);
         } else if (uncollected) {
-          wf = await page.evaluate(({ x, z }) => {
-            const api = window.__APGGE__;
-            api.debug.teleport(x, z);
-            return api.debug.collect();
-          }, { x: uncollected.x, z: uncollected.z });
+          await page.evaluate(({ x, z }) => window.__APGGE__.debug.teleport(x, z), {
+            x: uncollected.x,
+            z: uncollected.z
+          });
+          await page.keyboard.press("e");
+          await page.waitForTimeout(90);
+          wf = await getState(page);
         }
       } else if (uncollected) {
-        wf = await page.evaluate(({ x, z }) => {
-          const api = window.__APGGE__;
-          api.debug.teleport(x, z);
-          return api.debug.collect();
-        }, { x: uncollected.x, z: uncollected.z });
+        await page.evaluate(({ x, z }) => window.__APGGE__.debug.teleport(x, z), {
+          x: uncollected.x,
+          z: uncollected.z
+        });
+        await page.keyboard.press("e");
+        await page.waitForTimeout(90);
+        wf = await getState(page);
       }
       if (wf.wavesCleared === 2 && wf.status === "playing" && !report.games._wfMidShot) {
         // captured on first pass after two waves
@@ -302,6 +363,13 @@ async function run() {
     const wfMetrics = await getMetrics(page);
     assert(wfMetrics.triangles > 500 && wfMetrics.calls > 5 && wfMetrics.frames > 5, "Windforge renders real Three.js geometry");
     report.games.windforge = { state: wf, metrics: wfMetrics };
+    await page.click('[data-end="restart"]');
+    await page.waitForTimeout(180);
+    const wfReplay = await getState(page);
+    assert(
+      wfReplay.status === "playing" && wfReplay.energy === 0 && wfReplay.wavesCleared === 0,
+      "Windforge PLAY AGAIN button resets the completed run"
+    );
 
     // ---------- Signal Vault Holdout ----------
     await page.goto("http://127.0.0.1:4173/holdout.html", { waitUntil: "networkidle" });
@@ -328,37 +396,48 @@ async function run() {
     ho = await page.evaluate(({ x, y }) => window.__APGGE__.debug.move(x, y), far);
     assert(ho.player.x === beforeIllegal.player.x && ho.player.y === beforeIllegal.player.y, "Signal Vault rejects non-adjacent move");
 
-    // One real adjacent move.
+    const directionKey = (from, to) => {
+      if (to.x - from.x === 1) return "ArrowRight";
+      if (to.x - from.x === -1) return "ArrowLeft";
+      if (to.y - from.y === 1) return "ArrowDown";
+      return "ArrowUp";
+    };
+    const pressHoldoutKey = async (key) => {
+      await page.keyboard.press(key);
+      await page.waitForTimeout(90);
+      return getState(page);
+    };
+
+    // One real adjacent move through the keyboard input path.
     let adjacent;
+    let adjacentKey = null;
     for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
       const nx = ho.player.x + dx;
       const ny = ho.player.y + dy;
       if (nx >= 0 && nx < 5 && ny >= 0 && ny < 5 && !ho.enemies.some((e) => e.active && e.x === nx && e.y === ny)) {
         adjacent = { x: nx, y: ny };
+        adjacentKey = dx === 1 ? "ArrowRight" : dx === -1 ? "ArrowLeft" : dy === 1 ? "ArrowDown" : "ArrowUp";
         break;
       }
     }
     const apBefore = ho.actionPoints;
-    ho = await page.evaluate(({ x, y }) => window.__APGGE__.debug.move(x, y), adjacent);
-    assert(ho.actionPoints === apBefore - 1 && ho.player.x === adjacent.x && ho.player.y === adjacent.y, "Signal Vault adjacent move spends one AP");
+    ho = await pressHoldoutKey(adjacentKey);
+    assert(ho.actionPoints === apBefore - 1 && ho.player.x === adjacent.x && ho.player.y === adjacent.y, "Signal Vault real arrow key moves adjacent and spends one AP");
 
     const hoStart = Date.now();
     while (ho.status === "playing" && Date.now() - hoStart < 30000) {
       if (ho.actionPoints <= 0) {
-        ho = await page.evaluate(() => window.__APGGE__.debug.endTurn());
-        await page.waitForTimeout(80);
+        ho = await pressHoldoutKey("Enter");
         continue;
       }
       const hereRelay = ho.relays.find((r) => !r.captured && r.x === ho.player.x && r.y === ho.player.y);
       if (hereRelay) {
-        ho = await page.evaluate(() => window.__APGGE__.debug.capture());
-        await page.waitForTimeout(80);
+        ho = await pressHoldoutKey("e");
         continue;
       }
       const adjEnemy = ho.enemies.find((e) => e.active && Math.abs(e.x - ho.player.x) + Math.abs(e.y - ho.player.y) === 1);
       if (adjEnemy) {
-        ho = await page.evaluate(({ x, y }) => window.__APGGE__.debug.move(x, y), { x: adjEnemy.x, y: adjEnemy.y });
-        await page.waitForTimeout(80);
+        ho = await pressHoldoutKey(directionKey(ho.player, adjEnemy));
         continue;
       }
       const targets = ho.relays.filter((r) => !r.captured);
@@ -376,14 +455,13 @@ async function run() {
       );
       if (step) {
         const before = ho.player;
-        ho = await page.evaluate(({ x, y }) => window.__APGGE__.debug.move(x, y), step);
+        ho = await pressHoldoutKey(directionKey(before, step));
         if (ho.player.x === before.x && ho.player.y === before.y) {
-          ho = await page.evaluate(() => window.__APGGE__.debug.endTurn());
+          ho = await pressHoldoutKey("Enter");
         }
       } else {
-        ho = await page.evaluate(() => window.__APGGE__.debug.endTurn());
+        ho = await pressHoldoutKey("Enter");
       }
-      await page.waitForTimeout(80);
     }
     await page.waitForTimeout(250);
     assert(ho.status === "won", `Signal Vault captures three relays (status=${ho.status}, relays=${ho.relays.filter((r) => r.captured).length}/3)`);
@@ -391,6 +469,13 @@ async function run() {
     const hoMetrics = await getMetrics(page);
     assert(hoMetrics.triangles > 500 && hoMetrics.calls > 5 && hoMetrics.frames > 5, "Signal Vault renders real Three.js geometry");
     report.games.holdout = { state: ho, metrics: hoMetrics };
+    await page.click('[data-end="restart"]');
+    await page.waitForTimeout(180);
+    const hoReplay = await getState(page);
+    assert(
+      hoReplay.status === "playing" && hoReplay.turn === 1 && hoReplay.relays.every((relay) => relay.captured === false),
+      "Signal Vault PLAY AGAIN button resets the completed run"
+    );
 
     assert(report.page_errors.length === 0, "no uncaught page errors across all games");
     assert(report.console_errors.length === 0, "no browser console errors across all games");

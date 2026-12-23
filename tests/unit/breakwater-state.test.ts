@@ -57,4 +57,26 @@ describe("Breakwater Protocol state machine", () => {
     expect(reset.cells).toBe(0);
     expect(reset.stability).toBe(100);
   });
+
+  it("rejects semantically invalid save payloads fail-closed", () => {
+    const valid = JSON.parse(serializeBreakwater(createBreakwaterState(9)));
+    const malformed = [
+      { ...valid, cells: -1 },
+      { ...valid, cells: 4 },
+      { ...valid, cells: 1.5 },
+      { ...valid, stability: 101 },
+      { ...valid, stability: -1 },
+      { ...valid, timeRemaining: -1 },
+      { ...valid, score: -1 },
+      { ...valid, steps: -1 },
+      { ...valid, seed: null },
+      { ...valid, gateOpen: true, breakers: [true, false, false] },
+      { ...valid, status: "won", gateOpen: false, breakers: [false, false, false] },
+      { ...valid, status: "playing", stability: 0 },
+      { ...valid, status: "lost", stability: 100, timeRemaining: 100 }
+    ];
+    for (const payload of malformed) {
+      expect(() => deserializeBreakwater(JSON.stringify(payload))).toThrow();
+    }
+  });
 });

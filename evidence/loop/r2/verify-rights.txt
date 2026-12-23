@@ -1,0 +1,1 @@
+{"schema_version": 1, "verdict": "LOCAL_STRUCTURAL_PASS_WITH_LICENSE_HOLD", "errors": [], "claim_boundary": "Not a legal opinion, OSV scan, REUSE audit, or HG07 formal pass."}
