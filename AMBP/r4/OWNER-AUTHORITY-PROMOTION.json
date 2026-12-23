@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "mission_id": "APGGE",
+  "canonical_revision": "2026.12.23-r4-apgge-ambp",
+  "base_bundle_digest": "dbaaca94bb25715f06743ec4b27a254375dc3eab26deb426e9d367610dedc5f0",
+  "compiled_bundle_digest": "21b88a52bdb0e6b6fa5217da630849f2c36403fbeaf70045f7e34a55bb49d882",
+  "compiled_content_digest": "d044bcb6d59f285ef8b65c2af25097970217b7370b8eaec9d924e97447f43d32",
+  "status": "MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION",
+  "owner": "user",
+  "canonical_writer": "Main",
+  "scope_state": "OPEN",
+  "owner_authorization_ref": "User current task 2026-12-23: pre-authorized promotion of the audited/repaired new AMBP to main + executable construction; recorded in orchestration/loop-r4/GOAL-CARD.json and AMBP/sources.json turns U-03/U-06",
+  "claim_boundary": "Promotes the AMBP construction contract only. Not game product acceptance, not AES Mission acceptance, not host attestation, not permission to move v0.1.0/v0.1.1 tags or publish a product release.",
+  "product_release_authorized": false,
+  "formal_mission_acceptance": false,
+  "host_attestation": false,
+  "release_tags_moved": false,
+  "full_scope_finality_required": true,
+  "staged_execution_only": true,
+  "promotion_conditions": [
+    "R4 generator rebuild parity passes with zero changed files",
+    "pa-ases compile and bundle-info validate the R4 bundle",
+    "verify_ambp.py returns STRUCTURAL_PASS_ONLY with zero errors",
+    "R4 extended destructive mutation suite rejects every mutation",
+    "claims/rights/secret scans and product regression pass with truthful boundaries",
+    "fresh remote readback matches exact commit where published"
+  ],
+  "self_check_digest": "0e6bad192e14700cf29ef3b51efe35394cda43d3b0cda32bf395162e709d40a6",
+  "self_check_record": "evidence/loop/r4/self-check-summary.json"
+}

@@ -24,3 +24,9 @@
 - The only authoritative accept state would be an authentic AES r12 full-scope
   Mission receipt. No such receipt is created by these files or by the local
   structural verifier.
+
+- `loop-r4/` is the current full-scope AMBP upgrade control pack. It records
+  R4 requirements/stage convergence, verifier/mutation upgrade, compile and
+  promotion evidence; A1/A2/A3 are read-only design lanes under
+  `workstreams/loop-r4/`. Earlier packs are historical provenance.
+

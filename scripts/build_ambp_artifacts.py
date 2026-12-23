@@ -103,6 +103,14 @@ REQS = [
     req("REQ-APGGE-033", "Reverse source audit maps every Owner intent/decision to requirements/cases and records locale, SHA-256, conflicts, rejected proposals and unresolved external claims.", ["I14","I16"], ["HG01","HG14"], ["WP02","WP21"], [], "research"),
     req("REQ-APGGE-034", "Full-scope non-shrinking final construction: staged execution is allowed, but all 24 WPs, dependency splits, applicable PG capabilities, A/B/C works, and hard gates remain mandatory for final acceptance; optional/deferred cannot silently remove core scope.", ["I01","I05","I12"], ["HG01","HG14","HG15"], [f"WP{i:02d}" for i in range(24)], [f"PG{i:02d}" for i in range(1,61)], "governance"),
     req("REQ-APGGE-035", "Delivery pack contains playable build, complete source, recipes, provenance, GDD/art direction, controls/user guide, quality evidence, reproduction instructions and LKG.", ["I01","I12"], ["HG02","HG06","HG07","HG14","HG15"], ["WP17","WP18","WP20","WP21","WP22","WP23"], []),
+    req("REQ-APGGE-036", "Canonical engineering truth MUST resolve from actual probes: AES/CKRS/compiler/profile/pin/manifest/generator/status projections remain mutually consistent; no document may claim unbound, bound, installed, qualified or reproducible contrary to observed state; an isolated rebuild MUST reproduce canonical AMBP tables without regression.", ["I06","I14","I16"], ["HG14"], ["WP00","WP02","WP21"], [], "governance"),
+    req("REQ-APGGE-037", "Evidence integrity MUST bind every material receipt to commit, run or local run id, command, input digest and output digest; text manifests MUST normalize LF/CRLF consistently and verify the committed manifest in CI; remote readback MUST cover the exact main, tag, release, CI and protection state rather than a stale commit.", ["I12","I14","I16"], ["HG14"], ["WP02","WP21","WP22"], [], "governance"),
+    req("REQ-APGGE-038", "All documentation, launcher, HUD, labels and build metadata MUST agree on scope: prototypes cannot be labelled Benchmark B/C or formal acceptance when they are not; claims lint MUST scan runtime UI strings and reject contradictions before acceptance.", ["I01","I14","I16"], ["HG01","HG14"], ["WP01","WP21"], [], "claims"),
+    req("REQ-APGGE-039", "Every game state deserializer MUST enforce complete semantic invariants and reject invalid payloads with load=false without mutating state or visuals; documented controls, focus/blur, HUD mute/aria/toast/restart and replay MUST be tested; deterministic replay MUST use fixed-step simulation and unified seeded streams.", ["I09","I11","I14"], ["HG02","HG03","HG04","HG11","HG13"], ["WP04","WP09","WP10","WP11","WP21"], [], "functional"),
+    req("REQ-APGGE-040", "Runtime lifecycle and visual correctness MUST be verified: essential functional lights survive software fallback or priority budgeting, camera aspect updates on resize, materials/textures/geometries are cached and disposed, resource counts remain bounded, and mutating debug APIs are QA-only rather than exposed in production.", ["I03","I09","I13"], ["HG02","HG03","HG11","HG12"], ["WP04","WP07","WP10","WP13a"], ["PG58","PG60"], "performance"),
+    req("REQ-APGGE-041", "Parallel test isolation and security scanning MUST fail closed: mutation/test suites must use isolated temp roots or ignore mutation temp directories so concurrent runs cannot race or pollute canonical state; secret scanning must reject missing deny-file input, cover .env, extensionless, history and high-signal secret patterns, record coverage metadata and pass negative fixtures.", ["I14","I15","I16"], ["HG12","HG14"], ["WP12","WP21"], [], "security"),
+    req("REQ-APGGE-042", "Full-scope staged convergence MUST be explicit: M0-M5 and AC-STAGE-FINAL are sequencing gates only; any stage completion only unlocks the next stage or a labelled preview and SHALL NEVER satisfy final mission acceptance, public release or remove remaining WPs, applicable PG required/N-A triage, A/B/C benchmarks or HG01-HG15; AC-STAGE-FINAL requires the complete mandatory union.", ["I01","I05","I12"], ["HG01","HG14","HG15"], [f"WP{i:02d}" for i in range(24)] + ["WP08a","WP13a"], [f"PG{i:02d}" for i in range(1,61)], "governance"),
+    req("REQ-APGGE-043", "After Owner-authorized adversarial self-check, the new AMBP revision MAY be promoted to MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION; promotion MUST record the Owner authority, canonical revision, compiled bundle digest, active self-check and claim boundary, and SHALL NOT imply game product acceptance, AES Mission acceptance, host attestation or permission to move release tags.", ["I06","I12","I15"], ["HG14","HG15"], ["WP00","WP02","WP22","WP23"], [], "governance"),
 ]
 
 
@@ -137,6 +145,90 @@ HG_SHORT = {
     "HG15": "Formal AES FSAR/Mission binding",
 }
 
+
+
+R4_OBLIGATIONS = [
+    ("R3-F01", "BLOCKER", "Full blueprint scope not delivered; slice must not substitute full final evidence", "REQ-APGGE-034", "HG01,HG15", "WP00,WP02,WP22", "Full blueprint scope is enforced without slice substitution; closed only when all 24 WPs, dependency splits, applicable PG dispositions, A/B/C and HG01-HG15 have exact final evidence."),
+    ("R3-F02", "BLOCKER", "60 PG numeric calculators are unconsumed and required/N/A triage is absent", "REQ-APGGE-012", "HG05,HG08", "WP05,WP06,WP07,WP19", "All 60 PG coverage IDs have required or approved-N/A triage and every required ID has real recipe-to-asset-to-runtime consumption evidence."),
+    ("R3-F03", "BLOCKER", "Benchmark B authorized Godot remake absent and web prototype cannot substitute", "REQ-APGGE-009,REQ-APGGE-022", "HG03,HG13", "WP18", "Benchmark B preserves the authorized legacy gameplay/save baseline and passes old/new art review; a web prototype cannot substitute."),
+    ("R3-F04", "BLOCKER", "Benchmark C external sealed holdout absent", "REQ-APGGE-022", "HG01,HG15", "WP20,WP19", "Benchmark C is externally frozen before reveal, evaluated without leakage or retuning, and passes the same full HG harness."),
+    ("R3-F05", "BLOCKER", "Reference/Target/Golden and calibrated visual/semantic judge not frozen", "REQ-APGGE-014,REQ-APGGE-016,REQ-APGGE-017", "HG08,HG09,HG10", "WP08a,WP13,WP14,WP15", "Reference/Target/Golden are separated and frozen before candidates; calibrated blind semantic/visual review and severe-defect negatives pass."),
+    ("R3-F06", "BLOCKER", "External-First production providers not qualified and consumed", "REQ-APGGE-006,REQ-APGGE-007,REQ-APGGE-031", "HG06,HG07", "WP03,WP05,WP06", "Required external providers are named, pinned, probed, consumed, evidenced and roll-backable; candidates or selected-only are rejected."),
+    ("R3-F07", "BLOCKER", "Owner license, OSV, REUSE and asset/dependency rights unresolved", "REQ-APGGE-023", "HG07", "WP00,WP03,WP21,WP23", "Owner license, dependency/asset exact-set, OSV/REUSE and legal dispositions are complete; unknown rights remain quarantined."),
+    ("R3-F08", "BLOCKER", "Target GPU profile and performance evidence absent", "REQ-APGGE-019", "HG12", "WP13a,WP21", "Owner-aligned target GPU/browser profile passes p50/p95/p99, cold/hot load, memory and stability; SwiftShader is smoke-only."),
+    ("R3-F09", "BLOCKER", "Authentic AES FSAR/Mission/LKG acceptance absent", "REQ-APGGE-024", "HG14,HG15", "WP21,WP22", "Authentic AES FSAR, trusted-runner registration, same-digest Mission binding and tested LKG rollback exist."),
+    ("R3-F10", "HIGH", "Scalable procedural asset pipeline is missing", "REQ-APGGE-010,REQ-APGGE-011,REQ-APGGE-013", "HG05,HG06", "WP05,WP06,WP07,WP10", "Recipe/provider pipeline produces validated GLB/material bundles with UV/PBR/LOD/rig/animation/collision provenance and actual runtime consumption."),
+    ("R3-F11", "HIGH", "Benchmark A scale and full original journey not proven", "REQ-APGGE-002,REQ-APGGE-022", "HG02,HG03,HG05,HG10", "WP09,WP10,WP11,WP12,WP17", "Benchmark A delivers the frozen 10-20 minute industrial journey, content map, progression and visual gates without teleport."),
+    ("R3-F12", "HIGH", "E2E evidence is mixed teleport/proxy and lacks full journey/video", "REQ-APGGE-018", "HG02,HG03,HG04,HG05,HG11", "WP12,WP13,WP15,WP21", "Acceptance uses an unassisted real-input journey with trace/video, full documented control matrix and zero debug teleport or direct-state shortcuts."),
+    ("R3-F13", "HIGH", "Save deserialization semantic invariants incomplete", "REQ-APGGE-020", "HG03,HG13", "WP09,WP21", "All game state deserializers enforce complete semantic invariants; invalid corpus returns load=false and leaves state/visuals unchanged."),
+    ("R3-F14", "HIGH", "Runtime light budget, resize, lifecycle and debug gating defects", "REQ-APGGE-040", "HG02,HG03,HG11,HG12", "WP04,WP07,WP10,WP13a", "Essential lights survive software fallback, resize updates camera aspect, resources stay bounded, and production debug mutators are gated."),
+    ("R3-F15", "HIGH", "Runtime HUD still labels prototypes as Benchmark B/C", "REQ-APGGE-038", "HG01,HG14", "WP01,WP21", "Runtime HUD/menu/docs never mislabel prototypes as Benchmark B/C or formal acceptance; claims lint rejects runtime UI contradictions."),
+    ("R3-F16", "HIGH", "Compiler runtime/provenance and discovery refs drift", "REQ-APGGE-007,REQ-APGGE-033", "HG06,HG07,HG14", "WP00,WP02,WP21", "Compiler runtime/tree/argv and bundle source refs are bound and traceable; non-empty discovery refs and source-specific AC-T fixtures exist."),
+    ("R3-F17", "HIGH", "CI ruleset/protection/required checks/release immutability not enforced", "REQ-APGGE-025", "HG14", "WP21,WP22", "Ruleset, branch protection, required checks, expected app and release immutability are raw-readback verified; skipped/neutral/stale checks fail."),
+    ("R3-F18", "HIGH", "Documented rebuild generator regresses canonical truth", "REQ-APGGE-036", "HG14", "WP02,WP21", "Canonical generator reproduces 60-row tool table and R4 AMBP tables exactly in isolated rebuild; no regression to stale 50-row/0.7-only state."),
+    ("R3-F19", "HIGH", "CKRS profile default binding conflicts with declared product pin", "REQ-APGGE-036", "HG14", "WP00", "AES profile binding, product pin and docs truthfully record CKRS 0.6.0 explicit vs 0.7.0 default drift; no false unbound or consumed claim."),
+    ("R3-F20", "HIGH", "Status projections are hard-coded without provenance", "REQ-APGGE-037", "HG14", "WP02,WP21", "Status projections derive from auditable input records, cite evidence locators and keep unexecuted cases NOT_RUN; no hand-coded truth without provenance."),
+    ("R3-F21", "HIGH", "Remote readback stale or misbound to old commit", "REQ-APGGE-037", "HG14", "WP21,WP22", "Fresh remote readback binds exact main/tag/release/CI SHA and assets; stale receipt cannot close a newer commit."),
+    ("R3-F22", "MEDIUM", "Manifest CRLF/LF drift and receipts lack commit/run/input binding", "REQ-APGGE-037", "HG14", "WP21,WP22", "Manifest normalizes LF/CRLF text hashing consistently, verifies the committed manifest in CI, and core receipts bind commit/run/command/input digest."),
+    ("R3-F23", "MEDIUM", "AES doctor bundle digest is not bound to repo bundle", "REQ-APGGE-036", "HG14", "WP00,WP02", "AES doctor context records scope and repo-vs-profile bundle digests; it must not claim repo bundle binding without matching digest."),
+    ("R3-F24", "MEDIUM", "TRC ledger is a coarse summary rather than per-tool receipts", "REQ-APGGE-007", "HG07", "WP03,WP05,WP06", "TRC ledger is per-tool with pin/probe/command/exit/consume/rollback/quarantine evidence; merged summary-only NOT_CONSUMED is insufficient."),
+    ("R3-F25", "MEDIUM", "Controls, accessibility and deterministic replay gaps", "REQ-APGGE-039", "HG02,HG03,HG04,HG11", "WP04,WP09,WP10,WP11,WP21", "Documented controls, mute/aria/toast/blur and replay determinism pass; fixed-step/unified seed streams yield identical state trajectory."),
+    ("R3-F26", "MEDIUM", "Mutation suites race on repo-local temp directories", "REQ-APGGE-041", "HG14", "WP21", "Structural and product mutation suites use isolated temp roots and pass concurrently with no leftover workspace directories."),
+    ("R3-F27", "MEDIUM", "Secret scanner and test depth insufficient", "REQ-APGGE-041", "HG12,HG14", "WP12,WP21", "Secret scan fails closed on missing deny-file, covers .env/extensionless/history/high-signal secrets, records coverage and rejects fake-secret fixtures; deeper adapter/UI tests exist."),
+    ("R3-F28", "LOW-MEDIUM", "Historical control/hygiene drift and package/manifest exact-set gaps", "REQ-APGGE-036,REQ-APGGE-037", "HG12,HG14", "WP21,WP22,WP23", "Current vs historical controls are unambiguous, stale numeric claims fail lint, package/manifest exact-set is synchronized and bundle-size budget is tracked."),
+]
+
+STAGE_ROWS = [
+    ("M0", "Governance and preflight", "Owner AMBP R4 promotion plus toolchain readback", "WP00,WP01,WP02,WP03,WP08a", "AC-STAGE-M0", "governance-preflight,staged-plan", "playable-product,full-scope-acceptance,product-release", "M0 exit case PASS and no blocking CR remains", "true", "false", "NOT_RUN"),
+    ("M1", "Visual pilot and early stop-loss", "M0 exit case PASS", "WP04,WP05,WP06,WP07,WP13a", "AC-STAGE-M1", "visual-pilot-preview,early-stop-loss", "full-benchmark-A-acceptance,full-product-acceptance,product-release", "M1 exit case PASS and same Oracle repairs green", "true", "false", "NOT_RUN"),
+    ("M2", "Playable vertical slice", "M1 exit case PASS", "WP08,WP09,WP10,WP11", "AC-STAGE-M2", "vertical-slice-preview,gameplay-evidence", "benchmark-B/C-substitution,full-product-acceptance,product-release", "M2 exit case PASS and exact case update complete", "true", "false", "NOT_RUN"),
+    ("M3", "Quality assurance and EDL", "M2 exit case PASS", "WP12,WP13,WP14,WP15,WP16", "AC-STAGE-M3", "quality-evidence,edl-repair-candidate", "formal-mission-acceptance,product-release", "M3 exit case PASS and EDL rollback/reconcile evidence complete", "true", "false", "NOT_RUN"),
+    ("M4", "Three-benchmark products", "M3 exit case PASS", "WP17,WP18,WP19,WP20", "AC-STAGE-M4", "benchmark-A/B/C-candidate-evidence,cross-game-reuse-evidence", "full-product-release,formal-mission-acceptance-without-M5", "M4 exit case PASS; all three benchmarks still require M5 convergence", "true", "false", "NOT_RUN"),
+    ("M5", "Final regression, assurance and LKG", "M4 exit case PASS", "WP21,WP22,WP23", "AC-STAGE-M5", "full-scope-acceptance-candidate,lkg-rollback-evidence", "self-signed-mission-acceptance,release-without-owner-grant", "M5 exit case PASS and AC-STAGE-FINAL exact union complete", "true", "false", "NOT_RUN"),
+    ("FINAL", "Full-scope terminal convergence", "All M0-M5 exit cases PASS", "WP00,WP01,WP02,WP03,WP04,WP05,WP06,WP07,WP08,WP09,WP10,WP11,WP12,WP13,WP14,WP15,WP16,WP17,WP18,WP19,WP20,WP21,WP22,WP23,WP08a,WP13a", "AC-STAGE-FINAL", "full-scope-final-acceptance-if-all-exact-cases-pass,owner-release-decision", "claiming-slice-as-full,unverified-pass", "NONE_FULL_SCOPE_TERMINAL", "true", "false", "NOT_RUN"),
+]
+
+GATE_REINFORCEMENT = [
+    ("HG01", "AC-R3-F01,AC-R3-F15", "REQ-APGGE-036,REQ-APGGE-038", "Any omitted/contradicted intent, scope shrink or runtime claim mislabel blocks."),
+    ("HG02", "AC-R3-F11,AC-R3-F12,AC-R3-F14,AC-R3-F25", "REQ-APGGE-039,REQ-APGGE-040", "Launch/control/runtime lifecycle evidence with software/hardware boundary explicit."),
+    ("HG03", "AC-R3-F03,AC-R3-F11,AC-R3-F12,AC-R3-F13,AC-R3-F25", "REQ-APGGE-020,REQ-APGGE-039,REQ-APGGE-042", "Observed full journey only; teleport/direct-state/unsafe save cannot PASS."),
+    ("HG04", "AC-R3-F12,AC-R3-F25", "REQ-APGGE-039", "All documented controls/UI/blur/mute/restart must be exercised or formal HOLD."),
+    ("HG05", "AC-R3-F02,AC-R3-F10,AC-R3-F11,AC-R3-F12", "REQ-APGGE-010,REQ-APGGE-011,REQ-APGGE-012", "Every required asset/PG is loaded and consumed; preview only is rejected."),
+    ("HG06", "AC-R3-F06,AC-R3-F10,AC-R3-F16", "REQ-APGGE-007,REQ-APGGE-013,REQ-APGGE-036", "Rebuild provenance/compiler/refs must bind; hidden assets or drift rejected."),
+    ("HG07", "AC-R3-F06,AC-R3-F07,AC-R3-F16,AC-R3-F24", "REQ-APGGE-023,REQ-APGGE-041", "License/OSV/REUSE/asset exact-set and per-tool TRC evidence required."),
+    ("HG08", "AC-R3-F02,AC-R3-F05", "REQ-APGGE-014,REQ-APGGE-016,REQ-APGGE-017", "Blind semantic recognition and calibrated negative fixtures block placeholder pass."),
+    ("HG09", "AC-R3-F05", "REQ-APGGE-017", "Fixed-view/journey/multi-view severe visual defect evidence required."),
+    ("HG10", "AC-R3-F05,AC-R3-F11", "REQ-APGGE-014,REQ-APGGE-017", "Frozen Target/Golden and blind paired review required; self-golden rejected."),
+    ("HG11", "AC-R3-F12,AC-R3-F14,AC-R3-F25", "REQ-APGGE-039,REQ-APGGE-040", "Animation/audio/feedback synchronization must have trace/video/event evidence."),
+    ("HG12", "AC-R3-F08,AC-R3-F14,AC-R3-F27,AC-R3-F28", "REQ-APGGE-019,REQ-APGGE-040,REQ-APGGE-041", "Target GPU profile required; SwiftShader or budget warning cannot substitute."),
+    ("HG13", "AC-R3-F03,AC-R3-F13", "REQ-APGGE-020,REQ-APGGE-021,REQ-APGGE-039", "Legacy behavior/save/schema and new regression exact-set required."),
+    ("HG14", "AC-R3-F15,AC-R3-F16,AC-R3-F17,AC-R3-F18,AC-R3-F19,AC-R3-F20,AC-R3-F21,AC-R3-F22,AC-R3-F23,AC-R3-F26,AC-R3-F27,AC-R3-F28", "REQ-APGGE-036,REQ-APGGE-037,REQ-APGGE-041,REQ-APGGE-043", "Receipts bind exact SHA/run/input; manifest LF/CRLF stable; stale/forged rejected."),
+    ("HG15", "AC-R3-F01,AC-R3-F04,AC-R3-F09,AC-STAGE-FINAL", "REQ-APGGE-024,REQ-APGGE-042,REQ-APGGE-043", "Authentic AES FSAR/Mission binding plus full final stage required; promotion is not acceptance."),
+]
+
+RECEIPT_CONTRACTS = [
+    ("COMPILE_BUNDLE", "commit_sha,command,compiler_skill_version,compiler_runtime_version,source_sha256,bundle_digest,content_digest,scope_state,created_at", "canonical_json_sha256", "exact revision and bundle digest", "member tamper or digest mismatch must fail", "ACTIVE_CONTRACT"),
+    ("GATE_RUN", "commit_sha,run_id_or_local_id,command,exit_code,started_at,finished_at,input_digest,output_digest,runner,verdict", "sha256_of_raw_outputs", "exact commit and input digest", "stale/missing/skipped/exit nonzero must fail", "ACTIVE_CONTRACT"),
+    ("REMOTE_READBACK", "captured_at,remote_main_sha,local_head_before_readback,release_assets,workflow_runs,protected_state,rulesets,verdict", "sha256_of_decoded_api_bodies", "exact SHA and asset digest", "old commit receipt cannot close new commit", "ACTIVE_CONTRACT"),
+    ("DELIVERY_MANIFEST", "hash_policy,file_count,total_bytes,manifest_digest,files", "text_lf_binary_raw_sha256", "committed manifest verified on LF and CRLF checkout", "unlisted/missing/drift or count mismatch fails", "ACTIVE_CONTRACT"),
+    ("GENERATOR_PARITY", "canonical_files,rebuilt_files,changed_files,canonical_manifest_digest,rebuilt_manifest_digest,verdict", "sha256_of_canonical_and_rebuilt_sets", "zero changed files and exact digest", "any difference or missing file fails", "ACTIVE_CONTRACT"),
+    ("R4_PROMOTION", "owner_authorization_ref,canonical_revision,bundle_digest,self_check_digest,claim_boundary,status", "canonical_json_sha256", "current revision and verified bundle", "promotion cannot set product release or Mission accepted", "ACTIVE_CONTRACT"),
+]
+
+TRC_LEDGER = [
+    ("CTL-02", "AES 0.11.0 / AMBP 2026.12.22-r12", "aes_cli.py version; doctor --ckrs-root 0.6.0", "0", "evidence/loop/r4/aes-doctor-ckrs06.json", "prior local AES baseline; no second runtime", "none", "evidence/loop/r4/aes-version.json; evidence/loop/r4/aes-doctor-ckrs06.json", "LOCAL_READBACK_ONLY"),
+    ("CTL-03", "Blueprint Compiler 0.5.0 skill + pa-ases 0.1.0 runtime", "pa_ases --version; compile; bundle-info", "0", "AMBP/bundle/bundle.json", "retain prior bundle digest; no hand-edit", "skill/runtime version drift disclosed", "evidence/loop/r4/compiler-provenance.json; evidence/loop/r4/compile-raw.txt; evidence/loop/r4/bundle-info.txt", "LOCAL_COMPILE_ONLY"),
+    ("CTL-05", "AES-CKRS 0.6.0 explicit / 0.7.0 profile-default drift", "ckrs version 0.6.0 and 0.7.0; AES doctor explicit roots", "0", "evidence/loop/r4/ckrs-version-0.6.0.json; evidence/loop/r4/aes-doctor-ckrs06.json", "use explicit 0.6.0 research path only", "0.7.0 not used for APGGE verification; profile drift HOLD", "evidence/loop/r4/aes-doctor-default.json; evidence/loop/r4/aes-doctor-ckrs07-mismatch.json", "EXPLICIT_0_6_0_RESEARCH_ONLY"),
+    ("CTL-07", "Python 3.11.9", "python --version", "0", "evidence/toolchain/environment.json", "system Python pinned", "none", "evidence/loop/r4/aes-doctor-ckrs06.json", "LOCAL_PROBED"),
+    ("CTL-08", "Git 2.53.0", "git --version", "0", "evidence/toolchain/environment.json", "revert/LKG", "none", "evidence/loop/r4/aes-doctor-ckrs06.json", "LOCAL_PROBED"),
+    ("CTL-11", "GitHub Actions workflow only", "static workflow check plus publication readback", "0", ".github/workflows/validate.yml", "disable release; local regression", "ruleset/branch protection not configured", "evidence/github/r4-remote-readback.json", "LOCAL_WORKFLOW_ONLY_PROTECTION_HOLD"),
+    ("WEB-01", "Three.js 0.188.0", "npm run build; npm run test:unit; npm run test:e2e", "0", "dist/", "package-lock pin/revert", "none", "evidence/loop/r4/build.txt; evidence/loop/r4/e2e.txt", "CONSUMED_LOCAL_SWIFTSHADER_ONLY"),
+    ("WEB-02", "TypeScript 7.1.2", "tsc --noEmit", "0", "dist/", "package-lock pin/revert", "none", "evidence/loop/r4/build.txt", "CONSUMED_LOCAL"),
+    ("WEB-03", "Vite 8.4.5", "vite build", "0", "dist/", "package-lock pin/revert", "none", "evidence/loop/r4/build.txt", "CONSUMED_LOCAL"),
+    ("QA-01", "Vitest 5.1.2", "npm run test:unit", "0", "evidence/loop/r4/unit.txt", "package-lock pin/revert", "none", "evidence/loop/r4/unit.txt", "CONSUMED_LOCAL"),
+    ("QA-02", "playwright-core 1.66.1 + Chrome 159.0.8154.113", "npm run test:e2e", "0", "evidence/loop/r4/e2e.txt", "same harness; manual seeded run", "software renderer only", "evidence/loop/r4/e2e.txt", "CONSUMED_LOCAL_SMOKE_ONLY"),
+    ("AUDIO-01", "Web Audio API", "src/engine/audio.ts and HUD mute E2E", "0", "src/engine/audio.ts", "procedural deterministic beep fallback", "no waveform/audio sync evidence", "evidence/loop/r4/e2e.txt", "PARTIAL_CONSUMED_LOCAL"),
+]
 
 CASES = []
 for r in REQS:
@@ -238,6 +330,27 @@ for i, exp in enumerate([
     })
 
 
+
+for o in R4_OBLIGATIONS:
+    fid, severity, title, reqs, gates, wps, expected = o
+    CASES.append({
+        "case_id": f"AC-{fid}", "gate": gates.split(",")[0],
+        "requirement_ids": reqs, "task_id": wps.split(",")[0],
+        "capability_ids": "", "oracle": "adversarial-remediation",
+        "expected": expected, "raw_requirement": f"raw/r3/{fid.split('-')[-1]}.json", "state": "NOT_RUN",
+    })
+
+STAGE_TASK = {"M0":"WP02","M1":"WP07","M2":"WP11","M3":"WP15","M4":"WP17","M5":"WP21","FINAL":"WP22"}
+for st in STAGE_ROWS:
+    sid, label, entry, wps, exit_case, allowed, forbidden, next_requires, full_req, partial_claim, state = st
+    CASES.append({
+        "case_id": exit_case, "gate": "HG15" if sid == "FINAL" else "HG14",
+        "requirement_ids": "REQ-APGGE-042" + (",REQ-APGGE-034,REQ-APGGE-024" if sid == "FINAL" else ""),
+        "task_id": STAGE_TASK[sid], "capability_ids": "", "oracle": "stage-convergence",
+        "expected": (f"Stage {sid} exits only with required exact raw cases; completion does not authorize final full-scope acceptance or remove remaining obligations." if sid != "FINAL" else "All mandatory WPs, PG dispositions, A/B/C benchmarks and HG01-HG15 exact cases pass; final full-scope acceptance is not satisfied by any earlier stage."),
+        "raw_requirement": f"raw/stage/{sid.lower()}.json", "state": "NOT_RUN",
+    })
+
 DAG_ROWS = [
     ("WP00", "", "AMBP/control/preflight", "identity/probe/grant/rights/budget captured"),
     ("WP01", "WP00", "repo/README.md,AGENTS.md,.github/", "greenfield repo; no CNPGP dependency"),
@@ -283,79 +396,89 @@ ORACLES = [
 
 
 TOOLS = [
-    # id, name, category, role, disposition, state, owner, trigger, evidence, rollback, anti_degrade, source
-    ("CTL-01","Native Codex Goal/Plan/subagent/worktree/resume","control-plane","宿主原生編排","ADOPT","ACTIVE_MOUNTED","AES Main","always","host tools + orchestration receipts","native resume; no custom daemon","不得以自家 scheduler 取代","U; N0 §6; AES 0.11.0/r12 AGENTS"),
-    ("CTL-02","AES 0.11.0 / AMBP 2026.12.22-r12","control-plane","唯一工程控制面（Owner 指定）","ADOPT","ACTIVE_OWNER_SELECTED","AES Main","always","aes-r12 version 0.11.0/r12 + doctor ok","pin r12 source baseline","不得建立第二個 canonical runtime","evidence/toolchain/aes-r12-*.json; Owner directive"),
-    ("CTL-03","PA-ASES Blueprint Compiler 0.5.0 skill + pa-ases 0.1.0 compiler runtime","control-plane","AMBP/DISCOVERY/COMPILE/REVISE","ADOPT","SKILL_CONTRACT_WITH_RUNTIME_VERSION_DRIFT","AES Main","AMBP compile/revise","0.5.0 manifest/skill + pa-ases 0.1.0 compile/bundle-info evidence","retain prior bundle digest","不得冒充 0.5.0 executable runtime；不得手改 digest 或繞過 compiler contract","evidence/toolchain/blueprint-compiler-manifest.json; pa-ases-runtime-version.txt"),
-    ("CTL-04","PA-ASES FDE Stack 0.4.0","control-plane","SBB/RCA/Execute/Assure/Deliver roles","ADOPT","MOUNTED_DEFERRED_EXECUTION","AES Main","WP03/WP15/WP21/WP22","FDE receipts in evidence","rollback grant/lease","不得把 FDE 角色變成新 scheduler","AES r12 AGENTS; mounted plugin"),
-    ("CTL-05","AES-CKRS 0.7.0","research","授權研究/來源/challenge/RCA","ADOPT","ACTIVE_MOUNTED_VERSION_DRIFT_RECORDED","CKRS lane","research/RCA","version/plugins + query ledgers; AES r12 live doctor reports BINDING_MISMATCH vs product pin 0.6.0","operator-fed/fallback labeled; WP00 Owner decision required for live binding","不得以 lexical fallback 假冒 hybrid PASS；不得隱藏 0.7.0/0.6.0 差異","evidence/toolchain/ckrs-*.json; aes-r12-doctor-ckrs.json"),
-    ("CTL-06","OpenSpec 2.4.1","workflow","唯一行為規格變更形式","ADOPT","QUALIFIED_IN_AES_R12_NOT_REPROBED","Main","WP02+","spec delta + tasks","git revert; prior digest retained","不得另立第二份行為規格","AES r12 AGENTS; N0 §14"),
-    ("CTL-07","Python 3.11.9","language","驗證器/自動化/離線工具","ADOPT","ACTIVE_PROBED","Main","always","python --version + scripts exit","pin and venv","不得以未鎖依賴執行生產","evidence/environment.txt"),
-    ("CTL-08","Git 2.53.0","vcs","版本/隔離/回滾","ADOPT","ACTIVE_PROBED","Main","always","git --version + commit SHA","revert/LKG","不得改寫歷史 release/tag","evidence/environment.txt"),
-    ("CTL-09","Node.js 24.19.0 (observed)","runtime","Web build/playwright host candidate","ADOPT","OBSERVED_DRIFT_FROM_AES_R12_PIN","Main","WP04+","actual version + lockfile + probe","mise-approved pin","不得把 observed 當 qualified；WP00 對齊","evidence/environment.txt"),
-    ("CTL-10","GitHub CLI","workflow","repo/API helper","DEFER","NOT_AVAILABLE","Main","if needed","REST fallback used","token never logged","不得因 CLI 缺失繞過 secret policy","evidence/environment.txt"),
-    ("CTL-11","GitHub Actions","ci","PR/merge_group regression","ADOPT","PIN_AND_RULESET_NOT_VERIFIED","Owner/Main","WP21","pinned action SHA + ruleset readback","disable release; local regression","不得把 skipped/neutral 當 PASS","N0 §7.4; W12-W14"),
-    ("WEB-01","Three.js","graphics-runtime","主 Web 3D runtime","ADOPT","CANDIDATE_NEEDS_TRC","WP04","WP04+","pin + build + real GPU render","Godot legacy profile only for B","不得自動換 renderer 或降畫質","N0 §8.1; W1"),
-    ("WEB-02","TypeScript","language","主遊戲型別與狀態","ADOPT","CANDIDATE_NEEDS_TRC","WP04","WP04+","tsc/vite build + lock","pin/revert","不得用 JS 無型別繞過契約","N0 §8.1"),
-    ("WEB-03","Vite","build","dev/build pipeline","ADOPT","CANDIDATE_NEEDS_TRC","WP04","WP04+","frozen lock + clean build","pin/revert","不得 runtime 下載任意依賴","N0 §8.1"),
-    ("WEB-04","WebGL2","graphics-api","Saltline 技術對照基線","ADOPT","CANDIDATE_NEEDS_TRC","WP04","WP04+","browser/GPU capability probe","WebGPU conditional only","不得把 WebGPU 自動換成必選","N0 §8.1; W1"),
-    ("WEB-05","WebGPU/TSL","graphics-api","條件式新世代 GPU 能力","DEFER","CONDITIONAL_NOT_SELECTED","WP04","only if qualified need","separate TRC profile","fallback WebGL2","不得雙 runtime 同時常駐","N0 §8.1"),
-    ("WEB-06","ThreeNative","framework","模板/資產/Playtest 供體","CANDIDATE","EVALUATE_IN_ISOLATION","WP04","WP04/WP03","license + scaffold + same mini-game compare","stock Three fallback","不得直接替換主 renderer","N0 §8.1; W8"),
-    ("ASSET-01","Greenware 0.1.5","asset-factory","Agentic procedural asset 優先候選","CANDIDATE","TRC_SMOKE_NOT_RUN","WP05","WP05","pin/probe/consume/GLB/negative","Blender bake+GLB same oracle","不得理論入選而無實際消費","N0 §4.3/§7; W7"),
-    ("ASSET-02","Blender + Geometry Nodes + Python","asset-factory","離線程序化建模/烘焙/rig","ADOPT","CANDIDATE_NEEDS_TRC","WP05","WP05/WP10/WP18","headless bake+GLB+rebuild hash","version pin and archive","不得以 preview 取代 runtime 資產","N0 §8.2; N7 L9517+"),
-    ("ASSET-03","Material Maker","material","PBR/材質圖生成","ADOPT","CANDIDATE_NEEDS_TRC","WP06","WP06","pin + recipe bake + PBR maps","Blender shader nodes fallback","不得全場景單一 flat shader","N0 §8.2; N7 L9685+"),
-    ("ASSET-04","LYGIA Shader Library","shader","成熟 shader 函數重用","ADOPT","CANDIDATE_NEEDS_TRC","WP06","WP06","license + selected functions + integration","engine-native shader fallback","不得未授權整套拷貝","N0 §8.2; N7 L7290+"),
-    ("ASSET-05","FastNoiseLite","shader","Noise/Fractal","CANDIDATE","DEFER_UNTIL_TRIGGER","WP06","if PG12 triggered","pin + deterministic seed test","engine-native noise","不得自造 noise library","N0 §8.2"),
-    ("ASSET-06","Manifold / three-bvh-csg","geometry","Boolean/CSG","CANDIDATE","DEFER_UNTIL_TRIGGER","WP05","if PG06 triggered","pin + geometry regression","Blender Boolean fallback","不得未驗證切換 kernel","N0 §8.2"),
-    ("ASSET-07","three-mesh-bvh","geometry","空間查詢/culling","CANDIDATE","DEFER_UNTIL_TRIGGER","WP05","if PG53 triggered","pin + perf check","native Three raycast","不得用逼近破壞碰撞正確性","N0 §8.2"),
-    ("ASSET-08","glTF Transform / meshoptimizer","asset-pipeline","mesh 壓縮/轉換/LOD","CANDIDATE","DEFER_UNTIL_TRIGGER","WP05","WP05/WP21","pin + roundtrip validation","unoptimized valid GLB","不得以壓縮後視覺破損換效能","N0 §8.2"),
-    ("ASSET-09","Khronos glTF Validator","validator","GLB 標準驗證","ADOPT","CANDIDATE_NEEDS_TRC","WP05","WP05+","pin + valid/invalid fixtures","manual schema + Blender check","不得只檢查檔案存在","N0 §8.2; W9"),
-    ("ASSET-10","Trimesh","validator","幾何/拓撲分析","CANDIDATE","DEFER_UNTIL_TRIGGER","WP15","WP15","pin + fixture tests","Blender geometry checks","不得以三角數代替品質","N7 L9744+"),
-    ("GAME-01","Godot","legacy-runtime","B 的既有玩法保留 profile","CONDITIONAL","AUTHORIZED_B_ONLY","WP18","WP18","separate legacy profile probe","Three main profile","不得同時作為第二主 runtime","N0 §8.1/§13"),
-    ("GAME-02","Rapier","physics","固定時步物理","CANDIDATE","DEFER_UNTIL_TRIGGER","WP10","WP09/WP10","pin + deterministic fixed-step tests","simple deterministic collider","不得以視覺動畫冒充物理","N0 §8.3; W10"),
-    ("GAME-03","recast-navigation-js","navigation","導航網格/尋路","CANDIDATE","DEFER_UNTIL_TRIGGER","WP10","if navigation required","pin + path regression","waypoint graph","不得省略碰撞/導航證據","N0 §8.3"),
-    ("GAME-04","Yuka / FSM / Behavior Tree","ai","NPC/遊戲 AI","CANDIDATE","DEFER_UNTIL_TRIGGER","WP10","if AI required","deterministic behavior tests","minimal state machine","不得以 scripted cutscene 冒充玩法","N0 §8.3"),
-    ("AUDIO-01","Web Audio API + ZzFX + Tone.js","audio","程序化音效/音樂/同步","ADOPT","CANDIDATE_NEEDS_TRC","WP11","WP11+","pin + event/audio sync evidence","procedural minimal beep with same sync gate","不得只檢查音檔存在","N0 §8.3"),
-    ("UI-01","HTML/CSS + optional React","ui-hud","可讀 UI/HUD/settings","ADOPT","CANDIDATE_NEEDS_TRC","WP11","WP11+","accessibility/readability + journey","vanilla DOM UI","不得用 React 與否當品質證明","N0 §8.3"),
-    ("FX-01","AnimationMixer / GSAP / three.quarks","motion-vfx","動畫/時間/粒子","CANDIDATE","DEFER_UNTIL_TRIGGER","WP10/WP11","PG44-PG50 triggered","pin + frame/event trace","engine-native animation/particles","不得以靜態截圖取代動態證據","N0 §8.3"),
-    ("QA-01","Vitest","test","單元/整合測試","ADOPT","CANDIDATE_NEEDS_TRC","WP12","WP09+","pin + exit + raw results","pytest/Python tests only where appropriate","不得把未執行測試寫 PASS","N0 §8.3"),
-    ("QA-02","Playwright + Trace Viewer","e2e","真瀏覽器輸入/旅程/截圖","ADOPT","CANDIDATE_NEEDS_TRC","WP12","WP12+","pinned browser + trace/video/screenshot","manual seeded run with video evidence","不得 screenshot-only 冒稱可玩","N0 §8.3; W6"),
-    ("QA-03","fast-check / Hypothesis","property-test","屬性/突變/邊界測試","CANDIDATE","DEFER_UNTIL_TRIGGER","WP15","WP15","pin + failing fixtures","explicit table tests","不得只做 happy path","N0 §8.3"),
-    ("QA-04","Chrome DevTools Protocol / Spector.js","perf-observe","GPU/runtime profiling","ADOPT","CANDIDATE_NEEDS_TRC","WP13a/WP21","WP13a+","pin + target profile metrics","manual browser profiler with same profile","不得用 software capture 冒稱 GPU","N0 §8.2; PG60"),
-    ("QA-05","FFmpeg","media-evidence","video/audio evidence processing","ADOPT","CANDIDATE_NEEDS_TRC","WP12","WP12+","pin + frame/timestamp verification","raw trace + timestamped frames","不得用剪接掩蓋缺陷","N0 §8.2"),
-    ("QA-06","OpenCV / Pillow / scikit-image","image-observe","影像比較/缺陷輔助","CANDIDATE","DEFER_UNTIL_TRIGGER","WP15","WP15","pin + positive/negative fixtures","human/independent review","不得以像素相似取代美感","N7 L9744+"),
-    ("QA-07","NVlabs FLIP","visual-metric","同場景 perceptual difference","CANDIDATE","DEFER_UNTIL_TRIGGER","WP15","when same-scene regression","pin + calibration fixture","SSIM/visual diff auxiliary","不得跨場景 pixel matching","N0 §3 W6; PG59"),
-    ("AI-01","DeepSeek V4.1 Flash","vision-model","AVD-Design/Review 候選","CANDIDATE","QUALIFICATION_NOT_RUN","WP14","WP14/visual gate","actual endpoint/model/vision/tool/quote + calibration","independent qualified reviewer","不得同 context 自評或未校準即放行","N0 §8/§3; N7 L9812+"),
-    ("AI-02","MiMo-Pro","vision-model","非必要外部評審候選","DEFER","NON_ESSENTIAL","Owner","only explicit budget/need","separate qualification","DeepSeek candidate/other approved","不得升格為必要依賴","N7 L9810+; N0 conflicts"),
-    ("STD-01","glTF 2.0 / GLB + Metallic-Roughness PBR","standard","資產交換/PBR 標準","ADOPT","SPEC_AUTHORITATIVE","WP05","WP05+","validator + material checks","none accepted without equivalent","不得另創專有 mesh/material 格式","N0 §8.4; W9"),
-    ("STD-02","sRGB / Linear color + KTX2/Basis + Meshopt","standard","色彩/壓縮/交換","ADOPT","SPEC_AUTHORITATIVE","WP05/WP06","WP05+","color/compression tests","uncompressed valid asset","不得破壞色準或暗降畫質","N0 §8.4"),
-    ("STD-03","JSON Schema 2020-12","standard","領域契約驗證","ADOPT","ACTIVE_FOR_APGGE","Main","always","schema tests","reject malformed payload","不得另立第二權威 schema","N0 §8.4"),
-    ("STD-04","SPDX / CycloneDX / Syft / OSV / REUSE","supply-chain","license/SBOM/vuln 合規","ADOPT","CANDIDATE_NEEDS_TRC","WP03/WP21","WP03+","actual manifest + scan evidence","quarantine unresolved dependency","不得 unknown rights 進 release","N0 §8.4; W12"),
-    ("STD-05","SLSA provenance + OpenSSF Scorecard + actionlint + zizmor","supply-chain","CI/供應鏈完整性","CANDIDATE","TRIGGER_ON_WP21","WP21","WP21+","pinned actions + scan + provenance","local regression + manual review","不得將 Scorecard 當認證","N0 §7.4; W12/W14"),
-    ("STD-06","Audio formats WAV/Opus + Web Audio timing","standard","音訊交換","ADOPT","SPEC_AUTHORITATIVE","WP11","WP11+","decode + event timestamp test","lossless source WAV","不得只有音檔存在無同步證據","N0 §8.4"),
-    ("WORK-01","OpenSpec + OIRP + AIKD + AMBP + CEE + SBB + TRC + JIT + RCC + FSCL/FSOC + Oracle Lock + EDL + FSAR + LKG + Mission Gate","workflow","AES 全棧能力實際消費","ADOPT","REUSE_MANDATORY","AES Main","per trigger","receipts mapped in workflow-capabilities.tsv","degrade to explicit HOLD only","不得孤兒能力、重造或降為口號","N0 §6.2; AES 0.11.0/r12 AGENTS"),
+    ('CTL-01', 'Native Codex Goal/Plan/subagent/worktree/resume', 'control-plane', '宿主原生編排', 'ADOPT', 'ACTIVE_MOUNTED', 'AES Main', 'always', 'host tools + orchestration receipts', 'native resume; no custom daemon', '不得以自家 scheduler 取代', 'U; N0 §6; AES 0.11.0/r12 AGENTS'),
+    ('CTL-02', 'AES 0.11.0 / AMBP 2026.12.22-r12', 'control-plane', '唯一工程控制面（Owner 指定）', 'ADOPT', 'ACTIVE_OWNER_SELECTED', 'AES Main', 'always', 'evidence/loop/r4/aes-version.json; evidence/loop/r4/aes-doctor-ckrs06.json', 'pin r12 baseline; no second runtime', '不得建立第二個 canonical runtime 或把 doctor 當 Mission acceptance', 'evidence/loop/r4/*; Owner R4 directive'),
+    ('CTL-03', 'PA-ASES Blueprint Compiler 0.5.0 skill + pa-ases 0.1.0 compiler runtime', 'control-plane', 'AMBP/DISCOVERY/COMPILE/REVISE', 'ADOPT', 'SKILL_0_5_0_WITH_LOCAL_PA_ASES_0_1_0_COMPILER', 'AES Main', 'AMBP compile/revise', 'evidence/loop/r4/compiler-provenance.json; evidence/loop/r4/compile-raw.txt; evidence/loop/r4/bundle-info.txt', 'retain prior bundle digest; no hand-edit digest', '不得冒充 0.5.0 executable runtime；不得手改 digest 或繞過 compiler contract', 'evidence/loop/r4/compiler-provenance.json; AMBP/bundle/bundle.json'),
+    ('CTL-04', 'PA-ASES FDE Stack 0.4.0 (skill contract only; tree hash unverified)', 'control-plane', 'SBB/RCA/Execute/Assure/Deliver roles', 'ADOPT', 'MOUNTED_TREE_UNVERIFIED_DEFERRED_EXECUTION', 'AES Main', 'WP03/WP15/WP21/WP22', 'plugin manifest/skill contract only; no tree hash or execution receipt', 'rollback grant/lease; no FDE execution claim', '不得把 FDE 角色變成新 scheduler 或宣稱已樹鏈認證', 'AES r12 AGENTS; plugin manifest; evidence/loop/r4/compiler-provenance.json'),
+    ('CTL-05', 'AES-CKRS 0.6.0 pinned research binding + 0.7.0 profile-default drift', 'research', '授權研究/來源/challenge/RCA', 'CONDITIONAL', 'EXPLICIT_0_6_0_VERIFIED_DEFAULT_PROFILE_0_7_0_DRIFT_HOLD', 'CKRS lane', 'research/RCA', 'evidence/loop/r4/aes-doctor-ckrs06.json; evidence/loop/r4/ckrs-version-0.6.0.json; evidence/loop/r4/aes-doctor-ckrs07-mismatch.json', 'use explicit 0.6.0 research path only; quarantine 0.7.0 in APGGE verification', 'default profile 0.7.0 不得被表示為 0.6.0 已消費；WP00/AES authority 正式 Mission 前須解 drift', 'evidence/loop/r4/*; AMBP/r3/FINDINGS.tsv R3-F19'),
+    ('CTL-06', 'OpenSpec 2.4.1', 'workflow', '唯一行為規格變更形式', 'ADOPT', 'QUALIFIED_IN_AES_R12_NOT_REPROBED', 'Main', 'WP02+', 'spec delta + tasks', 'git revert; prior digest retained', '不得另立第二份行為規格', 'AES r12 AGENTS; N0 §14'),
+    ('CTL-07', 'Python 3.11.9', 'language', '驗證器/自動化/離線工具', 'ADOPT', 'ACTIVE_PROBED', 'Main', 'always', 'python --version + scripts exit', 'pin and venv', '不得以未鎖依賴執行生產', 'evidence/toolchain/environment.json'),
+    ('CTL-08', 'Git 2.53.0', 'vcs', '版本/隔離/回滾', 'ADOPT', 'ACTIVE_PROBED', 'Main', 'always', 'git --version + commit SHA', 'revert/LKG', '不得改寫歷史 release/tag', 'evidence/toolchain/environment.json'),
+    ('CTL-09', 'Node.js 24.19.0 (observed; AES r12 pin drift)', 'runtime', 'Web build/playwright host candidate', 'ADOPT', 'OBSERVED_DRIFT_FROM_AES_R12_PIN', 'Main', 'WP04+', 'actual version + lockfile + local build/E2E evidence', 'mise-approved pin', '不得把 observed 當 qualified；WP00 對齊', 'evidence/toolchain/environment.json; evidence/loop/r4/build.txt'),
+    ('CTL-10', 'GitHub CLI', 'workflow', 'repo/API helper', 'DEFER', 'NOT_AVAILABLE', 'Main', 'if needed', 'REST fallback used', 'token never logged', '不得因 CLI 缺失繞過 secret policy', 'evidence/toolchain/environment.json'),
+    ('CTL-11', 'GitHub Actions', 'ci', 'PR/merge_group regression', 'ADOPT', 'PIN_AND_RULESET_NOT_VERIFIED', 'Owner/Main', 'WP21', 'pinned action SHA + ruleset readback', 'disable release; local regression', '不得把 skipped/neutral 當 PASS', 'N0 §7.4; W12-W14'),
+    ('WEB-01', 'Three.js 0.188.0', 'graphics-runtime', '主 Web 3D runtime', 'ADOPT', 'CONSUMED_LOCAL_TEST_ENV', 'WP04', 'WP04+', 'package-lock pin + build + local Chrome/SwiftShader render', 'pin/revert', '不得自動換 renderer；不得把 SwiftShader 當 target GPU', 'N0 §8.1; W1; evidence/loop/r2/build-after-code-fixes.txt'),
+    ('WEB-02', 'TypeScript 7.1.2', 'language', '主遊戲型別與狀態', 'ADOPT', 'CONSUMED_LOCAL_TEST_ENV', 'WP04', 'WP04+', 'tsc/vite build + lock', 'pin/revert', '不得用 JS 無型別繞過契約', 'N0 §8.1; evidence/loop/r2/build-after-code-fixes.txt'),
+    ('WEB-03', 'Vite 8.4.5', 'build', 'dev/build pipeline', 'ADOPT', 'CONSUMED_LOCAL_TEST_ENV', 'WP04', 'WP04+', 'frozen lock + clean build', 'pin/revert', '不得 runtime 下載任意依賴', 'N0 §8.1; evidence/loop/r2/build-after-code-fixes.txt'),
+    ('WEB-04', 'WebGL2 (SwiftShader local only)', 'graphics-api', '主 Web profile 圖形 API', 'ADOPT', 'CONSUMED_LOCAL_SWIFTSHADER_ONLY', 'WP04', 'WP04+', 'browser/WebGL capability probe in local Chrome', 'WebGPU conditional only', '不得把 software capture 冒稱 target GPU', 'N0 §8.1; W1; evidence/implementation/qa-report.json'),
+    ('WEB-05', 'WebGPU/TSL', 'graphics-api', '條件式新世代 GPU 能力', 'DEFER', 'CONDITIONAL_NOT_SELECTED', 'WP04', 'only if qualified need', 'separate TRC profile', 'fallback WebGL2', '不得雙 runtime 同時常駐', 'N0 §8.1'),
+    ('WEB-06', 'ThreeNative', 'framework', '模板/資產/Playtest 供體', 'CANDIDATE', 'EVALUATE_IN_ISOLATION', 'WP04', 'WP04/WP03', 'license + scaffold + same mini-game compare', 'stock Three fallback', '不得直接替換主 renderer', 'N0 §8.1; W8'),
+    ('ASSET-01', 'Greenware 0.1.5', 'asset-factory', 'Agentic procedural asset 優先候選', 'CANDIDATE', 'TRC_SMOKE_NOT_RUN', 'WP05', 'WP05', 'pin/probe/consume/GLB/negative', 'Blender bake+GLB same oracle', '不得理論入選而無實際消費', 'N0 §4.3/§7; W7'),
+    ('ASSET-02', 'Blender + Geometry Nodes + Python', 'asset-factory', '離線程序化建模/烘焙/rig', 'ADOPT', 'CANDIDATE_NEEDS_TRC', 'WP05', 'WP05/WP10/WP18', 'headless bake+GLB+rebuild hash', 'version pin and archive', '不得以 preview 取代 runtime 資產', 'N0 §8.2; N7 L9517+'),
+    ('ASSET-03', 'Material Maker', 'material', 'PBR/材質圖生成', 'ADOPT', 'CANDIDATE_NEEDS_TRC', 'WP06', 'WP06', 'pin + recipe bake + PBR maps', 'Blender shader nodes fallback', '不得全場景單一 flat shader', 'N0 §8.2; N7 L9685+'),
+    ('ASSET-04', 'LYGIA Shader Library', 'shader', '成熟 shader 函數重用', 'ADOPT', 'CANDIDATE_NEEDS_TRC', 'WP06', 'WP06', 'license + selected functions + integration', 'engine-native shader fallback', '不得未授權整套拷貝', 'N0 §8.2; N7 L7290+'),
+    ('ASSET-05', 'FastNoiseLite', 'shader', 'Noise/Fractal', 'CANDIDATE', 'DEFER_UNTIL_TRIGGER', 'WP06', 'if PG12 triggered', 'pin + deterministic seed test', 'engine-native noise', '不得自造 noise library', 'N0 §8.2'),
+    ('ASSET-06', 'Manifold / three-bvh-csg', 'geometry', 'Boolean/CSG', 'CANDIDATE', 'DEFER_UNTIL_TRIGGER', 'WP05', 'if PG06 triggered', 'pin + geometry regression', 'Blender Boolean fallback', '不得未驗證切換 kernel', 'N0 §8.2'),
+    ('ASSET-07', 'three-mesh-bvh', 'geometry', '空間查詢/culling', 'CANDIDATE', 'DEFER_UNTIL_TRIGGER', 'WP05', 'if PG53 triggered', 'pin + perf check', 'native Three raycast', '不得用逼近破壞碰撞正確性', 'N0 §8.2'),
+    ('ASSET-08', 'glTF Transform / meshoptimizer', 'asset-pipeline', 'mesh 壓縮/轉換/LOD', 'CANDIDATE', 'DEFER_UNTIL_TRIGGER', 'WP05', 'WP05/WP21', 'pin + roundtrip validation', 'unoptimized valid GLB', '不得以壓縮後視覺破損換效能', 'N0 §8.2'),
+    ('ASSET-09', 'Khronos glTF Validator', 'validator', 'GLB 標準驗證', 'ADOPT', 'CANDIDATE_NEEDS_TRC', 'WP05', 'WP05+', 'pin + valid/invalid fixtures', 'manual schema + Blender check', '不得只檢查檔案存在', 'N0 §8.2; W9'),
+    ('ASSET-10', 'Trimesh', 'validator', '幾何/拓撲分析', 'CANDIDATE', 'DEFER_UNTIL_TRIGGER', 'WP15', 'WP15', 'pin + fixture tests', 'Blender geometry checks', '不得以三角數代替品質', 'N7 L9744+'),
+    ('GAME-01', 'Godot', 'legacy-runtime', 'B 的既有玩法保留 profile', 'CONDITIONAL', 'AUTHORIZED_B_ONLY', 'WP18', 'WP18', 'separate legacy profile probe', 'Three main profile', '不得同時作為第二主 runtime', 'N0 §8.1/§13'),
+    ('GAME-02', 'Rapier', 'physics', '固定時步物理', 'CANDIDATE', 'DEFER_UNTIL_TRIGGER', 'WP10', 'WP09/WP10', 'pin + deterministic fixed-step tests', 'simple deterministic collider', '不得以視覺動畫冒充物理', 'N0 §8.3; W10'),
+    ('GAME-03', 'recast-navigation-js', 'navigation', '導航網格/尋路', 'CANDIDATE', 'DEFER_UNTIL_TRIGGER', 'WP10', 'if navigation required', 'pin + path regression', 'waypoint graph', '不得省略碰撞/導航證據', 'N0 §8.3'),
+    ('GAME-04', 'Yuka / FSM / Behavior Tree', 'ai', 'NPC/遊戲 AI', 'CANDIDATE', 'DEFER_UNTIL_TRIGGER', 'WP10', 'if AI required', 'deterministic behavior tests', 'minimal state machine', '不得以 scripted cutscene 冒充玩法', 'N0 §8.3'),
+    ('AUDIO-01', 'Web Audio API (ZzFX/Tone.js not consumed)', 'audio', '程序化音效/音樂/同步', 'ADOPT', 'PARTIAL_CONSUMED_LOCAL_TEST_ENV', 'WP11', 'WP11+', 'src/engine/audio.ts synthesis + HUD mute test', 'procedural minimal beep with same sync gate', '不得把未消費的 ZzFX/Tone.js 算作已用；不得只檢查音檔存在', 'N0 §8.3; tests/qa/e2e.mjs'),
+    ('UI-01', 'HTML/CSS + optional React', 'ui-hud', '可讀 UI/HUD/settings', 'ADOPT', 'CANDIDATE_NEEDS_TRC', 'WP11', 'WP11+', 'accessibility/readability + journey', 'vanilla DOM UI', '不得用 React 與否當品質證明', 'N0 §8.3'),
+    ('FX-01', 'AnimationMixer / GSAP / three.quarks', 'motion-vfx', '動畫/時間/粒子', 'CANDIDATE', 'DEFER_UNTIL_TRIGGER', 'WP10/WP11', 'PG44-PG50 triggered', 'pin + frame/event trace', 'engine-native animation/particles', '不得以靜態截圖取代動態證據', 'N0 §8.3'),
+    ('QA-01', 'Vitest 5.1.2', 'test', '單元/整合測試', 'ADOPT', 'CONSUMED_LOCAL_TEST_ENV', 'WP12', 'WP09+', 'pin + exit + raw results', 'pytest/Python tests only where appropriate', '不得把未執行測試寫 PASS', 'N0 §8.3; evidence/loop/r2/unit-after-code-fixes.txt'),
+    ('QA-02', 'playwright-core 1.66.1 + system Chrome (Trace Viewer not used)', 'e2e', '真瀏覽器輸入/旅程/截圖', 'ADOPT', 'PARTIAL_CONSUMED_LOCAL_TEST_ENV', 'WP12', 'WP12+', 'pinned npm package + system Chrome version readback; no trace/video', 'manual seeded run with same harness', '不得 screenshot-only 冒稱可玩；不得宣稱 Trace Viewer 已用', 'N0 §8.3; W6; evidence/implementation/qa-report.json'),
+    ('QA-03', 'fast-check / Hypothesis', 'property-test', '屬性/突變/邊界測試', 'CANDIDATE', 'DEFER_UNTIL_TRIGGER', 'WP15', 'WP15', 'pin + failing fixtures', 'explicit table tests', '不得只做 happy path', 'N0 §8.3'),
+    ('QA-04', 'Chrome DevTools Protocol / Spector.js', 'perf-observe', 'GPU/runtime profiling', 'ADOPT', 'CANDIDATE_NEEDS_TRC', 'WP13a/WP21', 'WP13a+', 'pin + target profile metrics', 'manual browser profiler with same profile', '不得用 software capture 冒稱 GPU', 'N0 §8.2; PG60'),
+    ('QA-05', 'FFmpeg', 'media-evidence', 'video/audio evidence processing', 'ADOPT', 'CANDIDATE_NEEDS_TRC', 'WP12', 'WP12+', 'pin + frame/timestamp verification', 'raw trace + timestamped frames', '不得用剪接掩蓋缺陷', 'N0 §8.2'),
+    ('QA-06', 'OpenCV / Pillow / scikit-image', 'image-observe', '影像比較/缺陷輔助', 'CANDIDATE', 'DEFER_UNTIL_TRIGGER', 'WP15', 'WP15', 'pin + positive/negative fixtures', 'human/independent review', '不得以像素相似取代美感', 'N7 L9744+'),
+    ('QA-07', 'NVlabs FLIP', 'visual-metric', '同場景 perceptual difference', 'CANDIDATE', 'DEFER_UNTIL_TRIGGER', 'WP15', 'when same-scene regression', 'pin + calibration fixture', 'SSIM/visual diff auxiliary', '不得跨場景 pixel matching', 'N0 §3 W6; PG59'),
+    ('AI-01', 'DeepSeek V4.1 Flash', 'vision-model', 'AVD-Design/Review 候選', 'CANDIDATE', 'QUALIFICATION_NOT_RUN', 'WP14', 'WP14/visual gate', 'actual endpoint/model/vision/tool/quote + calibration', 'independent qualified reviewer', '不得同 context 自評或未校準即放行', 'N0 §8/§3; N7 L9812+'),
+    ('AI-02', 'MiMo-Pro', 'vision-model', '非必要外部評審候選', 'DEFER', 'NON_ESSENTIAL', 'Owner', 'only explicit budget/need', 'separate qualification', 'DeepSeek candidate/other approved', '不得升格為必要依賴', 'N7 L9810+; N0 conflicts'),
+    ('STD-01', 'glTF 2.0 / GLB + Metallic-Roughness PBR', 'standard', '資產交換/PBR 標準', 'ADOPT', 'SPEC_AUTHORITATIVE', 'WP05', 'WP05+', 'validator + material checks', 'none accepted without equivalent', '不得另創專有 mesh/material 格式', 'N0 §8.4; W9'),
+    ('STD-02', 'sRGB / Linear color + KTX2/Basis + Meshopt', 'standard', '色彩/壓縮/交換', 'ADOPT', 'SPEC_AUTHORITATIVE', 'WP05/WP06', 'WP05+', 'color/compression tests', 'uncompressed valid asset', '不得破壞色準或暗降畫質', 'N0 §8.4'),
+    ('STD-03', 'JSON Schema 2020-12', 'standard', '領域契約驗證', 'ADOPT', 'ACTIVE_FOR_APGGE', 'Main', 'always', 'schema tests', 'reject malformed payload', '不得另立第二權威 schema', 'N0 §8.4'),
+    ('STD-04', 'SPDX / CycloneDX / Syft / OSV / REUSE + local SBOM projection', 'supply-chain', 'license/SBOM/vuln 合規', 'ADOPT', 'PARTIAL_LOCAL_SBOM_GENERATED_NO_OSV_REUSE', 'WP03/WP21', 'WP03+', 'sbom.json + THIRD_PARTY_NOTICES.md + local verify_rights; no OSV/REUSE/legal review', 'quarantine unresolved dependency; Owner license pending', '不得把 local SBOM 當法律認證或 HG07 PASS', 'sbom.json; THIRD_PARTY_NOTICES.md; AMBP/r3/FINDINGS.tsv R3-F07'),
+    ('STD-05', 'SLSA provenance + OpenSSF Scorecard + actionlint + zizmor', 'supply-chain', 'CI/供應鏈完整性', 'CANDIDATE', 'TRIGGER_ON_WP21', 'WP21', 'WP21+', 'pinned actions + scan + provenance', 'local regression + manual review', '不得將 Scorecard 當認證', 'N0 §7.4; W12/W14'),
+    ('STD-06', 'Audio formats WAV/Opus + Web Audio timing', 'standard', '音訊交換', 'ADOPT', 'SPEC_AUTHORITATIVE', 'WP11', 'WP11+', 'decode + event timestamp test', 'lossless source WAV', '不得只有音檔存在無同步證據', 'N0 §8.4'),
+    ('WORK-01', 'OpenSpec + OIRP + AIKD + AMBP + CEE + SBB + TRC + JIT + RCC + FSCL/FSOC + Oracle Lock + EDL + FSAR + LKG + Mission Gate', 'workflow', 'AES 全棧能力實際消費', 'ADOPT', 'PARTIAL_LOCAL_CONSUMED', 'AES Main', 'per trigger', 'orchestration/loop-r2/* + AMBP/r2/*; formal FSAR/Mission remain HOLD', 'degrade to explicit HOLD only', '不得孤兒能力、重造或降為口號', 'orchestration/loop-r4/*; AMBP/r4/*'),
+    ('EXTRA-01', 'Effigy', 'asset-factory', '整合式 3D 美術工廠候選', 'REFERENCE', 'CANDIDATE_NOT_TRIGGERED', 'WP03/WP05', 'WP05 if authorized external provider', 'No install; source only', 'Do not install; use Greenware/Blender fallback', '不得把候選當已消費或自行重造同級工具', 'source/CNPGP_PGF & AVD_重構升級_討論-1.md:1955-1976'),
+    ('EXTRA-02', 'Spiffy Asset Studio', 'asset-factory', '2D/2.5D 美術生產候選', 'REFERENCE', 'CANDIDATE_NOT_TRIGGERED', 'WP03/WP06', 'WP06 if 2D/2.5D external provider approved', 'No install; source only', 'Do not install; code-native Canvas fallback', '不得把候選當已消費或降為必要依賴', 'source/CNPGP_PGF & AVD_重構升級_討論-1.md:2018-2037'),
+    ('EXTRA-03', 'AssetFurnace', 'asset-pipeline', '資產生產整合候選', 'REFERENCE', 'CANDIDATE_NOT_TRIGGERED', 'WP03/WP05', 'WP05 if external pipeline approved', 'No install; source only', 'Blender/Geometry Nodes fallback', '不得未驗證即替換主資產管線', 'source/CNPGP_PGF & AVD_重構升級_討論-1.md:2092-2097'),
+    ('EXTRA-04', 'Dream Loop', 'workflow', '自主美術品質進化參考流程', 'REFERENCE', 'REFERENCE_ONLY_NOT_TRIGGERED', 'WP15', 'WP15 if visual quality loop approved', 'Source only; no external execution', 'Local dual LOOP/EDL fallback', '不得把參考流程冒充已執行外部服務', 'source/CNPGP_PGF & AVD_重構升級_討論-1.md:609-695'),
+    ('EXTRA-05', 'Optuna', 'optimization', '參數/配方最佳化候選', 'DEFER', 'DEFER_UNTIL_TRIGGER', 'WP15', 'only if optimization study triggered', 'No install; source only', 'explicit grid/search fallback', '不得為選型而預裝未觸發能力', 'source/APGGE × AES_討論.md:6129-6132'),
+    ('EXTRA-06', 'pymoo', 'optimization', '多目標最佳化候選', 'DEFER', 'DEFER_UNTIL_TRIGGER', 'WP15', 'only if multi-objective study triggered', 'No install; source only', 'explicit table/grid fallback', '不得把候選當已消費或必選', 'source/APGGE × AES_討論.md:6129-6132'),
+    ('EXTRA-07', 'threejs-generator', 'geometry', '程式化 Three.js 生成候選', 'REFERENCE', 'CANDIDATE_NOT_TRIGGERED', 'WP04/WP05', 'WP05 if external generator qualified', 'No install; source only', 'engine-native Three.js geometry fallback', '不得未驗證即替換主 runtime', 'source/APGGE × AES_討論.md:6079-6084'),
+    ('EXTRA-08', 'Procedural Texture Lab', 'material', '程序化貼圖候選', 'REFERENCE', 'CANDIDATE_NOT_TRIGGERED', 'WP06', 'WP06 if material provider qualified', 'No install; source only', 'engine-native CanvasTexture fallback', '不得把候選當已消費', 'source/APGGE × AES_討論.md:3160-3164'),
+    ('EXTRA-09', 'Poly Haven', 'asset-library', '現成 HDRI/材質庫候選', 'REFERENCE', 'RIGHTS_GATED_NOT_CONSUMED', 'WP03/WP06', 'only after explicit license/rights approval', 'No download; source only', 'procedural sky/material fallback', '不得未驗權即引入或算 strict code-native', 'source/CNPGP_PGF & AVD_重構升級_討論-1.md:1933-1934'),
+    ('EXTRA-10', 'Godot GUT', 'legacy-test', 'Godot legacy profile 測試候選', 'DEFER', 'DEFER_UNTIL_WP18', 'WP18', 'only if Godot legacy profile authorized', 'No install; source only', 'no Godot profile; Benchmark B remains HOLD', '不得把未授權的 Godot profile 當已實作', 'source/APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md:443; Appendix C'),
 ]
 
 
 WORKFLOWS = [
-    ("WF-01","OIRP","Owner intent atoms -> requirements -> reverse closure","WP02,WP08a","Main/AES","intent map + no missing atoms","HOLD on missing intent; never infer Owner mandate"),
-    ("WF-02","AIKD / knowledge reuse","authorized source distillation and capability lookup","WP03,WP19","CKRS/Main","source locators + reuse decision","UNVERIFIED/CANDIDATE only; no untraceable reuse"),
-    ("WF-03","AMBP Blueprint Compiler","DISCOVERY/COMPILE/REVISE four PACK digest bundle","WP02","Main","bundle digest + scope_state OPEN/HOLD","do not hand-edit digest or shrink scope"),
-    ("WF-04","SBB-LI","Search-Before-Build / Reuse-First / Build-Minimum / Reuse-with-Exit","WP03","Main/researcher","candidate comparison + actual qualification","no self-built wheel without gap evidence"),
-    ("WF-05","TRC","named -> selected -> probe -> consumed -> evidenced -> rollback","WP03+","Main","per-tool registry with exact raw receipts","unqualified is never active/fallback silently"),
-    ("WF-06","JIT orchestration","triggered capabilities only with explicit non-trigger justification","all WPs","Main","jit-routing.json + per-task decisions","no preinstalled dumping or orphan capability"),
-    ("WF-07","RCC closure","requirement -> capability -> task -> acceptance closure","all WPs","Main","closure projection + exact-case set","dangling/cycle/uncovered blocks"),
-    ("WF-08","FSCL / FSOC","full committed universe of obligations and oracle mapping","WP21,WP22","Main","scope/oracle lock + coverage ledger","removed/added scope without CR fails"),
-    ("WF-09","Oracle Lock","freeze target, active requirements, cases, seeds, judge and runner before run","WP08a/WP13-WP15","Owner/Main/Reviewer","signed/frozen digest","self-updated golden/oracle rejected"),
-    ("WF-10","EDL / dual LOOP","LOOP A deliver current game; LOOP B evolve reusable capabilities through same-oracle RCA","WP15,WP16,WP19","Main/FDE","red -> patch -> green -> regression -> LKG","no blind UNKNOWN retry; max 2 strategies/root cause"),
-    ("WF-11","FSAR","fresh independent full-scope review of immutable candidate","WP21,WP22","Independent Reviewer","reviewer receipt + exact evidence refs","reviewer cannot self-sign or edit candidate"),
-    ("WF-12","LKG / rollback","retain last-known-good artifact and reproducible rollback","WP16,WP23","Main/Deliver","tested restore + digest match","missing rollback blocks delivery"),
-    ("WF-13","Mission Gate","AES trusted runner + same-digest acceptance binding writes final acceptance","WP22","AES/Main","authentic Mission receipt","structural audit alone cannot accept"),
-    ("WF-14","CEE","descriptive-only comparison; no relative-advantage claim/threshold","all","Main","descriptive comparison log","never invent superiority claim"),
-    ("WF-15","HARNESS","single canonical writer; disjoint lane scopes; immutable effect ledger","all","Main","orchestration receipts + leases","no second scheduler/state machine"),
-    ("WF-16","Dynamic DAG","append/revise plan; fail on cycles/orphans/dangling; milestone stop-loss","all","Main","validated DAG + topo order","no silent scope shrink or stale task acceptance"),
-    ("WF-17","E0-E12 transaction","permission/revision -> patch -> red/green -> regression -> heldout -> approval -> atomic switch/resume","WP16","Main/FDE","same-oracle test and rollback receipts","mismatch/stale/unknown -> HOLD or rollback"),
-    ("WF-18","CI / protected check","PR minimal regression; protected full-scope/Mission/release checks","WP21,WP22,WP23","Owner/Main/CI","same SHA + no skip/neutral + expected app","skipped/cancelled cannot pass; ruleset unset = HOLD"),
+    ('WF-01', 'OIRP', 'Owner intent atoms -> requirements -> reverse closure', 'WP02,WP08a', 'Main/AES', 'intent map + no missing atoms', 'HOLD on missing intent; never infer Owner mandate'),
+    ('WF-02', 'AIKD / knowledge reuse', 'authorized source distillation and capability lookup', 'WP03,WP19', 'CKRS/Main', 'source locators + reuse decision', 'UNVERIFIED/CANDIDATE only; no untraceable reuse'),
+    ('WF-03', 'AMBP Blueprint Compiler', 'DISCOVERY/COMPILE/REVISE four PACK digest bundle', 'WP02', 'Main', 'bundle digest + scope_state OPEN/HOLD', 'do not hand-edit digest or shrink scope'),
+    ('WF-04', 'SBB-LI', 'Search-Before-Build / Reuse-First / Build-Minimum / Reuse-with-Exit', 'WP03', 'Main/researcher', 'candidate comparison + actual qualification', 'no self-built wheel without gap evidence'),
+    ('WF-05', 'TRC', 'named -> selected -> probe -> consumed -> evidenced -> rollback', 'WP03+', 'Main', 'per-tool registry with exact raw receipts', 'unqualified is never active/fallback silently'),
+    ('WF-06', 'JIT orchestration', 'triggered capabilities only with explicit non-trigger justification', 'all WPs', 'Main', 'jit-routing.json + per-task decisions', 'no preinstalled dumping or orphan capability'),
+    ('WF-07', 'RCC closure', 'requirement -> capability -> task -> acceptance closure', 'all WPs', 'Main', 'closure projection + exact-case set', 'dangling/cycle/uncovered blocks'),
+    ('WF-08', 'FSCL / FSOC', 'full committed universe of obligations and oracle mapping', 'WP21,WP22', 'Main', 'scope/oracle lock + coverage ledger', 'removed/added scope without CR fails'),
+    ('WF-09', 'Oracle Lock', 'freeze target, active requirements, cases, seeds, judge and runner before run', 'WP08a/WP13-WP15', 'Owner/Main/Reviewer', 'signed/frozen digest', 'self-updated golden/oracle rejected'),
+    ('WF-10', 'EDL / dual LOOP', 'LOOP A deliver current game; LOOP B evolve reusable capabilities through same-oracle RCA', 'WP15,WP16,WP19', 'Main/FDE', 'red -> patch -> green -> regression -> LKG', 'no blind UNKNOWN retry; max 2 strategies/root cause'),
+    ('WF-11', 'FSAR', 'fresh independent full-scope review of immutable candidate', 'WP21,WP22', 'Independent Reviewer', 'reviewer receipt + exact evidence refs', 'reviewer cannot self-sign or edit candidate'),
+    ('WF-12', 'LKG / rollback', 'retain last-known-good artifact and reproducible rollback', 'WP16,WP23', 'Main/Deliver', 'tested restore + digest match', 'missing rollback blocks delivery'),
+    ('WF-13', 'Mission Gate', 'AES trusted runner + same-digest acceptance binding writes final acceptance', 'WP22', 'AES/Main', 'authentic Mission receipt', 'structural audit alone cannot accept'),
+    ('WF-14', 'CEE', 'descriptive-only comparison; no relative-advantage claim/threshold', 'all', 'Main', 'descriptive comparison log', 'never invent superiority claim'),
+    ('WF-15', 'HARNESS', 'single canonical writer; disjoint lane scopes; immutable effect ledger', 'all', 'Main', 'orchestration receipts + leases', 'no second scheduler/state machine'),
+    ('WF-16', 'Dynamic DAG', 'append/revise plan; fail on cycles/orphans/dangling; milestone stop-loss', 'all', 'Main', 'validated DAG + topo order', 'no silent scope shrink or stale task acceptance'),
+    ('WF-17', 'E0-E12 transaction', 'permission/revision -> patch -> red/green -> regression -> heldout -> approval -> atomic switch/resume', 'WP16', 'Main/FDE', 'same-oracle test and rollback receipts', 'mismatch/stale/unknown -> HOLD or rollback'),
+    ('WF-18', 'CI / protected check', 'PR minimal regression; protected full-scope/Mission/release checks', 'WP21,WP22,WP23', 'Owner/Main/CI', 'same SHA + no skip/neutral + expected app', 'skipped/cancelled cannot pass; ruleset unset = HOLD'),
+    ('WF-19', 'FULL-SCOPE STAGE CONVERGENCE', 'M0-M5 sequencing gates plus mandatory AC-STAGE-FINAL; stages cannot shrink or replace final full-scope acceptance', 'WP00-WP23,WP08a,WP13a', 'Main/Owner', 'AMBP/acceptance/stage-convergence.tsv; AMBP/r4/SELF-CHECK-REPORT.md', 'any stage DONE or preview cannot substitute final; missing remaining WP/PG/B/C/HG blocks final acceptance'),
 ]
 
 
@@ -418,29 +541,33 @@ DOMAIN_TERMS = [
 
 
 ATTACHMENTS = []
-for idx, (fname, role) in enumerate([
-    ("APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md", "blueprint"),
-    ("APGGE × AES_討論.md", "discussion"),
-    ("CNPGP_PGF & AVD_重構升級_討論-1.md", "pgf_avd_rca"),
+for idx, (rel, role) in enumerate([
+    ("source/APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md", "blueprint"),
+    ("source/APGGE × AES_討論.md", "discussion"),
+    ("source/CNPGP_PGF & AVD_重構升級_討論-1.md", "pgf_avd_rca"),
+    ("source/AUDIO/APGGE × AES 全域工程落地鑑定報告.md", "assessment_report"),
+    ("source/AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md", "assessment_report"),
 ], 1):
-    p = SRC / fname
+    p = ROOT / rel
     ATTACHMENTS.append({
-        "id": f"ATT-{idx:02d}", "name": fname, "role": role,
-        "path": f"source/{fname}", "bytes": p.stat().st_size, "sha256": sha(p),
+        "id": f"ATT-{idx:02d}", "name": p.name, "role": role,
+        "path": rel, "bytes": p.stat().st_size, "sha256": sha(p),
     })
 
 
 TURNS = [
-    {"id":"U-01","role":"explicit","speaker":"Owner","text":"以 APGGE × AES 藍圖為主軸，整合討論文件，完成全量可執行且可施工的新版 AMBP；依 AES 全棧規範進行多子代理並行、JIT/HARNESS/LOOP/動態 DAG 的編寫、檢測、RCA、修補、回歸、驗收，並將過程證據與交付物發佈至 GitHub 公開倉庫 shw097-team/APGGE。"},
-    {"id":"U-02","role":"explicit","speaker":"Owner","text":"AMBP 不可直接縮小施工範圍或切片；可在施工 LOOP 內分施工階段，但最終必須完整全量落地實作施工。"},
-    {"id":"U-03","role":"explicit","speaker":"Owner","text":"經檢測、檢查、修補後產出的新版 AMBP 直接升格/授權為「主用 + 可執行施工」。"},
-    {"id":"U-04","role":"explicit","speaker":"Owner","text":"設置可用的 Goal、PLAN、任務清單，使用新版 AES、AES-CKRS、AES-PA-ASES Blueprint Compiler 對應工具鏈，並完成破壞性缺漏、反向來源、漂移、覆蓋、可行性、治理與閉環檢查。"},
-    {"id":"R-01","role":"inferred","speaker":"Blueprint","text":"來源藍圖自述為候選 v1.0.0、未真編譯、無正式施工資格；其 24 WP、15 HG、60 PG、CR01-CR20 與證據邊界是本 AMBP 的工程骨架。"},
-    {"id":"R-02","role":"inferred","speaker":"Discussion","text":"最新全域方案裁決 Greenfield + External-First + stock Three.js/TS/Vite/WebGL2 主線、Greenware 優先候選、Blender/Material Maker 備援、Codex+AES 控制面、DeepSeek V4.1 Flash 視覺監督候選，並拒絕自研渲染器、強制 MiMo-Pro、以單一遊戲冒稱泛化。"},
-    {"id":"R-03","role":"inferred","speaker":"PGF_AVD","text":"Oracle 語義錯配與 Golden 自循環必須以盲辨識、負測、Reference/Target/Golden 分離、獨立審查、同 Oracle EDL 與三個 benchmark 修補。"},
-    {"id":"C-01","role":"conflict","speaker":"Owner","conflict_id":"model-role-and-multi-runtime","supersedes":["R-02"],"text":"歷史討論曾把 MiMo-Pro 或雙 Runtime 並列為必要；本 AMBP 裁決：MiMo-Pro 非必要候選、Godot 僅 B legacy profile，主線只保留一個 Three.js Web profile。"},
-    {"id":"J-01","role":"rejected","speaker":"Discussion","text":"拒絕自研底層渲染器、自訓視覺模型、全裝 267 工具、以 85.20 PDQS 或 Golden 存在直接通關、複製 Saltline 受保護內容。"},
-    {"id":"D-01","role":"delegation","speaker":"Owner","text":"Owner 授權 Main 以公開 repo shw097-team/APGGE 發佈本次 AMBP 過程產物與證據；秘密不得進 repo。"},
+    {'id': 'U-01', 'role': 'explicit', 'speaker': 'Owner', 'refs': ['AMBP/r4/MIGRATION-FROM-R3.md'], 'text': '以 APGGE × AES 藍圖為主軸，整合討論文件，完成全量可執行且可施工的新版 AMBP；依 AES 全棧規範進行多子代理並行、JIT/HARNESS/LOOP/動態 DAG 的編寫、檢測、RCA、修補、回歸、驗收，並將過程證據與交付物發佈至 GitHub 公開倉庫 shw097-team/APGGE。'},
+    {'id': 'U-02', 'role': 'explicit', 'speaker': 'Owner', 'refs': ['AMBP/r4/MIGRATION-FROM-R3.md'], 'text': 'AMBP 不可直接縮小施工範圍或切片；可在施工 LOOP 內分施工階段，但最終必須完整全量落地實作施工。'},
+    {'id': 'U-03', 'role': 'explicit', 'speaker': 'Owner', 'refs': ['AMBP/r4/OWNER-AUTHORITY-PROMOTION.json'], 'text': '經檢測、檢查、修補後產出的新版 AMBP 直接升格/授權為「主用 + 可執行施工」。'},
+    {'id': 'U-04', 'role': 'explicit', 'speaker': 'Owner', 'refs': ['orchestration/loop-r4/GOAL-CARD.json'], 'text': '設置可用的 Goal、PLAN、任務清單，使用新版 AES、AES-CKRS、AES-PA-ASES Blueprint Compiler 對應工具鏈，並完成破壞性缺漏、反向來源、漂移、覆蓋、可行性、治理與閉環檢查。'},
+    {'id': 'U-05', 'role': 'explicit', 'speaker': 'Owner', 'refs': ['docs/R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md', 'AMBP/r3/FINDINGS.tsv', 'AMBP/r3/REMEDIATION-PLAN.tsv'], 'text': '整合前回合 APGGE R3 RCA 報告、兩份 APGGE × AES 鑑定/驗收報告與 Owner 藍圖，對 APGGE AMBP 進行完整升級、修補、擴充與自檢修補；保留完整全量最終義務，靜默縮 scope、切片冒充、未證 PASS 均不得接受。'},
+    {'id': 'U-06', 'role': 'explicit', 'speaker': 'Owner', 'refs': ['AMBP/r4/OWNER-AUTHORITY-PROMOTION.json'], 'text': 'Owner 預授權：對交付物完成檢測、檢查、修補後產出的新版全量 AMBP，可直接升格、授權、宣達為「主用 + 可執行施工」；此授權不包含遊戲產品正式驗收、AES Mission acceptance 或移動既有 release tag。'},
+    {'id': 'R-01', 'role': 'inferred', 'speaker': 'Blueprint', 'refs': ['source/APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md:8-100'], 'text': '來源藍圖自述為候選 v1.0.0、未真編譯、無正式施工資格；其 24 WP、15 HG、60 PG、CR01-CR20 與證據邊界是本 AMBP 的工程骨架。'},
+    {'id': 'R-02', 'role': 'inferred', 'speaker': 'Discussion', 'refs': ['source/APGGE × AES_討論.md:5788-6212'], 'text': '最新全域方案裁決 Greenfield + External-First + stock Three.js/TS/Vite/WebGL2 主線、Greenware 優先候選、Blender/Material Maker 備援、Codex+AES 控制面、DeepSeek V4.1 Flash 視覺監督候選，並拒絕自研渲染器、強制 MiMo-Pro、以單一遊戲冒稱泛化。'},
+    {'id': 'R-03', 'role': 'inferred', 'speaker': 'PGF_AVD', 'refs': ['source/CNPGP_PGF & AVD_重構升級_討論-1.md:300-503'], 'text': 'Oracle 語義錯配與 Golden 自循環必須以盲辨識、負測、Reference/Target/Golden 分離、獨立審查、同 Oracle EDL 與三個 benchmark 修補。'},
+    {'id': 'C-01', 'role': 'conflict', 'speaker': 'Owner', 'conflict_id': 'model-role-and-multi-runtime', 'supersedes': ['R-02'], 'refs': ['AMBP/MASTER-BLUEPRINT.md:1-120'], 'text': '歷史討論曾把 MiMo-Pro 或雙 Runtime 並列為必要；本 AMBP 裁決：MiMo-Pro 非必要候選、Godot 僅 B legacy profile，主線只保留一個 Three.js Web profile。'},
+    {'id': 'J-01', 'role': 'rejected', 'speaker': 'Discussion', 'refs': ['docs/R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md'], 'text': '拒絕自研底層渲染器、自訓視覺模型、全裝 267 工具、以 85.20 PDQS 或 Golden 存在直接通關、複製 Saltline 受保護內容。'},
+    {'id': 'D-01', 'role': 'delegation', 'speaker': 'Owner', 'refs': ['AGENTS.md', 'orchestration/loop-r4/harness-contract.json'], 'text': 'Owner 授權 Main 以公開 repo shw097-team/APGGE 發佈本次 AMBP 過程產物與證據；秘密不得進 repo。'},
 ]
 
 
@@ -510,18 +637,61 @@ def main() -> int:
         {"name": n, "rule": r} for n, r in CONTRACTS
     ])
 
+
+    # R4 obligations, stages, gate reinforcement, receipt contracts and per-tool TRC.
+    write_tsv("r4-obligations.tsv", ["id","severity","title","requirement_ids","gate_refs","wp_refs","acceptance_case","required_evidence","state"], [
+        {"id": f, "severity": sev, "title": title, "requirement_ids": reqs,
+         "gate_refs": gates, "wp_refs": wps, "acceptance_case": f"AC-{f}",
+         "required_evidence": "exact raw case result + locator-bound evidence + independent verification",
+         "state": "NOT_RUN"}
+        for f, sev, title, reqs, gates, wps, expected in R4_OBLIGATIONS
+    ])
+    write_tsv("stage-convergence.tsv", [
+        "stage_id","label","entry_criteria","required_wp_refs","exit_case","allowed_claims",
+        "forbidden_claims","next_stage_requires","full_scope_required","allowed_partial_scope_claim","state"
+    ], [
+        {"stage_id": sid, "label": label, "entry_criteria": entry, "required_wp_refs": wps,
+         "exit_case": exit_case, "allowed_claims": allowed, "forbidden_claims": forbidden,
+         "next_stage_requires": nxt, "full_scope_required": full_req,
+         "allowed_partial_scope_claim": partial, "state": state}
+        for sid, label, entry, wps, exit_case, allowed, forbidden, nxt, full_req, partial, state in STAGE_ROWS
+    ])
+    write_tsv("r4-gate-reinforcement.tsv", ["gate_id","mandatory_cases","new_requirement_ids","fail_closed_rule"], [
+        {"gate_id": g, "mandatory_cases": cases, "new_requirement_ids": reqs, "fail_closed_rule": rule}
+        for g, cases, reqs, rule in GATE_REINFORCEMENT
+    ])
+    write_tsv("receipt-contract.tsv", ["receipt_class","required_fields","hash_policy","freshness_rule","mutation_rejection_rule","state"], [
+        {"receipt_class": cls, "required_fields": fields, "hash_policy": hp,
+         "freshness_rule": fresh, "mutation_rejection_rule": mut, "state": state}
+        for cls, fields, hp, fresh, mut, state in RECEIPT_CONTRACTS
+    ])
+    write_tsv("trc-ledger.tsv", ["tool_id","version_or_pin","probe_command","probe_exit","consume_artifact","rollback","quarantine_status","evidence","claim_state"], [
+        {"tool_id": tid, "version_or_pin": ver, "probe_command": cmd, "probe_exit": ex,
+         "consume_artifact": art, "rollback": rb, "quarantine_status": q,
+         "evidence": ev, "claim_state": claim}
+        for tid, ver, cmd, ex, art, rb, q, ev, claim in TRC_LEDGER
+    ])
+
     # Sources for the real Blueprint Compiler.
     sources = {
         "schema_version": 1,
         "mission_id": "APGGE",
-        "revision": "2026.12.23-r1-apgge-ambp",
-        "base_ref": "none",
+        "revision": "2026.12.23-r4-apgge-ambp",
+        "base_ref": "dbaaca94bb25715f06743ec4b27a254375dc3eab26deb426e9d367610dedc5f0",
         "target_ref": "refs/heads/main",
         "acceptance_ref": "AMBP/acceptance/cases.tsv",
-        "scope_ref": "scope:apgge-full-ambp-r1",
+        "scope_ref": "scope:apgge-full-ambp-r4",
         "turns": TURNS,
         "attachments": ATTACHMENTS,
         "requirements": [{"id": r["id"], "text": r["text"]} for r in REQS],
+        "obligations": [
+            {"id": f, "title": title, "severity": sev, "requirement_ids": reqs, "gate_refs": gates, "wp_refs": wps}
+            for f, sev, title, reqs, gates, wps, expected in R4_OBLIGATIONS
+        ],
+        "stages": [
+            {"stage_id": sid, "label": label, "exit_case": exit_case, "full_scope_required": full_req, "allowed_partial_scope_claim": partial}
+            for sid, label, entry, wps, exit_case, allowed, forbidden, nxt, full_req, partial, state in STAGE_ROWS
+        ],
         "non_goals": [
             "Self-built renderer/graphics kernel, self-trained visual judge, or exhaustive 267-tool dump",
             "Copying Saltline protected content or claiming Saltline quality without A/B/C evidence",
@@ -543,10 +713,14 @@ def main() -> int:
     (AMBP / "sources.json").write_text(json.dumps(sources, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     summary = {
+        "revision": "2026.12.23-r4-apgge-ambp",
         "intents": len(INTENTS), "requirements": len(REQS), "cases": len(CASES),
         "dag_rows": len(DAG_ROWS), "oracles": len(ORACLES),
         "tools_curated": len(TOOLS), "workflows": len(WORKFLOWS),
-        "raci_roles": len(RACI), "sources_sha256": sha(AMBP / "sources.json"),
+        "raci_roles": len(RACI), "r4_obligations": len(R4_OBLIGATIONS),
+        "stage_rows": len(STAGE_ROWS), "gate_reinforcement": len(GATE_REINFORCEMENT),
+        "receipt_contracts": len(RECEIPT_CONTRACTS), "trc_rows": len(TRC_LEDGER),
+        "sources_sha256": sha(AMBP / "sources.json"),
     }
     (ACC / "build-summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(summary, ensure_ascii=False))

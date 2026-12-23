@@ -1,7 +1,7 @@
 # APGGE Behavioral Specification
 
 Mission: `APGGE`  
-Revision: `2026.12.23-r1-apgge-ambp`  
+Revision: `2026.12.23-r4-apgge-ambp`  
 Authority: Owner > AES sole control plane > this specification and compiled AMBP  
 Evidence boundary: all case states are pre-implementation `NOT_RUN`; structural checks are `STRUCTURAL_PASS_ONLY` and cannot accept a game product.
 
@@ -54,6 +54,7 @@ Mapping: intents `I01,I09`; Hard Gates `HG02,HG03,HG04,HG05,HG11,HG13`; Work Pac
 
 - **AC-REQ-002** (HG02, task `WP09`, state `NOT_RUN`): Deliver a complete playable original demo with start, progression, success, failure/retry, completion and replay. Raw expectation: `raw/AC-REQ-002.json`.
 - **AC-WP09** (HG14, task `WP09`, state `NOT_RUN`): WP09 exit gate passes with exact raw evidence, no stale or self-signed receipt. Raw expectation: `raw/workpackages/WP09.json`.
+- **AC-R3-F11** (HG02, task `WP09`, state `NOT_RUN`): Benchmark A delivers the frozen 10-20 minute industrial journey, content map, progression and visual gates without teleport. Raw expectation: `raw/r3/F11.json`.
 
 ### Requirement: REQ-APGGE-003
 
@@ -99,6 +100,7 @@ Mapping: intents `I02,I14,I16`; Hard Gates `HG07,HG14`; Work Packages `WP03,WP05
 #### Acceptance scenarios
 
 - **AC-REQ-006** (HG07, task `WP03`, state `NOT_RUN`): External-First discovery via CKRS/SBB-LI; material external claims require two independent supports or remain UNVERIFIED, with Build-Minimum and Reuse-with-Exit. Raw expectation: `raw/AC-REQ-006.json`.
+- **AC-R3-F06** (HG06, task `WP03`, state `NOT_RUN`): Required external providers are named, pinned, probed, consumed, evidenced and roll-backable; candidates or selected-only are rejected. Raw expectation: `raw/r3/F06.json`.
 
 ### Requirement: REQ-APGGE-007
 
@@ -115,6 +117,9 @@ Mapping: intents `I02,I15`; Hard Gates `HG06,HG07`; Work Packages `WP03,WP05,WP0
 - **AC-TOOL-03** (HG07, task `WP03`, state `NOT_RUN`): license/rights evidence Raw expectation: `raw/tools/check-03.json`.
 - **AC-TOOL-04** (HG07, task `WP03`, state `NOT_RUN`): rollback/fallback qualification Raw expectation: `raw/tools/check-04.json`.
 - **AC-TOOL-05** (HG07, task `WP03`, state `NOT_RUN`): unqualified/selected-only defect rejected Raw expectation: `raw/tools/check-05.json`.
+- **AC-R3-F06** (HG06, task `WP03`, state `NOT_RUN`): Required external providers are named, pinned, probed, consumed, evidenced and roll-backable; candidates or selected-only are rejected. Raw expectation: `raw/r3/F06.json`.
+- **AC-R3-F16** (HG06, task `WP00`, state `NOT_RUN`): Compiler runtime/tree/argv and bundle source refs are bound and traceable; non-empty discovery refs and source-specific AC-T fixtures exist. Raw expectation: `raw/r3/F16.json`.
+- **AC-R3-F24** (HG07, task `WP03`, state `NOT_RUN`): TRC ledger is per-tool with pin/probe/command/exit/consume/rollback/quarantine evidence; merged summary-only NOT_CONSUMED is insufficient. Raw expectation: `raw/r3/F24.json`.
 
 ### Requirement: REQ-APGGE-008
 
@@ -137,6 +142,7 @@ Mapping: intents `I05,I10`; Hard Gates `HG03,HG13`; Work Packages `WP18`; Oracle
 
 - **AC-REQ-009** (HG03, task `WP18`, state `NOT_RUN`): Godot is an independent legacy profile only for authorized Windforge preservation; it is not a second concurrent main runtime. Raw expectation: `raw/AC-REQ-009.json`.
 - **AC-WP18** (HG14, task `WP18`, state `NOT_RUN`): WP18 exit gate passes with exact raw evidence, no stale or self-signed receipt. Raw expectation: `raw/workpackages/WP18.json`.
+- **AC-R3-F03** (HG03, task `WP18`, state `NOT_RUN`): Benchmark B preserves the authorized legacy gameplay/save baseline and passes old/new art review; a web prototype cannot substitute. Raw expectation: `raw/r3/F03.json`.
 
 ### Requirement: REQ-APGGE-010
 
@@ -148,6 +154,7 @@ Mapping: intents `I02,I03`; Hard Gates `HG05,HG06`; Work Packages `WP05`; Oracle
 
 - **AC-REQ-010** (HG05, task `WP05`, state `NOT_RUN`): Greenware is P0 candidate for agentic procedural assets; Blender/Geometry Nodes/Python bake+GLB is the qualified fallback path with the same oracle. Raw expectation: `raw/AC-REQ-010.json`.
 - **AC-WP05** (HG14, task `WP05`, state `NOT_RUN`): WP05 exit gate passes with exact raw evidence, no stale or self-signed receipt. Raw expectation: `raw/workpackages/WP05.json`.
+- **AC-R3-F10** (HG05, task `WP05`, state `NOT_RUN`): Recipe/provider pipeline produces validated GLB/material bundles with UV/PBR/LOD/rig/animation/collision provenance and actual runtime consumption. Raw expectation: `raw/r3/F10.json`.
 
 ### Requirement: REQ-APGGE-011
 
@@ -159,6 +166,7 @@ Mapping: intents `I03,I07`; Hard Gates `HG08,HG09,HG10`; Work Packages `WP06`; O
 
 - **AC-REQ-011** (HG08, task `WP06`, state `NOT_RUN`): Material Maker/LYGIA/engine-native PBR and shader capabilities are qualified before use; material families must differentiate surfaces, not share one flat color shader. Raw expectation: `raw/AC-REQ-011.json`.
 - **AC-WP06** (HG14, task `WP06`, state `NOT_RUN`): WP06 exit gate passes with exact raw evidence, no stale or self-signed receipt. Raw expectation: `raw/workpackages/WP06.json`.
+- **AC-R3-F10** (HG05, task `WP05`, state `NOT_RUN`): Recipe/provider pipeline produces validated GLB/material bundles with UV/PBR/LOD/rig/animation/collision provenance and actual runtime consumption. Raw expectation: `raw/r3/F10.json`.
 
 ### Requirement: REQ-APGGE-012
 
@@ -176,6 +184,7 @@ Mapping: intents `I03,I10`; Hard Gates `HG05,HG08,HG10`; Work Packages `WP05,WP0
 - **AC-PG-LIGHTING** (HG05, task `WP07`, state `NOT_RUN`): Every LIGHTING capability is either required and consumed into actual scene/evidence, or explicitly N/A with frozen approval; vacuous collection fails. Raw expectation: `raw/pg/lighting.json`.
 - **AC-PG-ANIMATION** (HG05, task `WP07`, state `NOT_RUN`): Every ANIMATION capability is either required and consumed into actual scene/evidence, or explicitly N/A with frozen approval; vacuous collection fails. Raw expectation: `raw/pg/animation.json`.
 - **AC-PG-PRODUCTION** (HG05, task `WP07`, state `NOT_RUN`): Every PRODUCTION capability is either required and consumed into actual scene/evidence, or explicitly N/A with frozen approval; vacuous collection fails. Raw expectation: `raw/pg/production.json`.
+- **AC-R3-F02** (HG05, task `WP05`, state `NOT_RUN`): All 60 PG coverage IDs have required or approved-N/A triage and every required ID has real recipe-to-asset-to-runtime consumption evidence. Raw expectation: `raw/r3/F02.json`.
 
 ### Requirement: REQ-APGGE-013
 
@@ -186,6 +195,7 @@ Mapping: intents `I03,I07`; Hard Gates `HG06,HG07`; Work Packages `WP05,WP06,WP1
 #### Acceptance scenarios
 
 - **AC-REQ-013** (HG06, task `WP05`, state `NOT_RUN`): Strict Code-Native output is reproducible from source/recipe/seed/tool locks; hidden imported main geometry/texture is forbidden; hybrid assets are separately labeled and rights-gated. Raw expectation: `raw/AC-REQ-013.json`.
+- **AC-R3-F10** (HG05, task `WP05`, state `NOT_RUN`): Recipe/provider pipeline produces validated GLB/material bundles with UV/PBR/LOD/rig/animation/collision provenance and actual runtime consumption. Raw expectation: `raw/r3/F10.json`.
 
 ### Requirement: REQ-APGGE-014
 
@@ -198,6 +208,7 @@ Mapping: intents `I04,I12`; Hard Gates `HG10,HG13,HG14`; Work Packages `WP08a,WP
 - **AC-REQ-014** (HG10, task `WP08a`, state `NOT_RUN`): Reference Art, Target Art and Golden Art are distinct; Target/Oracle freeze occurs before candidate implementation; a candidate cannot create or mutate its own Golden/quality baseline. Raw expectation: `raw/AC-REQ-014.json`.
 - **AC-WP13** (HG14, task `WP13`, state `NOT_RUN`): WP13 exit gate passes with exact raw evidence, no stale or self-signed receipt. Raw expectation: `raw/workpackages/WP13.json`.
 - **AC-WP08a** (HG14, task `WP08a`, state `NOT_RUN`): WP08a exit gate passes with exact raw evidence, no stale or self-signed receipt. Raw expectation: `raw/workpackages/WP08a.json`.
+- **AC-R3-F05** (HG08, task `WP08a`, state `NOT_RUN`): Reference/Target/Golden are separated and frozen before candidates; calibrated blind semantic/visual review and severe-defect negatives pass. Raw expectation: `raw/r3/F05.json`.
 
 ### Requirement: REQ-APGGE-015
 
@@ -231,6 +242,7 @@ Mapping: intents `I04,I09`; Hard Gates `HG08,HG09,HG10`; Work Packages `WP14,WP1
 #### Acceptance scenarios
 
 - **AC-REQ-016** (HG08, task `WP14`, state `NOT_RUN`): Blind semantic recognition and adversarial negative cases are mandatory; colorful primitive blocks, empty sets and proxy metrics must fail visual/placeholder gates. Raw expectation: `raw/AC-REQ-016.json`.
+- **AC-R3-F05** (HG08, task `WP08a`, state `NOT_RUN`): Reference/Target/Golden are separated and frozen before candidates; calibrated blind semantic/visual review and severe-defect negatives pass. Raw expectation: `raw/r3/F05.json`.
 
 ### Requirement: REQ-APGGE-017
 
@@ -242,6 +254,7 @@ Mapping: intents `I04,I08,I12`; Hard Gates `HG09,HG10,HG14`; Work Packages `WP14
 
 - **AC-REQ-017** (HG09, task `WP14`, state `NOT_RUN`): Maker and reviewer operate in isolated contexts; same-model repeated scoring is not independent truth; visual judge calibration covers blindness, order swap, A/A and severe-defect recall. Raw expectation: `raw/AC-REQ-017.json`.
 - **AC-WP14** (HG14, task `WP14`, state `NOT_RUN`): WP14 exit gate passes with exact raw evidence, no stale or self-signed receipt. Raw expectation: `raw/workpackages/WP14.json`.
+- **AC-R3-F05** (HG08, task `WP08a`, state `NOT_RUN`): Reference/Target/Golden are separated and frozen before candidates; calibrated blind semantic/visual review and severe-defect negatives pass. Raw expectation: `raw/r3/F05.json`.
 
 ### Requirement: REQ-APGGE-018
 
@@ -255,6 +268,7 @@ Mapping: intents `I09`; Hard Gates `HG02,HG03,HG04,HG05,HG11`; Work Packages `WP
 - **AC-WP10** (HG14, task `WP10`, state `NOT_RUN`): WP10 exit gate passes with exact raw evidence, no stale or self-signed receipt. Raw expectation: `raw/workpackages/WP10.json`.
 - **AC-WP11** (HG14, task `WP11`, state `NOT_RUN`): WP11 exit gate passes with exact raw evidence, no stale or self-signed receipt. Raw expectation: `raw/workpackages/WP11.json`.
 - **AC-WP12** (HG14, task `WP12`, state `NOT_RUN`): WP12 exit gate passes with exact raw evidence, no stale or self-signed receipt. Raw expectation: `raw/workpackages/WP12.json`.
+- **AC-R3-F12** (HG02, task `WP12`, state `NOT_RUN`): Acceptance uses an unassisted real-input journey with trace/video, full documented control matrix and zero debug teleport or direct-state shortcuts. Raw expectation: `raw/r3/F12.json`.
 
 ### Requirement: REQ-APGGE-019
 
@@ -266,6 +280,7 @@ Mapping: intents `I13`; Hard Gates `HG12`; Work Packages `WP13a,WP13,WP15,WP21`;
 
 - **AC-REQ-019** (HG12, task `WP13a`, state `NOT_RUN`): Performance is measured on an Owner-aligned target hardware/browser/renderer profile with cold/hot load, memory and p50/p95/p99; software capture cannot substitute for target GPU. Raw expectation: `raw/AC-REQ-019.json`.
 - **AC-WP13a** (HG14, task `WP13a`, state `NOT_RUN`): WP13a exit gate passes with exact raw evidence, no stale or self-signed receipt. Raw expectation: `raw/workpackages/WP13a.json`.
+- **AC-R3-F08** (HG12, task `WP13a`, state `NOT_RUN`): Owner-aligned target GPU/browser profile passes p50/p95/p99, cold/hot load, memory and stability; SwiftShader is smoke-only. Raw expectation: `raw/r3/F08.json`.
 
 ### Requirement: REQ-APGGE-020
 
@@ -276,6 +291,7 @@ Mapping: intents `I09,I11`; Hard Gates `HG03,HG13`; Work Packages `WP09,WP12,WP1
 #### Acceptance scenarios
 
 - **AC-REQ-020** (HG03, task `WP09`, state `NOT_RUN`): Save/load/schema compatibility and required legacy active behavior are regression-tested; added and removed requirements use exact updated suites and an immutable oracle. Raw expectation: `raw/AC-REQ-020.json`.
+- **AC-R3-F13** (HG03, task `WP09`, state `NOT_RUN`): All game state deserializers enforce complete semantic invariants; invalid corpus returns load=false and leaves state/visuals unchanged. Raw expectation: `raw/r3/F13.json`.
 
 ### Requirement: REQ-APGGE-021
 
@@ -307,6 +323,9 @@ Mapping: intents `I01,I10`; Hard Gates `HG01,HG03,HG05,HG08,HG09,HG10,HG12,HG13`
 - **AC-BENCH-A** (HG03, task `WP17`, state `NOT_RUN`): Benchmark A passes all shared Hard Gates and its frozen scope; B/C cannot be substituted by A. Raw expectation: `raw/benchmarks/a/acceptance.json`.
 - **AC-BENCH-B** (HG03, task `WP18`, state `NOT_RUN`): Benchmark B passes all shared Hard Gates and its frozen scope; B/C cannot be substituted by A. Raw expectation: `raw/benchmarks/b/acceptance.json`.
 - **AC-BENCH-C** (HG03, task `WP20`, state `NOT_RUN`): Benchmark C passes all shared Hard Gates and its frozen scope; B/C cannot be substituted by A. Raw expectation: `raw/benchmarks/c/acceptance.json`.
+- **AC-R3-F03** (HG03, task `WP18`, state `NOT_RUN`): Benchmark B preserves the authorized legacy gameplay/save baseline and passes old/new art review; a web prototype cannot substitute. Raw expectation: `raw/r3/F03.json`.
+- **AC-R3-F04** (HG01, task `WP20`, state `NOT_RUN`): Benchmark C is externally frozen before reveal, evaluated without leakage or retuning, and passes the same full HG harness. Raw expectation: `raw/r3/F04.json`.
+- **AC-R3-F11** (HG02, task `WP09`, state `NOT_RUN`): Benchmark A delivers the frozen 10-20 minute industrial journey, content map, progression and visual gates without teleport. Raw expectation: `raw/r3/F11.json`.
 
 ### Requirement: REQ-APGGE-023
 
@@ -318,6 +337,7 @@ Mapping: intents `I12,I15`; Hard Gates `HG07,HG14`; Work Packages `WP00,WP03,WP2
 
 - **AC-REQ-023** (HG07, task `WP00`, state `NOT_RUN`): Every used dependency, asset and model has verified rights/attribution/distribution terms; SBOM and asset manifests are exact-set; unknown rights are quarantined. Raw expectation: `raw/AC-REQ-023.json`.
 - **AC-HG-07** (HG07, task `WP15`, state `NOT_RUN`): HG07 Rights/SBOM exact set passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks. Raw expectation: `raw/hg07/case.json`.
+- **AC-R3-F07** (HG07, task `WP00`, state `NOT_RUN`): Owner license, dependency/asset exact-set, OSV/REUSE and legal dispositions are complete; unknown rights remain quarantined. Raw expectation: `raw/r3/F07.json`.
 
 ### Requirement: REQ-APGGE-024
 
@@ -331,6 +351,8 @@ Mapping: intents `I12,I13`; Hard Gates `HG14,HG15`; Work Packages `WP21,WP22,WP2
 - **AC-HG-15** (HG15, task `WP15`, state `NOT_RUN`): HG15 Formal AES FSAR/Mission binding passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks. Raw expectation: `raw/hg15/case.json`.
 - **AC-WP21** (HG14, task `WP21`, state `NOT_RUN`): WP21 exit gate passes with exact raw evidence, no stale or self-signed receipt. Raw expectation: `raw/workpackages/WP21.json`.
 - **AC-WP22** (HG15, task `WP22`, state `NOT_RUN`): WP22 exit gate passes with exact raw evidence, no stale or self-signed receipt. Raw expectation: `raw/workpackages/WP22.json`.
+- **AC-R3-F09** (HG14, task `WP21`, state `NOT_RUN`): Authentic AES FSAR, trusted-runner registration, same-digest Mission binding and tested LKG rollback exist. Raw expectation: `raw/r3/F09.json`.
+- **AC-STAGE-FINAL** (HG15, task `WP22`, state `NOT_RUN`): All mandatory WPs, PG dispositions, A/B/C benchmarks and HG01-HG15 exact cases pass; final full-scope acceptance is not satisfied by any earlier stage. Raw expectation: `raw/stage/final.json`.
 
 ### Requirement: REQ-APGGE-025
 
@@ -341,6 +363,7 @@ Mapping: intents `I15`; Hard Gates `HG14`; Work Packages `WP21,WP22,WP23`; Oracl
 #### Acceptance scenarios
 
 - **AC-REQ-025** (HG14, task `WP21`, state `NOT_RUN`): CI is least privilege with pinned actions, no secrets on untrusted PRs, aggregate no-skip/no-neutral gate, same-SHA merge_group coverage and protected required checks. Raw expectation: `raw/AC-REQ-025.json`.
+- **AC-R3-F17** (HG14, task `WP21`, state `NOT_RUN`): Ruleset, branch protection, required checks, expected app and release immutability are raw-readback verified; skipped/neutral/stale checks fail. Raw expectation: `raw/r3/F17.json`.
 
 ### Requirement: REQ-APGGE-026
 
@@ -402,6 +425,7 @@ Mapping: intents `I02,I15`; Hard Gates `HG07,HG14`; Work Packages `WP03,WP21`; O
 #### Acceptance scenarios
 
 - **AC-REQ-031** (HG07, task `WP03`, state `NOT_RUN`): All tools, technologies, selections, workflows and open-source projects are named with owner, disposition, trigger, qualification evidence, fallback and anti-degradation rule. Raw expectation: `raw/AC-REQ-031.json`.
+- **AC-R3-F06** (HG06, task `WP03`, state `NOT_RUN`): Required external providers are named, pinned, probed, consumed, evidenced and roll-backable; candidates or selected-only are rejected. Raw expectation: `raw/r3/F06.json`.
 
 ### Requirement: REQ-APGGE-032
 
@@ -446,6 +470,7 @@ Mapping: intents `I14,I16`; Hard Gates `HG01,HG14`; Work Packages `WP02,WP21`; O
 #### Acceptance scenarios
 
 - **AC-REQ-033** (HG01, task `WP02`, state `NOT_RUN`): Reverse source audit maps every Owner intent/decision to requirements/cases and records locale, SHA-256, conflicts, rejected proposals and unresolved external claims. Raw expectation: `raw/AC-REQ-033.json`.
+- **AC-R3-F16** (HG06, task `WP00`, state `NOT_RUN`): Compiler runtime/tree/argv and bundle source refs are bound and traceable; non-empty discovery refs and source-specific AC-T fixtures exist. Raw expectation: `raw/r3/F16.json`.
 
 ### Requirement: REQ-APGGE-034
 
@@ -456,6 +481,8 @@ Mapping: intents `I01,I05,I12`; Hard Gates `HG01,HG14,HG15`; Work Packages `WP00
 #### Acceptance scenarios
 
 - **AC-REQ-034** (HG01, task `WP00`, state `NOT_RUN`): Full-scope non-shrinking final construction: staged execution is allowed, but all 24 WPs, dependency splits, applicable PG capabilities, A/B/C works, and hard gates remain mandatory for final acceptance; optional/deferred cannot silently remove core scope. Raw expectation: `raw/AC-REQ-034.json`.
+- **AC-R3-F01** (HG01, task `WP00`, state `NOT_RUN`): Full blueprint scope is enforced without slice substitution; closed only when all 24 WPs, dependency splits, applicable PG dispositions, A/B/C and HG01-HG15 have exact final evidence. Raw expectation: `raw/r3/F01.json`.
+- **AC-STAGE-FINAL** (HG15, task `WP22`, state `NOT_RUN`): All mandatory WPs, PG dispositions, A/B/C benchmarks and HG01-HG15 exact cases pass; final full-scope acceptance is not satisfied by any earlier stage. Raw expectation: `raw/stage/final.json`.
 
 ### Requirement: REQ-APGGE-035
 
@@ -467,3 +494,184 @@ Mapping: intents `I01,I12`; Hard Gates `HG02,HG06,HG07,HG14,HG15`; Work Packages
 
 - **AC-REQ-035** (HG02, task `WP17`, state `NOT_RUN`): Delivery pack contains playable build, complete source, recipes, provenance, GDD/art direction, controls/user guide, quality evidence, reproduction instructions and LKG. Raw expectation: `raw/AC-REQ-035.json`.
 - **AC-WP23** (HG14, task `WP23`, state `NOT_RUN`): WP23 exit gate passes with exact raw evidence, no stale or self-signed receipt. Raw expectation: `raw/workpackages/WP23.json`.
+
+### Requirement: REQ-APGGE-036
+
+The APGGE engineering system SHALL satisfy: Canonical engineering truth MUST resolve from actual probes: AES/CKRS/compiler/profile/pin/manifest/generator/status projections remain mutually consistent; no document may claim unbound, bound, installed, qualified or reproducible contrary to observed state; an isolated rebuild MUST reproduce canonical AMBP tables without regression.
+
+Mapping: intents `I06,I14,I16`; Hard Gates `HG14`; Work Packages `WP00,WP02,WP21`; Oracle `governance`.
+
+#### Acceptance scenarios
+
+- **AC-REQ-036** (HG14, task `WP00`, state `NOT_RUN`): Canonical engineering truth MUST resolve from actual probes: AES/CKRS/compiler/profile/pin/manifest/generator/status projections remain mutually consistent; no document may claim unbound, bound, installed, qualified or reproducible contrary to observed state; an isolated rebuild MUST reproduce canonical AMBP tables without regression. Raw expectation: `raw/AC-REQ-036.json`.
+- **AC-R3-F18** (HG14, task `WP02`, state `NOT_RUN`): Canonical generator reproduces 60-row tool table and R4 AMBP tables exactly in isolated rebuild; no regression to stale 50-row/0.7-only state. Raw expectation: `raw/r3/F18.json`.
+- **AC-R3-F19** (HG14, task `WP00`, state `NOT_RUN`): AES profile binding, product pin and docs truthfully record CKRS 0.6.0 explicit vs 0.7.0 default drift; no false unbound or consumed claim. Raw expectation: `raw/r3/F19.json`.
+- **AC-R3-F23** (HG14, task `WP00`, state `NOT_RUN`): AES doctor context records scope and repo-vs-profile bundle digests; it must not claim repo bundle binding without matching digest. Raw expectation: `raw/r3/F23.json`.
+- **AC-R3-F28** (HG12, task `WP21`, state `NOT_RUN`): Current vs historical controls are unambiguous, stale numeric claims fail lint, package/manifest exact-set is synchronized and bundle-size budget is tracked. Raw expectation: `raw/r3/F28.json`.
+
+### Requirement: REQ-APGGE-037
+
+The APGGE engineering system SHALL satisfy: Evidence integrity MUST bind every material receipt to commit, run or local run id, command, input digest and output digest; text manifests MUST normalize LF/CRLF consistently and verify the committed manifest in CI; remote readback MUST cover the exact main, tag, release, CI and protection state rather than a stale commit.
+
+Mapping: intents `I12,I14,I16`; Hard Gates `HG14`; Work Packages `WP02,WP21,WP22`; Oracle `governance`.
+
+#### Acceptance scenarios
+
+- **AC-REQ-037** (HG14, task `WP02`, state `NOT_RUN`): Evidence integrity MUST bind every material receipt to commit, run or local run id, command, input digest and output digest; text manifests MUST normalize LF/CRLF consistently and verify the committed manifest in CI; remote readback MUST cover the exact main, tag, release, CI and protection state rather than a stale commit. Raw expectation: `raw/AC-REQ-037.json`.
+- **AC-R3-F20** (HG14, task `WP02`, state `NOT_RUN`): Status projections derive from auditable input records, cite evidence locators and keep unexecuted cases NOT_RUN; no hand-coded truth without provenance. Raw expectation: `raw/r3/F20.json`.
+- **AC-R3-F21** (HG14, task `WP21`, state `NOT_RUN`): Fresh remote readback binds exact main/tag/release/CI SHA and assets; stale receipt cannot close a newer commit. Raw expectation: `raw/r3/F21.json`.
+- **AC-R3-F22** (HG14, task `WP21`, state `NOT_RUN`): Manifest normalizes LF/CRLF text hashing consistently, verifies the committed manifest in CI, and core receipts bind commit/run/command/input digest. Raw expectation: `raw/r3/F22.json`.
+- **AC-R3-F28** (HG12, task `WP21`, state `NOT_RUN`): Current vs historical controls are unambiguous, stale numeric claims fail lint, package/manifest exact-set is synchronized and bundle-size budget is tracked. Raw expectation: `raw/r3/F28.json`.
+
+### Requirement: REQ-APGGE-038
+
+The APGGE engineering system SHALL satisfy: All documentation, launcher, HUD, labels and build metadata MUST agree on scope: prototypes cannot be labelled Benchmark B/C or formal acceptance when they are not; claims lint MUST scan runtime UI strings and reject contradictions before acceptance.
+
+Mapping: intents `I01,I14,I16`; Hard Gates `HG01,HG14`; Work Packages `WP01,WP21`; Oracle `claims`.
+
+#### Acceptance scenarios
+
+- **AC-REQ-038** (HG01, task `WP01`, state `NOT_RUN`): All documentation, launcher, HUD, labels and build metadata MUST agree on scope: prototypes cannot be labelled Benchmark B/C or formal acceptance when they are not; claims lint MUST scan runtime UI strings and reject contradictions before acceptance. Raw expectation: `raw/AC-REQ-038.json`.
+- **AC-R3-F15** (HG01, task `WP01`, state `NOT_RUN`): Runtime HUD/menu/docs never mislabel prototypes as Benchmark B/C or formal acceptance; claims lint rejects runtime UI contradictions. Raw expectation: `raw/r3/F15.json`.
+
+### Requirement: REQ-APGGE-039
+
+The APGGE engineering system SHALL satisfy: Every game state deserializer MUST enforce complete semantic invariants and reject invalid payloads with load=false without mutating state or visuals; documented controls, focus/blur, HUD mute/aria/toast/restart and replay MUST be tested; deterministic replay MUST use fixed-step simulation and unified seeded streams.
+
+Mapping: intents `I09,I11,I14`; Hard Gates `HG02,HG03,HG04,HG11,HG13`; Work Packages `WP04,WP09,WP10,WP11,WP21`; Oracle `functional`.
+
+#### Acceptance scenarios
+
+- **AC-REQ-039** (HG02, task `WP04`, state `NOT_RUN`): Every game state deserializer MUST enforce complete semantic invariants and reject invalid payloads with load=false without mutating state or visuals; documented controls, focus/blur, HUD mute/aria/toast/restart and replay MUST be tested; deterministic replay MUST use fixed-step simulation and unified seeded streams. Raw expectation: `raw/AC-REQ-039.json`.
+- **AC-R3-F25** (HG02, task `WP04`, state `NOT_RUN`): Documented controls, mute/aria/toast/blur and replay determinism pass; fixed-step/unified seed streams yield identical state trajectory. Raw expectation: `raw/r3/F25.json`.
+
+### Requirement: REQ-APGGE-040
+
+The APGGE engineering system SHALL satisfy: Runtime lifecycle and visual correctness MUST be verified: essential functional lights survive software fallback or priority budgeting, camera aspect updates on resize, materials/textures/geometries are cached and disposed, resource counts remain bounded, and mutating debug APIs are QA-only rather than exposed in production.
+
+Mapping: intents `I03,I09,I13`; Hard Gates `HG02,HG03,HG11,HG12`; Work Packages `WP04,WP07,WP10,WP13a`; Oracle `performance`.
+
+#### Acceptance scenarios
+
+- **AC-REQ-040** (HG02, task `WP04`, state `NOT_RUN`): Runtime lifecycle and visual correctness MUST be verified: essential functional lights survive software fallback or priority budgeting, camera aspect updates on resize, materials/textures/geometries are cached and disposed, resource counts remain bounded, and mutating debug APIs are QA-only rather than exposed in production. Raw expectation: `raw/AC-REQ-040.json`.
+- **AC-R3-F14** (HG02, task `WP04`, state `NOT_RUN`): Essential lights survive software fallback, resize updates camera aspect, resources stay bounded, and production debug mutators are gated. Raw expectation: `raw/r3/F14.json`.
+
+### Requirement: REQ-APGGE-041
+
+The APGGE engineering system SHALL satisfy: Parallel test isolation and security scanning MUST fail closed: mutation/test suites must use isolated temp roots or ignore mutation temp directories so concurrent runs cannot race or pollute canonical state; secret scanning must reject missing deny-file input, cover .env, extensionless, history and high-signal secret patterns, record coverage metadata and pass negative fixtures.
+
+Mapping: intents `I14,I15,I16`; Hard Gates `HG12,HG14`; Work Packages `WP12,WP21`; Oracle `security`.
+
+#### Acceptance scenarios
+
+- **AC-REQ-041** (HG12, task `WP12`, state `NOT_RUN`): Parallel test isolation and security scanning MUST fail closed: mutation/test suites must use isolated temp roots or ignore mutation temp directories so concurrent runs cannot race or pollute canonical state; secret scanning must reject missing deny-file input, cover .env, extensionless, history and high-signal secret patterns, record coverage metadata and pass negative fixtures. Raw expectation: `raw/AC-REQ-041.json`.
+- **AC-R3-F26** (HG14, task `WP21`, state `NOT_RUN`): Structural and product mutation suites use isolated temp roots and pass concurrently with no leftover workspace directories. Raw expectation: `raw/r3/F26.json`.
+- **AC-R3-F27** (HG12, task `WP12`, state `NOT_RUN`): Secret scan fails closed on missing deny-file, covers .env/extensionless/history/high-signal secrets, records coverage and rejects fake-secret fixtures; deeper adapter/UI tests exist. Raw expectation: `raw/r3/F27.json`.
+
+### Requirement: REQ-APGGE-042
+
+The APGGE engineering system SHALL satisfy: Full-scope staged convergence MUST be explicit: M0-M5 and AC-STAGE-FINAL are sequencing gates only; any stage completion only unlocks the next stage or a labelled preview and SHALL NEVER satisfy final mission acceptance, public release or remove remaining WPs, applicable PG required/N-A triage, A/B/C benchmarks or HG01-HG15; AC-STAGE-FINAL requires the complete mandatory union.
+
+Mapping: intents `I01,I05,I12`; Hard Gates `HG01,HG14,HG15`; Work Packages `WP00,WP01,WP02,WP03,WP04,WP05,WP06,WP07,WP08,WP09,WP10,WP11,WP12,WP13,WP14,WP15,WP16,WP17,WP18,WP19,WP20,WP21,WP22,WP23,WP08a,WP13a`; Oracle `governance`.
+
+#### Acceptance scenarios
+
+- **AC-REQ-042** (HG01, task `WP00`, state `NOT_RUN`): Full-scope staged convergence MUST be explicit: M0-M5 and AC-STAGE-FINAL are sequencing gates only; any stage completion only unlocks the next stage or a labelled preview and SHALL NEVER satisfy final mission acceptance, public release or remove remaining WPs, applicable PG required/N-A triage, A/B/C benchmarks or HG01-HG15; AC-STAGE-FINAL requires the complete mandatory union. Raw expectation: `raw/AC-REQ-042.json`.
+- **AC-STAGE-M0** (HG14, task `WP02`, state `NOT_RUN`): Stage M0 exits only with required exact raw cases; completion does not authorize final full-scope acceptance or remove remaining obligations. Raw expectation: `raw/stage/m0.json`.
+- **AC-STAGE-M1** (HG14, task `WP07`, state `NOT_RUN`): Stage M1 exits only with required exact raw cases; completion does not authorize final full-scope acceptance or remove remaining obligations. Raw expectation: `raw/stage/m1.json`.
+- **AC-STAGE-M2** (HG14, task `WP11`, state `NOT_RUN`): Stage M2 exits only with required exact raw cases; completion does not authorize final full-scope acceptance or remove remaining obligations. Raw expectation: `raw/stage/m2.json`.
+- **AC-STAGE-M3** (HG14, task `WP15`, state `NOT_RUN`): Stage M3 exits only with required exact raw cases; completion does not authorize final full-scope acceptance or remove remaining obligations. Raw expectation: `raw/stage/m3.json`.
+- **AC-STAGE-M4** (HG14, task `WP17`, state `NOT_RUN`): Stage M4 exits only with required exact raw cases; completion does not authorize final full-scope acceptance or remove remaining obligations. Raw expectation: `raw/stage/m4.json`.
+- **AC-STAGE-M5** (HG14, task `WP21`, state `NOT_RUN`): Stage M5 exits only with required exact raw cases; completion does not authorize final full-scope acceptance or remove remaining obligations. Raw expectation: `raw/stage/m5.json`.
+- **AC-STAGE-FINAL** (HG15, task `WP22`, state `NOT_RUN`): All mandatory WPs, PG dispositions, A/B/C benchmarks and HG01-HG15 exact cases pass; final full-scope acceptance is not satisfied by any earlier stage. Raw expectation: `raw/stage/final.json`.
+
+### Requirement: REQ-APGGE-043
+
+The APGGE engineering system SHALL satisfy: After Owner-authorized adversarial self-check, the new AMBP revision MAY be promoted to MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION; promotion MUST record the Owner authority, canonical revision, compiled bundle digest, active self-check and claim boundary, and SHALL NOT imply game product acceptance, AES Mission acceptance, host attestation or permission to move release tags.
+
+Mapping: intents `I06,I12,I15`; Hard Gates `HG14,HG15`; Work Packages `WP00,WP02,WP22,WP23`; Oracle `governance`.
+
+#### Acceptance scenarios
+
+- **AC-REQ-043** (HG14, task `WP00`, state `NOT_RUN`): After Owner-authorized adversarial self-check, the new AMBP revision MAY be promoted to MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION; promotion MUST record the Owner authority, canonical revision, compiled bundle digest, active self-check and claim boundary, and SHALL NOT imply game product acceptance, AES Mission acceptance, host attestation or permission to move release tags. Raw expectation: `raw/AC-REQ-043.json`.
+
+
+## R4 Remediation Obligations
+
+Every R3 finding is normative and maps to an exact case. A finding may not close from prose or a local structural receipt alone.
+
+| ID | Severity | Requirement(s) | Gate(s) | WP(s) | Exact case | State |
+|---|---|---|---|---|---|---|
+| R3-F01 | BLOCKER | `REQ-APGGE-034` | `HG01,HG15` | `WP00,WP02,WP22` | `AC-R3-F01` | `NOT_RUN` |
+| R3-F02 | BLOCKER | `REQ-APGGE-012` | `HG05,HG08` | `WP05,WP06,WP07,WP19` | `AC-R3-F02` | `NOT_RUN` |
+| R3-F03 | BLOCKER | `REQ-APGGE-009,REQ-APGGE-022` | `HG03,HG13` | `WP18` | `AC-R3-F03` | `NOT_RUN` |
+| R3-F04 | BLOCKER | `REQ-APGGE-022` | `HG01,HG15` | `WP20,WP19` | `AC-R3-F04` | `NOT_RUN` |
+| R3-F05 | BLOCKER | `REQ-APGGE-014,REQ-APGGE-016,REQ-APGGE-017` | `HG08,HG09,HG10` | `WP08a,WP13,WP14,WP15` | `AC-R3-F05` | `NOT_RUN` |
+| R3-F06 | BLOCKER | `REQ-APGGE-006,REQ-APGGE-007,REQ-APGGE-031` | `HG06,HG07` | `WP03,WP05,WP06` | `AC-R3-F06` | `NOT_RUN` |
+| R3-F07 | BLOCKER | `REQ-APGGE-023` | `HG07` | `WP00,WP03,WP21,WP23` | `AC-R3-F07` | `NOT_RUN` |
+| R3-F08 | BLOCKER | `REQ-APGGE-019` | `HG12` | `WP13a,WP21` | `AC-R3-F08` | `NOT_RUN` |
+| R3-F09 | BLOCKER | `REQ-APGGE-024` | `HG14,HG15` | `WP21,WP22` | `AC-R3-F09` | `NOT_RUN` |
+| R3-F10 | HIGH | `REQ-APGGE-010,REQ-APGGE-011,REQ-APGGE-013` | `HG05,HG06` | `WP05,WP06,WP07,WP10` | `AC-R3-F10` | `NOT_RUN` |
+| R3-F11 | HIGH | `REQ-APGGE-002,REQ-APGGE-022` | `HG02,HG03,HG05,HG10` | `WP09,WP10,WP11,WP12,WP17` | `AC-R3-F11` | `NOT_RUN` |
+| R3-F12 | HIGH | `REQ-APGGE-018` | `HG02,HG03,HG04,HG05,HG11` | `WP12,WP13,WP15,WP21` | `AC-R3-F12` | `NOT_RUN` |
+| R3-F13 | HIGH | `REQ-APGGE-020` | `HG03,HG13` | `WP09,WP21` | `AC-R3-F13` | `NOT_RUN` |
+| R3-F14 | HIGH | `REQ-APGGE-040` | `HG02,HG03,HG11,HG12` | `WP04,WP07,WP10,WP13a` | `AC-R3-F14` | `NOT_RUN` |
+| R3-F15 | HIGH | `REQ-APGGE-038` | `HG01,HG14` | `WP01,WP21` | `AC-R3-F15` | `NOT_RUN` |
+| R3-F16 | HIGH | `REQ-APGGE-007,REQ-APGGE-033` | `HG06,HG07,HG14` | `WP00,WP02,WP21` | `AC-R3-F16` | `NOT_RUN` |
+| R3-F17 | HIGH | `REQ-APGGE-025` | `HG14` | `WP21,WP22` | `AC-R3-F17` | `NOT_RUN` |
+| R3-F18 | HIGH | `REQ-APGGE-036` | `HG14` | `WP02,WP21` | `AC-R3-F18` | `NOT_RUN` |
+| R3-F19 | HIGH | `REQ-APGGE-036` | `HG14` | `WP00` | `AC-R3-F19` | `NOT_RUN` |
+| R3-F20 | HIGH | `REQ-APGGE-037` | `HG14` | `WP02,WP21` | `AC-R3-F20` | `NOT_RUN` |
+| R3-F21 | HIGH | `REQ-APGGE-037` | `HG14` | `WP21,WP22` | `AC-R3-F21` | `NOT_RUN` |
+| R3-F22 | MEDIUM | `REQ-APGGE-037` | `HG14` | `WP21,WP22` | `AC-R3-F22` | `NOT_RUN` |
+| R3-F23 | MEDIUM | `REQ-APGGE-036` | `HG14` | `WP00,WP02` | `AC-R3-F23` | `NOT_RUN` |
+| R3-F24 | MEDIUM | `REQ-APGGE-007` | `HG07` | `WP03,WP05,WP06` | `AC-R3-F24` | `NOT_RUN` |
+| R3-F25 | MEDIUM | `REQ-APGGE-039` | `HG02,HG03,HG04,HG11` | `WP04,WP09,WP10,WP11,WP21` | `AC-R3-F25` | `NOT_RUN` |
+| R3-F26 | MEDIUM | `REQ-APGGE-041` | `HG14` | `WP21` | `AC-R3-F26` | `NOT_RUN` |
+| R3-F27 | MEDIUM | `REQ-APGGE-041` | `HG12,HG14` | `WP12,WP21` | `AC-R3-F27` | `NOT_RUN` |
+| R3-F28 | LOW-MEDIUM | `REQ-APGGE-036,REQ-APGGE-037` | `HG12,HG14` | `WP21,WP22,WP23` | `AC-R3-F28` | `NOT_RUN` |
+
+## Full-Scope Stage Convergence
+
+Stages M0-M5 are sequencing gates only. Stage completion never authorizes final full-scope acceptance or public release. `AC-STAGE-FINAL` requires the complete mandatory union and cannot be satisfied by an earlier stage.
+
+| Stage | Entry | Required WPs | Exit case | Full scope required | Partial scope may be claimed | State |
+|---|---|---|---|---|---|---|
+| M0 | Owner AMBP R4 promotion plus toolchain readback | `WP00,WP01,WP02,WP03,WP08a` | `AC-STAGE-M0` | `true` | `false` | `NOT_RUN` |
+| M1 | M0 exit case PASS | `WP04,WP05,WP06,WP07,WP13a` | `AC-STAGE-M1` | `true` | `false` | `NOT_RUN` |
+| M2 | M1 exit case PASS | `WP08,WP09,WP10,WP11` | `AC-STAGE-M2` | `true` | `false` | `NOT_RUN` |
+| M3 | M2 exit case PASS | `WP12,WP13,WP14,WP15,WP16` | `AC-STAGE-M3` | `true` | `false` | `NOT_RUN` |
+| M4 | M3 exit case PASS | `WP17,WP18,WP19,WP20` | `AC-STAGE-M4` | `true` | `false` | `NOT_RUN` |
+| M5 | M4 exit case PASS | `WP21,WP22,WP23` | `AC-STAGE-M5` | `true` | `false` | `NOT_RUN` |
+| FINAL | All M0-M5 exit cases PASS | `WP00,WP01,WP02,WP03,WP04,WP05,WP06,WP07,WP08,WP09,WP10,WP11,WP12,WP13,WP14,WP15,WP16,WP17,WP18,WP19,WP20,WP21,WP22,WP23,WP08a,WP13a` | `AC-STAGE-FINAL` | `true` | `false` | `NOT_RUN` |
+
+## R4 Gate Reinforcement
+
+| Gate | Mandatory R4 cases | New requirements | Fail-closed rule |
+|---|---|---|---|
+| HG01 | `AC-R3-F01,AC-R3-F15` | `REQ-APGGE-036,REQ-APGGE-038` | Any omitted/contradicted intent, scope shrink or runtime claim mislabel blocks. |
+| HG02 | `AC-R3-F11,AC-R3-F12,AC-R3-F14,AC-R3-F25` | `REQ-APGGE-039,REQ-APGGE-040` | Launch/control/runtime lifecycle evidence with software/hardware boundary explicit. |
+| HG03 | `AC-R3-F03,AC-R3-F11,AC-R3-F12,AC-R3-F13,AC-R3-F25` | `REQ-APGGE-020,REQ-APGGE-039,REQ-APGGE-042` | Observed full journey only; teleport/direct-state/unsafe save cannot PASS. |
+| HG04 | `AC-R3-F12,AC-R3-F25` | `REQ-APGGE-039` | All documented controls/UI/blur/mute/restart must be exercised or formal HOLD. |
+| HG05 | `AC-R3-F02,AC-R3-F10,AC-R3-F11,AC-R3-F12` | `REQ-APGGE-010,REQ-APGGE-011,REQ-APGGE-012` | Every required asset/PG is loaded and consumed; preview only is rejected. |
+| HG06 | `AC-R3-F06,AC-R3-F10,AC-R3-F16` | `REQ-APGGE-007,REQ-APGGE-013,REQ-APGGE-036` | Rebuild provenance/compiler/refs must bind; hidden assets or drift rejected. |
+| HG07 | `AC-R3-F06,AC-R3-F07,AC-R3-F16,AC-R3-F24` | `REQ-APGGE-023,REQ-APGGE-041` | License/OSV/REUSE/asset exact-set and per-tool TRC evidence required. |
+| HG08 | `AC-R3-F02,AC-R3-F05` | `REQ-APGGE-014,REQ-APGGE-016,REQ-APGGE-017` | Blind semantic recognition and calibrated negative fixtures block placeholder pass. |
+| HG09 | `AC-R3-F05` | `REQ-APGGE-017` | Fixed-view/journey/multi-view severe visual defect evidence required. |
+| HG10 | `AC-R3-F05,AC-R3-F11` | `REQ-APGGE-014,REQ-APGGE-017` | Frozen Target/Golden and blind paired review required; self-golden rejected. |
+| HG11 | `AC-R3-F12,AC-R3-F14,AC-R3-F25` | `REQ-APGGE-039,REQ-APGGE-040` | Animation/audio/feedback synchronization must have trace/video/event evidence. |
+| HG12 | `AC-R3-F08,AC-R3-F14,AC-R3-F27,AC-R3-F28` | `REQ-APGGE-019,REQ-APGGE-040,REQ-APGGE-041` | Target GPU profile required; SwiftShader or budget warning cannot substitute. |
+| HG13 | `AC-R3-F03,AC-R3-F13` | `REQ-APGGE-020,REQ-APGGE-021,REQ-APGGE-039` | Legacy behavior/save/schema and new regression exact-set required. |
+| HG14 | `AC-R3-F15,AC-R3-F16,AC-R3-F17,AC-R3-F18,AC-R3-F19,AC-R3-F20,AC-R3-F21,AC-R3-F22,AC-R3-F23,AC-R3-F26,AC-R3-F27,AC-R3-F28` | `REQ-APGGE-036,REQ-APGGE-037,REQ-APGGE-041,REQ-APGGE-043` | Receipts bind exact SHA/run/input; manifest LF/CRLF stable; stale/forged rejected. |
+| HG15 | `AC-R3-F01,AC-R3-F04,AC-R3-F09,AC-STAGE-FINAL` | `REQ-APGGE-024,REQ-APGGE-042,REQ-APGGE-043` | Authentic AES FSAR/Mission binding plus full final stage required; promotion is not acceptance. |
+
+## Receipt Contract
+
+| Receipt | Required fields | Hash policy | Freshness | Mutation rejection | State |
+|---|---|---|---|---|---|
+| COMPILE_BUNDLE | `commit_sha,command,compiler_skill_version,compiler_runtime_version,source_sha256,bundle_digest,content_digest,scope_state,created_at` | `canonical_json_sha256` | exact revision and bundle digest | member tamper or digest mismatch must fail | `ACTIVE_CONTRACT` |
+| GATE_RUN | `commit_sha,run_id_or_local_id,command,exit_code,started_at,finished_at,input_digest,output_digest,runner,verdict` | `sha256_of_raw_outputs` | exact commit and input digest | stale/missing/skipped/exit nonzero must fail | `ACTIVE_CONTRACT` |
+| REMOTE_READBACK | `captured_at,remote_main_sha,local_head_before_readback,release_assets,workflow_runs,protected_state,rulesets,verdict` | `sha256_of_decoded_api_bodies` | exact SHA and asset digest | old commit receipt cannot close new commit | `ACTIVE_CONTRACT` |
+| DELIVERY_MANIFEST | `hash_policy,file_count,total_bytes,manifest_digest,files` | `text_lf_binary_raw_sha256` | committed manifest verified on LF and CRLF checkout | unlisted/missing/drift or count mismatch fails | `ACTIVE_CONTRACT` |
+| GENERATOR_PARITY | `canonical_files,rebuilt_files,changed_files,canonical_manifest_digest,rebuilt_manifest_digest,verdict` | `sha256_of_canonical_and_rebuilt_sets` | zero changed files and exact digest | any difference or missing file fails | `ACTIVE_CONTRACT` |
+| R4_PROMOTION | `owner_authorization_ref,canonical_revision,bundle_digest,self_check_digest,claim_boundary,status` | `canonical_json_sha256` | current revision and verified bundle | promotion cannot set product release or Mission accepted | `ACTIVE_CONTRACT` |

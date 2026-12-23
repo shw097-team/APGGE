@@ -1,0 +1,55 @@
+{
+  "plugin": "pa-ases-blueprint-compiler",
+  "version": "0.5.0",
+  "root": "C:\\Users\\user\\.codex\\plugins\\cache\\created-by-me-remote\\pa-ases-blueprint-compiler\\0.5.0",
+  "files": [
+    {
+      "path": ".codex-plugin/plugin.json",
+      "bytes": 850,
+      "sha256": "6fbcce85f534e2fc1f96a748b93e2aadb4df985e45c1cf80057bc2310992eb00"
+    },
+    {
+      "path": "plugin.json",
+      "bytes": 967,
+      "sha256": "2f6cdda8af52e8f8157978fcf1bd94e9a9696504573d3d9bc2daabb304cab1e0"
+    },
+    {
+      "path": "references/authority.md",
+      "bytes": 277,
+      "sha256": "5e25da4d8b9fd53deba201cba230c8ff4dc575c63184526f0c519fc7a2311420"
+    },
+    {
+      "path": "references/manifest.json",
+      "bytes": 678,
+      "sha256": "151eaea51f93525dca2486c3a5f16e7a19c64ad4ae4c1e33c90e41046138c25c"
+    },
+    {
+      "path": "references/qualification.md",
+      "bytes": 729,
+      "sha256": "f40374309c494ff489c4e4d900e67ce1cddce8b763322935f9355e250d706260"
+    },
+    {
+      "path": "skills/blueprint-compile/agents/openai.yaml",
+      "bytes": 45,
+      "sha256": "c9cc7c59121959712500050fb740431cbbf75f0f2e091cae331d86df85404400"
+    },
+    {
+      "path": "skills/blueprint-compile/SKILL.md",
+      "bytes": 4802,
+      "sha256": "78c50119198ef77fa9420a773fc73f773c0c875d5bcba050c7ac5f9ea7c1651f"
+    },
+    {
+      "path": "skills/comparative-evaluation/SKILL.md",
+      "bytes": 1454,
+      "sha256": "fbe48b73b5c59eec24831d248364bec3e0bed21c75528d38dac1feb9c76d6631"
+    },
+    {
+      "path": "skills/owner-intent-reconstruct/SKILL.md",
+      "bytes": 1877,
+      "sha256": "26da63499bf849cfefd508bce2a90b7bb1033b5082d0269c6ee3f11e640e022f"
+    }
+  ],
+  "tree_sha256": "f7e2103b0a6053381f276a820df59c3bb203e7c2f56f2aaa66cbe6988ed28656",
+  "pa_ases_cli_version": "pa-ases 0.1.0",
+  "pa_ases_cli_exit": 0
+}

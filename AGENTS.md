@@ -164,3 +164,12 @@ python -B scripts\build_manifest.py --root . --out DELIVERY-MANIFEST.json --veri
    holds as PASS and do not move `v0.1.0` or `v0.1.1` tags.
 5. End every session with updated `CLOSEOUT.md`, `HANDOFF.md` and fresh
    verification evidence.
+
+## AMBP R4 — Main + Executable Construction Contract
+
+- Current canonical AMBP revision: `2026.12.23-r4-apgge-ambp` (see `AMBP/README.md`, `AMBP/MASTER-BLUEPRINT.md`, `AMBP/HANDOFF-R4.md`).
+- Owner pre-authorized promotion status: `MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION`; this promotes the AMBP construction contract only.
+- Full-scope finality remains mandatory: 24 WPs + WP08a/WP13a, 15 Hard Gates, 60 PG triage rows, A/B/C benchmarks and full evidence. M0–M5 are sequencing only; no stage exit equals final acceptance.
+- R4 adds REQ-APGGE-036..043, 28 R3 remediation obligations, 165 total exact cases, 7 stage convergence rows, 6 receipt contracts and 12 per-tool TRC rows.
+- Existing release tags `v0.1.0` and `v0.1.1` remain immutable and untouched. Product acceptance, AES Mission acceptance and host attestation remain separate and NOT claimed.
+

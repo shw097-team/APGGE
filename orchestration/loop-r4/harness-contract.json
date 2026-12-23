@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "mission_id": "APGGE-LOOP-R4-AMBP-UPGRADE",
+  "single_owner": "user",
+  "single_canonical_writer": "Main",
+  "canonical_merge_rule": "Only Main integrates findings into AMBP, docs, scripts, evidence and Git.",
+  "lane_contracts": [
+    {
+      "lane_id": "A1",
+      "role": "requirements-and-stage-designer",
+      "write_scope": ["workstreams/loop-r4/A1-requirements-stage-design.md"],
+      "must_not_write": ["AMBP/", "scripts/", "docs/", "evidence/", "orchestration/", ".git/"]
+    },
+    {
+      "lane_id": "A2",
+      "role": "toolchain-governance-designer",
+      "write_scope": ["workstreams/loop-r4/A2-toolchain-governance-design.md"],
+      "must_not_write": ["AMBP/", "scripts/", "docs/", "evidence/", "orchestration/", ".git/"]
+    },
+    {
+      "lane_id": "A3",
+      "role": "verifier-adversarial-designer",
+      "write_scope": ["workstreams/loop-r4/A3-verifier-adversarial-design.md"],
+      "must_not_write": ["AMBP/", "scripts/", "docs/", "evidence/", "orchestration/", ".git/"]
+    }
+  ],
+  "effect_policy": {
+    "unknown_effect": "BLOCK_AND_RECONCILE",
+    "max_same_root_cause_strategies": 2,
+    "require_red_before_repair": true,
+    "require_same_oracle_regression": true,
+    "local_claim_ceiling": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY"
+  }
+}

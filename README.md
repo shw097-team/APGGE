@@ -126,3 +126,17 @@ external sealed Benchmark C, 60 PG runtime consumption, frozen Target/Golden
 art, calibrated blind visual review, physical target-GPU performance, external
 provider qualification and AES FSAR/Mission Gate remain open. They are listed
 in `AMBP/r2/RESIDUAL-HOLDS.md` and must not be reported as PASS.
+
+## AMBP R4 — Main + Executable Construction
+
+The canonical APGGE AMBP has been upgraded to revision
+`2026.12.23-r4-apgge-ambp` and promoted under the Owner's pre-authorization as
+`MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION`. Start at `AMBP/README.md`,
+`AMBP/MASTER-BLUEPRINT.md` and `AMBP/HANDOFF-R4.md`.
+
+R4 preserves the 35 original requirements and adds REQ-APGGE-036..043, 28 R3
+remediation obligations, stage convergence M0–M5/FINAL and machine-readable
+receipt/TRC contracts. The final scope is non-shrinking; stages only sequence
+construction. The AMBP promotion is not game product acceptance, formal AES
+Mission acceptance or host attestation, and no release tag was moved.
+

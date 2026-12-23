@@ -82,3 +82,11 @@ provider qualification and AES FSAR/Mission Gate remain open. See
   commit. Re-run build, unit, E2E, claims/rights/secret checks, AMBP verifier,
   mutation suites and manifest verification before claiming recovery.
 - Never move or overwrite an existing release tag; never force-push history.
+
+## Post-Release AMBP R4 Update
+
+AMBP revision `2026.12.23-r4-apgge-ambp` has been upgraded, self-checked and
+promoted to `MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION` for the construction
+contract only. Historical v0.1.0/v0.1.1 tags and release assets are unchanged.
+See `AMBP/r4/ACCEPTANCE-REPORT.md` and `AMBP/HANDOFF-R4.md`.
+

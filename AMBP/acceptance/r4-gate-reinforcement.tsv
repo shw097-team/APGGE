@@ -1,0 +1,16 @@
+gate_id	mandatory_cases	new_requirement_ids	fail_closed_rule
+HG01	AC-R3-F01,AC-R3-F15	REQ-APGGE-036,REQ-APGGE-038	Any omitted/contradicted intent, scope shrink or runtime claim mislabel blocks.
+HG02	AC-R3-F11,AC-R3-F12,AC-R3-F14,AC-R3-F25	REQ-APGGE-039,REQ-APGGE-040	Launch/control/runtime lifecycle evidence with software/hardware boundary explicit.
+HG03	AC-R3-F03,AC-R3-F11,AC-R3-F12,AC-R3-F13,AC-R3-F25	REQ-APGGE-020,REQ-APGGE-039,REQ-APGGE-042	Observed full journey only; teleport/direct-state/unsafe save cannot PASS.
+HG04	AC-R3-F12,AC-R3-F25	REQ-APGGE-039	All documented controls/UI/blur/mute/restart must be exercised or formal HOLD.
+HG05	AC-R3-F02,AC-R3-F10,AC-R3-F11,AC-R3-F12	REQ-APGGE-010,REQ-APGGE-011,REQ-APGGE-012	Every required asset/PG is loaded and consumed; preview only is rejected.
+HG06	AC-R3-F06,AC-R3-F10,AC-R3-F16	REQ-APGGE-007,REQ-APGGE-013,REQ-APGGE-036	Rebuild provenance/compiler/refs must bind; hidden assets or drift rejected.
+HG07	AC-R3-F06,AC-R3-F07,AC-R3-F16,AC-R3-F24	REQ-APGGE-023,REQ-APGGE-041	License/OSV/REUSE/asset exact-set and per-tool TRC evidence required.
+HG08	AC-R3-F02,AC-R3-F05	REQ-APGGE-014,REQ-APGGE-016,REQ-APGGE-017	Blind semantic recognition and calibrated negative fixtures block placeholder pass.
+HG09	AC-R3-F05	REQ-APGGE-017	Fixed-view/journey/multi-view severe visual defect evidence required.
+HG10	AC-R3-F05,AC-R3-F11	REQ-APGGE-014,REQ-APGGE-017	Frozen Target/Golden and blind paired review required; self-golden rejected.
+HG11	AC-R3-F12,AC-R3-F14,AC-R3-F25	REQ-APGGE-039,REQ-APGGE-040	Animation/audio/feedback synchronization must have trace/video/event evidence.
+HG12	AC-R3-F08,AC-R3-F14,AC-R3-F27,AC-R3-F28	REQ-APGGE-019,REQ-APGGE-040,REQ-APGGE-041	Target GPU profile required; SwiftShader or budget warning cannot substitute.
+HG13	AC-R3-F03,AC-R3-F13	REQ-APGGE-020,REQ-APGGE-021,REQ-APGGE-039	Legacy behavior/save/schema and new regression exact-set required.
+HG14	AC-R3-F15,AC-R3-F16,AC-R3-F17,AC-R3-F18,AC-R3-F19,AC-R3-F20,AC-R3-F21,AC-R3-F22,AC-R3-F23,AC-R3-F26,AC-R3-F27,AC-R3-F28	REQ-APGGE-036,REQ-APGGE-037,REQ-APGGE-041,REQ-APGGE-043	Receipts bind exact SHA/run/input; manifest LF/CRLF stable; stale/forged rejected.
+HG15	AC-R3-F01,AC-R3-F04,AC-R3-F09,AC-STAGE-FINAL	REQ-APGGE-024,REQ-APGGE-042,REQ-APGGE-043	Authentic AES FSAR/Mission binding plus full final stage required; promotion is not acceptance.

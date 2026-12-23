@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "verdict": "PRODUCT_MUTATIONS_REJECTED_LOCAL",
+  "evidence_environment": "TEST_ENV_ONLY",
+  "positive_baseline": {
+    "exit": 0,
+    "passed": true
+  },
+  "total_mutations": 5,
+  "mutations_rejected_with_expected_reason": 5,
+  "unexpected_pass": [],
+  "reason_mismatch": [],
+  "mutations": [
+    {
+      "mutation_id": "P01",
+      "name": "remove Breakwater cell guard",
+      "target": "src/games/breakwater/state.ts",
+      "expected_failure_hint": "does not repair without a cell",
+      "observed_exit": 1,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "P02",
+      "name": "weaken Windforge energy integer validation",
+      "target": "src/games/windforge/state.ts",
+      "expected_failure_hint": "rejects semantically invalid save payloads fail-closed",
+      "observed_exit": 1,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "P03",
+      "name": "duplicate PG59 instead of PG60",
+      "target": "src/engine/recipes.ts",
+      "expected_failure_hint": "contains exactly PG01..PG60",
+      "observed_exit": 1,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "P04",
+      "name": "remove Breakwater gate consistency check",
+      "target": "src/games/breakwater/state.ts",
+      "expected_failure_hint": "rejects semantically invalid save payloads fail-closed",
+      "observed_exit": 1,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "P05",
+      "name": "remove Holdout adjacent-move guard",
+      "target": "src/games/holdout/state.ts",
+      "expected_failure_hint": "rejects non-adjacent move and allows adjacent move",
+      "observed_exit": 1,
+      "rejected": true,
+      "passed_reason": true
+    }
+  ]
+}

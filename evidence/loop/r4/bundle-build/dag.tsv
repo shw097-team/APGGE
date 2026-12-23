@@ -1,0 +1,27 @@
+task_id	depends_on	write_scope	expected
+WP00		AMBP/control/preflight	identity/probe/grant/rights/budget captured
+WP01	WP00	repo/README.md,AGENTS.md,.github/	greenfield repo; no CNPGP dependency
+WP02	WP01	AMBP/,contracts/,skills/	OIRP and compiled exact-case AMBP digest
+WP03	WP00,WP02	locks/,integrations/	CKRS/SBB-LI/TRC candidate provider lock/rights
+WP08a	WP02	games/*/design/,benchmarks/target/	initial GDD/art target/scene and freeze
+WP04	WP03,WP08a	game-templates/web-three/	stock Three/TS/Vite starter + controls
+WP13a	WP04	tests/visual/,evidence/capture/	fixed capture and gameplay trace digest
+WP05	WP03,WP08a	recipes/geometry/,asset-library/	Greenware/Blender rebuildable GLB
+WP06	WP03,WP08a	recipes/materials/	Material Maker/LYGIA PBR families in scene
+WP07	WP04,WP05,WP06,WP13a	games/breakwater-protocol/scene/	professional scene passes M1 art gate
+WP08	WP07,WP08a	games/*/docs/,benchmarks/target/	final GDD/Art Contract and exact cases
+WP09	WP08	games/*/gameplay/	whitebox full loop/level/state/save
+WP10	WP05,WP09	games/*/characters/,games/*/physics/	rig/animation/interaction/physics
+WP11	WP09,WP10	games/*/ui/,games/*/audio/	complete playable vertical slice
+WP12	WP11	tests/journey/	seeded real journey and negative input
+WP13	WP12,WP13a	tests/visual/,evidence/capture/	multi-view/clay/depth/ID captures
+WP14	WP13	benchmarks/calibration/	reviewer calibration and negative examples
+WP15	WP12,WP13,WP14	tests/negative/,scripts/verify_evidence.py	all 15 HG and adversarial exact set
+WP16	WP15	tests/integration/,evidence/edl/	same-oracle red-green and rollback/resume
+WP17	WP11,WP16	games/breakwater-protocol/	original full demo benchmark A
+WP18	WP05,WP16	games/windforge-remake/	authorized gameplay-preserving art remake B
+WP19	WP17,WP18	asset-library/validated/,recipes/	LOOP B transferable recipes; two consumers
+WP20	WP19	benchmarks/sealed-holdout/	sealed unseen original game C
+WP21	WP17,WP18,WP19,WP20	tests/,evidence/regression/	all regression/license/security/clean build/GPU
+WP22	WP21	evidence/aes/	immutable FSAR/trust binding/Mission receipt
+WP23	WP22	dist/,docs/,DELIVERY-MANIFEST.json	private plugin/source/build/docs/LKG

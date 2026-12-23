@@ -81,3 +81,12 @@ HG01–HG15 的 exact acceptance 與必拒條件保存在 `acceptance/hard-gates
 - AVD-Review 先盲辨識物件身份/用途/材質/構造/可見缺陷，再對契約；不知物件名稱。
 - 同模型設計與審查可用同一模型不同隔離 context，但不得稱獨立真理；需 Owner 基線、確定性檢查、負向案例與校準。
 - 不可把 Saltline 藝術方向套成一個固定風格；B（手繪/Painterly/NPR）與 C（不同視角/題材/玩法）證明泛化。
+
+
+## 6. R4 需求擴充與 exact-case 增補
+
+- 原 35 條需求不刪改；新增 `REQ-APGGE-036` 至 `REQ-APGGE-043`，以 canonical `acceptance/requirements.tsv` 為機器真相。
+- `acceptance/cases.tsv` 從 122 增至 165：新增 8 個 `AC-REQ-036..043`、28 個 `AC-R3-F01..F28`、7 個 `AC-STAGE-M0..M5/FINAL`；全部 `NOT_RUN`。
+- `acceptance/r4-obligations.tsv` 將 R3-F01..F28 逐項對映 requirement/gate/WP/exact case。
+- `acceptance/stage-convergence.tsv` 要求全 7 階段 `full_scope_required=true`、`allowed_partial_scope_claim=false`；FINAL 覆蓋全部 WP 並綁 `AC-STAGE-FINAL`。
+- `acceptance/pg-capabilities.tsv` 保留 60 列並加入 `REQUIRED_TRIAGE_REQUIRED` 與 required/approved-N/A 規則；`acceptance/r4-gate-reinforcement.tsv` 強化全部 15 HG。

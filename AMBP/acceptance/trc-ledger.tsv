@@ -1,0 +1,13 @@
+tool_id	version_or_pin	probe_command	probe_exit	consume_artifact	rollback	quarantine_status	evidence	claim_state
+CTL-02	AES 0.11.0 / AMBP 2026.12.22-r12	aes_cli.py version; doctor --ckrs-root 0.6.0	0	evidence/loop/r4/aes-doctor-ckrs06.json	prior local AES baseline; no second runtime	none	evidence/loop/r4/aes-version.json; evidence/loop/r4/aes-doctor-ckrs06.json	LOCAL_READBACK_ONLY
+CTL-03	Blueprint Compiler 0.5.0 skill + pa-ases 0.1.0 runtime	pa_ases --version; compile; bundle-info	0	AMBP/bundle/bundle.json	retain prior bundle digest; no hand-edit	skill/runtime version drift disclosed	evidence/loop/r4/compiler-provenance.json; evidence/loop/r4/compile-raw.txt; evidence/loop/r4/bundle-info.txt	LOCAL_COMPILE_ONLY
+CTL-05	AES-CKRS 0.6.0 explicit / 0.7.0 profile-default drift	ckrs version 0.6.0 and 0.7.0; AES doctor explicit roots	0	evidence/loop/r4/ckrs-version-0.6.0.json; evidence/loop/r4/aes-doctor-ckrs06.json	use explicit 0.6.0 research path only	0.7.0 not used for APGGE verification; profile drift HOLD	evidence/loop/r4/aes-doctor-default.json; evidence/loop/r4/aes-doctor-ckrs07-mismatch.json	EXPLICIT_0_6_0_RESEARCH_ONLY
+CTL-07	Python 3.11.9	python --version	0	evidence/toolchain/environment.json	system Python pinned	none	evidence/loop/r4/aes-doctor-ckrs06.json	LOCAL_PROBED
+CTL-08	Git 2.53.0	git --version	0	evidence/toolchain/environment.json	revert/LKG	none	evidence/loop/r4/aes-doctor-ckrs06.json	LOCAL_PROBED
+CTL-11	GitHub Actions workflow only	static workflow check plus publication readback	0	.github/workflows/validate.yml	disable release; local regression	ruleset/branch protection not configured	evidence/github/r4-remote-readback.json	LOCAL_WORKFLOW_ONLY_PROTECTION_HOLD
+WEB-01	Three.js 0.188.0	npm run build; npm run test:unit; npm run test:e2e	0	dist/	package-lock pin/revert	none	evidence/loop/r4/build.txt; evidence/loop/r4/e2e.txt	CONSUMED_LOCAL_SWIFTSHADER_ONLY
+WEB-02	TypeScript 7.1.2	tsc --noEmit	0	dist/	package-lock pin/revert	none	evidence/loop/r4/build.txt	CONSUMED_LOCAL
+WEB-03	Vite 8.4.5	vite build	0	dist/	package-lock pin/revert	none	evidence/loop/r4/build.txt	CONSUMED_LOCAL
+QA-01	Vitest 5.1.2	npm run test:unit	0	evidence/loop/r4/unit.txt	package-lock pin/revert	none	evidence/loop/r4/unit.txt	CONSUMED_LOCAL
+QA-02	playwright-core 1.66.1 + Chrome 159.0.8154.113	npm run test:e2e	0	evidence/loop/r4/e2e.txt	same harness; manual seeded run	software renderer only	evidence/loop/r4/e2e.txt	CONSUMED_LOCAL_SMOKE_ONLY
+AUDIO-01	Web Audio API	src/engine/audio.ts and HUD mute E2E	0	src/engine/audio.ts	procedural deterministic beep fallback	no waveform/audio sync evidence	evidence/loop/r4/e2e.txt	PARTIAL_CONSUMED_LOCAL

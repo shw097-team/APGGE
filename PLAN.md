@@ -57,3 +57,9 @@
 - GitHub token 只由本機憑證檔在記憶體/環境讀取，不寫入 argv、log、repo。
 - push 前執行 secret scan；push 後 readback commit SHA、tree、bundle digest。
 - 若 token 缺失/權限不足/網路阻斷，保留本地完整交付與 `BLOCKED` 證據。
+
+> **Historical note (2026-12-23)**: this root PLAN records the earlier full-
+> stack LOOP plan. The current AMBP R4 upgrade/closure plan and tasks are in
+> `orchestration/loop-r4/` and `AMBP/r4/`; stages remain sequencing only and
+> never replace final full-scope acceptance.
+

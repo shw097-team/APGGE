@@ -54,3 +54,11 @@ evidence and pass its documented exit gate.
 - [ ] Run `scripts/test_mutations.py`; every mutation must fail closed.
 - [ ] Rebuild delivery manifest and scan secrets before publication.
 - [ ] Read back remote commit/tree/bundle digest after publication.
+
+## R4 Maintenance Gates
+
+- [ ] Run `python -B scripts/build_ambp_artifacts.py` and `build_openspec_spec.py` in an isolated copy; parity must show zero changed files.
+- [ ] Compile R4 bundle with `python -B -m pa_ases compile --sources AMBP/sources.json --out AMBP/bundle` and verify with `bundle-info`.
+- [ ] Run `verify_ambp.py`; result must be `STRUCTURAL_PASS_ONLY` and `can_accept_mission=false`.
+- [ ] Run extended `test_mutations.py`; every legacy + R4 mutation must be rejected with expected reason.
+- [ ] Rebuild LF-normalized manifest and scan secrets before publication; record exact remote readback.

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "evidence_environment": "TEST_ENV_ONLY",
+  "verdict": "GENERATOR_PARITY_PASS",
+  "canonical_files": 26,
+  "rebuilt_files": 26,
+  "changed_files": [],
+  "canonical_manifest_digest": "1aa2381917d548adc4e2fbdc6f5ad1344307520746bdebb009ca72ef06f9d05d",
+  "rebuilt_manifest_digest": "1aa2381917d548adc4e2fbdc6f5ad1344307520746bdebb009ca72ef06f9d05d",
+  "commands": [
+    {
+      "command": "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe -B scripts/extract_source_tables.py",
+      "exit": 0,
+      "stdout": "{\"source\": \"source/APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md\", \"pg_count\": 60, \"legacy_q_count\": 60, \"historical_tool_count\": 305, \"hard_gate_count\": 15, \"work_package_count\": 26, \"risk_count\": 25}\n",
+      "stderr": ""
+    },
+    {
+      "command": "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe -B scripts/build_source_inventory.py",
+      "exit": 0,
+      "stdout": "{\"rows\": 3, \"paths\": [\"source/APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md\", \"source/APGGE × AES_討論.md\", \"source/CNPGP_PGF & AVD_重構升級_討論-1.md\"]}\n",
+      "stderr": ""
+    },
+    {
+      "command": "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe -B scripts/build_ambp_artifacts.py",
+      "exit": 0,
+      "stdout": "{\"revision\": \"2026.12.23-r4-apgge-ambp\", \"intents\": 16, \"requirements\": 43, \"cases\": 165, \"dag_rows\": 26, \"oracles\": 6, \"tools_curated\": 60, \"workflows\": 19, \"raci_roles\": 8, \"r4_obligations\": 28, \"stage_rows\": 7, \"gate_reinforcement\": 15, \"receipt_contracts\": 6, \"trc_rows\": 12, \"sources_sha256\": \"e8e2e6a9514e224c70a7d36be4bd581f5dbdd50d1043c2bb5d2bfcdd0c6b06f0\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe -B scripts/build_openspec_spec.py",
+      "exit": 0,
+      "stdout": "wrote C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{46eaafde-a8fa-40a9-b6ab-dc31fc565307}\\Temp\\apgge-r4-parity-12aaa1o9\\repo\\AMBP\\openspec\\changes\\build-apgge\\specs\\apgge\\spec.md (43 requirements, 165 cases)\n",
+      "stderr": ""
+    }
+  ],
+  "claim_boundary": "Local deterministic rebuild parity only; not product or Mission acceptance."
+}

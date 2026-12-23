@@ -1,42 +1,55 @@
 # APGGE AMBP
 
-`APGGE` mission revision: `2026.12.23-r1-apgge-ambp`
+`APGGE` mission revision: `2026.12.23-r4-apgge-ambp`
+
+Canonical status: **`MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION`** — promoted under
+the Owner's pre-authorization after R4 adversarial self-check. This promotes
+the AMBP construction contract only; it is not game product acceptance, AES
+Mission acceptance, host attestation or authorization to move release tags.
 
 ## Canonical Files
 
 | Path | Role |
 |---|---|
-| `MASTER-BLUEPRINT.md` | Human + agent master blueprint; full-scope authority |
-| `GOAL.md` | Mission goal, scope, acceptance, stop conditions |
-| `sources.json` | Inputs consumed by PA-ASES Blueprint Compiler 0.5.0 |
-| `blueprint/01-intent-outcomes.md` | PACK01 intent/outcomes |
-| `blueprint/02-domain-requirements.md` | PACK02 requirements/domain |
-| `blueprint/03-architecture-contracts.md` | PACK03 architecture/contracts |
-| `blueprint/04-implementation-verification.md` | PACK04 construction/verification |
-| `bundle/` | Compiled digest-bound bundle (do not hand-edit digest) |
-| `acceptance/` | Exact matrices and extracted source tables |
+| `MASTER-BLUEPRINT.md` | Full-scope human + agent master blueprint authority |
+| `GOAL.md` | Mission goal, full-scope finality, stop conditions and boundary |
+| `sources.json` | R4 inputs consumed by the mounted Blueprint Compiler contract |
+| `blueprint/01..04` | Four domain PACK documents |
+| `bundle/` | Compiled R4 digest-bound bundle; do not hand-edit digests |
+| `acceptance/` | 43 requirements, 165 exact cases, 28 R3 obligations, 7 stage rows, 15 gate reinforcements, receipts, TRC, toolchain and source tables |
 | `contracts/` | JSON Schema 2020-12 domain contracts |
-| `openspec/` | OpenSpec change proposal/design/tasks/spec |
-| `r1/` | Self-check, destructive tests, reverse/drift/feasibility review |
-| `r2/` | Post-release truthful acceptance reconciliation, status projections, independent internal review lanes, toolchain delta and residual holds |
+| `openspec/` | Single behavioral specification and build change |
+| `r1/` | Frozen original construction baseline |
+| `r2/` | Historical post-v0.1.1 truth reconciliation |
+| `r3/` | Historical deep RCA findings and remediation research |
+| `r4/` | Current R4 self-check, migration, toolchain governance and promotion record |
+| `HANDOFF-R4.md` | Fresh-session entry for the promoted R4 AMBP |
+
+## R4 Upgrade Contract
+
+- Base: previous R1 bundle digest
+  `dbaaca94bb25715f06743ec4b27a254375dc3eab26deb426e9d367610dedc5f0`.
+- R4 adds REQ-APGGE-036..043, one exact case for every R3 finding
+  (`AC-R3-F01..F28`), request-level cases for the new requirements, and
+  `AC-STAGE-M0..M5` / `AC-STAGE-FINAL` convergence cases.
+- Stages M0–M5 are execution order only. They never remove remaining scope or
+  authorize final acceptance. `AC-STAGE-FINAL` requires the complete mandatory
+  union of all 26 WP rows, 60 PG triage obligations, A/B/C benchmarks,
+  HG01–HG15 and formal evidence.
+- Blueprint Compiler `0.5.0` skill contract is mounted; the local executable
+  remains `pa-ases 0.1.0`, compiled and recorded without claiming a 0.5.0
+  executable runtime exists.
+- CKRS `0.6.0` is used only through an explicit research binding; the AES
+  profile default `0.7.0` drift is disclosed in `CTL-05` and remains HOLD
+  until Owner/AES authority reconciles it.
 
 ## Compiler Boundary
 
-The bundle was compiled under the mounted `pa-ases-blueprint-compiler 0.5.0`
-skill contract using the available local `pa-ases 0.1.0` compiler runtime
-(`AES-PA-ASES/src`) and validated by its `validate_bundle` / `bundle-info` path.
-The compiler emits `packs/*`, `dag.tsv` and `discovery.json` as declared
-members plus `bundle.json`. The skill prose mentions six files while the
-actual 0.5.0 compiler emits a seventh declared `discovery.json`; this observed
-contract drift is recorded in `r1/DRIFT-AND-COVERAGE-AUDIT.md` rather than
-silently stripping a compiler-generated member.
+The R4 bundle is compiled with the actual local `pa-ases 0.1.0` compiler under
+the mounted Blueprint Compiler `0.5.0` skill contract, then validated with
+`pa_ases compile` and `bundle-info`. The compiler emits four PACKs, `dag.tsv`,
+`discovery.json` and `bundle.json`; exact member hashes and digests are
+machine-verifiable.
 
-Structural receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY` and cannot
-replace product implementation evidence or formal AES Mission acceptance.
-
-## Current-state overlay
-
-`r1/` remains the frozen pre-implementation construction baseline. The
-post-release current state is in `r2/ACCEPTANCE-RECONCILIATION.md`,
-`r2/requirements-status.tsv`, `r2/hard-gates-status.tsv`, `r2/pg-status.tsv`
-and `r2/RESIDUAL-HOLDS.md`. R2 does not claim full-scope AMBP acceptance.
+All local receipts remain `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
+`host_authenticity_verified=false`; `can_accept_mission=false`.

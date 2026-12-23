@@ -1,6 +1,6 @@
 # PACK01 · 意圖、成果與非目標
 
-> Mission `APGGE`｜Revision `2026.12.23-r1-apgge-ambp`｜Scope state `OPEN`
+> Mission `APGGE`｜Revision `2026.12.23-r4-apgge-ambp`｜Scope state `OPEN`
 > 權威：Owner 最新明確指令 > 本 AMBP > `sources.json` / compiled bundle > 外部資料。
 > 本 PACK 不是產品已完成宣告；它是可直接進入施工的完整藍圖。
 
@@ -63,3 +63,11 @@ APGGE v0.1.0 不是「有幾個 Skills 或工具」；最終必須交出：
 - 本 AMBP 編譯與本地自檢屬 `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`，`host_authenticity_verified=false`。
 - 任何外部主張未達雙獨立來源／直接驗證時保持 `UNVERIFIED`；材料清單、能力地圖與工具選型不是已安裝或已 PASS。
 - 只有 AES trusted runner、FSAR 與 same-digest Mission binding 才能宣告正式 Mission accepted；只有 Owner 可決定公開發佈。
+
+
+## 6. R4 升級增補（Owner 預授權與全量最終義務）
+
+- 本 PACK 保留原 I01–I16；R4 新增 REQ-APGGE-036–043，覆蓋 canonical truth、evidence binding、claim consistency、save/control determinism、runtime lifecycle、parallel/security fail-closed、stage convergence 與 promotion boundary。
+- R4 明確保留 R3 全部 28 findings 為施工義務；任何 finding 不得因文件修補、局部工具安裝、局部原型或單一階段 DONE 而關閉。
+- M0–M5 僅為施工階段與止損次序；`AC-STAGE-FINAL` 需要完整 mandatory union，任何階段均不得宣稱 final full-scope acceptance 或 public release。
+- Owner 預授權只升級 AMBP 契約為 `MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION`；不授權產品 release、不移動既有 tag、不替代 AES Mission Gate。

@@ -1,0 +1,12 @@
+task_id	stage	title	depends_on	owner	write_scope	expected	state
+R4-00	L0	Mount AES/CKRS/Blueprint Compiler, lock sources/current truth		Main	orchestration/loop-r4/,evidence/toolchain/,evidence/loop/r4/	toolchain identities and hashes read back	DONE
+R4-01	L1	Requirements, obligations and stage convergence design	R4-00	A1	workstreams/loop-r4/A1-requirements-stage-design.md	all R3 findings mapped into normative requirements/cases/stages	DONE
+R4-02	L1	Toolchain, TRC, rights, CI and governance design	R4-00	A2	workstreams/loop-r4/A2-toolchain-governance-design.md	truthful binding/TRC/manifest/CI requirements specified	DONE
+R4-03	L1	Verifier, mutation, source reverse and evidence design	R4-00	A3	workstreams/loop-r4/A3-verifier-adversarial-design.md	adversarial gate design complete	DONE
+R4-04	L2	Upgrade canonical AMBP data generator and machine-readable tables	R4-01,R4-02,R4-03	Main	AMBP/acceptance/,AMBP/sources.json,scripts/build_ambp_artifacts.py	43 REQ/165 cases/28 obligations/7 stages/60 tools/25 risks generated deterministically	DONE
+R4-05	L2	Upgrade verifier and destructive mutation suite	R4-04	Main	scripts/verify_ambp.py,scripts/test_mutations.py,scripts/extract_source_tables.py	all new exact-set/mapping/parity/stage/toolchain checks enforced	DONE
+R4-06	L3	Rewrite PACKs, master blueprint, GOAL/README/OpenSpec/r4 overlay	R4-04,R4-05	Main	AMBP/MASTER-BLUEPRINT.md,AMBP/GOAL.md,AMBP/blueprint/,AMBP/openspec/,AMBP/r4/	coherent full-scope executable-construction revision	DONE
+R4-07	L3	Compile r4 bundle and validate digests	R4-06	Main	AMBP/bundle/,evidence/loop/r4/	pa-ases compile + bundle-info valid with r4 revision/base_ref	DONE
+R4-08	L4	Run adversarial audits, mutations and full repo regression	R4-07	Main	AMBP/r4/,evidence/loop/r4/	all audits and gates green with preserved claim ceiling	DONE
+R4-09	L4	Promote AMBP to main + executable construction and publish	R4-08	Main	AMBP/r4/OWNER-AUTHORITY-PROMOTION.json,AMBP/README.md,DELIVERY-MANIFEST.json,evidence/github/r4-remote-readback.json	remote push/readback and promotion evidence complete	IN_PROGRESS
+R4-10	L4	Close control pack, handoff and final consistency check	R4-09	Main	orchestration/loop-r4/RESULTS.md,AMBP/HANDOFF-R4.md,AMBP/r4/	all states consistent and no release tag moved	PENDING

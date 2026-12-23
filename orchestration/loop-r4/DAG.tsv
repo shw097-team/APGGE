@@ -1,0 +1,12 @@
+task_id	depends_on	stage	owner	write_scope	expected
+R4-00		L0	Main	orchestration/loop-r4/,evidence/toolchain/,evidence/loop/r4/	toolchain and source lock
+R4-01	R4-00	L1	A1	workstreams/loop-r4/A1-requirements-stage-design.md	requirements/stage design
+R4-02	R4-00	L1	A2	workstreams/loop-r4/A2-toolchain-governance-design.md	toolchain/governance design
+R4-03	R4-00	L1	A3	workstreams/loop-r4/A3-verifier-adversarial-design.md	verifier/adversarial design
+R4-04	R4-01,R4-02,R4-03	L2	Main	AMBP/acceptance/,AMBP/sources.json,scripts/build_ambp_artifacts.py	deterministic upgraded AMBP data
+R4-05	R4-04	L2	Main	scripts/verify_ambp.py,scripts/test_mutations.py,scripts/extract_source_tables.py	upgraded verifier and mutations
+R4-06	R4-04,R4-05	L3	Main	AMBP/MASTER-BLUEPRINT.md,AMBP/GOAL.md,AMBP/blueprint/,AMBP/openspec/,AMBP/r4/	coherent r4 documentation
+R4-07	R4-06	L3	Main	AMBP/bundle/,evidence/loop/r4/	compiled and validated r4 bundle
+R4-08	R4-07	L4	Main	AMBP/r4/,evidence/loop/r4/	adversarial audits and regression green
+R4-09	R4-08	L4	Main	AMBP/r4/OWNER-AUTHORITY-PROMOTION.json,AMBP/README.md,DELIVERY-MANIFEST.json,evidence/github/r4-remote-readback.json	promoted and published
+R4-10	R4-09	L4	Main	orchestration/loop-r4/RESULTS.md,AMBP/HANDOFF-R4.md,AMBP/r4/	final closure

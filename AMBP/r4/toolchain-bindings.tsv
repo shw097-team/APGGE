@@ -1,0 +1,7 @@
+binding_id	component	declared_or_observed	status	required_action
+B-01	AES 0.11.0 / AMBP 2026.12.22-r12	version/profile/doctor readback verified locally	LOCAL_READBACK_ONLY	keep sole control plane; no Mission claim
+B-02	CKRS 0.6.0 explicit research binding	explicit --ckrs-root 0.6.0 VERIFIED_READBACK	RESEARCH_ONLY	reconcile profile default before formal Mission
+B-03	CKRS 0.7.0 profile default	AES profile plugin_bindings.ckrs=0.7.0 mounted tree 5419...	QUARANTINED_PROFILE_DRIFT	do not consume as 0.6.0; Owner/AES fix required
+B-04	Blueprint Compiler 0.5.0 skill	mounted skill contract	SKILL_CONTRACT_ONLY	do not claim executable 0.5.0 runtime
+B-05	pa-ases compiler runtime	local 0.1.0 executable generated bundle	CONDITIONAL_LOCAL	record version/tree/argv; no hand-edit digest
+B-06	FDE Stack 0.4.0	profile/manifest announcement only; tree/receipt absent	UNVERIFIED_DEFERRED	no FDE execution claim

@@ -49,8 +49,16 @@ def main() -> int:
     for ln, line in section(lines, "## 附錄 A", ["## 附錄 B"]):
         if line.startswith("| PG"):
             c = cells(line)
-            pg_rows.append([c[0], c[1], c[2], c[3], c[4], ln])
-    write_tsv("pg-capabilities.tsv", ["id", "capability", "candidate", "source_locator", "state", "blueprint_line"], pg_rows)
+            pg_rows.append([
+                c[0], c[1], c[2], c[3], c[4], ln,
+                "REQUIRED_TRIAGE_REQUIRED",
+                "mark required or independently approved N/A before oracle freeze; required rows need real runtime consumption evidence",
+            ])
+    write_tsv(
+        "pg-capabilities.tsv",
+        ["id", "capability", "candidate", "source_locator", "state", "blueprint_line", "triage_status", "triage_rule"],
+        pg_rows,
+    )
 
     # 60 historical Q obligations (Appendix B).
     q_rows = []
@@ -111,6 +119,43 @@ def main() -> int:
         if re.match(r"^\| CR\d\d", line):
             c = cells(line)
             cr_rows.append([c[0], c[1], c[2], c[3], ln])
+    cr_rows += [
+        [
+            "CR21",
+            "P0 canonical truth drift across AES profile, CKRS binding, compiler runtime, generator and docs",
+            "Owner/AES Main: default+explicit doctor readback, generator rebuild parity, canonical table digest and corrected claim docs",
+            "HOLD affected AMBP/acceptance claim; never silently select another pin or edit generated digest",
+            "R4-AMENDMENT",
+        ],
+        [
+            "CR22",
+            "P0 evidence receipts stale or unbound (old readback, CRLF/LF manifest drift, missing commit/run/input digest)",
+            "Main: fresh raw readback for exact SHA/assets/CI, LF-normalized manifest verify, receipt envelope and negative fixtures",
+            "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY only; stale receipt cannot close current revision",
+            "R4-AMENDMENT",
+        ],
+        [
+            "CR23",
+            "P0 runtime UI/save/lifecycle claims conflict with code or untested semantic invariants",
+            "Main/QA: claims lint over runtime strings, complete save invariant corpus, light/aspect/lifecycle/debug-gating tests",
+            "HOLD affected claim or gate; do not label prototype as Benchmark B/C or formal PASS",
+            "R4-AMENDMENT",
+        ],
+        [
+            "CR24",
+            "P1 mutation suites race, secret scan is not fully fail-closed, or test depth misses adapters/UI",
+            "Main/QA: isolated temp roots, concurrent mutation regression, secret-scan coverage/fail-closed tests and adapter/UI tests",
+            "Local regression may run only in isolated temp copies; missing deny-file or test isolation failure blocks security claim",
+            "R4-AMENDMENT",
+        ],
+        [
+            "CR25",
+            "P0 stage/partial work misrepresented as full-scope final acceptance",
+            "Main: stage-convergence exact cases, AC-STAGE-FINAL coverage, non-shrinking verifier and destructive mutations",
+            "Stage DONE only unlocks next stage or labeled preview; final acceptance remains blocked until complete union passes",
+            "R4-AMENDMENT",
+        ],
+    ]
     write_tsv("risk-register.tsv", ["id", "priority_condition", "required_closure_evidence_owner", "degrade", "blueprint_line"], cr_rows)
 
     summary = {
@@ -126,7 +171,7 @@ def main() -> int:
     print(json.dumps(summary, ensure_ascii=False))
     # 24 canonical WP IDs WP00..WP23 plus the two dependency-split rows
     # WP08a and WP13a explicitly present in the source table.
-    return 0 if (len(pg_rows), len(q_rows), len(hg_rows), len(wp_rows), len(cr_rows)) == (60, 60, 15, 26, 20) else 1
+    return 0 if (len(pg_rows), len(q_rows), len(hg_rows), len(wp_rows), len(cr_rows)) == (60, 60, 15, 26, 25) else 1
 
 
 if __name__ == "__main__":

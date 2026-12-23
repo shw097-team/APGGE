@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "mission_id": "APGGE",
-  "revision": "2026.12.23-r1-apgge-ambp",
-  "base_ref": "none",
+  "revision": "2026.12.23-r4-apgge-ambp",
+  "base_ref": "dbaaca94bb25715f06743ec4b27a254375dc3eab26deb426e9d367610dedc5f0",
   "target_ref": "refs/heads/main",
   "acceptance_ref": "AMBP/acceptance/cases.tsv",
-  "scope_ref": "scope:apgge-full-ambp-r1",
+  "scope_ref": "scope:apgge-full-ambp-r4",
   "source_refs": [
     {
       "turn": "U-01",
@@ -21,6 +21,14 @@
     },
     {
       "turn": "U-04",
+      "role": "explicit"
+    },
+    {
+      "turn": "U-05",
+      "role": "explicit"
+    },
+    {
+      "turn": "U-06",
       "role": "explicit"
     },
     {
@@ -53,12 +61,12 @@
     {
       "path": "packs/01-intent-outcomes.md",
       "role": "pack01",
-      "sha256": "afbe41654a4d7fe676b1943544dbcbb1d0c736b0e66cb5ba923a81d974cffd8b"
+      "sha256": "40b3364af3ce071bc4f04ac46db5867bbdcd488f87aba0d756012270a2202156"
     },
     {
       "path": "packs/02-domain-requirements.md",
       "role": "pack02",
-      "sha256": "ec52c204ce0415dba16a2c76d87fbc561345edb4c272c457171a8bb1f2be5eae"
+      "sha256": "331c0a699745dc632236192e9b69b2a0f2caf7504c17f5089dce35815edc0088"
     },
     {
       "path": "packs/03-architecture-contracts.md",
@@ -68,7 +76,7 @@
     {
       "path": "packs/04-implementation-verification.md",
       "role": "pack04",
-      "sha256": "32a37293a172f39e4a9ce696d5cd0056034b005ce123237bd16b89732d13cf4f"
+      "sha256": "57c991768e49ddbd76896673289ead5083a60ce5e5560b8cede3ebf483ea6139"
     },
     {
       "path": "dag.tsv",
@@ -78,10 +86,10 @@
     {
       "path": "discovery.json",
       "role": "discovery",
-      "sha256": "97e659ed497441f781892f46d8f957237bac74e261efe259bbd26ff3d3312382"
+      "sha256": "c9e259cd320542e1366be8c847a4bbc4fa055ffe0e39731112e9d6e7a86f6f54"
     }
   ],
-  "created_at": "2026-12-23T00:50:06+0800",
-  "content_digest": "afaf3220d73802a3298ae2dd04af788e19e5d26e84cd447d0b9313dec99dcdf5",
-  "bundle_digest": "dbaaca94bb25715f06743ec4b27a254375dc3eab26deb426e9d367610dedc5f0"
+  "created_at": "2026-12-23T15:04:35+0800",
+  "content_digest": "d044bcb6d59f285ef8b65c2af25097970217b7370b8eaec9d924e97447f43d32",
+  "bundle_digest": "21b88a52bdb0e6b6fa5217da630849f2c36403fbeaf70045f7e34a55bb49d882"
 }

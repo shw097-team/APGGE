@@ -29,7 +29,7 @@ def main() -> int:
         "# APGGE Behavioral Specification",
         "",
         "Mission: `APGGE`  ",
-        "Revision: `2026.12.23-r1-apgge-ambp`  ",
+        "Revision: `2026.12.23-r4-apgge-ambp`  ",
         "Authority: Owner > AES sole control plane > this specification and compiled AMBP  ",
         "Evidence boundary: all case states are pre-implementation `NOT_RUN`; structural checks are `STRUCTURAL_PASS_ONLY` and cannot accept a game product.",
         "",
@@ -63,6 +63,59 @@ def main() -> int:
         if not by_req.get(r["id"]):
             out.append("- No scenario is allowed: missing coverage SHALL fail closed.")
         out.append("")
+    # R4 remediation obligations and full-scope stage convergence.
+    obligations = read("r4-obligations.tsv")
+    stages = read("stage-convergence.tsv")
+    reinforcements = read("r4-gate-reinforcement.tsv")
+    receipts = read("receipt-contract.tsv")
+    out += [
+        "",
+        "## R4 Remediation Obligations",
+        "",
+        "Every R3 finding is normative and maps to an exact case. A finding may not close from prose or a local structural receipt alone.",
+        "",
+        "| ID | Severity | Requirement(s) | Gate(s) | WP(s) | Exact case | State |",
+        "|---|---|---|---|---|---|---|",
+    ]
+    for o in obligations:
+        out.append(
+            f"| {o['id']} | {o['severity']} | `{o['requirement_ids']}` | `{o['gate_refs']}` | `{o['wp_refs']}` | `{o['acceptance_case']}` | `{o['state']}` |"
+        )
+    out += [
+        "",
+        "## Full-Scope Stage Convergence",
+        "",
+        "Stages M0-M5 are sequencing gates only. Stage completion never authorizes final full-scope acceptance or public release. `AC-STAGE-FINAL` requires the complete mandatory union and cannot be satisfied by an earlier stage.",
+        "",
+        "| Stage | Entry | Required WPs | Exit case | Full scope required | Partial scope may be claimed | State |",
+        "|---|---|---|---|---|---|---|",
+    ]
+    for s in stages:
+        out.append(
+            f"| {s['stage_id']} | {s['entry_criteria']} | `{s['required_wp_refs']}` | `{s['exit_case']}` | `{s['full_scope_required']}` | `{s['allowed_partial_scope_claim']}` | `{s['state']}` |"
+        )
+    out += [
+        "",
+        "## R4 Gate Reinforcement",
+        "",
+        "| Gate | Mandatory R4 cases | New requirements | Fail-closed rule |",
+        "|---|---|---|---|",
+    ]
+    for g in reinforcements:
+        out.append(
+            f"| {g['gate_id']} | `{g['mandatory_cases']}` | `{g['new_requirement_ids']}` | {g['fail_closed_rule']} |"
+        )
+    out += [
+        "",
+        "## Receipt Contract",
+        "",
+        "| Receipt | Required fields | Hash policy | Freshness | Mutation rejection | State |",
+        "|---|---|---|---|---|---|",
+    ]
+    for r in receipts:
+        out.append(
+            f"| {r['receipt_class']} | `{r['required_fields']}` | `{r['hash_policy']}` | {r['freshness_rule']} | {r['mutation_rejection_rule']} | `{r['state']}` |"
+        )
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text("\n".join(out).rstrip() + "\n", encoding="utf-8")
     print(f"wrote {OUT} ({len(reqs)} requirements, {len(cases)} cases)")

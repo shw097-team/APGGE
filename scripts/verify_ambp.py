@@ -25,9 +25,13 @@ PACK_PATHS = {
 WP_IDS = [f"WP{i:02d}" for i in range(24)] + ["WP08a", "WP13a"]
 HG_IDS = [f"HG{i:02d}" for i in range(1, 16)]
 PG_IDS = [f"PG{i:02d}" for i in range(1, 61)]
-REQ_IDS = [f"REQ-APGGE-{i:03d}" for i in range(1, 36)]
+REQ_IDS = [f"REQ-APGGE-{i:03d}" for i in range(1, 44)]
 INTENT_IDS = [f"I{i:02d}" for i in range(1, 17)]
-CR_IDS = [f"CR{i:02d}" for i in range(1, 21)]
+CR_IDS = [f"CR{i:02d}" for i in range(1, 26)]
+OBLIGATION_IDS = [f"R3-F{i:02d}" for i in range(1, 29)]
+STAGE_IDS = ["M0", "M1", "M2", "M3", "M4", "M5", "FINAL"]
+R4_TRC_IDS = ["CTL-02", "CTL-03", "CTL-05", "CTL-07", "CTL-08", "CTL-11", "WEB-01", "WEB-02", "WEB-03", "QA-01", "QA-02", "AUDIO-01"]
+R4_RECEIPT_IDS = ["COMPILE_BUNDLE", "GATE_RUN", "REMOTE_READBACK", "DELIVERY_MANIFEST", "GENERATOR_PARITY", "R4_PROMOTION"]
 
 FORBIDDEN_MARKERS = ("TODO:", "TBD:", "FIXME:", "{{TODO}}", "lorem ipsum", "[insert here]")
 
@@ -146,6 +150,10 @@ def validate_bundle(a: Audit, root: Path) -> None:
     a.check("bundle.scope_state", bundle.get("scope_state") == "OPEN", str(bundle.get("scope_state")))
     for key in ("revision", "base_ref", "target_ref", "acceptance_ref", "scope_ref"):
         a.check(f"bundle.string.{key}", isinstance(bundle.get(key), str) and bool(bundle[key].strip()), "must be non-empty string")
+    a.check("r4.bundle.revision", bundle.get("revision") == "2026.12.23-r4-apgge-ambp", str(bundle.get("revision")))
+    a.check("r4.bundle.base_ref", bundle.get("base_ref") == "dbaaca94bb25715f06743ec4b27a254375dc3eab26deb426e9d367610dedc5f0", str(bundle.get("base_ref")))
+    a.check("r4.bundle.scope_ref", bundle.get("scope_ref") == "scope:apgge-full-ambp-r4", str(bundle.get("scope_ref")))
+    a.check("r4.bundle.acceptance_ref", bundle.get("acceptance_ref") == "AMBP/acceptance/cases.tsv", str(bundle.get("acceptance_ref")))
     files = bundle.get("files") or []
     declared: dict[str, str] = {}
     actual_files = {
@@ -201,7 +209,7 @@ def validate_acceptance(a: Audit, root: Path) -> None:
 
     reqs = tsv(acc / "requirements.tsv")
     req_ids = [r["id"] for r in reqs]
-    a.check("acceptance.requirements.exact", set(req_ids) == set(REQ_IDS) and len(req_ids) == 35, f"{req_ids}")
+    a.check("acceptance.requirements.exact", set(req_ids) == set(REQ_IDS) and len(req_ids) == 43, f"{req_ids}")
     req_map = {r["id"]: r for r in reqs}
     for rid, r in req_map.items():
         a.check(f"acceptance.req.{rid}.fields", bool(r["text"].strip() and r["intents"].strip() and r["hard_gates"].strip() and r["work_packages"].strip()), "empty field")
@@ -213,13 +221,16 @@ def validate_acceptance(a: Audit, root: Path) -> None:
 
     cases = tsv(acc / "cases.tsv")
     c_ids = [c["case_id"] for c in cases]
-    a.check("acceptance.cases.unique", len(c_ids) == len(set(c_ids)) and len(cases) >= 122, f"count={len(cases)}")
+    a.check("acceptance.cases.unique", len(c_ids) == len(set(c_ids)) and len(cases) >= 165, f"count={len(cases)}")
     required_marker_cases = (
         ["AC-BENCH-A", "AC-BENCH-B", "AC-BENCH-C"]
         + [f"AC-T{i:02d}" for i in range(1, 25)]
         + [f"AC-GOV-{i:02d}" for i in range(1, 5)]
         + [f"AC-EDL-{i:02d}" for i in range(1, 5)]
         + [f"AC-PG-{g}" for g in ("GEOMETRY", "MATERIAL", "ENVIRONMENT", "LIGHTING", "ANIMATION", "PRODUCTION")]
+        + [f"AC-REQ-{i:03d}" for i in range(36, 44)]
+        + [f"AC-R3-F{i:02d}" for i in range(1, 29)]
+        + ["AC-STAGE-M0", "AC-STAGE-M1", "AC-STAGE-M2", "AC-STAGE-M3", "AC-STAGE-M4", "AC-STAGE-M5", "AC-STAGE-FINAL"]
     )
     missing_markers = sorted(set(required_marker_cases) - set(c_ids))
     a.check("acceptance.cases.required_markers", not missing_markers, f"missing={missing_markers}")
@@ -275,7 +286,18 @@ def validate_acceptance(a: Audit, root: Path) -> None:
 
     pg = tsv(acc / "pg-capabilities.tsv")
     a.check("acceptance.pg.exact", [r["id"] for r in pg] == PG_IDS, "PG ids mismatch")
-    a.check("acceptance.pg.fields", all(r["capability"].strip() and r["candidate"].strip() and r["state"] == "NOT_RUN" for r in pg), "empty/non-baseline PG")
+    a.check(
+        "acceptance.pg.fields",
+        all(
+            r["capability"].strip()
+            and r["candidate"].strip()
+            and r["state"] == "NOT_RUN"
+            and r.get("triage_status") == "REQUIRED_TRIAGE_REQUIRED"
+            and r.get("triage_rule", "").strip()
+            for r in pg
+        ),
+        "empty/non-baseline/un-triaged PG",
+    )
 
     q = tsv(acc / "legacy-q-routing.tsv")
     a.check("acceptance.legacy_q.count", len(q) == 60 and len({r["legacy_id"] for r in q}) == 60, f"count={len(q)}")
@@ -564,6 +586,199 @@ def validate_loop_r2(a: Audit, root: Path) -> None:
             a.fail("loopr2.product_mutations.parse", str(exc))
 
 
+def validate_r4(a: Audit, root: Path) -> None:
+    """Validate the AMBP R4 full-scope overlay, convergence and promotion."""
+    acc = root / "AMBP" / "acceptance"
+    cases = tsv(acc / "cases.tsv") if (acc / "cases.tsv").is_file() else []
+    case_ids = {c["case_id"] for c in cases}
+    reqs = tsv(acc / "requirements.tsv") if (acc / "requirements.tsv").is_file() else []
+    req_ids = {r["id"] for r in reqs}
+    tools = tsv(acc / "toolchain-coverage.tsv") if (acc / "toolchain-coverage.tsv").is_file() else []
+    tool_by_id = {r["id"]: r for r in tools}
+
+    # R3 remediation obligations, all exact-set and mapped to acceptance cases.
+    obl_path = acc / "r4-obligations.tsv"
+    if a.check("r4.obligations.exists", obl_path.is_file(), str(obl_path)):
+        obl = tsv(obl_path)
+        o_ids = [r.get("id", "") for r in obl]
+        a.check("r4.obligations.exact", set(o_ids) == set(OBLIGATION_IDS) and len(o_ids) == 28, f"{o_ids}")
+        a.check(
+            "r4.obligations.fields",
+            all(
+                r.get("severity", "").strip()
+                and r.get("title", "").strip()
+                and r.get("requirement_ids", "").strip()
+                and r.get("gate_refs", "").strip()
+                and r.get("wp_refs", "").strip()
+                and r.get("required_evidence", "").strip()
+                and r.get("state") == "NOT_RUN"
+                for r in obl
+            ),
+            "empty obligation field or non-NOT_RUN state",
+        )
+        for r in obl:
+            oid = r.get("id", "")
+            a.check(f"r4.obligations.{oid}.case", r.get("acceptance_case") == f"AC-{oid}" and r.get("acceptance_case") in case_ids, str(r.get("acceptance_case")))
+            a.check(f"r4.obligations.{oid}.req_refs", set(refs(r.get("requirement_ids", ""))).issubset(req_ids), r.get("requirement_ids", ""))
+            a.check(f"r4.obligations.{oid}.gate_refs", set(refs(r.get("gate_refs", ""))).issubset(set(HG_IDS)), r.get("gate_refs", ""))
+            a.check(f"r4.obligations.{oid}.wp_refs", set(refs(r.get("wp_refs", ""))).issubset(set(WP_IDS)), r.get("wp_refs", ""))
+
+    # Stage convergence and non-shrinking terminal obligation.
+    st_path = acc / "stage-convergence.tsv"
+    if a.check("r4.stages.exists", st_path.is_file(), str(st_path)):
+        stages = tsv(st_path)
+        s_ids = [r.get("stage_id", "") for r in stages]
+        a.check("r4.stages.exact", s_ids == STAGE_IDS, f"{s_ids}")
+        a.check(
+            "r4.stages.fields",
+            all(
+                r.get("label", "").strip()
+                and r.get("entry_criteria", "").strip()
+                and r.get("required_wp_refs", "").strip()
+                and r.get("exit_case", "").strip()
+                and r.get("allowed_claims", "").strip()
+                and r.get("forbidden_claims", "").strip()
+                and r.get("next_stage_requires", "").strip()
+                and r.get("state") == "NOT_RUN"
+                for r in stages
+            ),
+            "empty stage field",
+        )
+        a.check(
+            "r4.stages.full_scope_required",
+            all(r.get("full_scope_required") == "true" for r in stages),
+            "all stages must carry full_scope_required=true",
+        )
+        a.check(
+            "r4.stages.final_scope",
+            all(r.get("allowed_partial_scope_claim") == "false" for r in stages),
+            "no stage may claim partial scope",
+        )
+        for r in stages:
+            sid = r.get("stage_id", "")
+            a.check(f"r4.stages.{sid}.exit_case", r.get("exit_case") in case_ids, str(r.get("exit_case")))
+            a.check(f"r4.stages.{sid}.wp_refs", set(refs(r.get("required_wp_refs", ""))).issubset(set(WP_IDS)), r.get("required_wp_refs", ""))
+        final = next((r for r in stages if r.get("stage_id") == "FINAL"), {})
+        a.check("r4.stages.final_exit_case", final.get("exit_case") == "AC-STAGE-FINAL", str(final.get("exit_case")))
+        a.check("r4.stages.final_all_wps", set(refs(final.get("required_wp_refs", ""))) == set(WP_IDS), str(final.get("required_wp_refs")))
+        a.check("r4.stages.final_terminal", final.get("next_stage_requires") == "NONE_FULL_SCOPE_TERMINAL", str(final.get("next_stage_requires")))
+
+    # Gate reinforcement.
+    gr_path = acc / "r4-gate-reinforcement.tsv"
+    if a.check("r4.gate_reinforcement.exists", gr_path.is_file(), str(gr_path)):
+        gr = tsv(gr_path)
+        a.check("r4.gate_reinforcement.exact", [r.get("gate_id", "") for r in gr] == HG_IDS, f"{[r.get('gate_id') for r in gr]}")
+        a.check(
+            "r4.gate_reinforcement.fields",
+            all(r.get("mandatory_cases", "").strip() and r.get("new_requirement_ids", "").strip() and r.get("fail_closed_rule", "").strip() for r in gr),
+            "empty gate reinforcement field",
+        )
+        for r in gr:
+            gid = r.get("gate_id", "")
+            a.check(f"r4.gate_reinforcement.{gid}.cases", set(refs(r.get("mandatory_cases", ""))).issubset(case_ids), r.get("mandatory_cases", ""))
+            a.check(f"r4.gate_reinforcement.{gid}.reqs", set(refs(r.get("new_requirement_ids", ""))).issubset(req_ids), r.get("new_requirement_ids", ""))
+
+    # Receipt contracts.
+    rc_path = acc / "receipt-contract.tsv"
+    if a.check("r4.receipt_contract.exists", rc_path.is_file(), str(rc_path)):
+        rc = tsv(rc_path)
+        a.check("r4.receipt_contract.exact", [r.get("receipt_class", "") for r in rc] == R4_RECEIPT_IDS, f"{[r.get('receipt_class') for r in rc]}")
+        a.check(
+            "r4.receipt_contract.fields",
+            all(
+                r.get("required_fields", "").strip()
+                and r.get("hash_policy", "").strip()
+                and r.get("freshness_rule", "").strip()
+                and r.get("mutation_rejection_rule", "").strip()
+                and r.get("state") == "ACTIVE_CONTRACT"
+                for r in rc
+            ),
+            "empty/inactive receipt contract",
+        )
+
+    # Per-tool TRC ledger for active/used tools.
+    trc_path = acc / "trc-ledger.tsv"
+    if a.check("r4.trc.exists", trc_path.is_file(), str(trc_path)):
+        trc = tsv(trc_path)
+        t_ids = [r.get("tool_id", "") for r in trc]
+        a.check("r4.trc.exact", t_ids == R4_TRC_IDS and len(t_ids) == len(set(t_ids)), f"{t_ids}")
+        a.check(
+            "r4.trc.fields",
+            all(
+                r.get("version_or_pin", "").strip()
+                and r.get("probe_command", "").strip()
+                and r.get("probe_exit", "").strip()
+                and r.get("consume_artifact", "").strip()
+                and r.get("rollback", "").strip()
+                and r.get("quarantine_status", "").strip()
+                and r.get("evidence", "").strip()
+                and r.get("claim_state", "").strip()
+                for r in trc
+            ),
+            "empty TRC field",
+        )
+        for r in trc:
+            tid = r.get("tool_id", "")
+            a.check(f"r4.trc.{tid}.tool_ref", tid in tool_by_id, tid)
+            if r.get("claim_state") in {"CONSUMED_LOCAL", "CONSUMED_LOCAL_SWIFTSHADER_ONLY", "CONSUMED_LOCAL_SMOKE_ONLY", "PARTIAL_CONSUMED_LOCAL"}:
+                a.check(f"r4.trc.{tid}.consume_evidence", bool(r.get("consume_artifact", "").strip() and r.get("evidence", "").strip()), tid)
+
+    # Toolchain identity truth for compiler and CKRS.
+    ctl03 = tool_by_id.get("CTL-03", {})
+    a.check("r4.toolchain.compiler_truth", "0.5.0" in ctl03.get("name", "") and "0.1.0" in ctl03.get("name", "") and ctl03.get("state") == "SKILL_0_5_0_WITH_LOCAL_PA_ASES_0_1_0_COMPILER", f"{ctl03.get('name')} / {ctl03.get('state')}")
+    ctl05 = tool_by_id.get("CTL-05", {})
+    a.check("r4.toolchain.ckrs_binding_truth", ctl05.get("state") == "EXPLICIT_0_6_0_VERIFIED_DEFAULT_PROFILE_0_7_0_DRIFT_HOLD", str(ctl05.get("state")))
+    a.check("r4.toolchain.ckrs_drift_disclosed", "0.7.0" in ctl05.get("name", "") and "0.6.0" in ctl05.get("name", "") and "0.7.0" in ctl05.get("anti_degrade", ""), str(ctl05.get("name")))
+    ctl04 = tool_by_id.get("CTL-04", {})
+    a.check("r4.toolchain.fde_truth", ctl04.get("state") == "MOUNTED_TREE_UNVERIFIED_DEFERRED_EXECUTION", str(ctl04.get("state")))
+
+    # Discovery refs must be non-empty for every compiled source item.
+    disc_path = root / "AMBP" / "bundle" / "discovery.json"
+    if a.check("r4.discovery.exists", disc_path.is_file(), str(disc_path)):
+        try:
+            disc = json.loads(disc_path.read_text(encoding="utf-8"))
+            items = disc.get("items", [])
+            a.check("r4.discovery.items", bool(items), "no discovery items")
+            a.check("r4.discovery.refs", all(isinstance(i.get("refs"), list) and i.get("refs") and all(str(x).strip() for x in i["refs"]) for i in items), "missing source refs")
+            a.check("r4.discovery.no_blocking_missing", not disc.get("blocked") and not disc.get("missing"), "discovery has missing/blocked items")
+        except Exception as exc:
+            a.fail("r4.discovery.parse", str(exc))
+
+    # Promotion authorization and claim boundary.
+    promo_path = root / "AMBP" / "r4" / "OWNER-AUTHORITY-PROMOTION.json"
+    if a.check("r4.promotion.exists", promo_path.is_file(), str(promo_path)):
+        try:
+            promo = json.loads(promo_path.read_text(encoding="utf-8"))
+            a.check("r4.promotion.status", promo.get("status") == "MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION", str(promo.get("status")))
+            a.check("r4.promotion.revision", promo.get("canonical_revision") == "2026.12.23-r4-apgge-ambp", str(promo.get("canonical_revision")))
+            a.check("r4.promotion.owner", promo.get("owner") == "user", str(promo.get("owner")))
+            a.check("r4.promotion.writer", promo.get("canonical_writer") == "Main", str(promo.get("canonical_writer")))
+            a.check("r4.promotion.boundary", promo.get("product_release_authorized") is False and promo.get("formal_mission_acceptance") is False and promo.get("host_attestation") is False, str({k: promo.get(k) for k in ("product_release_authorized","formal_mission_acceptance","host_attestation")}))
+            a.check("r4.promotion.scope_open", promo.get("scope_state") == "OPEN", str(promo.get("scope_state")))
+            a.check("r4.promotion.authorization_ref", bool(str(promo.get("owner_authorization_ref", "")).strip()), "missing authorization ref")
+        except Exception as exc:
+            a.fail("r4.promotion.parse", str(exc))
+
+    # Generator parity evidence and build summary consistency.
+    parity_path = root / "evidence" / "loop" / "r4" / "generator-parity.json"
+    if a.check("r4.generator_parity.exists", parity_path.is_file(), str(parity_path)):
+        try:
+            parity = json.loads(parity_path.read_text(encoding="utf-8"))
+            a.check("r4.generator_parity.verdict", parity.get("verdict") == "GENERATOR_PARITY_PASS", str(parity.get("verdict")))
+            a.check("r4.generator_parity.changed", parity.get("changed_files") == [], str(parity.get("changed_files")))
+            a.check("r4.generator_parity.digest", parity.get("canonical_manifest_digest") == parity.get("rebuilt_manifest_digest") and bool(parity.get("canonical_manifest_digest")), "digest mismatch")
+        except Exception as exc:
+            a.fail("r4.generator_parity.parse", str(exc))
+    summary_path = acc / "build-summary.json"
+    if a.check("r4.build_summary.exists", summary_path.is_file(), str(summary_path)):
+        try:
+            summary = json.loads(summary_path.read_text(encoding="utf-8"))
+            a.check("r4.build_summary.revision", summary.get("revision") == "2026.12.23-r4-apgge-ambp", str(summary.get("revision")))
+            a.check("r4.build_summary.counts", summary.get("requirements") == 43 and summary.get("cases") == 165 and summary.get("r4_obligations") == 28 and summary.get("stage_rows") == 7, str(summary))
+        except Exception as exc:
+            a.fail("r4.build_summary.parse", str(exc))
+
+
 def verify(root: Path) -> dict:
     a = Audit()
     root = root.resolve()
@@ -573,6 +788,7 @@ def verify(root: Path) -> dict:
     validate_sources(a, root)
     validate_docs_and_contracts(a, root)
     validate_loop_r2(a, root)
+    validate_r4(a, root)
     return {
         "schema_version": 1,
         "verdict": "STRUCTURAL_PASS_ONLY" if not a.errors else "FAIL_CLOSED",

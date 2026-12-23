@@ -110,3 +110,30 @@ Publication uses the Owner-authorized GitHub token from the local credential
 file only inside process memory/environment, never in command arguments or
 files. After push, capture remote default-branch commit, root tree, file
 count/hash check and bundle digest under `evidence/github/`.
+
+## 9. Rebuild and Verify AMBP R4 (2026-12-23)
+
+```powershell
+$env:PYTHONDONTWRITEBYTECODE = "1"
+Set-Location "C:\Projects\Agent_Workspace\APGGE_Workspace"
+python -B scripts\extract_source_tables.py
+python -B scriptsuild_source_inventory.py
+python -B scriptsuild_ambp_artifacts.py
+python -B scriptsuild_openspec_spec.py
+python -B scripts\check_ambp_parity.py
+python -B scriptserify_ambp.py --root . --out evidence\loop4erify-raw.json
+python -B scripts	est_mutations.py --root . --out evidence\loop4\destructive-gap-tests.json
+```
+
+Compile and validate the R4 bundle with the mounted compiler skill contract and
+the actual local pa-ases runtime:
+
+```powershell
+$env:PYTHONPATH = "C:\Projects\Agent_Workspace\AES_Workspace\AES-PA-ASES\src"
+python -B -m pa_ases compile --sources AMBP\sources.json --out AMBPundle
+python -B -m pa_ases bundle-info --bundle AMBPundle
+```
+
+R4 structural receipts remain `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
+`can_accept_mission=false`; `host_authenticity_verified=false`.
+

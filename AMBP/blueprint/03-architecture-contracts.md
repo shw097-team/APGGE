@@ -7,7 +7,7 @@ Owner（單一自然人）
   └─ Native Codex（Goal / Plan / subagent / worktree / resume）
        └─ AES 0.11.0 / AMBP 2026.12.22-r12（Owner 指定；本地 source baseline）唯一工程控制面
             ├─ PA-ASES Blueprint Compiler 0.5.0（AMBP）
-            ├─ AES-CKRS 0.7.0（來源/研究/證據/RCA）
+            ├─ AES-CKRS 0.6.0 explicit research binding（profile default 0.7.0 drift 如實 HOLD）
             ├─ PA-ASES FDE Stack 0.4.0（SBB/RCA/Execute/Assure/Deliver）
             └─ APGGE（遊戲領域薄層）
                  ├─ 8 領域能力（Skills + contracts + recipes）
@@ -117,3 +117,13 @@ Domain JSON Schemas：`game-brief.schema.json`、`art-direction.schema.json`、`
 - 編譯器漂移：掛載 Blueprint Compiler 0.5.0 為 skill/契約，本機可執行 `pa-ases 0.1.0`；且輸出含 `discovery.json`（7 檔含 bundle.json），skill 文件說 6 檔。已記錄，不手改 compiler 輸出，也不冒充 0.5.0 executable runtime 已存在。
 - 外部證據不足：W1–W15 多為候選/部分獨立，正式 U1/CKRS 資格仍由 WP00/WP03 補；不得用本文件直接關閉 CR13/CR18。
 - AES 0.11.0/r12 的 `doctor` 預設回報 AMBP bundle digest `532f425b…c9c9`、versions ok；以 CKRS 0.7.0 做 live binding 時回報 `BINDING_MISMATCH`（r12 仍期待 0.6.0）。`loop status` 在本機回報 FSOC anchor mismatch，故本任務不宣稱 AES loop audit PASS，只採用其讀回的版本/結構事實。
+
+
+## 9. R4 工具鏈真相、Receipt 與 Convergence 契約
+
+- Blueprint Compiler：0.5.0 為 skill contract；實際 executable 為本地 pa-ases 0.1.0，真編譯並記錄；不得冒充 0.5.0 executable runtime。
+- CKRS：僅以顯式 0.6.0 路徑作 research/RCA；AES profile 預設 0.7.0 漂移必須在 `CTL-05`、`AMBP/r4` 與 evidence 中揭露，正式 Mission 前須由 Owner/AES authority 解 drift。
+- `acceptance/receipt-contract.tsv` 定義 COMPILE_BUNDLE、GATE_RUN、REMOTE_READBACK、DELIVERY_MANIFEST、GENERATOR_PARITY、R4_PROMOTION 的 required fields、hash policy、freshness 與 mutation rejection。
+- `acceptance/trc-ledger.tsv` 提供 12 個關鍵工具的 per-tool TRC；`acceptance/toolchain-coverage.tsv` 保持 60 列，Selected 不得寫成 Installed/Qualified/Consumed。
+- `acceptance/stage-convergence.tsv` 是唯一 stage sequencing table；不得另建 scheduler 或 state machine。
+- AES doctor 只證 profile/toolchain readback，不證 repo bundle binding；正式 Mission 仍需 trusted runner/FSAR/same-digest binding。

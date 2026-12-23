@@ -12,12 +12,21 @@ EXCLUDE_DIRS = {".git", "__pycache__", ".pytest_cache", ".deps", "node_modules",
 EXCLUDE_FILES = {"DELIVERY-MANIFEST.json"}
 
 
+def canonical_bytes(path: Path) -> tuple[bytes, str]:
+    """Normalize text CRLF to LF so LF/CRLF checkouts share one digest."""
+    data = path.read_bytes()
+    if b"\x00" in data[:4096]:
+        return data, "raw_binary"
+    try:
+        data.decode("utf-8")
+    except UnicodeDecodeError:
+        return data, "raw_binary"
+    return data.replace(b"\r\n", b"\n"), "text_lf"
+
+
 def sha_file(path: Path) -> str:
-    h = hashlib.sha256()
-    with path.open("rb") as f:
-        for chunk in iter(lambda: f.read(1024 * 1024), b""):
-            h.update(chunk)
-    return h.hexdigest()
+    data, _ = canonical_bytes(path)
+    return hashlib.sha256(data).hexdigest()
 
 
 def inventory(root: Path) -> list[dict]:
@@ -28,7 +37,8 @@ def inventory(root: Path) -> list[dict]:
         rel = p.relative_to(root)
         if any(part in EXCLUDE_DIRS for part in rel.parts) or rel.as_posix() in EXCLUDE_FILES:
             continue
-        files.append({"path": rel.as_posix(), "bytes": p.stat().st_size, "sha256": sha_file(p)})
+        data, policy = canonical_bytes(p)
+        files.append({"path": rel.as_posix(), "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(), "hash_mode": policy})
     return files
 
 
@@ -38,7 +48,7 @@ def canonical_json(obj) -> str:
 
 def build(root: Path) -> dict:
     files = inventory(root)
-    body = {"schema_version": 1, "root_label": "APGGE", "file_count": len(files), "total_bytes": sum(f["bytes"] for f in files), "files": files}
+    body = {"schema_version": 1, "root_label": "APGGE", "hash_policy": "text_lf_binary_raw", "file_count": len(files), "total_bytes": sum(f["bytes"] for f in files), "files": files}
     body["manifest_digest"] = hashlib.sha256(canonical_json(body).encode("utf-8")).hexdigest()
     return body
 
@@ -57,6 +67,10 @@ def verify(root: Path, manifest: dict) -> list[str]:
     body = {k: v for k, v in manifest.items() if k != "manifest_digest"}
     if manifest.get("manifest_digest") != hashlib.sha256(canonical_json(body).encode("utf-8")).hexdigest():
         errors.append("MANIFEST_DIGEST_MISMATCH")
+    if manifest.get("file_count") != len(actual):
+        errors.append("FILE_COUNT_MISMATCH")
+    if manifest.get("total_bytes") != sum(f["bytes"] for f in actual.values()):
+        errors.append("TOTAL_BYTES_MISMATCH")
     return errors
 
 

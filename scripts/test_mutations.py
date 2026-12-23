@@ -270,6 +270,138 @@ def mutations() -> list[tuple[str, str, str, str, callable]]:
     def m50(r):
         (r / "evidence/loop/r2/product-mutations.json").unlink()
 
+    def m51(r):
+        p = r / "AMBP/acceptance/r4-obligations.tsv"
+        lines_filter(p, lambda ln: not ln.startswith("R3-F28\t"))
+
+    def m52(r):
+        p = r / "AMBP/acceptance/cases.tsv"
+        lines_filter(p, lambda ln: not ln.startswith("AC-R3-F28\t"))
+
+    def m53(r):
+        p = r / "AMBP/acceptance/cases.tsv"
+        lines_filter(p, lambda ln: not ln.startswith("AC-STAGE-FINAL\t"))
+
+    def m54(r):
+        p = r / "AMBP/acceptance/stage-convergence.tsv"
+        lines = p.read_text(encoding="utf-8").splitlines(True)
+        out = []
+        for ln in lines:
+            if ln.startswith("M3\t"):
+                c = ln.rstrip("\n").split("\t")
+                c[8] = "false"
+                ln = "\t".join(c) + "\n"
+            out.append(ln)
+        p.write_text("".join(out), encoding="utf-8")
+
+    def m55(r):
+        p = r / "AMBP/acceptance/stage-convergence.tsv"
+        lines = p.read_text(encoding="utf-8").splitlines(True)
+        out = []
+        for ln in lines:
+            if ln.startswith("FINAL\t"):
+                c = ln.rstrip("\n").split("\t")
+                c[9] = "true"
+                ln = "\t".join(c) + "\n"
+            out.append(ln)
+        p.write_text("".join(out), encoding="utf-8")
+
+    def m56(r):
+        p = r / "AMBP/acceptance/stage-convergence.tsv"
+        lines_filter(p, lambda ln: not ln.startswith("M2\t"))
+
+    def m57(r):
+        p = r / "AMBP/acceptance/r4-obligations.tsv"
+        lines = p.read_text(encoding="utf-8").splitlines(True)
+        c = lines[1].rstrip("\n").split("\t")
+        c[7] = ""
+        lines[1] = "\t".join(c) + "\n"
+        p.write_text("".join(lines), encoding="utf-8")
+
+    def m58(r):
+        p = r / "AMBP/acceptance/toolchain-coverage.tsv"
+        lines = p.read_text(encoding="utf-8").splitlines(True)
+        out = []
+        for ln in lines:
+            if ln.startswith("CTL-05\t"):
+                c = ln.rstrip("\n").split("\t")
+                c[5] = "ACTIVE_CONSUMED"
+                ln = "\t".join(c) + "\n"
+            out.append(ln)
+        p.write_text("".join(out), encoding="utf-8")
+
+    def m59(r):
+        p = r / "AMBP/acceptance/trc-ledger.tsv"
+        lines_filter(p, lambda ln: not ln.startswith("QA-02\t"))
+
+    def m60(r):
+        p = r / "AMBP/acceptance/trc-ledger.tsv"
+        lines = p.read_text(encoding="utf-8").splitlines(True)
+        c = lines[1].rstrip("\n").split("\t")
+        c[5] = ""
+        lines[1] = "\t".join(c) + "\n"
+        p.write_text("".join(lines), encoding="utf-8")
+
+    def m61(r):
+        p = r / "AMBP/acceptance/r4-gate-reinforcement.tsv"
+        lines_filter(p, lambda ln: not ln.startswith("HG15\t"))
+
+    def m62(r):
+        p = r / "AMBP/acceptance/receipt-contract.tsv"
+        lines = p.read_text(encoding="utf-8").splitlines(True)
+        c = lines[1].rstrip("\n").split("\t")
+        c[1] = ""
+        lines[1] = "\t".join(c) + "\n"
+        p.write_text("".join(lines), encoding="utf-8")
+
+    def m63(r):
+        p = r / "AMBP/bundle/discovery.json"
+        d = json.loads(p.read_text(encoding="utf-8"))
+        d["items"][0]["refs"] = []
+        p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    def m64(r):
+        p = r / "AMBP/bundle/bundle.json"
+        b = json.loads(p.read_text(encoding="utf-8"))
+        b["revision"] = "2026.12.23-r1-apgge-ambp"
+        p.write_text(json.dumps(b, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    def m65(r):
+        p = r / "AMBP/bundle/bundle.json"
+        b = json.loads(p.read_text(encoding="utf-8"))
+        b["base_ref"] = "none"
+        p.write_text(json.dumps(b, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    def m66(r):
+        (r / "AMBP/r4/OWNER-AUTHORITY-PROMOTION.json").unlink()
+
+    def m67(r):
+        p = r / "AMBP/r4/OWNER-AUTHORITY-PROMOTION.json"
+        d = json.loads(p.read_text(encoding="utf-8"))
+        d["product_release_authorized"] = True
+        p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    def m68(r):
+        (r / "evidence/loop/r4/generator-parity.json").unlink()
+
+    def m69(r):
+        p = r / "evidence/loop/r4/generator-parity.json"
+        d = json.loads(p.read_text(encoding="utf-8"))
+        d["verdict"] = "FAIL_CLOSED"
+        p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    def m70(r):
+        p = r / "AMBP/MASTER-BLUEPRINT.md"
+        rs(p, "REQ-APGGE-043", "REQ-APGGE-REMOVED")
+
+    def m71(r):
+        p = r / "AMBP/acceptance/r4-gate-reinforcement.tsv"
+        lines = p.read_text(encoding="utf-8").splitlines(True)
+        c = lines[1].rstrip("\n").split("\t")
+        c[3] = ""
+        lines[1] = "\t".join(c) + "\n"
+        p.write_text("".join(lines), encoding="utf-8")
+
     return [
         ("M01", "delete PACK01", "AMBP/bundle/packs/01-intent-outcomes.md", "bundle.file.packs/01-intent-outcomes.md.exists", m01),
         ("M02", "tamper PACK01 bytes without manifest update", "AMBP/bundle/packs/01-intent-outcomes.md", "bundle.file.packs/01-intent-outcomes.md.sha256", m02),
@@ -320,13 +452,34 @@ def mutations() -> list[tuple[str, str, str, str, callable]]:
         ("M48", "delete SBOM artifact", "sbom.json", "loopr2.deliverable.sbom.json.exists", m48),
         ("M49", "inject Math.random into deterministic game world", "src/games/breakwater/world.ts", "loopr2.determinism.src/games/breakwater/world.ts", m49),
         ("M50", "delete product mutation evidence", "evidence/loop/r2/product-mutations.json", "loopr2.product_mutations.exists", m50),
+        ("M51", "delete final R3 remediation obligation", "AMBP/acceptance/r4-obligations.tsv", "r4.obligations.exact", m51),
+        ("M52", "delete final R3 finding acceptance case", "AMBP/acceptance/cases.tsv", "acceptance.cases.required_markers", m52),
+        ("M53", "delete final full-scope case", "AMBP/acceptance/cases.tsv", "acceptance.cases.required_markers", m53),
+        ("M54", "weaken stage full_scope_required", "AMBP/acceptance/stage-convergence.tsv", "r4.stages.full_scope_required", m54),
+        ("M55", "allow partial scope in final stage", "AMBP/acceptance/stage-convergence.tsv", "r4.stages.final_scope", m55),
+        ("M56", "drop middle stage M2", "AMBP/acceptance/stage-convergence.tsv", "r4.stages.exact", m56),
+        ("M57", "blank remediation evidence", "AMBP/acceptance/r4-obligations.tsv", "r4.obligations.fields", m57),
+        ("M58", "claim CKRS binding consumed", "AMBP/acceptance/toolchain-coverage.tsv", "r4.toolchain.ckrs_binding_truth", m58),
+        ("M59", "delete per-tool TRC row", "AMBP/acceptance/trc-ledger.tsv", "r4.trc.exact", m59),
+        ("M60", "blank TRC rollback", "AMBP/acceptance/trc-ledger.tsv", "r4.trc.fields", m60),
+        ("M61", "drop HG15 reinforcement", "AMBP/acceptance/r4-gate-reinforcement.tsv", "r4.gate_reinforcement.exact", m61),
+        ("M62", "blank receipt required fields", "AMBP/acceptance/receipt-contract.tsv", "r4.receipt_contract.fields", m62),
+        ("M63", "empty discovery source refs", "AMBP/bundle/discovery.json", "r4.discovery.refs", m63),
+        ("M64", "revert bundle revision to r1", "AMBP/bundle/bundle.json", "r4.bundle.revision", m64),
+        ("M65", "remove bundle base_ref", "AMBP/bundle/bundle.json", "r4.bundle.base_ref", m65),
+        ("M66", "delete R4 promotion authorization", "AMBP/r4/OWNER-AUTHORITY-PROMOTION.json", "r4.promotion.exists", m66),
+        ("M67", "promote without product release boundary", "AMBP/r4/OWNER-AUTHORITY-PROMOTION.json", "r4.promotion.boundary", m67),
+        ("M68", "delete generator parity evidence", "evidence/loop/r4/generator-parity.json", "r4.generator_parity.exists", m68),
+        ("M69", "set generator parity verdict fail", "evidence/loop/r4/generator-parity.json", "r4.generator_parity.verdict", m69),
+        ("M70", "remove REQ-APGGE-043 from master", "AMBP/MASTER-BLUEPRINT.md", "master.req.REQ-APGGE-043", m70),
+        ("M71", "blank HG reinforcement fail-closed rule", "AMBP/acceptance/r4-gate-reinforcement.tsv", "r4.gate_reinforcement.fields", m71),
     ]
 
 
 def copy_repo(root: Path, dst: Path) -> None:
     def ignore(dirpath, names):
         ignored = {".git", "__pycache__", ".pytest_cache", "node_modules", ".vite", "dist", "deliverables", "screenshots"}
-        return [n for n in names if n in ignored]
+        return [n for n in names if n in ignored or n.startswith(".product-mut-") or n.startswith("apgge-")]
 
     shutil.copytree(root, dst, ignore=ignore)
 

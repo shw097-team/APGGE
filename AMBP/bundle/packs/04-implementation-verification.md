@@ -68,6 +68,14 @@
 - `AC-REQ-033`：Reverse source audit maps every Owner intent/decision to requirements/cases and records locale, SHA-256, conflicts, rejected proposals and unresolved external claims.
 - `AC-REQ-034`：Full-scope non-shrinking final construction: staged execution is allowed, but all 24 WPs, dependency splits, applicable PG capabilities, A/B/C works, and hard gates remain mandatory for final acceptance; optional/deferred cannot silently remove core scope.
 - `AC-REQ-035`：Delivery pack contains playable build, complete source, recipes, provenance, GDD/art direction, controls/user guide, quality evidence, reproduction instructions and LKG.
+- `AC-REQ-036`：Canonical engineering truth MUST resolve from actual probes: AES/CKRS/compiler/profile/pin/manifest/generator/status projections remain mutually consistent; no document may claim unbound, bound, installed, qualified or reproducible contrary to observed state; an isolated rebuild MUST reproduce canonical AMBP tables without regression.
+- `AC-REQ-037`：Evidence integrity MUST bind every material receipt to commit, run or local run id, command, input digest and output digest; text manifests MUST normalize LF/CRLF consistently and verify the committed manifest in CI; remote readback MUST cover the exact main, tag, release, CI and protection state rather than a stale commit.
+- `AC-REQ-038`：All documentation, launcher, HUD, labels and build metadata MUST agree on scope: prototypes cannot be labelled Benchmark B/C or formal acceptance when they are not; claims lint MUST scan runtime UI strings and reject contradictions before acceptance.
+- `AC-REQ-039`：Every game state deserializer MUST enforce complete semantic invariants and reject invalid payloads with load=false without mutating state or visuals; documented controls, focus/blur, HUD mute/aria/toast/restart and replay MUST be tested; deterministic replay MUST use fixed-step simulation and unified seeded streams.
+- `AC-REQ-040`：Runtime lifecycle and visual correctness MUST be verified: essential functional lights survive software fallback or priority budgeting, camera aspect updates on resize, materials/textures/geometries are cached and disposed, resource counts remain bounded, and mutating debug APIs are QA-only rather than exposed in production.
+- `AC-REQ-041`：Parallel test isolation and security scanning MUST fail closed: mutation/test suites must use isolated temp roots or ignore mutation temp directories so concurrent runs cannot race or pollute canonical state; secret scanning must reject missing deny-file input, cover .env, extensionless, history and high-signal secret patterns, record coverage metadata and pass negative fixtures.
+- `AC-REQ-042`：Full-scope staged convergence MUST be explicit: M0-M5 and AC-STAGE-FINAL are sequencing gates only; any stage completion only unlocks the next stage or a labelled preview and SHALL NEVER satisfy final mission acceptance, public release or remove remaining WPs, applicable PG required/N-A triage, A/B/C benchmarks or HG01-HG15; AC-STAGE-FINAL requires the complete mandatory union.
+- `AC-REQ-043`：After Owner-authorized adversarial self-check, the new AMBP revision MAY be promoted to MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION; promotion MUST record the Owner authority, canonical revision, compiled bundle digest, active self-check and claim boundary, and SHALL NOT imply game product acceptance, AES Mission acceptance, host attestation or permission to move release tags.
 - `AC-HG-01`：HG01 Intent exact coverage passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.
 - `AC-HG-02`：HG02 Clean launch real input passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.
 - `AC-HG-03`：HG03 Full gameplay loop passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.
@@ -155,6 +163,41 @@
 - `AC-EDL-02`：Scoped candidate patch runs under same Oracle/fixture and turns green.
 - `AC-EDL-03`：Impacted plus full required regression passes with zero regression failures.
 - `AC-EDL-04`：UNKNOWN effect is reconciled and rollback/resume produces identical accepted digest.
+- `AC-R3-F01`：Full blueprint scope is enforced without slice substitution; closed only when all 24 WPs, dependency splits, applicable PG dispositions, A/B/C and HG01-HG15 have exact final evidence.
+- `AC-R3-F02`：All 60 PG coverage IDs have required or approved-N/A triage and every required ID has real recipe-to-asset-to-runtime consumption evidence.
+- `AC-R3-F03`：Benchmark B preserves the authorized legacy gameplay/save baseline and passes old/new art review; a web prototype cannot substitute.
+- `AC-R3-F04`：Benchmark C is externally frozen before reveal, evaluated without leakage or retuning, and passes the same full HG harness.
+- `AC-R3-F05`：Reference/Target/Golden are separated and frozen before candidates; calibrated blind semantic/visual review and severe-defect negatives pass.
+- `AC-R3-F06`：Required external providers are named, pinned, probed, consumed, evidenced and roll-backable; candidates or selected-only are rejected.
+- `AC-R3-F07`：Owner license, dependency/asset exact-set, OSV/REUSE and legal dispositions are complete; unknown rights remain quarantined.
+- `AC-R3-F08`：Owner-aligned target GPU/browser profile passes p50/p95/p99, cold/hot load, memory and stability; SwiftShader is smoke-only.
+- `AC-R3-F09`：Authentic AES FSAR, trusted-runner registration, same-digest Mission binding and tested LKG rollback exist.
+- `AC-R3-F10`：Recipe/provider pipeline produces validated GLB/material bundles with UV/PBR/LOD/rig/animation/collision provenance and actual runtime consumption.
+- `AC-R3-F11`：Benchmark A delivers the frozen 10-20 minute industrial journey, content map, progression and visual gates without teleport.
+- `AC-R3-F12`：Acceptance uses an unassisted real-input journey with trace/video, full documented control matrix and zero debug teleport or direct-state shortcuts.
+- `AC-R3-F13`：All game state deserializers enforce complete semantic invariants; invalid corpus returns load=false and leaves state/visuals unchanged.
+- `AC-R3-F14`：Essential lights survive software fallback, resize updates camera aspect, resources stay bounded, and production debug mutators are gated.
+- `AC-R3-F15`：Runtime HUD/menu/docs never mislabel prototypes as Benchmark B/C or formal acceptance; claims lint rejects runtime UI contradictions.
+- `AC-R3-F16`：Compiler runtime/tree/argv and bundle source refs are bound and traceable; non-empty discovery refs and source-specific AC-T fixtures exist.
+- `AC-R3-F17`：Ruleset, branch protection, required checks, expected app and release immutability are raw-readback verified; skipped/neutral/stale checks fail.
+- `AC-R3-F18`：Canonical generator reproduces 60-row tool table and R4 AMBP tables exactly in isolated rebuild; no regression to stale 50-row/0.7-only state.
+- `AC-R3-F19`：AES profile binding, product pin and docs truthfully record CKRS 0.6.0 explicit vs 0.7.0 default drift; no false unbound or consumed claim.
+- `AC-R3-F20`：Status projections derive from auditable input records, cite evidence locators and keep unexecuted cases NOT_RUN; no hand-coded truth without provenance.
+- `AC-R3-F21`：Fresh remote readback binds exact main/tag/release/CI SHA and assets; stale receipt cannot close a newer commit.
+- `AC-R3-F22`：Manifest normalizes LF/CRLF text hashing consistently, verifies the committed manifest in CI, and core receipts bind commit/run/command/input digest.
+- `AC-R3-F23`：AES doctor context records scope and repo-vs-profile bundle digests; it must not claim repo bundle binding without matching digest.
+- `AC-R3-F24`：TRC ledger is per-tool with pin/probe/command/exit/consume/rollback/quarantine evidence; merged summary-only NOT_CONSUMED is insufficient.
+- `AC-R3-F25`：Documented controls, mute/aria/toast/blur and replay determinism pass; fixed-step/unified seed streams yield identical state trajectory.
+- `AC-R3-F26`：Structural and product mutation suites use isolated temp roots and pass concurrently with no leftover workspace directories.
+- `AC-R3-F27`：Secret scan fails closed on missing deny-file, covers .env/extensionless/history/high-signal secrets, records coverage and rejects fake-secret fixtures; deeper adapter/UI tests exist.
+- `AC-R3-F28`：Current vs historical controls are unambiguous, stale numeric claims fail lint, package/manifest exact-set is synchronized and bundle-size budget is tracked.
+- `AC-STAGE-M0`：Stage M0 exits only with required exact raw cases; completion does not authorize final full-scope acceptance or remove remaining obligations.
+- `AC-STAGE-M1`：Stage M1 exits only with required exact raw cases; completion does not authorize final full-scope acceptance or remove remaining obligations.
+- `AC-STAGE-M2`：Stage M2 exits only with required exact raw cases; completion does not authorize final full-scope acceptance or remove remaining obligations.
+- `AC-STAGE-M3`：Stage M3 exits only with required exact raw cases; completion does not authorize final full-scope acceptance or remove remaining obligations.
+- `AC-STAGE-M4`：Stage M4 exits only with required exact raw cases; completion does not authorize final full-scope acceptance or remove remaining obligations.
+- `AC-STAGE-M5`：Stage M5 exits only with required exact raw cases; completion does not authorize final full-scope acceptance or remove remaining obligations.
+- `AC-STAGE-FINAL`：All mandatory WPs, PG dispositions, A/B/C benchmarks and HG01-HG15 exact cases pass; final full-scope acceptance is not satisfied by any earlier stage.
 
 ## SBB decision consumption（PACK03→PACK04 投影）
 

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "mission_id": "APGGE-LOOP-R4-AMBP-UPGRADE",
+  "mode": "JIT_FULL_SCOPE_AMBP_UPGRADE",
+  "capabilities": [
+    {
+      "id": "aes-codex-control",
+      "trigger": "required for the whole AMBP upgrade task",
+      "status": "INVOKED",
+      "owner": "Main",
+      "evidence": "evidence/loop/r4/aes-version.json; evidence/loop/r4/aes-doctor-ckrs06.json"
+    },
+    {
+      "id": "ckrs-source-research",
+      "trigger": "R3/R2 findings and blueprint locators require authorized retrieval",
+      "status": "INVOKED",
+      "owner": "Main/A1/A2/A3",
+      "evidence": "evidence/loop/r4/ckrs/"
+    },
+    {
+      "id": "blueprint-compile-0-5-contract",
+      "trigger": "new AMBP revision must be compiled and digest-bound",
+      "status": "INVOKED",
+      "owner": "Main",
+      "evidence": "evidence/loop/r4/compile-raw.txt; evidence/loop/r4/bundle-info.txt"
+    },
+    {
+      "id": "parallel-native-subagents",
+      "trigger": "three disjoint design lanes A1/A2/A3 reduce critical path",
+      "status": "INVOKED",
+      "owner": "A1,A2,A3",
+      "evidence": "workstreams/loop-r4/"
+    },
+    {
+      "id": "external-provider-install",
+      "trigger": "would require Owner cost/license/install authorization",
+      "status": "NOT_TRIGGERED",
+      "owner": "WP00/WP03/WP05/WP06",
+      "evidence": "recorded HOLD; AMBP must preserve full final obligation"
+    },
+    {
+      "id": "physical-target-gpu",
+      "trigger": "requires approved target hardware profile",
+      "status": "BLOCKED",
+      "owner": "WP13a/WP21",
+      "evidence": "AMBP requirement remains mandatory for final acceptance; no PASS claimed"
+    },
+    {
+      "id": "formal-aes-fsar-mission",
+      "trigger": "requires authentic trusted runner and independent acceptance",
+      "status": "NOT_TRIGGERED",
+      "owner": "WP22/AES authority",
+      "evidence": "AMBP promotion is not Mission acceptance"
+    }
+  ]
+}

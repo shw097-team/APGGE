@@ -47,3 +47,10 @@ APGGE is Greenfield. CNPGP files are read-only and require a per-file
 whitelist, license/compatibility verification and actual consumption evidence
 before any migration. Historical screenshots and legacy gates are regression
 negatives only, not new Golden baselines.
+
+## R4 Design Addendum
+
+- Blueprint Compiler 0.5.0 is a skill contract; local pa-ases 0.1.0 is the actual compiler runtime and must be recorded honestly.
+- CKRS 0.6.0 is verified only through explicit research binding; 0.7.0 profile-default drift is quarantined and disclosed.
+- `acceptance/stage-convergence.tsv` limits stage completion to sequencing; `AC-STAGE-FINAL` requires the full mandatory union.
+- Evidence contracts cover compile bundle, gate run, remote readback, delivery manifest, generator parity and R4 promotion.

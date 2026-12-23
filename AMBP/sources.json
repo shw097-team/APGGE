@@ -1,52 +1,93 @@
 {
   "schema_version": 1,
   "mission_id": "APGGE",
-  "revision": "2026.12.23-r1-apgge-ambp",
-  "base_ref": "none",
+  "revision": "2026.12.23-r4-apgge-ambp",
+  "base_ref": "dbaaca94bb25715f06743ec4b27a254375dc3eab26deb426e9d367610dedc5f0",
   "target_ref": "refs/heads/main",
   "acceptance_ref": "AMBP/acceptance/cases.tsv",
-  "scope_ref": "scope:apgge-full-ambp-r1",
+  "scope_ref": "scope:apgge-full-ambp-r4",
   "turns": [
     {
       "id": "U-01",
       "role": "explicit",
       "speaker": "Owner",
+      "refs": [
+        "AMBP/r4/MIGRATION-FROM-R3.md"
+      ],
       "text": "以 APGGE × AES 藍圖為主軸，整合討論文件，完成全量可執行且可施工的新版 AMBP；依 AES 全棧規範進行多子代理並行、JIT/HARNESS/LOOP/動態 DAG 的編寫、檢測、RCA、修補、回歸、驗收，並將過程證據與交付物發佈至 GitHub 公開倉庫 shw097-team/APGGE。"
     },
     {
       "id": "U-02",
       "role": "explicit",
       "speaker": "Owner",
+      "refs": [
+        "AMBP/r4/MIGRATION-FROM-R3.md"
+      ],
       "text": "AMBP 不可直接縮小施工範圍或切片；可在施工 LOOP 內分施工階段，但最終必須完整全量落地實作施工。"
     },
     {
       "id": "U-03",
       "role": "explicit",
       "speaker": "Owner",
+      "refs": [
+        "AMBP/r4/OWNER-AUTHORITY-PROMOTION.json"
+      ],
       "text": "經檢測、檢查、修補後產出的新版 AMBP 直接升格/授權為「主用 + 可執行施工」。"
     },
     {
       "id": "U-04",
       "role": "explicit",
       "speaker": "Owner",
+      "refs": [
+        "orchestration/loop-r4/GOAL-CARD.json"
+      ],
       "text": "設置可用的 Goal、PLAN、任務清單，使用新版 AES、AES-CKRS、AES-PA-ASES Blueprint Compiler 對應工具鏈，並完成破壞性缺漏、反向來源、漂移、覆蓋、可行性、治理與閉環檢查。"
+    },
+    {
+      "id": "U-05",
+      "role": "explicit",
+      "speaker": "Owner",
+      "refs": [
+        "docs/R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
+        "AMBP/r3/FINDINGS.tsv",
+        "AMBP/r3/REMEDIATION-PLAN.tsv"
+      ],
+      "text": "整合前回合 APGGE R3 RCA 報告、兩份 APGGE × AES 鑑定/驗收報告與 Owner 藍圖，對 APGGE AMBP 進行完整升級、修補、擴充與自檢修補；保留完整全量最終義務，靜默縮 scope、切片冒充、未證 PASS 均不得接受。"
+    },
+    {
+      "id": "U-06",
+      "role": "explicit",
+      "speaker": "Owner",
+      "refs": [
+        "AMBP/r4/OWNER-AUTHORITY-PROMOTION.json"
+      ],
+      "text": "Owner 預授權：對交付物完成檢測、檢查、修補後產出的新版全量 AMBP，可直接升格、授權、宣達為「主用 + 可執行施工」；此授權不包含遊戲產品正式驗收、AES Mission acceptance 或移動既有 release tag。"
     },
     {
       "id": "R-01",
       "role": "inferred",
       "speaker": "Blueprint",
+      "refs": [
+        "source/APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md:8-100"
+      ],
       "text": "來源藍圖自述為候選 v1.0.0、未真編譯、無正式施工資格；其 24 WP、15 HG、60 PG、CR01-CR20 與證據邊界是本 AMBP 的工程骨架。"
     },
     {
       "id": "R-02",
       "role": "inferred",
       "speaker": "Discussion",
+      "refs": [
+        "source/APGGE × AES_討論.md:5788-6212"
+      ],
       "text": "最新全域方案裁決 Greenfield + External-First + stock Three.js/TS/Vite/WebGL2 主線、Greenware 優先候選、Blender/Material Maker 備援、Codex+AES 控制面、DeepSeek V4.1 Flash 視覺監督候選，並拒絕自研渲染器、強制 MiMo-Pro、以單一遊戲冒稱泛化。"
     },
     {
       "id": "R-03",
       "role": "inferred",
       "speaker": "PGF_AVD",
+      "refs": [
+        "source/CNPGP_PGF & AVD_重構升級_討論-1.md:300-503"
+      ],
       "text": "Oracle 語義錯配與 Golden 自循環必須以盲辨識、負測、Reference/Target/Golden 分離、獨立審查、同 Oracle EDL 與三個 benchmark 修補。"
     },
     {
@@ -57,18 +98,28 @@
       "supersedes": [
         "R-02"
       ],
+      "refs": [
+        "AMBP/MASTER-BLUEPRINT.md:1-120"
+      ],
       "text": "歷史討論曾把 MiMo-Pro 或雙 Runtime 並列為必要；本 AMBP 裁決：MiMo-Pro 非必要候選、Godot 僅 B legacy profile，主線只保留一個 Three.js Web profile。"
     },
     {
       "id": "J-01",
       "role": "rejected",
       "speaker": "Discussion",
+      "refs": [
+        "docs/R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md"
+      ],
       "text": "拒絕自研底層渲染器、自訓視覺模型、全裝 267 工具、以 85.20 PDQS 或 Golden 存在直接通關、複製 Saltline 受保護內容。"
     },
     {
       "id": "D-01",
       "role": "delegation",
       "speaker": "Owner",
+      "refs": [
+        "AGENTS.md",
+        "orchestration/loop-r4/harness-contract.json"
+      ],
       "text": "Owner 授權 Main 以公開 repo shw097-team/APGGE 發佈本次 AMBP 過程產物與證據；秘密不得進 repo。"
     }
   ],
@@ -96,6 +147,22 @@
       "path": "source/CNPGP_PGF & AVD_重構升級_討論-1.md",
       "bytes": 459045,
       "sha256": "f726ee473565b0de230094754bf2047472dc1fb5030faf7cfe789d4e38ea802d"
+    },
+    {
+      "id": "ATT-04",
+      "name": "APGGE × AES 全域工程落地鑑定報告.md",
+      "role": "assessment_report",
+      "path": "source/AUDIO/APGGE × AES 全域工程落地鑑定報告.md",
+      "bytes": 25602,
+      "sha256": "319383d7ef4632253853a446b6b8d6209ef1827d4014847d5f6b94956e90d9da"
+    },
+    {
+      "id": "ATT-05",
+      "name": "APGGE × AES 全量施工審查與正式驗收報告.md",
+      "role": "assessment_report",
+      "path": "source/AUDIO/APGGE × AES 全量施工審查與正式驗收報告.md",
+      "bytes": 19515,
+      "sha256": "59e1d1ef6caf3f6ea16d92adbfed9a9b8d90176c272dd045c614cb10f34c9b99"
     }
   ],
   "requirements": [
@@ -238,6 +305,315 @@
     {
       "id": "REQ-APGGE-035",
       "text": "Delivery pack contains playable build, complete source, recipes, provenance, GDD/art direction, controls/user guide, quality evidence, reproduction instructions and LKG."
+    },
+    {
+      "id": "REQ-APGGE-036",
+      "text": "Canonical engineering truth MUST resolve from actual probes: AES/CKRS/compiler/profile/pin/manifest/generator/status projections remain mutually consistent; no document may claim unbound, bound, installed, qualified or reproducible contrary to observed state; an isolated rebuild MUST reproduce canonical AMBP tables without regression."
+    },
+    {
+      "id": "REQ-APGGE-037",
+      "text": "Evidence integrity MUST bind every material receipt to commit, run or local run id, command, input digest and output digest; text manifests MUST normalize LF/CRLF consistently and verify the committed manifest in CI; remote readback MUST cover the exact main, tag, release, CI and protection state rather than a stale commit."
+    },
+    {
+      "id": "REQ-APGGE-038",
+      "text": "All documentation, launcher, HUD, labels and build metadata MUST agree on scope: prototypes cannot be labelled Benchmark B/C or formal acceptance when they are not; claims lint MUST scan runtime UI strings and reject contradictions before acceptance."
+    },
+    {
+      "id": "REQ-APGGE-039",
+      "text": "Every game state deserializer MUST enforce complete semantic invariants and reject invalid payloads with load=false without mutating state or visuals; documented controls, focus/blur, HUD mute/aria/toast/restart and replay MUST be tested; deterministic replay MUST use fixed-step simulation and unified seeded streams."
+    },
+    {
+      "id": "REQ-APGGE-040",
+      "text": "Runtime lifecycle and visual correctness MUST be verified: essential functional lights survive software fallback or priority budgeting, camera aspect updates on resize, materials/textures/geometries are cached and disposed, resource counts remain bounded, and mutating debug APIs are QA-only rather than exposed in production."
+    },
+    {
+      "id": "REQ-APGGE-041",
+      "text": "Parallel test isolation and security scanning MUST fail closed: mutation/test suites must use isolated temp roots or ignore mutation temp directories so concurrent runs cannot race or pollute canonical state; secret scanning must reject missing deny-file input, cover .env, extensionless, history and high-signal secret patterns, record coverage metadata and pass negative fixtures."
+    },
+    {
+      "id": "REQ-APGGE-042",
+      "text": "Full-scope staged convergence MUST be explicit: M0-M5 and AC-STAGE-FINAL are sequencing gates only; any stage completion only unlocks the next stage or a labelled preview and SHALL NEVER satisfy final mission acceptance, public release or remove remaining WPs, applicable PG required/N-A triage, A/B/C benchmarks or HG01-HG15; AC-STAGE-FINAL requires the complete mandatory union."
+    },
+    {
+      "id": "REQ-APGGE-043",
+      "text": "After Owner-authorized adversarial self-check, the new AMBP revision MAY be promoted to MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION; promotion MUST record the Owner authority, canonical revision, compiled bundle digest, active self-check and claim boundary, and SHALL NOT imply game product acceptance, AES Mission acceptance, host attestation or permission to move release tags."
+    }
+  ],
+  "obligations": [
+    {
+      "id": "R3-F01",
+      "title": "Full blueprint scope not delivered; slice must not substitute full final evidence",
+      "severity": "BLOCKER",
+      "requirement_ids": "REQ-APGGE-034",
+      "gate_refs": "HG01,HG15",
+      "wp_refs": "WP00,WP02,WP22"
+    },
+    {
+      "id": "R3-F02",
+      "title": "60 PG numeric calculators are unconsumed and required/N/A triage is absent",
+      "severity": "BLOCKER",
+      "requirement_ids": "REQ-APGGE-012",
+      "gate_refs": "HG05,HG08",
+      "wp_refs": "WP05,WP06,WP07,WP19"
+    },
+    {
+      "id": "R3-F03",
+      "title": "Benchmark B authorized Godot remake absent and web prototype cannot substitute",
+      "severity": "BLOCKER",
+      "requirement_ids": "REQ-APGGE-009,REQ-APGGE-022",
+      "gate_refs": "HG03,HG13",
+      "wp_refs": "WP18"
+    },
+    {
+      "id": "R3-F04",
+      "title": "Benchmark C external sealed holdout absent",
+      "severity": "BLOCKER",
+      "requirement_ids": "REQ-APGGE-022",
+      "gate_refs": "HG01,HG15",
+      "wp_refs": "WP20,WP19"
+    },
+    {
+      "id": "R3-F05",
+      "title": "Reference/Target/Golden and calibrated visual/semantic judge not frozen",
+      "severity": "BLOCKER",
+      "requirement_ids": "REQ-APGGE-014,REQ-APGGE-016,REQ-APGGE-017",
+      "gate_refs": "HG08,HG09,HG10",
+      "wp_refs": "WP08a,WP13,WP14,WP15"
+    },
+    {
+      "id": "R3-F06",
+      "title": "External-First production providers not qualified and consumed",
+      "severity": "BLOCKER",
+      "requirement_ids": "REQ-APGGE-006,REQ-APGGE-007,REQ-APGGE-031",
+      "gate_refs": "HG06,HG07",
+      "wp_refs": "WP03,WP05,WP06"
+    },
+    {
+      "id": "R3-F07",
+      "title": "Owner license, OSV, REUSE and asset/dependency rights unresolved",
+      "severity": "BLOCKER",
+      "requirement_ids": "REQ-APGGE-023",
+      "gate_refs": "HG07",
+      "wp_refs": "WP00,WP03,WP21,WP23"
+    },
+    {
+      "id": "R3-F08",
+      "title": "Target GPU profile and performance evidence absent",
+      "severity": "BLOCKER",
+      "requirement_ids": "REQ-APGGE-019",
+      "gate_refs": "HG12",
+      "wp_refs": "WP13a,WP21"
+    },
+    {
+      "id": "R3-F09",
+      "title": "Authentic AES FSAR/Mission/LKG acceptance absent",
+      "severity": "BLOCKER",
+      "requirement_ids": "REQ-APGGE-024",
+      "gate_refs": "HG14,HG15",
+      "wp_refs": "WP21,WP22"
+    },
+    {
+      "id": "R3-F10",
+      "title": "Scalable procedural asset pipeline is missing",
+      "severity": "HIGH",
+      "requirement_ids": "REQ-APGGE-010,REQ-APGGE-011,REQ-APGGE-013",
+      "gate_refs": "HG05,HG06",
+      "wp_refs": "WP05,WP06,WP07,WP10"
+    },
+    {
+      "id": "R3-F11",
+      "title": "Benchmark A scale and full original journey not proven",
+      "severity": "HIGH",
+      "requirement_ids": "REQ-APGGE-002,REQ-APGGE-022",
+      "gate_refs": "HG02,HG03,HG05,HG10",
+      "wp_refs": "WP09,WP10,WP11,WP12,WP17"
+    },
+    {
+      "id": "R3-F12",
+      "title": "E2E evidence is mixed teleport/proxy and lacks full journey/video",
+      "severity": "HIGH",
+      "requirement_ids": "REQ-APGGE-018",
+      "gate_refs": "HG02,HG03,HG04,HG05,HG11",
+      "wp_refs": "WP12,WP13,WP15,WP21"
+    },
+    {
+      "id": "R3-F13",
+      "title": "Save deserialization semantic invariants incomplete",
+      "severity": "HIGH",
+      "requirement_ids": "REQ-APGGE-020",
+      "gate_refs": "HG03,HG13",
+      "wp_refs": "WP09,WP21"
+    },
+    {
+      "id": "R3-F14",
+      "title": "Runtime light budget, resize, lifecycle and debug gating defects",
+      "severity": "HIGH",
+      "requirement_ids": "REQ-APGGE-040",
+      "gate_refs": "HG02,HG03,HG11,HG12",
+      "wp_refs": "WP04,WP07,WP10,WP13a"
+    },
+    {
+      "id": "R3-F15",
+      "title": "Runtime HUD still labels prototypes as Benchmark B/C",
+      "severity": "HIGH",
+      "requirement_ids": "REQ-APGGE-038",
+      "gate_refs": "HG01,HG14",
+      "wp_refs": "WP01,WP21"
+    },
+    {
+      "id": "R3-F16",
+      "title": "Compiler runtime/provenance and discovery refs drift",
+      "severity": "HIGH",
+      "requirement_ids": "REQ-APGGE-007,REQ-APGGE-033",
+      "gate_refs": "HG06,HG07,HG14",
+      "wp_refs": "WP00,WP02,WP21"
+    },
+    {
+      "id": "R3-F17",
+      "title": "CI ruleset/protection/required checks/release immutability not enforced",
+      "severity": "HIGH",
+      "requirement_ids": "REQ-APGGE-025",
+      "gate_refs": "HG14",
+      "wp_refs": "WP21,WP22"
+    },
+    {
+      "id": "R3-F18",
+      "title": "Documented rebuild generator regresses canonical truth",
+      "severity": "HIGH",
+      "requirement_ids": "REQ-APGGE-036",
+      "gate_refs": "HG14",
+      "wp_refs": "WP02,WP21"
+    },
+    {
+      "id": "R3-F19",
+      "title": "CKRS profile default binding conflicts with declared product pin",
+      "severity": "HIGH",
+      "requirement_ids": "REQ-APGGE-036",
+      "gate_refs": "HG14",
+      "wp_refs": "WP00"
+    },
+    {
+      "id": "R3-F20",
+      "title": "Status projections are hard-coded without provenance",
+      "severity": "HIGH",
+      "requirement_ids": "REQ-APGGE-037",
+      "gate_refs": "HG14",
+      "wp_refs": "WP02,WP21"
+    },
+    {
+      "id": "R3-F21",
+      "title": "Remote readback stale or misbound to old commit",
+      "severity": "HIGH",
+      "requirement_ids": "REQ-APGGE-037",
+      "gate_refs": "HG14",
+      "wp_refs": "WP21,WP22"
+    },
+    {
+      "id": "R3-F22",
+      "title": "Manifest CRLF/LF drift and receipts lack commit/run/input binding",
+      "severity": "MEDIUM",
+      "requirement_ids": "REQ-APGGE-037",
+      "gate_refs": "HG14",
+      "wp_refs": "WP21,WP22"
+    },
+    {
+      "id": "R3-F23",
+      "title": "AES doctor bundle digest is not bound to repo bundle",
+      "severity": "MEDIUM",
+      "requirement_ids": "REQ-APGGE-036",
+      "gate_refs": "HG14",
+      "wp_refs": "WP00,WP02"
+    },
+    {
+      "id": "R3-F24",
+      "title": "TRC ledger is a coarse summary rather than per-tool receipts",
+      "severity": "MEDIUM",
+      "requirement_ids": "REQ-APGGE-007",
+      "gate_refs": "HG07",
+      "wp_refs": "WP03,WP05,WP06"
+    },
+    {
+      "id": "R3-F25",
+      "title": "Controls, accessibility and deterministic replay gaps",
+      "severity": "MEDIUM",
+      "requirement_ids": "REQ-APGGE-039",
+      "gate_refs": "HG02,HG03,HG04,HG11",
+      "wp_refs": "WP04,WP09,WP10,WP11,WP21"
+    },
+    {
+      "id": "R3-F26",
+      "title": "Mutation suites race on repo-local temp directories",
+      "severity": "MEDIUM",
+      "requirement_ids": "REQ-APGGE-041",
+      "gate_refs": "HG14",
+      "wp_refs": "WP21"
+    },
+    {
+      "id": "R3-F27",
+      "title": "Secret scanner and test depth insufficient",
+      "severity": "MEDIUM",
+      "requirement_ids": "REQ-APGGE-041",
+      "gate_refs": "HG12,HG14",
+      "wp_refs": "WP12,WP21"
+    },
+    {
+      "id": "R3-F28",
+      "title": "Historical control/hygiene drift and package/manifest exact-set gaps",
+      "severity": "LOW-MEDIUM",
+      "requirement_ids": "REQ-APGGE-036,REQ-APGGE-037",
+      "gate_refs": "HG12,HG14",
+      "wp_refs": "WP21,WP22,WP23"
+    }
+  ],
+  "stages": [
+    {
+      "stage_id": "M0",
+      "label": "Governance and preflight",
+      "exit_case": "AC-STAGE-M0",
+      "full_scope_required": "true",
+      "allowed_partial_scope_claim": "false"
+    },
+    {
+      "stage_id": "M1",
+      "label": "Visual pilot and early stop-loss",
+      "exit_case": "AC-STAGE-M1",
+      "full_scope_required": "true",
+      "allowed_partial_scope_claim": "false"
+    },
+    {
+      "stage_id": "M2",
+      "label": "Playable vertical slice",
+      "exit_case": "AC-STAGE-M2",
+      "full_scope_required": "true",
+      "allowed_partial_scope_claim": "false"
+    },
+    {
+      "stage_id": "M3",
+      "label": "Quality assurance and EDL",
+      "exit_case": "AC-STAGE-M3",
+      "full_scope_required": "true",
+      "allowed_partial_scope_claim": "false"
+    },
+    {
+      "stage_id": "M4",
+      "label": "Three-benchmark products",
+      "exit_case": "AC-STAGE-M4",
+      "full_scope_required": "true",
+      "allowed_partial_scope_claim": "false"
+    },
+    {
+      "stage_id": "M5",
+      "label": "Final regression, assurance and LKG",
+      "exit_case": "AC-STAGE-M5",
+      "full_scope_required": "true",
+      "allowed_partial_scope_claim": "false"
+    },
+    {
+      "stage_id": "FINAL",
+      "label": "Full-scope terminal convergence",
+      "exit_case": "AC-STAGE-FINAL",
+      "full_scope_required": "true",
+      "allowed_partial_scope_claim": "false"
     }
   ],
   "non_goals": [
@@ -521,6 +897,38 @@
     {
       "id": "AC-REQ-035",
       "expected": "Delivery pack contains playable build, complete source, recipes, provenance, GDD/art direction, controls/user guide, quality evidence, reproduction instructions and LKG."
+    },
+    {
+      "id": "AC-REQ-036",
+      "expected": "Canonical engineering truth MUST resolve from actual probes: AES/CKRS/compiler/profile/pin/manifest/generator/status projections remain mutually consistent; no document may claim unbound, bound, installed, qualified or reproducible contrary to observed state; an isolated rebuild MUST reproduce canonical AMBP tables without regression."
+    },
+    {
+      "id": "AC-REQ-037",
+      "expected": "Evidence integrity MUST bind every material receipt to commit, run or local run id, command, input digest and output digest; text manifests MUST normalize LF/CRLF consistently and verify the committed manifest in CI; remote readback MUST cover the exact main, tag, release, CI and protection state rather than a stale commit."
+    },
+    {
+      "id": "AC-REQ-038",
+      "expected": "All documentation, launcher, HUD, labels and build metadata MUST agree on scope: prototypes cannot be labelled Benchmark B/C or formal acceptance when they are not; claims lint MUST scan runtime UI strings and reject contradictions before acceptance."
+    },
+    {
+      "id": "AC-REQ-039",
+      "expected": "Every game state deserializer MUST enforce complete semantic invariants and reject invalid payloads with load=false without mutating state or visuals; documented controls, focus/blur, HUD mute/aria/toast/restart and replay MUST be tested; deterministic replay MUST use fixed-step simulation and unified seeded streams."
+    },
+    {
+      "id": "AC-REQ-040",
+      "expected": "Runtime lifecycle and visual correctness MUST be verified: essential functional lights survive software fallback or priority budgeting, camera aspect updates on resize, materials/textures/geometries are cached and disposed, resource counts remain bounded, and mutating debug APIs are QA-only rather than exposed in production."
+    },
+    {
+      "id": "AC-REQ-041",
+      "expected": "Parallel test isolation and security scanning MUST fail closed: mutation/test suites must use isolated temp roots or ignore mutation temp directories so concurrent runs cannot race or pollute canonical state; secret scanning must reject missing deny-file input, cover .env, extensionless, history and high-signal secret patterns, record coverage metadata and pass negative fixtures."
+    },
+    {
+      "id": "AC-REQ-042",
+      "expected": "Full-scope staged convergence MUST be explicit: M0-M5 and AC-STAGE-FINAL are sequencing gates only; any stage completion only unlocks the next stage or a labelled preview and SHALL NEVER satisfy final mission acceptance, public release or remove remaining WPs, applicable PG required/N-A triage, A/B/C benchmarks or HG01-HG15; AC-STAGE-FINAL requires the complete mandatory union."
+    },
+    {
+      "id": "AC-REQ-043",
+      "expected": "After Owner-authorized adversarial self-check, the new AMBP revision MAY be promoted to MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION; promotion MUST record the Owner authority, canonical revision, compiled bundle digest, active self-check and claim boundary, and SHALL NOT imply game product acceptance, AES Mission acceptance, host attestation or permission to move release tags."
     },
     {
       "id": "AC-HG-01",
@@ -869,6 +1277,146 @@
     {
       "id": "AC-EDL-04",
       "expected": "UNKNOWN effect is reconciled and rollback/resume produces identical accepted digest."
+    },
+    {
+      "id": "AC-R3-F01",
+      "expected": "Full blueprint scope is enforced without slice substitution; closed only when all 24 WPs, dependency splits, applicable PG dispositions, A/B/C and HG01-HG15 have exact final evidence."
+    },
+    {
+      "id": "AC-R3-F02",
+      "expected": "All 60 PG coverage IDs have required or approved-N/A triage and every required ID has real recipe-to-asset-to-runtime consumption evidence."
+    },
+    {
+      "id": "AC-R3-F03",
+      "expected": "Benchmark B preserves the authorized legacy gameplay/save baseline and passes old/new art review; a web prototype cannot substitute."
+    },
+    {
+      "id": "AC-R3-F04",
+      "expected": "Benchmark C is externally frozen before reveal, evaluated without leakage or retuning, and passes the same full HG harness."
+    },
+    {
+      "id": "AC-R3-F05",
+      "expected": "Reference/Target/Golden are separated and frozen before candidates; calibrated blind semantic/visual review and severe-defect negatives pass."
+    },
+    {
+      "id": "AC-R3-F06",
+      "expected": "Required external providers are named, pinned, probed, consumed, evidenced and roll-backable; candidates or selected-only are rejected."
+    },
+    {
+      "id": "AC-R3-F07",
+      "expected": "Owner license, dependency/asset exact-set, OSV/REUSE and legal dispositions are complete; unknown rights remain quarantined."
+    },
+    {
+      "id": "AC-R3-F08",
+      "expected": "Owner-aligned target GPU/browser profile passes p50/p95/p99, cold/hot load, memory and stability; SwiftShader is smoke-only."
+    },
+    {
+      "id": "AC-R3-F09",
+      "expected": "Authentic AES FSAR, trusted-runner registration, same-digest Mission binding and tested LKG rollback exist."
+    },
+    {
+      "id": "AC-R3-F10",
+      "expected": "Recipe/provider pipeline produces validated GLB/material bundles with UV/PBR/LOD/rig/animation/collision provenance and actual runtime consumption."
+    },
+    {
+      "id": "AC-R3-F11",
+      "expected": "Benchmark A delivers the frozen 10-20 minute industrial journey, content map, progression and visual gates without teleport."
+    },
+    {
+      "id": "AC-R3-F12",
+      "expected": "Acceptance uses an unassisted real-input journey with trace/video, full documented control matrix and zero debug teleport or direct-state shortcuts."
+    },
+    {
+      "id": "AC-R3-F13",
+      "expected": "All game state deserializers enforce complete semantic invariants; invalid corpus returns load=false and leaves state/visuals unchanged."
+    },
+    {
+      "id": "AC-R3-F14",
+      "expected": "Essential lights survive software fallback, resize updates camera aspect, resources stay bounded, and production debug mutators are gated."
+    },
+    {
+      "id": "AC-R3-F15",
+      "expected": "Runtime HUD/menu/docs never mislabel prototypes as Benchmark B/C or formal acceptance; claims lint rejects runtime UI contradictions."
+    },
+    {
+      "id": "AC-R3-F16",
+      "expected": "Compiler runtime/tree/argv and bundle source refs are bound and traceable; non-empty discovery refs and source-specific AC-T fixtures exist."
+    },
+    {
+      "id": "AC-R3-F17",
+      "expected": "Ruleset, branch protection, required checks, expected app and release immutability are raw-readback verified; skipped/neutral/stale checks fail."
+    },
+    {
+      "id": "AC-R3-F18",
+      "expected": "Canonical generator reproduces 60-row tool table and R4 AMBP tables exactly in isolated rebuild; no regression to stale 50-row/0.7-only state."
+    },
+    {
+      "id": "AC-R3-F19",
+      "expected": "AES profile binding, product pin and docs truthfully record CKRS 0.6.0 explicit vs 0.7.0 default drift; no false unbound or consumed claim."
+    },
+    {
+      "id": "AC-R3-F20",
+      "expected": "Status projections derive from auditable input records, cite evidence locators and keep unexecuted cases NOT_RUN; no hand-coded truth without provenance."
+    },
+    {
+      "id": "AC-R3-F21",
+      "expected": "Fresh remote readback binds exact main/tag/release/CI SHA and assets; stale receipt cannot close a newer commit."
+    },
+    {
+      "id": "AC-R3-F22",
+      "expected": "Manifest normalizes LF/CRLF text hashing consistently, verifies the committed manifest in CI, and core receipts bind commit/run/command/input digest."
+    },
+    {
+      "id": "AC-R3-F23",
+      "expected": "AES doctor context records scope and repo-vs-profile bundle digests; it must not claim repo bundle binding without matching digest."
+    },
+    {
+      "id": "AC-R3-F24",
+      "expected": "TRC ledger is per-tool with pin/probe/command/exit/consume/rollback/quarantine evidence; merged summary-only NOT_CONSUMED is insufficient."
+    },
+    {
+      "id": "AC-R3-F25",
+      "expected": "Documented controls, mute/aria/toast/blur and replay determinism pass; fixed-step/unified seed streams yield identical state trajectory."
+    },
+    {
+      "id": "AC-R3-F26",
+      "expected": "Structural and product mutation suites use isolated temp roots and pass concurrently with no leftover workspace directories."
+    },
+    {
+      "id": "AC-R3-F27",
+      "expected": "Secret scan fails closed on missing deny-file, covers .env/extensionless/history/high-signal secrets, records coverage and rejects fake-secret fixtures; deeper adapter/UI tests exist."
+    },
+    {
+      "id": "AC-R3-F28",
+      "expected": "Current vs historical controls are unambiguous, stale numeric claims fail lint, package/manifest exact-set is synchronized and bundle-size budget is tracked."
+    },
+    {
+      "id": "AC-STAGE-M0",
+      "expected": "Stage M0 exits only with required exact raw cases; completion does not authorize final full-scope acceptance or remove remaining obligations."
+    },
+    {
+      "id": "AC-STAGE-M1",
+      "expected": "Stage M1 exits only with required exact raw cases; completion does not authorize final full-scope acceptance or remove remaining obligations."
+    },
+    {
+      "id": "AC-STAGE-M2",
+      "expected": "Stage M2 exits only with required exact raw cases; completion does not authorize final full-scope acceptance or remove remaining obligations."
+    },
+    {
+      "id": "AC-STAGE-M3",
+      "expected": "Stage M3 exits only with required exact raw cases; completion does not authorize final full-scope acceptance or remove remaining obligations."
+    },
+    {
+      "id": "AC-STAGE-M4",
+      "expected": "Stage M4 exits only with required exact raw cases; completion does not authorize final full-scope acceptance or remove remaining obligations."
+    },
+    {
+      "id": "AC-STAGE-M5",
+      "expected": "Stage M5 exits only with required exact raw cases; completion does not authorize final full-scope acceptance or remove remaining obligations."
+    },
+    {
+      "id": "AC-STAGE-FINAL",
+      "expected": "All mandatory WPs, PG dispositions, A/B/C benchmarks and HG01-HG15 exact cases pass; final full-scope acceptance is not satisfied by any earlier stage."
     }
   ],
   "dag": [

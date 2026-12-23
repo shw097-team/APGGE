@@ -111,3 +111,11 @@ provider qualification, and AES FSAR/Mission Gate.
 Do not relabel open holds as PASS, do not move `v0.1.0` or `v0.1.1` tags, and
 keep future temporary artifacts out of the canonical tree or in the matching
 `history/` folder.
+
+## Post-Release AMBP R4 Update
+
+A new AMBP contract revision `2026.12.23-r4-apgge-ambp` is promoted as
+`MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION` under Owner pre-authorization. The game
+release remains the v0.1.1 reference slice; R4 does not mean full product
+acceptance. Start from `AMBP/HANDOFF-R4.md`. No release tag or asset was moved.
+

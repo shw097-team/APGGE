@@ -94,7 +94,7 @@ def main() -> int:
     args = ap.parse_args()
     root = args.root.resolve()
 
-    with tempfile.TemporaryDirectory(prefix=".product-mut-positive-", dir=str(ROOT)) as td:
+    with tempfile.TemporaryDirectory(prefix="apgge-product-mut-positive-", dir=str(ROOT)) as td:
         base = Path(td)
         copy_project(base)
         rc, log = run_unit(base)
@@ -102,7 +102,7 @@ def main() -> int:
 
     records = []
     for mid, name, rel, anchor, replacement, expected_hint in mutations():
-        with tempfile.TemporaryDirectory(prefix=f".product-mut-{mid}-", dir=str(ROOT)) as td:
+        with tempfile.TemporaryDirectory(prefix=f"apgge-product-mut-{mid}-", dir=str(ROOT)) as td:
             temp = Path(td)
             copy_project(temp)
             target = temp / rel

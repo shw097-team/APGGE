@@ -1,9 +1,10 @@
 # APGGE × AES 主藍圖定案（AMBP）
 
 > **Mission**：`APGGE`  
-> **Revision**：`2026.12.23-r1-apgge-ambp`  
+> **Revision**：`2026.12.23-r4-apgge-ambp`  
+> **Previous bundle base**：`dbaaca94bb25715f06743ec4b27a254375dc3eab26deb426e9d367610dedc5f0`（R1 凍結基線）  
 > **Blue print source baseline**：`APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md` SHA-256 `12b36b20…74e00`  
-> **Owner 授權狀態**：經本輪自檢、修補與回歸後，依 Owner 預授權升格為 **「主用 + 可執行施工」**。  
+> **Owner 授權狀態**：依 Owner 對 R4 全量升級與自檢的預授權，升格為 **`MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION`（主用 + 可執行施工）**；此為 AMBP 契約升格，不是遊戲產品驗收或 AES Mission acceptance。  
 > **證據邊界**：本 AMBP 是施工藍圖與契約，不是遊戲產品已驗收或已公開發佈的宣告。本地自檢只可標 `STRUCTURAL_PASS_ONLY` / `TEST_ENV_ONLY`，`host_authenticity_verified=false`。
 
 ## 0. 一頁裁決
@@ -298,3 +299,76 @@ AES/CKRS/工具版本真身與權利/預算 HOLD，然後依 `DAG.tsv` / `AMBP/b
 - 遊戲產品、私有資產、受保護素材、公開 license、付費 API、未授權 remote 寫入仍是 Owner 決策。
 - 本 AMBP 可直接交給外部 AI/工程團隊續作，但接收者必須先讀 `AGENTS.md` 與本檔，遵守
   single Owner / single Main、AES 唯一控制面與 fail-closed 邊界。
+
+## 14. R4 全量升級增補（2026-12-23）
+
+### 14.1 升級理由與整合範圍
+
+R4 整合 `AMBP/r3/FINDINGS.tsv` 全部 28 項 RCA findings、兩份
+`source/AUDIO/` 評鑑報告、Owner 藍圖、R1 baseline、R2 真實狀態與
+R3 深度研究報告。此升級不刪除、不改寫原有 35 條 Owner 需求與 122 個
+baseline exact cases；新增 8 條工程需求、28 個 R3 remediation cases、
+7 個 stage convergence cases，將 canonical acceptance universe 擴充為
+43 條需求與 165 個 exact cases，全部維持 `NOT_RUN` 施工前狀態。
+
+### 14.2 R4 新增需求 REQ-APGGE-036–043
+
+| ID | R4 規範要求 | 主要閘門 | 主要 WP |
+|---|---|---|---|
+| REQ-APGGE-036 | Canonical engineering truth：AES/CKRS/compiler/profile/pin/manifest/generator/status 必須由實際 probe 一致讀回；禁止文件與預設 binding 相反；隔離重建必須重現 canonical tables | HG14 | WP00, WP02, WP21 |
+| REQ-APGGE-037 | Evidence integrity：receipt 必須綁 commit、run/local run id、command、input/output digest；manifest 對文字採 LF/CRLF 正規化並於 CI 驗 committed manifest；遠端 readback 必須覆蓋 exact main/tag/release/CI/protection | HG14 | WP02, WP21, WP22 |
+| REQ-APGGE-038 | Claim 與 runtime UI 一致：docs、launcher、HUD、labels、metadata 不得把原型標成 Benchmark B/C 或正式 acceptance；claims lint 必須掃 runtime UI 並拒絕矛盾 | HG01, HG14 | WP01, WP21 |
+| REQ-APGGE-039 | Save/control/replay determinism：所有 deserializer 必須檢查完整語意 invariant，非法 payload 回 `load=false` 且不改 state/visual；文件化控制、blur、mute/aria/toast/restart、replay 必須被測；固定步長與統一 seed streams | HG02–04, HG11, HG13 | WP04, WP09–11, WP21 |
+| REQ-APGGE-040 | Runtime lifecycle 與視覺正確性：必要功能燈、resize camera aspect、material/texture/geometry cache/dispose、resource bounds、QA-only debug mutators 必須被驗證 | HG02, HG03, HG11, HG12 | WP04, WP07, WP10, WP13a |
+| REQ-APGGE-041 | Parallel test isolation 與 security fail-closed：mutation/test temp 不得競態或污染 canonical tree；secret scan 對缺 deny-file fail-closed、覆蓋 .env/extensionless/history/high-signal patterns、記錄 coverage metadata 並通過 negative fixtures | HG12, HG14 | WP12, WP21 |
+| REQ-APGGE-042 | Full-scope staged convergence：M0–M5 與 AC-STAGE-FINAL 僅是次序閘；任何階段完成只可解鎖下一階段或標示 preview，永不滿足 final mission acceptance、public release 或刪除剩餘 WPs/PG triage/A-B-C/HG01–15；AC-STAGE-FINAL 要求完整 mandatory union | HG01, HG14, HG15 | WP00–23 + WP08a/WP13a |
+| REQ-APGGE-043 | Owner 預授權自檢通過後可升格為 `MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION`；promotion 必須記錄 Owner authority、canonical revision、compiled bundle digest、active self-check 與 claim boundary，且不得被解讀為產品驗收、AES Mission acceptance、host attestation 或移動 release tag 的權限 | HG14, HG15 | WP00, WP02, WP22, WP23 |
+
+### 14.3 R3 findings 全部轉為強制義務
+
+`AMBP/acceptance/r4-obligations.tsv` 逐列保存 R3-F01 至 R3-F28 的
+severity、requirement_ids、gate_refs、wp_refs、acceptance_case 與
+required_evidence。每個 finding 對應 `AC-R3-F01..F28`；任何一列缺失、
+空白、狀態非 `NOT_RUN` 或未對映 exact case，verifier 必須 FAIL-CLOSED。
+其餘 R4 機器表：
+
+- `stage-convergence.tsv`：M0、M1、M2、M3、M4、M5、FINAL 七列；全部
+  `full_scope_required=true`、`allowed_partial_scope_claim=false`；FINAL
+  必須覆蓋全部 26 個 WP IDs 並以 `AC-STAGE-FINAL` 為唯一 terminal case。
+- `r4-gate-reinforcement.tsv`：15 個 HG 各自綁定 mandatory R4 cases 與新需求。
+- `receipt-contract.tsv`：COMPILE_BUNDLE、GATE_RUN、REMOTE_READBACK、
+  DELIVERY_MANIFEST、GENERATOR_PARITY、R4_PROMOTION 六類 receipt 契約。
+- `trc-ledger.tsv`：12 個已使用/關鍵工具的 per-tool TRC，包含 version/pin、
+  probe command、exit、consume artifact、rollback、quarantine、evidence、claim ceiling。
+
+### 14.4 工具鏈真相與 HOLD 邊界
+
+- AES：`0.11.0 / AMBP 2026.12.22-r12`，本地 CLI/doctor readback 為
+  `TEST_ENV_ONLY`，不得將 doctor 冒充 repo bundle binding 或 Mission acceptance。
+- CKRS：`0.6.0` 僅在顯式 `--ckrs-root` 下 `VERIFIED_READBACK`；AES profile
+  預設仍宣告 `0.7.0` / mounted tree `5419…`，預設文件與實況不一致，列為
+  `EXPLICIT_0_6_0_VERIFIED_DEFAULT_PROFILE_0_7_0_DRIFT_HOLD`；0.7.0 隔離，
+  不得被算作 APGGE 已消費；WP00/AES authority 正式 Mission 前必須收斂。
+- Blueprint Compiler：`0.5.0` skill contract 已掛載，實際 executable 為本地
+  `pa-ases 0.1.0`；禁止宣稱 0.5.0 executable runtime 已存在。R4 bundle 必須
+  由實際 compiler 產生並以 `bundle-info` 驗證。
+- FDE Stack `0.4.0` 僅 skill/manifest 宣告，tree hash/execution receipt 未證，
+  狀態為 `MOUNTED_TREE_UNVERIFIED_DEFERRED_EXECUTION`。
+- 其他外部 provider、target GPU、Owner license、OSV/REUSE、AES FSAR/Mission
+  仍維持各自 `HOLD/BLOCKED`；不得靜默 N/A、不得拿 local 結果升格正式 PASS。
+
+### 14.5 R4 驗證與升格條件
+
+新版 AMBP 必須通過：
+
+1. `scripts/extract_source_tables.py`、`scripts/build_ambp_artifacts.py`、
+   `scripts/build_openspec_spec.py` 的隔離重建 parity（0 changed files）。
+2. 真實 `pa_ases compile`、`bundle-info` 與 bundle member/digest 驗證。
+3. 43 req / 165 cases / 28 obligations / 7 stages / 15 gate reinforcements /
+   6 receipt contracts / 12 per-tool TRC 的 exact-set 與 cross-reference closure。
+4. `verify_ambp.py` 的完整結構檢查與含 R4 新增 mutation 的破壞性套件。
+5. 全部本地回歸（build/unit/E2E/claims/rights/secret 掃描）與 R4 文件一致性。
+
+通過上述檢查且僅限此範圍，R4 AMBP 由 Owner 預授權升格為
+**主用 + 可執行施工**。此升格不移動 `v0.1.0`/`v0.1.1` tag、不宣稱既有遊戲
+已完成完整藍圖、也不產生尚未取得的 AES Mission receipt。

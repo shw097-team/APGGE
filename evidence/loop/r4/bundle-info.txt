@@ -1,0 +1,6 @@
+{
+  "mission_id": "APGGE",
+  "revision": "2026.12.23-r4-apgge-ambp",
+  "bundle_digest": "21b88a52bdb0e6b6fa5217da630849f2c36403fbeaf70045f7e34a55bb49d882",
+  "file_count": 6
+}

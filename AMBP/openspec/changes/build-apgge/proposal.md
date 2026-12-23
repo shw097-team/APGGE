@@ -14,9 +14,10 @@ delivery evidence.
 - Establish APGGE as a Greenfield, game-domain thin layer whose sole
   engineering control plane is AES with native Codex Goal/Plan/subagent/
   worktree/resume.
-- Compile the full scope: 16 intents, 35 requirements, 15 Hard Gates, 24 Work
-  Packages plus WP08a/WP13a dependency splits, 60 PG capability map, six
-  Oracles, A/B/C benchmarks, dual LOOP and 20 risk items.
+- Compile the full scope: 16 intents, 43 requirements, 15 Hard Gates, 24 Work
+  Packages plus WP08a/WP13a dependency splits, 60 PG triage rows, six
+  Oracles, A/B/C benchmarks, dual LOOP, 25 risk items, 28 R3 remediation
+  obligations and 7 stage-convergence rows.
 - Require External-First TRC qualification, real consumption and rollback for
   every named tool/technology/workflow; Selected is never Qualified.
 - Replace proxy visual metrics with blind semantic recognition, negative
@@ -40,3 +41,9 @@ delivery evidence.
 The Owner pre-authorized the audited and repaired AMBP as “main + executable
 construction”. This does not authorize a public game release or waive license,
 rights, budget or external-effect grants.
+
+## R4 Addendum
+
+- R4 integrates R3-F01..F28 into `AMBP/acceptance/r4-obligations.tsv` with exact cases `AC-R3-F01..F28`.
+- Adds REQ-APGGE-036..043 and M0-M5/FINAL convergence; no stage may substitute final full-scope acceptance.
+- Compiles a new digest-bound bundle with `base_ref` equal to the R1 bundle digest; old tags remain untouched.

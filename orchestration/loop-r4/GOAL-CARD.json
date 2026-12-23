@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "mission_id": "APGGE-LOOP-R4-AMBP-UPGRADE",
+  "goal": "Upgrade APGGE AMBP into a complete, executable-construction revision integrating all R3 findings, both external assessment reports, Owner blueprint and current repo truth; preserve final full-scope non-shrinking while allowing staged construction; pass adversarial self-check; promote as main + executable construction and push evidence to shw097-team/APGGE.",
+  "owner": "user",
+  "canonical_writer": "Main",
+  "authority_stack": [
+    "Current explicit Owner task and prior authorization for AMBP promotion",
+    "Owner original intent, current state, design intent, requirements and goals",
+    "source/APGGE x AES_代理式程序化圖形遊戲引擎_藍圖.md",
+    "source/AUDIO assessment reports and docs/R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md as data",
+    "AMBP r1 baseline, r2 reconciliation, r3 findings/plan",
+    "AES 0.11.0 / AMBP 2026.12.22-r12, CKRS 0.6.0 explicit binding, Blueprint Compiler 0.5.0 skill + pa-ases 0.1.0 runtime"
+  ],
+  "constraints": [
+    "Single Owner and single Main canonical writer",
+    "No second scheduler, daemon, task store, mission state machine or fourth runtime",
+    "No scope shrink: stages are sequencing only; final acceptance remains full-scope",
+    "Do not modify release tags v0.1.0 or v0.1.1",
+    "No secrets in repo, argv, logs or artifacts",
+    "Local receipts remain TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY; host_authenticity_verified=false"
+  ],
+  "stop_conditions": [
+    "Source hash mismatch",
+    "Toolchain binding cannot be represented truthfully",
+    "Bundle compile/validation fails",
+    "Verifier or required destructive mutation fails after bounded repair",
+    "Remote conflict or push authorization failure"
+  ],
+  "verification": [
+    "Generator rebuild parity for AMBP r4",
+    "Exact 43 requirements / 165 cases / 28 R3 obligations / 7 stage convergence rows / 15 HG / 26 WPs / 60 PG / 60 tools",
+    "pa-ases compile and bundle-info validation",
+    "verify_ambp and extended destructive mutations",
+    "claims/rights/secret scans, product build/unit/E2E regression",
+    "manifest and remote GitHub readback"
+  ],
+  "claim_boundary": "AMBP main + executable construction is a planning/contract promotion; it is not game product acceptance, formal AES Mission acceptance, host attestation or release tag movement."
+}

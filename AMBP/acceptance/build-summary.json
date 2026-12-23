@@ -1,11 +1,17 @@
 {
+  "revision": "2026.12.23-r4-apgge-ambp",
   "intents": 16,
-  "requirements": 35,
-  "cases": 122,
+  "requirements": 43,
+  "cases": 165,
   "dag_rows": 26,
   "oracles": 6,
-  "tools_curated": 50,
-  "workflows": 18,
+  "tools_curated": 60,
+  "workflows": 19,
   "raci_roles": 8,
-  "sources_sha256": "da968509dad09eefc3263c6f6d9350999e3d9a977a317aab38d0d519f96f7323"
+  "r4_obligations": 28,
+  "stage_rows": 7,
+  "gate_reinforcement": 15,
+  "receipt_contracts": 6,
+  "trc_rows": 12,
+  "sources_sha256": "e8e2e6a9514e224c70a7d36be4bd581f5dbdd50d1043c2bb5d2bfcdd0c6b06f0"
 }

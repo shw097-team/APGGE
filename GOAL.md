@@ -68,3 +68,9 @@
 本任務的結構性檢查結果只可標為 `STRUCTURAL_PASS_ONLY` / `TEST_ENV_ONLY`；
 `host_authenticity_verified=false`。AMBP 可供施工，但不等於 APGGE 遊戲產品
 已通過正式 Mission Gate 或已發佈 product release。
+
+> **Historical note (2026-12-23)**: this root GOAL records the earlier AMBP
+> compilation stage. The current R4 AMBP is in `AMBP/GOAL.md`,
+> `AMBP/MASTER-BLUEPRINT.md` and `AMBP/HANDOFF-R4.md`; it is promoted as
+> `MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION` for the AMBP contract only.
+

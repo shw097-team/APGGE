@@ -112,3 +112,12 @@ python -B scripts\test_mutations.py --root . --out evidence\loop\mutations.json
 5. WP23 private package/source/recipes/evidence/docs/repro/LKG；public release 另由 Owner 批准。
 
 **證據 verdict**：本 PACK/AC 全是 `NOT_RUN` 施工前狀態；結構自檢只能回 `STRUCTURAL_PASS_ONLY`，不能製造 formal acceptance。
+
+
+## 9. R4 施工收斂與驗證增補
+
+- 施工階段只允許依 M0–M5 前進；任一時段完成只可解鎖下一階段或產出標示 preview，不得宣稱 final acceptance。
+- `acceptance/stage-convergence.tsv` 的 `AC-STAGE-FINAL` 必須在完整 mandatory union 通過後才可通過；任何 partial scope claim 或省略 WPs/PG triage/A-B-C/HG 均 FAIL-CLOSED。
+- 每個 WP 的完成證據必須包含 commit/run/command/input/output digest 與 exact raw case；缺一即 HOLD，不重用舊 run、不盲重試 UNKNOWN。
+- R4 驗證入口延伸至 43 requirements、165 cases、28 R3 obligations、7 stages、15 gate reinforcements、6 receipt contracts、12 per-tool TRC；同時執行隔離重建 parity、pa-ases compile/bundle-info、verify_ambp 與破壞性 mutation。
+- R4 升格為 MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION 只代表 AMBP 可作主用施工契約；產品正式驗收仍需全量 A/B/C、rights、target GPU、FSAR 與 Mission Gate。
