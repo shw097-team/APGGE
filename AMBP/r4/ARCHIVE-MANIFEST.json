@@ -1,5 +1,5 @@
 {
-  "archive_digest": "f112ae8923eb8980c9fcf0d11fe5a474531ac59b97dbc507dd702b9a36843f55",
+  "archive_digest": "3ee7ef39a581888aea359fb3d97fba99f92519b22c2a6eb9acf0b667ced3ac8c",
   "archive_id": "AMBP-R4",
   "bundle_digest": "21b88a52bdb0e6b6fa5217da630849f2c36403fbeaf70045f7e34a55bb49d882",
   "files": [
@@ -54,14 +54,14 @@
       "sha256": "ad153a483bc78f3c9cf9bdde8ccc5291bab0c9f536a74ce85d08eae92126ea37"
     },
     {
-      "bytes": 1888,
+      "bytes": 1860,
       "path": "AMBP/r4/TOOLCHAIN-GOVERNANCE-AUDIT.md",
-      "sha256": "be63c03e746b234a5bf0f8256bf77300f65cf4c215c9082b65e5cfaf249a9ee1"
+      "sha256": "a148626bb4aead39c38f557d6e28943cd934f6f00566749a389a8b95b95e4224"
     },
     {
-      "bytes": 415,
+      "bytes": 398,
       "path": "AMBP/r4/acceptance-r4/build-summary.json",
-      "sha256": "eb5dca15c177f552fc51b217977689864045dfa7630f567a92d1a3165481f602"
+      "sha256": "acb09477dcda248030c9d3800f6ebc375bfa649e4b68e7bf3d32748b35e14385"
     },
     {
       "bytes": 36188,
@@ -79,9 +79,9 @@
       "sha256": "fdfff68acf6dc808eb4b6e3a54cc5c651e674c189d5b75562400b4bf70614411"
     },
     {
-      "bytes": 241,
+      "bytes": 232,
       "path": "AMBP/r4/acceptance-r4/extraction-summary.json",
-      "sha256": "80bc721ee3ff46b223cc0781a5bf01734a7821fbf7a5d1d27c1d6e1ce6a89ee6"
+      "sha256": "697991847f8ee1e173b286ed78e8319173d89a1f6e4abf02c852814c7525fbe5"
     },
     {
       "bytes": 2312,
@@ -209,16 +209,17 @@
       "sha256": "57c991768e49ddbd76896673289ead5083a60ce5e5560b8cede3ebf483ea6139"
     },
     {
-      "bytes": 68512,
+      "bytes": 66932,
       "path": "AMBP/r4/sources-r4.json",
-      "sha256": "e8e2e6a9514e224c70a7d36be4bd581f5dbdd50d1043c2bb5d2bfcdd0c6b06f0"
+      "sha256": "5a9ecdfb7d275ceada74b4e66ff4390cba017e39879f1c82a6f106db7792f9f7"
     },
     {
-      "bytes": 907,
+      "bytes": 900,
       "path": "AMBP/r4/toolchain-bindings.tsv",
-      "sha256": "abb91880c3e3a9f98ac7d056b355ebc9f4040118ab53840696e535790ba20b8b"
+      "sha256": "e9e94d8861319f89c7b2f780cce3ae26cc61223aaf59c690466c992c18e1ce2d"
     }
   ],
+  "hash_policy": "text_lf_binary_raw",
   "revision": "2026.12.23-r4-apgge-ambp",
   "schema_version": 1
 }

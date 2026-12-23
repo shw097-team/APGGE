@@ -8,16 +8,16 @@
     "evidence/loop/r5/benchmark-c.json"
   ],
   "evidence_sha256": {
-    "evidence/loop/r5/benchmark-c.json": "b5f4165093ee58b2e6793e57a71d09c2885c271cec04bd355338179eef84c47c",
-    "evidence/loop/r5/oracle-freeze.json": "e88affb309bb66210e4ad78a6113e81ea59168d944dadb0dc92cc8f0ab37d526",
-    "evidence/loop/r5/visual-oracle.json": "5ce78e3ed81bf225f6da03666ede00283139e3e50091a065edc02b00a4e8211c"
+    "evidence/loop/r5/benchmark-c.json": "231d0ec57adb03a2e4552b496615a14414e5edc8c141a0ec5c638627300e8546",
+    "evidence/loop/r5/oracle-freeze.json": "7e55951c2b58fe6ab2f6537ac548af57fbaf62579a2c04aca6b89a67ac84b57b",
+    "evidence/loop/r5/visual-oracle.json": "d08630e09944b74f484e232e069ef89c58e609173673e2567ce625d8a665680d"
   },
   "gate_refs": "HG14,HG15",
-  "generated_at": "2026-12-23T11:02:00Z",
+  "generated_at": "2026-12-23T12:16:49Z",
   "input_digest": "040a624363c7127466256672ab6fcfec5e07ffc02cd98f92db0b5a8bed2f787e",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F09",
-  "output_digest": "6856dfe562621f5f9e7ae38e0114ac8d81351d3936c52e5fb70dcc61930579af",
+  "output_digest": "fbeda1e1d511c33fd3da588b764e595ca4aee010942a79ec8b70702d9b5b569c",
   "producer": "Main",
   "requirement_ids": "REQ-APGGE-024,REQ-APGGE-054,REQ-APGGE-056,REQ-APGGE-057",
   "revision": "2026.12.23-r5-apgge-ambp",

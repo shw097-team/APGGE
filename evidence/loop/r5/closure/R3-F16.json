@@ -7,15 +7,15 @@
     "evidence/loop/r5/generator-parity.json"
   ],
   "evidence_sha256": {
-    "evidence/loop/r5/compiler-provenance.json": "91a7b0610b2a202c2bb87424e2cca93d2fc44ab8669ed266214d7c2f90f0b9ad",
-    "evidence/loop/r5/generator-parity.json": "40a62dc60b4d02f3c00198c51f7525482106cbbe3b991eb9b16cb5eb122ebfd5"
+    "evidence/loop/r5/compiler-provenance.json": "4ff6b641f4c750607352e6144d476cc7fbab29abe17c24ab6db65e510dc0083d",
+    "evidence/loop/r5/generator-parity.json": "e63a98380ea123dba000b6e3f0918229c688f6c10ae37749103cbb855079e3bc"
   },
   "gate_refs": "HG06,HG07,HG14",
-  "generated_at": "2026-12-23T11:02:00Z",
+  "generated_at": "2026-12-23T12:16:49Z",
   "input_digest": "0ca106024db7cb314a3dd555c2cb4ad86805267ba429e788c5fc00d99072ded8",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F16",
-  "output_digest": "af7cddbb5b98fcd3bdfc9b2cb7290c1fb8ff29fb061f7ee2f9d269a7b5f5085c",
+  "output_digest": "9a0a095968b2d7fd89faef7867d045e4b824148d1df9bfaec766348ac6272800",
   "producer": "Main",
   "requirement_ids": "REQ-APGGE-007,REQ-APGGE-033,REQ-APGGE-046,REQ-APGGE-053,REQ-APGGE-054",
   "revision": "2026.12.23-r5-apgge-ambp",

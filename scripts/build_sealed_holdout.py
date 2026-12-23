@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BENCH = ROOT / "benchmarks/sealed-holdout"
 R5 = ROOT / "evidence/loop/r5"
-KEY = R5 / "sealed-custodian-key.txt"
+KEY = BENCH / "custodian" / "key.txt"
 SPEC = {
     "game_id": "Tideglass Foundry",
     "genre": "2.5D isometric tidal-glass routing puzzle",

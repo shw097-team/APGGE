@@ -1,172 +1,93 @@
-# Reproduction Guide
+# APGGE 0.2.0 / AMBP R5 Reproduction Guide
 
-本指南重建 APGGE AMBP 的結構與證據；它不執行遊戲施工，也不宣告產品已驗收。
+This guide reproduces the APGGE 0.2.0 local build, runtime evidence, AMBP R5 acceptance projections, verification and release validation. Local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; they do not create formal AES Mission acceptance or external legal certification.
 
-## 0. APGGE 0.1.1 playable implementation
+## 1. Environment
+
+- Workspace: `C:\Projects\Agent_Workspace\APGGE_Workspace`
+- Node.js 24.19.0 / npm 11.17.0; Python 3.11.9; Git; Windows x86_64
+- Chrome: `C:\Program Files\Google\Chrome\Application\chrome.exe` (override with `CHROME_PATH`)
+- AES control plane: AES 0.11.0 / AMBP 2026.12.22-r12 (`aes_cli.py doctor --ckrs-root C:\Users\user\.codex\plugins\cache\ckrs-local\ckrs\0.6.0` -> `VERIFIED_READBACK`)
+- AES-CKRS 0.6.0 explicit bound; 0.7.0 cache drift recorded, not consumed (`evidence/loop/r5/ckrs-drift-0.7.0.json`)
+- Blueprint Compiler 0.5.0 skill contract + local `pa-ases 0.1.0` runtime at `C:\Projects\Agent_Workspace\AES_Workspace\AES-PA-ASES\src`
+- Local external tools used for R5 evidence: Blender 5.3.1, Godot 4.8 console, FFmpeg 8.1, Chrome hardware ANGLE/D3D11
+
+## 2. Build and play
 
 ```powershell
+Set-Location "C:\Projects\Agent_Workspace\APGGE_Workspace"
 npm ci
 npm run build
 npm run test:unit
 npm run test:e2e
-python -B scripts\build_r2_status.py
-python -B scripts\generate_sbom.py
-python -B scripts\verify_rights.py
-python -B scripts\verify_claims.py
-python -B scripts\package_apgge.py
+npm run preview
 ```
 
-Start `npm run preview` and open `http://127.0.0.1:4173/`. The three game
-routes are `/breakwater.html`, `/windforge.html` and `/holdout.html`. The E2E
-step requires Chrome/Chromium (`CHROME_PATH` may override the detected path)
-and writes screenshots, `qa-report.json`, runtime metrics and visual
-palette/edge/luminance checks under `evidence/implementation/`.
+Open `http://127.0.0.1:4173/` for the launcher. Playable entries: `index.html` (launcher / 4 games), `breakwater.html` (Benchmark A), `windforge.html` (extra web prototype), `holdout.html` (extra 2.5D prototype), `sealed-holdout.html` (Benchmark C Tideglass Foundry). Benchmark B Godot project is under `benches/windforge-godot/`.
 
-## 1. Environment
+Expected local baseline: 7 unit test files / 38 tests passed; 68 Chrome E2E assertions / 9 screenshots / 0 page or console errors; build PASS.
 
-- Owner-selected canonical control plane: `AES 0.11.0 / AMBP 2026.12.22-r12`
-  at `C:\Projects\Agent_Workspace\AES_Workspace\AES`.
-- Available compiler runtime: `pa-ases 0.1.0` at
-  `C:\Projects\Agent_Workspace\AES_Workspace\AES-PA-ASES\src`, used under the
-  mounted Blueprint Compiler `0.5.0` skill contract. This runtime drift is
-  explicit and must not be described as a 0.5.0 executable.
-- CKRS `0.6.0` is the pinned live binding verified by AES r12 doctor
-  (`ckrs_live_binding=VERIFIED_READBACK`); `0.7.0` is also present in plugin
-  cache but is not selected/bound for this mission.
-- Python `3.11.9`, Git `2.53.0`, Node `24.19.0` (observed; AES pin 24.24.0
-  remains a recorded drift), Chrome `159.0.8154.113` local.
-
-## 2. Read-only control-plane evidence
+## 3. Runtime evidence generation
 
 ```powershell
-$env:PYTHONUTF8 = "1"
-$env:PYTHONDONTWRITEBYTECODE = "1"
-$env:PYTHONPATH = "C:\Projects\Agent_Workspace\AES_Workspace\AES\src"
-
-Set-Location "C:\Projects\Agent_Workspace\AES_Workspace\AES"
-python -B -m aes version
-python -B -m aes doctor --root .
-python -B -m aes plan validate `
-  --goal-card "C:\Projects\Agent_Workspace\APGGE_Workspace\orchestration\goal-card.json" `
-  --plan "C:\Projects\Agent_Workspace\APGGE_Workspace\orchestration\aes-r12-plan.json" `
-  --root .
+python -B scripts\build_procedural_assets.py
+python -B scripts\build_asset_manifest_r5.py
+node scripts\run_r5_capture.mjs
+python -B scripts\build_visual_oracle.py
+node scripts\run_r5_journey.mjs
+python -B scripts\run_toolchain_probes.py
+python -B scripts\build_benchmark_c_evidence.py
 ```
 
-Expected version output: `version=0.11.0`, `ambp_revision=2026.12.22-r12`,
-`profile=aes-joint`. The plan projection validates with topological order
-T00…T18.
+- `scripts/build_procedural_assets.py` creates 12 deterministic GLBs under `assets/generated/`; copy/asset manifest mirrors them to `public/assets/generated/`.
+- `scripts/run_r5_capture.mjs` captures hardware GPU profile + 5 screenshots; `scripts/build_visual_oracle.py` evaluates 48 local oracle checks and writes separate golden captures under `evidence/loop/r5/golden-art/`.
+- `scripts/run_r5_journey.mjs` plays Benchmark A Breakwater with keyboard-only closed-loop navigation (no teleport/direct-state mutation) and writes `evidence/loop/r5/benchmark-a.json`.
+- `scripts/run_toolchain_probes.py` re-probes Blender/Godot/FFmpeg/Chrome and encodes the gameplay capture reel.
+- `scripts/build_benchmark_c_evidence.py` runs the sealed-holdout unit tests against the revealed Tideglass Foundry spec.
+- Sealed-holdout reveal requires `benchmarks/sealed-holdout/custodian/key.txt` (local simulated custodian, not external independent custody).
 
-## 3. Rebuild local acceptance projections
+## 4. AMBP R5 projections and compile
 
 ```powershell
-Set-Location "C:\Projects\Agent_Workspace\APGGE_Workspace"
 python -B scripts\extract_source_tables.py
-python -B scripts\build_source_inventory.py
 python -B scripts\build_ambp_artifacts.py
 python -B scripts\build_openspec_spec.py
-```
+python -B scripts\check_ambp_parity.py
 
-## 4. Recompile the AMBP bundle
-
-```powershell
 $env:PYTHONPATH = "C:\Projects\Agent_Workspace\AES_Workspace\AES-PA-ASES\src"
 python -B -m pa_ases compile --sources AMBP\sources.json --out AMBP\bundle
 python -B -m pa_ases bundle-info --bundle AMBP\bundle
 ```
 
-The compiler writes four packs, `dag.tsv`, a declared `discovery.json` and
-`bundle.json`. Recompilation updates `created_at`, so record the new digest
-read back by `bundle-info` and never edit hashes by hand.
+Expected R5: revision `2026.12.23-r5-apgge-ambp`; 57 requirements; 207 exact cases / 28 R5 closure obligations; bundle compiled by `pa-ases 0.1.0` under Compiler 0.5.0 skill contract. The current bundle digest is recorded in `AMBP/bundle/bundle.json` and `evidence/loop/r5/compile-raw.txt`; recompilation changes `created_at`, so always read back the new digest instead of editing hashes.
 
-## 5. Structural and destructive verification
+## 5. Verification and destructive controls
 
 ```powershell
-python -B scripts\verify_ambp.py --root . --out evidence\loop\verify-raw.json
-python -B scripts\test_mutations.py --root . --out evidence\loop\mutations.json
-python -B scripts\verify_claims.py
-python -B scripts\verify_rights.py
-```
-
-Pass criteria:
-
-- verifier verdict `STRUCTURAL_PASS_ONLY`, zero errors;
-- mutation suite positive baseline PASS;
-- every mutation rejected (`unexpected_pass=[]`, `reason_mismatch=[]`);
-- `can_accept_mission=false`, `host_authenticity_verified=false`.
-
-## 6. Manifest and secret scan
-
-```powershell
-python -B scripts\build_manifest.py --root . --out DELIVERY-MANIFEST.json
-python -B scripts\secret_scan.py --root . --out evidence\secret-scan.json
-python -B scripts\build_manifest.py --root . --out DELIVERY-MANIFEST.json --verify
-```
-
-Do not place credentials in the repository, command output, logs or manifest.
-
-## 7. Publication
-
-Publication uses the Owner-authorized GitHub token from the local credential
-file only inside process memory/environment, never in command arguments or
-files. After push, capture remote default-branch commit, root tree, file
-count/hash check and bundle digest under `evidence/github/`.
-
-## 9. Rebuild and Verify AMBP R4 (2026-12-23)
-
-```powershell
-$env:PYTHONDONTWRITEBYTECODE = "1"
-Set-Location "C:\Projects\Agent_Workspace\APGGE_Workspace"
-python -B scripts\extract_source_tables.py
-python -B scriptsuild_source_inventory.py
-python -B scriptsuild_ambp_artifacts.py
-python -B scriptsuild_openspec_spec.py
-python -B scripts\check_ambp_parity.py
-python -B scriptserify_ambp.py --root . --out evidence\loop
-4erify-raw.json
-python -B scripts	est_mutations.py --root . --out evidence\loop
-4\destructive-gap-tests.json
-```
-
-Compile and validate the R4 bundle with the mounted compiler skill contract and
-the actual local pa-ases runtime:
-
-```powershell
-$env:PYTHONPATH = "C:\Projects\Agent_Workspace\AES_Workspace\AES-PA-ASES\src"
-python -B -m pa_ases compile --sources AMBP\sources.json --out AMBPundle
-python -B -m pa_ases bundle-info --bundle AMBPundle
-```
-
-R4 structural receipts remain `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
-`can_accept_mission=false`; `host_authenticity_verified=false`.
-
-## R5 Reproduction Addendum (2026-12-23)
-
-Reproduce R5 local evidence:
-
-```powershell
-npm ci
-npm run build
-npm run test:unit
-npm run test:e2e
-node scripts\run_r5_capture.mjs
-python -B scripts\build_visual_oracle.py
-node scripts\run_r5_journey.mjs
-python -B scripts\build_procedural_assets.py
-python -B scripts\run_toolchain_probes.py
-python -B scripts\build_benchmark_c_evidence.py
-python -B scripts\build_asset_manifest_r5.py
-python -B scripts\extract_source_tables.py
-python -B scripts\build_ambp_artifacts.py
-python -B scripts\build_openspec_spec.py
-$env:PYTHONPATH="C:\Projects\Agent_Workspace\AES_Workspace\AES-PA-ASES\src"
-python -B -m pa_ases compile --sources AMBP\sources.json --out AMBP\bundle
 python -B scripts\verify_ambp.py --root . --out evidence\loop\r5\verify-raw.json
-python -B scripts\check_ambp_parity.py
 python -B scripts\test_mutations.py --root . --out evidence\loop\r5\destructive-gap-tests.json
 python -B scripts\test_product_mutations.py --root . --out evidence\loop\r5\product-mutations.json
 python -B scripts\verify_claims.py
 python -B scripts\verify_rights.py
 python -B scripts\secret_scan.py --root . --out evidence\loop\r5\secret-scan.json
+```
+
+Pass criteria: `verify_ambp.py` -> `STRUCTURAL_PASS_ONLY`, 1986/1986 checks, 0 errors; structural mutations 85/85 rejected; product mutations 7/7 rejected; claims `PASS_LOCAL`; rights `PASS_LOCAL_STRUCTURAL_NOT_LEGAL_CERT`; secret scan `CLEAN`.
+
+## 6. Package, manifest and manifest verification
+
+```powershell
+python -B scripts\package_apgge.py
 python -B scripts\build_manifest.py --root . --out DELIVERY-MANIFEST.json
 python -B scripts\build_manifest.py --root . --out DELIVERY-MANIFEST.json --verify
 ```
+
+`package_apgge.py` emits `deliverables/apgge-0.2.0-web.zip`, `apgge-0.2.0-source.zip`, `apgge-0.2.0-evidence.zip` and `SHA256SUMS.txt`; historical `apgge-0.1.0-*` and `apgge-0.1.1-*` assets remain untouched. Manifest hashes use LF-normalized text and raw binary policy so Windows/Linux checkouts agree.
+
+## 7. Publication and readback
+
+Credentials are read only into process memory/environment from `C:\Projects\Agent_Workspace\API KEY\GITHUB-REPO_SHW097-4.txt`; never print, log, commit or place them in argv. Use a Git credential helper f-function with an environment variable token. The release procedure is documented in `AGENTS.md`; release readback evidence belongs under `evidence/release/v0.2.0/`.
+
+## 8. Optional nonblocking external items
+
+External independent evaluation, J5/host signature or attestation, OSS license legal opinion, GitHub ruleset/branch-protection administration, store submission and online OSV lookup are `OPTIONAL_NONBLOCKING` (`AMBP/acceptance/optional-external.tsv`). They are not HOLDs, not blockers and never claimed PASS.

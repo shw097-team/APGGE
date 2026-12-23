@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Package the built APGGE web deliverable and reproducible source archive."""
+"""Package the APGGE 0.2.0 built web deliverable, source and R5 evidence archives."""
 
 from __future__ import annotations
 
@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "deliverables"
-EVIDENCE = ROOT / "evidence" / "implementation"
+RELEASE_EVIDENCE = ROOT / "evidence" / "release" / "v0.2.0"
 
 
 def sha(path: Path) -> str:
@@ -21,16 +21,27 @@ def sha(path: Path) -> str:
     return h.hexdigest()
 
 
-def add_tree(zf: zipfile.ZipFile, base: Path, include: set[str] | None = None) -> int:
+def add_file(zf: zipfile.ZipFile, path: Path, arc: str, seen: set[str]) -> int:
+    if not path.is_file() or path.is_symlink() or "__pycache__" in path.parts:
+        return 0
+    if arc in seen:
+        return 0
+    zf.write(path, arc)
+    seen.add(arc)
+    return 1
+
+
+def add_tree(zf: zipfile.ZipFile, base: Path, seen: set[str], *, include: set[str] | None = None) -> int:
     count = 0
+    if not base.is_dir():
+        return 0
     for p in sorted(base.rglob("*")):
-        if not p.is_file() or p.is_symlink():
+        if not p.is_file() or p.is_symlink() or "__pycache__" in p.parts or p.name.endswith((".pyc", ".pyo")):
             continue
         rel = p.relative_to(base).as_posix()
         if include is not None and rel not in include:
             continue
-        zf.write(p, rel)
-        count += 1
+        count += add_file(zf, p, p.relative_to(ROOT).as_posix(), seen)
     return count
 
 
@@ -39,76 +50,66 @@ def main() -> int:
     if not dist.is_dir() or not (dist / "index.html").is_file():
         raise SystemExit("dist is missing; run npm run build first")
     version = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))["version"]
+    if version != "0.2.0":
+        raise SystemExit(f"expected release version 0.2.0, got {version}")
     OUT.mkdir(parents=True, exist_ok=True)
-    EVIDENCE.mkdir(parents=True, exist_ok=True)
+    RELEASE_EVIDENCE.mkdir(parents=True, exist_ok=True)
 
     web_zip = OUT / f"apgge-{version}-web.zip"
     with zipfile.ZipFile(web_zip, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
-        web_files = add_tree(zf, dist)
+        seen: set[str] = set()
+        web_files = add_tree(zf, dist, seen)
 
     source_zip = OUT / f"apgge-{version}-source.zip"
-    source_items: list[Path] = []
-    for name in (
-        "package.json", "package-lock.json", "tsconfig.json", "vite.config.ts",
-        "vitest.config.ts", "index.html", "breakwater.html", "windforge.html",
-        "holdout.html", "README.md", "AGENTS.md", "IMPLEMENTATION-GOAL.md",
-        "IMPLEMENTATION-PLAN.md", "IMPLEMENTATION-TASKS.tsv", "IMPLEMENTATION-DAG.tsv",
-        f"RELEASE-v{version}.md", "RELEASE-v0.1.0.md", "CLOSEOUT.md", "HANDOFF.md", "LICENSE-PENDING.md",
-        "THIRD_PARTY_NOTICES.md", "sbom.json", "ASSET-MANIFEST.json",
-    ):
-        p = ROOT / name
-        if p.is_file():
-            source_items.append(p)
-    for folder, patterns in (
-        ("src", ("*",)),
-        ("public", ("*",)),
-        ("tests", ("*",)),
-        ("scripts", ("*.py",)),
-        ("docs", ("*.md",)),
-        ("AMBP/r2", ("*",)),
-        ("orchestration/loop-r2", ("*",)),
-    ):
-        base = ROOT / folder
-        if base.is_dir():
-            for p in sorted(base.rglob("*")):
-                if p.is_file() and not p.is_symlink() and "/__pycache__/" not in p.as_posix():
-                    source_items.append(p)
     with zipfile.ZipFile(source_zip, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
-        for p in source_items:
-            zf.write(p, p.relative_to(ROOT).as_posix())
+        seen = set()
+        source_files = 0
+        for name in (
+            "package.json", "package-lock.json", "tsconfig.json", "vite.config.ts",
+            "vitest.config.ts", "index.html", "breakwater.html", "windforge.html",
+            "holdout.html", "sealed-holdout.html", "README.md", "AGENTS.md",
+            "GOAL.md", "PLAN.md", "task-list.tsv", "DAG.tsv", "LICENSE",
+            "THIRD_PARTY_NOTICES.md", "sbom.json", "ASSET-MANIFEST.json",
+            "DELIVERY-MANIFEST.json", "CLOSEOUT.md", "HANDOFF.md",
+            "RELEASE-v0.1.0.md", "RELEASE-v0.1.1.md", "RELEASE-v0.2.0.md",
+        ):
+            p = ROOT / name
+            if p.is_file():
+                source_files += add_file(zf, p, name, seen)
+        for folder in (
+            "src", "public", "tests", "scripts", "docs", "assets", "benches",
+            "benchmarks", "AMBP", "orchestration/loop-r5", "workstreams/loop-r5",
+        ):
+            source_files += add_tree(zf, ROOT / folder, seen)
 
     evidence_zip = OUT / f"apgge-{version}-evidence.zip"
-    evidence_items: list[Path] = []
-    for name in (f"RELEASE-v{version}.md", "RELEASE-v0.1.0.md", "CLOSEOUT.md", "HANDOFF.md"):
-        p = ROOT / name
-        if p.is_file():
-            evidence_items.append(p)
-    for folder in ("evidence/implementation", "AMBP/r1", "AMBP/r2", "evidence/loop/r2", "orchestration/loop-r2", "workstreams/loop-r2", f"evidence/release/v{version}"):
-        base = ROOT / folder
-        if base.is_dir():
-            for p in sorted(base.rglob("*")):
-                if not p.is_file() or p.is_symlink():
-                    continue
-                if p.name == "package-receipt.json":
-                    continue
-                evidence_items.append(p)
-    for name in ("evidence/loop/verify-raw.json", "evidence/loop/bundle-info.txt",
-                 "evidence/secret-scan.json", "docs/IMPLEMENTATION-REPORT.md",
-                 "docs/GDD.md", "docs/ART-DIRECTION.md", "docs/releases/v0.1.0.md",
-                 f"docs/releases/v{version}.md",
-                 "evidence/oracle-freeze.json"):
-        p = ROOT / name
-        if p.is_file():
-            evidence_items.append(p)
     with zipfile.ZipFile(evidence_zip, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
-        for p in evidence_items:
-            zf.write(p, p.relative_to(ROOT).as_posix())
+        seen = set()
+        evidence_files = 0
+        for name in (
+            "README.md", "AGENTS.md", "CLOSEOUT.md", "HANDOFF.md",
+            "RELEASE-v0.1.0.md", "RELEASE-v0.1.1.md", "RELEASE-v0.2.0.md",
+            "DELIVERY-MANIFEST.json", "LICENSE", "docs/RIGHTS.md",
+        ):
+            p = ROOT / name
+            if p.is_file():
+                evidence_files += add_file(zf, p, name, seen)
+        for folder in (
+            "evidence/loop/r5", "evidence/loop/legacy", "evidence/implementation",
+            "evidence/release/v0.2.0", "orchestration/loop-r5", "docs", "AMBP/r5",
+            "AMBP/r4",
+        ):
+            evidence_files += add_tree(zf, ROOT / folder, seen)
+        for name in ("evidence/oracle-freeze.json",):
+            p = ROOT / name
+            if p.is_file():
+                evidence_files += add_file(zf, p, name, seen)
 
     packages = []
     for p, kind, count in (
         (web_zip, "playable-web-build", web_files),
-        (source_zip, "reproducible-source", len(source_items)),
-        (evidence_zip, "test-evidence-bundle", len(evidence_items)),
+        (source_zip, "reproducible-source", source_files),
+        (evidence_zip, "test-evidence-bundle", evidence_files),
     ):
         packages.append({
             "kind": kind,
@@ -131,11 +132,17 @@ def main() -> int:
     })
     report = {
         "schema_version": 1,
+        "kind": "APGGE_RELEASE_PACKAGE_RECEIPT",
         "version": version,
+        "release_tag": f"v{version}",
+        "ambp_revision": "2026.12.23-r5-apgge-ambp",
         "packages": packages,
-        "notes": "Web package is directly servable; source package rebuilds with npm ci && npm run qa; evidence package carries QA, screenshots, receipts and closeout.",
+        "notes": "Web package serves directly; source package includes R5 AMBP, tests, scripts, assets and benchmarks; evidence package includes R5 raw/generated evidence and closeout. Previous v0.1.0/v0.1.1 deliverables are preserved unchanged.",
+        "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+        "formal_qualification": False,
+        "host_authenticity_verified": False,
     }
-    (EVIDENCE / "package-receipt.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (RELEASE_EVIDENCE / "package-receipt.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report, ensure_ascii=False))
     return 0
 

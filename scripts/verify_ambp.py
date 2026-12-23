@@ -45,8 +45,24 @@ def sha_bytes(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
+def canonical_bytes(path: Path) -> tuple[bytes, str]:
+    data = path.read_bytes()
+    if b"\x00" in data[:4096]:
+        return data, "raw_binary"
+    try:
+        data.decode("utf-8")
+    except UnicodeDecodeError:
+        return data, "raw_binary"
+    return data.replace(b"\r\n", b"\n"), "text_lf"
+
+
 def sha_file(path: Path) -> str:
     return sha_bytes(path.read_bytes())
+
+
+def canonical_sha_file(path: Path) -> str:
+    data, _ = canonical_bytes(path)
+    return sha_bytes(data)
 
 
 def canonical_json(obj) -> str:
@@ -930,7 +946,7 @@ def validate_r5(a: Audit, root: Path) -> None:
         files = am.get("files", [])
         calc = sha_bytes(canonical_json(files).encode("utf-8"))
         a.check("r5.r4_archive.meta", am.get("revision") == "2026.12.23-r4-apgge-ambp" and am.get("bundle_digest") == "21b88a52bdb0e6b6fa5217da630849f2c36403fbeaf70045f7e34a55bb49d882" and am.get("archive_digest") == calc and bool(files), "archive meta/digest invalid")
-        a.check("r5.r4_archive.files", all((root / f.get("path", "")).is_file() and (root / f["path"]).stat().st_size == f.get("bytes") and sha_file(root / f["path"]) == f.get("sha256") for f in files), "archived r4 file drift")
+        a.check("r5.r4_archive.files", all((root / f.get("path", "")).is_file() and len(canonical_bytes(root / f["path"])[0]) == f.get("bytes") and canonical_sha_file(root / f["path"]) == f.get("sha256") for f in files), "archived r4 file drift")
         r4b = root / "AMBP" / "r4" / "compiled-bundle-r4" / "bundle.json"
         if r4b.is_file():
             rb = json.loads(r4b.read_text(encoding="utf-8"))
@@ -1010,7 +1026,7 @@ def validate_r5(a: Audit, root: Path) -> None:
         a.check("r5.promotion.boundary", promo.get("product_release_authorized") is False and promo.get("formal_mission_acceptance") is False and promo.get("host_attestation") is False and promo.get("release_tags_moved") is False and "STRUCTURAL_PASS_ONLY" in str(promo.get("claim_boundary", "")), "promotion boundary invalid")
         a.check("r5.promotion.digests", _is_sha256(promo.get("self_check_digest")) and _is_sha256(promo.get("r4_archive_manifest_digest")) and bool(str(promo.get("owner_authorization_ref", "")).strip()), "promotion digest/authorization invalid")
         sc = root / "AMBP/r5/SELF-CHECK-REPORT.md"
-        a.check("r5.promotion.self_check_hash", sc.is_file() and sha_file(sc) == promo.get("self_check_digest"), "self check digest mismatch")
+        a.check("r5.promotion.self_check_hash", sc.is_file() and canonical_sha_file(sc) == promo.get("self_check_digest"), "self check digest mismatch")
         a.check("r5.promotion.archive_digest", isinstance(am, dict) and promo.get("r4_archive_manifest_digest") == am.get("archive_digest"), "archive digest mismatch")
     # Parity evidence.
     parity_path = root / "evidence/loop/r5/generator-parity.json"

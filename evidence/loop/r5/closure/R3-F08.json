@@ -8,14 +8,14 @@
   ],
   "evidence_sha256": {
     "evidence/loop/r5/gpu-profile.json": "c814a75daf7f6b3d86f0e74904ecab133a144d07f537b36a48ddee180bb5ff04",
-    "evidence/loop/r5/visual-oracle.json": "5ce78e3ed81bf225f6da03666ede00283139e3e50091a065edc02b00a4e8211c"
+    "evidence/loop/r5/visual-oracle.json": "d08630e09944b74f484e232e069ef89c58e609173673e2567ce625d8a665680d"
   },
   "gate_refs": "HG12",
-  "generated_at": "2026-12-23T11:02:00Z",
+  "generated_at": "2026-12-23T12:16:49Z",
   "input_digest": "1268338c2e05d87726b51e4a1abae9443066f3135ce17969ad3cb8dfd0521a6f",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F08",
-  "output_digest": "03884ee8cebdcd162639682f9b250f4376822873d4aa8128ee6390c3516fea2b",
+  "output_digest": "f3c55a76463ca770793cf1102bb3f08ba5fa967acc40ce7079f940864bf1cb0e",
   "producer": "Main",
   "requirement_ids": "REQ-APGGE-019,REQ-APGGE-051,REQ-APGGE-054",
   "revision": "2026.12.23-r5-apgge-ambp",

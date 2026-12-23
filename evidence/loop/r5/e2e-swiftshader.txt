@@ -1,5 +1,5 @@
 
-> apgge@0.1.1 test:e2e
+> apgge@0.2.0 test:e2e
 > node tests/qa/e2e.mjs
 
 {
@@ -10,9 +10,9 @@
     "breakwater": {
       "status": "won",
       "metrics": {
-        "fps": 2.3,
-        "frames": 62,
-        "elapsed": 6.35,
+        "fps": 2.7,
+        "frames": 61,
+        "elapsed": 6.59,
         "triangles": 15430,
         "calls": 12,
         "points": 1200,
@@ -24,9 +24,9 @@
     "windforge": {
       "status": "won",
       "metrics": {
-        "fps": 2.2,
-        "frames": 84,
-        "elapsed": 7.82,
+        "fps": 2.4,
+        "frames": 83,
+        "elapsed": 8.07,
         "triangles": 14694,
         "calls": 82,
         "points": 850,
@@ -38,9 +38,9 @@
     "holdout": {
       "status": "won",
       "metrics": {
-        "fps": 2.1,
-        "frames": 31,
-        "elapsed": 3.16,
+        "fps": 2.6,
+        "frames": 33,
+        "elapsed": 3.59,
         "triangles": 22474,
         "calls": 97,
         "points": 933,

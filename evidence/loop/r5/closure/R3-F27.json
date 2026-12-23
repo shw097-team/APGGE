@@ -7,15 +7,15 @@
     "evidence/loop/r5/secret-scan-missing-deny.json"
   ],
   "evidence_sha256": {
-    "evidence/loop/r5/secret-scan-missing-deny.json": "7f16bc9205162484bef39fbd5ba80e21e5879639f8c02685d1a3784c8cc87b40",
-    "evidence/loop/r5/secret-scan.json": "53c46dd322340dc42b8346e3f78303c6525a0837f56df5792344de98111e69eb"
+    "evidence/loop/r5/secret-scan-missing-deny.json": "deddd1989a2714e11dead3f1452df6285d47ed9ee2a9b91cbae1b342ab816194",
+    "evidence/loop/r5/secret-scan.json": "308564bf78f5108464086fca344759aa39f842d4c39dcc486e42f045e7d1d224"
   },
   "gate_refs": "HG12,HG14",
-  "generated_at": "2026-12-23T11:02:00Z",
+  "generated_at": "2026-12-23T12:16:49Z",
   "input_digest": "948cec56cfd52d9534d583404438da489f1e9df01fe70e6ff4f1f554a3c91649",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F27",
-  "output_digest": "882aa1072d606f5bf8e208faba189d04daa4b5f5dd9dd1576b2f2934a857fa48",
+  "output_digest": "eedeaa0c69323b05c21d47b0d534e9600658ca21db4ca7fa12ad89fe8b569359",
   "producer": "Main",
   "requirement_ids": "REQ-APGGE-041,REQ-APGGE-053,REQ-APGGE-054",
   "revision": "2026.12.23-r5-apgge-ambp",

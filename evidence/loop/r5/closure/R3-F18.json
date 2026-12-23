@@ -6,14 +6,14 @@
     "evidence/loop/r5/generator-parity.json"
   ],
   "evidence_sha256": {
-    "evidence/loop/r5/generator-parity.json": "40a62dc60b4d02f3c00198c51f7525482106cbbe3b991eb9b16cb5eb122ebfd5"
+    "evidence/loop/r5/generator-parity.json": "e63a98380ea123dba000b6e3f0918229c688f6c10ae37749103cbb855079e3bc"
   },
   "gate_refs": "HG14",
-  "generated_at": "2026-12-23T11:02:00Z",
+  "generated_at": "2026-12-23T12:16:49Z",
   "input_digest": "3fcb5ae6be8c5177f515597ee20317ffe6e6a55453c820079c57f9058511e6d0",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F18",
-  "output_digest": "f178d604621b4c6df86124e3a5305d3e91c1cf8919de606629b1a52e04938452",
+  "output_digest": "fdfeb8112d26dbf6d9f67e52c1a7349e2e043fd08a60350560c67a689c3cf42f",
   "producer": "Main",
   "requirement_ids": "REQ-APGGE-036,REQ-APGGE-053,REQ-APGGE-054",
   "revision": "2026.12.23-r5-apgge-ambp",

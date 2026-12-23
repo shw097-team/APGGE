@@ -8,16 +8,16 @@
     "evidence/loop/r5/rights/rights-register.json"
   ],
   "evidence_sha256": {
-    "evidence/loop/r5/ci-integrity.json": "fedd662f83d0abf0ef064645d949c39f5c797b41e084085303ba2f48264bf878",
-    "evidence/loop/r5/generator-parity.json": "40a62dc60b4d02f3c00198c51f7525482106cbbe3b991eb9b16cb5eb122ebfd5",
-    "evidence/loop/r5/rights/rights-register.json": "b0b765de77622c35767b07db69856aa27cf9eab1ec7d21f3311b40690d097670"
+    "evidence/loop/r5/ci-integrity.json": "85d456ec6a17a3444948a67e305b8930e6d2d6fc2bfc53892f9cb3c6baea8b9a",
+    "evidence/loop/r5/generator-parity.json": "e63a98380ea123dba000b6e3f0918229c688f6c10ae37749103cbb855079e3bc",
+    "evidence/loop/r5/rights/rights-register.json": "254bc653dd629f729724923934667b34e9a1aff2f7359be0b7e61fe559e661e8"
   },
   "gate_refs": "HG12,HG14",
-  "generated_at": "2026-12-23T11:02:00Z",
+  "generated_at": "2026-12-23T12:16:49Z",
   "input_digest": "a03b2e07c0ed3b8af3c5ae30875744c2bdf4d0a619ff085e4a7076a6ffefc267",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F28",
-  "output_digest": "ae311e3189cb9564866a3dde771f612ea93e2212a922a15beb45c9c6f368e987",
+  "output_digest": "09919e5663385c942ac53b6ea76e99fac44e4cbed612296862efa3dc6447a856",
   "producer": "Main",
   "requirement_ids": "REQ-APGGE-036,REQ-APGGE-037,REQ-APGGE-053,REQ-APGGE-054,REQ-APGGE-055",
   "revision": "2026.12.23-r5-apgge-ambp",

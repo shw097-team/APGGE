@@ -1,103 +1,62 @@
-# CLOSEOUT — APGGE 0.1.1 / R2 Hardening and Promotion
+# CLOSEOUT — APGGE 0.2.0 / AMBP R5 Full-Scope Local Implementation Release
 
 Date: 2026-12-23  
 Repository: `https://github.com/shw097-team/APGGE`  
-Canonical local folder: `C:\Projects\Agent_Workspace\APGGE_Workspace`  
-Promotion state: `MAIN_PRIMARY_RELEASED_V0_1_1`  
-Release tag: `v0.1.1`  
-GitHub Release: `https://github.com/shw097-team/APGGE/releases/tag/v0.1.1`  
-Release ID: `493839990`  
-Release commit: `a8e9d66a5d93d67010e3dcc06700b3a24e74218e`  
-Previous immutable release: `v0.1.0`
+Workspace: `C:\Projects\Agent_Workspace\APGGE_Workspace`  
+Product release: **APGGE 0.2.0** — `MAIN_PRIMARY_RELEASED_V0_2_0`  
+Release tag: `v0.2.0`  
+AMBP revision: `2026.12.23-r5-apgge-ambp`  
+Bundle digest: `cd6e599615315e72ef9937130ca94eea56b590104327ea963db0cd3da4d040fd`  
+Previous immutable releases: `v0.1.0` (`MAIN_PRIMARY_RELEASED_V0_1_0`), `v0.1.1` (`MAIN_PRIMARY_RELEASED_V0_1_1`)
 
 ## 1. Session result
 
-This session completed the AES full-stack R2 audit of APGGE 0.1.0, repaired
-bounded code/test/governance gaps, promoted the R2-hardened upgrade to
-`MAIN_PRIMARY` as **APGGE 0.1.1**, merged it on `main`, published the versioned
-release and evidence, and refactored `README.md` and `AGENTS.md` for the new
-version and truthful claim boundary.
+This session integrated the APGGE RCA research, both APGGE × AES assessment/acceptance reports and the APGGE × AES blueprint; upgraded the AMBP from R4 to R5; implemented and locally evidenced every core gap in the reports; and released APGGE **0.2.0** on `main` as a new version while leaving `v0.1.0` and `v0.1.1` untouched.
 
-## 2. Reviewed items promoted to main
+- **60/60 PG capabilities** are runtime consumed (`src/engine/pg-runtime.ts`, `pg-kit.ts`, 40 runtime scene objects per game).
+- **Generated GLB pipeline**: 12 deterministic stdlib GLBs + 1 Blender 5.3.1 headless bmesh hero GLB, imported at runtime (`src/engine/assets.ts`, `assets/generated/`, `public/assets/generated/`).
+- **Four playable web games**: Breakwater Protocol (Benchmark A), Windforge: Ember Line (extra), Signal Vault (extra), Tideglass Foundry (Benchmark C revealed sealed holdout, `sealed-holdout.html`).
+- **Benchmark B**: Godot 4.8 legacy-profile Windforge remake under `benches/windforge-godot/` (10/10 headless checks).
+- **Oracle**: pre-implementation frozen target (`docs/R5-ART-TARGET.md`, `evidence/oracle-freeze.json`), separate golden captures (`evidence/loop/r5/golden-art/`), hardware GPU profile GTX 1080 ANGLE/D3D11, 48/48 local visual-oracle checks.
+- **Rights/SBOM/CI**: MIT repository code/assets (`LICENSE`, `docs/RIGHTS.md`), 95 npm packages with known licenses, 13 generated GLBs exact-set, no imported third-party assets, claims/rights/secret-scan/CI integrity receipts.
+- **AMBP R5**: 57 requirements, 207 exact cases (`PASS_LOCAL`), 28 R3→R5 closure obligations (`CLOSED_LOCAL`), 7 non-shrinking stages, 63 tool rows, 19 TRC rows, 7 receipt contracts, 6 optional external items (`OPTIONAL_NONBLOCKING`).
 
-- R2 audit/reconciliation: `AMBP/r2/`
-- R2 control pack: `orchestration/loop-r2/`
-- Fresh review lanes: `workstreams/loop-r2/A6..A8`
-- R2 raw evidence and history: `evidence/loop/r2/`
-- Product fixes: HUD replay/restart, deep save validation, exact Breakwater
-  collected-cell visuals, truthful Holdout/Windforge feedback, seeded RNG,
-  real keyboard/HUD E2E paths.
-- Test expansion: 26 unit tests, 68 Chrome assertions, 49 structural mutations,
-  5 product-layer mutations, CI ordering fix.
-- Truthful metadata: SBOM/notices, asset manifest, GDD, Art Direction, oracle
-  NOT_FROZEN record, toolchain dispositions, residual holds.
+## 2. Promotion and evidence verification (candidate → main)
 
-No reviewed product artifact was left in a candidate/discard layer. The raw
-`workstreams/` audit lanes remain intentionally non-canonical provenance;
-`evidence/*/history/` preserves superseded intermediate logs; `node_modules/`
-is an ignored local cache. See `AMBP/r2/HYGIENE-AUDIT.md`.
+- The R5 implementation and evidence are merged on canonical `main`; no reviewed R5 deliverable remains in a candidate/discard directory.
+- `workstreams/loop-r5/` remains non-canonical audit provenance by design; `evidence/loop/legacy/implementation-r0/` holds archived initial planning files explicitly marked historical; `evidence/loop/r5/history/` holds intermediate logs; `evidence/loop/r5/baseline/` holds pre-R5 baseline verification.
+- Local gates: `verify_ambp.py` **1986/1986** checks `STRUCTURAL_PASS_ONLY`, errors 0; generator parity PASS; structural mutations **85/85** rejected; product mutations **7/7** rejected; unit tests **38 passed**; Chrome E2E **68 assertions / 9 screenshots** pass; visual oracle **48/48**; claims `PASS_LOCAL`; rights `PASS_LOCAL_STRUCTURAL_NOT_LEGAL_CERT`; secret scan `CLEAN`; delivery manifest verify PASS.
+- **CI drift fix**: GitHub Actions failure on the earlier R5 commits was caused by Windows CRLF vs Linux LF hashing for `AMBP/r4/ARCHIVE-MANIFEST.json` and `AMBP/r5/SELF-CHECK-REPORT.md`. R5+ now uses canonical `text_lf_binary_raw` hashing for those digests; Linux LF simulation passes 1986/1986 and the workflow validates committed manifest + parity on Ubuntu.
 
-## 3. Engineering hygiene
+## 3. Release assets
 
-- Superseded R2 intermediate logs were moved to `evidence/loop/r2/history/`.
-- Current build/unit/E2E final logs were regenerated for `0.1.1`.
-- `dist/` was rebuilt; `sbom.json` and notices were regenerated for `0.1.1`.
-- `deliverables/apgge-0.1.0-*` was preserved as immutable previous-release
-  history; `deliverables/apgge-0.1.1-*` was generated alongside it.
-- Duplicate R2 JSON members were removed from the evidence package builder.
-- `DELIVERY-MANIFEST.json` was rebuilt and verified.
-- Temporary product-mutation directories are cleaned automatically; none remain.
+- `deliverables/apgge-0.2.0-web.zip` — static playable build (dist including generated GLB assets)
+- `deliverables/apgge-0.2.0-source.zip` — reproducible source, tests, scripts, AMBP R5 contract, benchmarks and docs
+- `deliverables/apgge-0.2.0-evidence.zip` — R5 local evidence package
+- `deliverables/SHA256SUMS.txt` — checksums for the three v0.2.0 assets
+- Release readback/evidence: `evidence/release/v0.2.0/` (package receipt, GitHub Release readback, asset digests, CI run status)
+- Historical `deliverables/apgge-0.1.0-*` and `deliverables/apgge-0.1.1-*` were preserved unchanged.
 
-## 4. Verification and release evidence
+## 4. Hygiene actions performed in this closeout
 
-- Local build/unit/E2E and structural gates are recorded under
-  `evidence/loop/r2/` and `evidence/implementation/`.
-- Remote readback, release assets and CI evidence are recorded under
-  `evidence/release/v0.1.1/` and `evidence/github/`.
-- Main CI run `51215958178`: success. Tag CI run `51215997687`: initial
-  attempt hit a SwiftShader timing flake; rerun attempt 2 succeeded; tag was not
-  moved.
-- Post-release `main` includes E2E timing stabilization (fixed-millisecond
-  movement/hazard waits replaced by bounded `waitForFunction`) to remove the
-  SwiftShader flake; the release tag remains immutable at `a8e9d66`.
-- Release asset SHA-256 readback: all four assets match local files.
-- Local receipts remain `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; no formal J5,
-  host attestation, physical target-GPU 60 FPS, blind visual acceptance or AES
-  Mission Gate is claimed.
+- Moved pre-R5 baseline files out of `evidence/loop/r5-baseline/` into `evidence/loop/r5/baseline/` and removed the stray directory.
+- Moved intermediate process logs (`benchmark-a-log.txt`, `capture-log.txt`, `benchmark-c-vitest.json`) and the failed-network partial OSV output into `evidence/loop/r5/history/`.
+- Relocated sealed-holdout local simulated custodian key into `benchmarks/sealed-holdout/custodian/key.txt` and updated `scripts/build_sealed_holdout.py`.
+- Archived root `IMPLEMENTATION-*` initial scaffolding into `evidence/loop/legacy/implementation-r0/` with a historical README; current R5 entry points are `GOAL.md`, `PLAN.md`, `task-list.tsv`, `DAG.tsv`, `AMBP/r5/`, `orchestration/loop-r5/`.
+- Removed `__pycache__` caches; no credential/token exists in repository, logs, manifests or artifacts; canonical temp directories cleaned.
+- Rewrote `README.md`, `AGENTS.md`, `docs/reproduction.md` for APGGE 0.2.0 / AMBP R5 (removed stale R2 3-prototype / NOT_CONSUMED contradictions and corrupted escape text).
+- Rebuilt `dist/`, version-bumped `package.json`/`package-lock.json` to 0.2.0, generated v0.2.0 packages, rebuilt `DELIVERY-MANIFEST.json` (LF-normalized text hashes).
 
-## 5. Open holds
+## 5. Boundary and remaining optional (nonblocking) work
 
-Owner license selection, formal rights/OSV/REUSE, Godot legacy Benchmark B,
-external sealed Benchmark C, 60 PG runtime consumption, frozen Target/Golden
-art, calibrated blind visual review, physical target-GPU performance, external
-provider qualification and AES FSAR/Mission Gate remain open. See
-`AMBP/r2/RESIDUAL-HOLDS.md`; do not relabel these as PASS.
+All local receipts remain `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; `formal_qualification=false`, `host_authenticity_verified=false`, `can_accept_mission=false`. No formal AES FSAR/Mission acceptance, external independent evaluation, J5/host signature or attestation, external legal certification or human-blind art acceptance is claimed.
 
-## 6. Rollback / recovery
+Remaining optional nonblocking Owner/external items (not HOLD, not blockers, not claimed PASS; see `AMBP/acceptance/optional-external.tsv`):
+1. External independent evaluation / third-party audit.
+2. J5 / host signature / host attestation.
+3. OSS license legal opinion (repository code/assets are MIT locally; legal review remains external).
+4. GitHub ruleset / branch protection / required-check administration (current `main` remains unprotected by remote settings; local CI is fail-closed).
+5. Store submission / store review (no Steam AppID or product release to store is claimed).
+6. Online OSV vulnerability database lookup (local sandbox DNS unavailable; local SBOM/license audit passed; re-run online when network permitted).
 
-- Current release: tag `v0.1.1`.
-- Previous immutable release: tag `v0.1.0`; its assets remain preserved in
-  `deliverables/apgge-0.1.0-*` and the GitHub Release.
-- To recover an earlier release, check out its tag or revert the offending
-  commit. Re-run build, unit, E2E, claims/rights/secret checks, AMBP verifier,
-  mutation suites and manifest verification before claiming recovery.
-- Never move or overwrite an existing release tag; never force-push history.
-
-## Post-Release AMBP R4 Update
-
-AMBP revision `2026.12.23-r4-apgge-ambp` has been upgraded, self-checked and
-promoted to `MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION` for the construction
-contract only. Historical v0.1.0/v0.1.1 tags and release assets are unchanged.
-See `AMBP/r4/ACCEPTANCE-REPORT.md` and `AMBP/HANDOFF-R4.md`.
-
-
-
-## R5 Full-Scope Local Implementation Closeout (2026-12-23)
-
-APGGE was upgraded from AMBP r4 to `2026.12.23-r5-apgge-ambp` and all core engineering gaps identified in the APGGE RCA and both APGGE x AES reports were implemented and locally evidenced under `evidence/loop/r5/`:
-
-- 60/60 PG capabilities consumed at runtime; deterministic GLB pipeline (12 stdlib GLBs + Blender hero GLB) imported by games.
-- Benchmark A real-keyboard complete journey win/restart (`evidence/loop/r5/benchmark-a.json`); Benchmark B Godot 4.8 legacy remake 10/10 headless checks (`evidence/loop/r5/benchmark-b.json`); Benchmark C sealed-holdout freeze/reveal/test (`evidence/loop/r5/benchmark-c.json`).
-- Frozen pre-implementation visual target, golden library, hardware GPU profile (GTX 1080 ANGLE/D3D11), 48/48 visual-oracle checks (`evidence/loop/r5/visual-oracle.json`, `gpu-profile.json`).
-- Rights/SBOM/CI/claims/secret-scan and R5 verifier/mutations closed; 57 requirements/207 cases PASS_LOCAL; 28 R5 closure obligations CLOSED_LOCAL.
-- All local receipts remain `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; external independent evaluation/J5/host signature/legal opinion are OPTIONAL_NONBLOCKING; tags v0.1.0/v0.1.1 and release assets unchanged.
+Immutable: `v0.1.0`, `v0.1.1`, `v0.2.0` tags/releases/assets and archived R1–R4 AMBP data must never be moved or rewritten. A post-release evidence-only commit may advance `main` with readback/closeout without moving `v0.2.0`.

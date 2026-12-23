@@ -7,15 +7,15 @@
     "evidence/loop/r5/aes-doctor-ckrs06.json"
   ],
   "evidence_sha256": {
-    "evidence/loop/r5/aes-doctor-ckrs06.json": "cd3d03c24fe74aeeda9c9f12a3925f7f7942b28e6e1cb155a2f7a84a4910277e",
-    "evidence/loop/r5/ckrs-drift-0.7.0.json": "dc349d2f68843521b3bf7c9fc0610ec4031a7807946dd0ec47ddbffa116265b5"
+    "evidence/loop/r5/aes-doctor-ckrs06.json": "8f7fcc7dac726222707be89ba390067b9e8103734d95fdc55a47fa0b8762b919",
+    "evidence/loop/r5/ckrs-drift-0.7.0.json": "71abfb9552c4a74b09cbb7a8c13540f58b6de80f49f862b332c6c03b76ebe2ad"
   },
   "gate_refs": "HG14",
-  "generated_at": "2026-12-23T11:02:00Z",
+  "generated_at": "2026-12-23T12:16:49Z",
   "input_digest": "7f4274994bdf97654968a7a9c80ccd292ff65801e76f57696e9ea3b7270c0a95",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F19",
-  "output_digest": "2d65a8eb3a7f0aa857bbe955dcad3aa0bd7ba35b5d2a04e0344fb9934a2753bf",
+  "output_digest": "2dfbc4373aa5d10463831d8313981709bc6d84c4600374415faa11b92c692c7a",
   "producer": "Main",
   "requirement_ids": "REQ-APGGE-036,REQ-APGGE-046,REQ-APGGE-054,REQ-APGGE-055",
   "revision": "2026.12.23-r5-apgge-ambp",

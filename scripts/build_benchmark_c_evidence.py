@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]; R5=ROOT/"evidence/loop/r5"; BENCH=ROOT/"benchmarks/sealed-holdout"
 def sha(p: Path)->str: return hashlib.sha256(p.read_bytes()).hexdigest()
 def main()->int:
-    vout=R5/"benchmark-c-vitest.json"
+    vout=R5/"history"/"benchmark-c-vitest.json"; vout.parent.mkdir(parents=True,exist_ok=True)
     cmd=["cmd","/c","npx","vitest","run","tests/unit/sealed-holdout.test.ts","--reporter=json",f"--outputFile={vout.relative_to(ROOT).as_posix()}"]
     p=subprocess.run(cmd,cwd=ROOT,capture_output=True,text=True,encoding="utf-8",errors="replace",timeout=180)
     vit=json.loads(vout.read_text(encoding="utf-8")) if vout.is_file() else {}

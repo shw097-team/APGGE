@@ -10,18 +10,18 @@
     "evidence/loop/r5/rights/reuse.json"
   ],
   "evidence_sha256": {
-    "evidence/loop/r5/rights/osv.json": "47be58a0d4ef0906063522f416c2eee5f20ea27a8ac563520365f1b41bec9dcb",
-    "evidence/loop/r5/rights/reuse.json": "586a640b772d40b86f4244c08da559eff9b9d4cf2a969498d4b043a5183d764b",
-    "evidence/loop/r5/rights/rights-register.json": "b0b765de77622c35767b07db69856aa27cf9eab1ec7d21f3311b40690d097670",
-    "evidence/loop/r5/rights/sbom.json": "3362765b9dbe4b77ce5cd537bd4097c9ac7e8e8c321b0ded5c31489f08d4b8e5",
-    "evidence/loop/r5/verify-rights.json": "7e4bbdaffc65690a362943423c53884ab8134b7cf47e182b9e2c759e6f269b20"
+    "evidence/loop/r5/rights/osv.json": "37d4753eb053839d32bd6e6a75b93a0203d8307ed113b57a6cbe560ba53d4b00",
+    "evidence/loop/r5/rights/reuse.json": "c66a299d9134c32ba71f943ddd22aed5e2159b432f1d0af3f2d2446f2362c66a",
+    "evidence/loop/r5/rights/rights-register.json": "254bc653dd629f729724923934667b34e9a1aff2f7359be0b7e61fe559e661e8",
+    "evidence/loop/r5/rights/sbom.json": "67278b679a5d667ffd3c841d50b17f071d4259208f6f00f66fdac9c70eaec8a9",
+    "evidence/loop/r5/verify-rights.json": "1e3b9b9c9ce4165feb2c17630a54fcd98928a2f581ab0a03d1480961de5a1e9e"
   },
   "gate_refs": "HG07",
-  "generated_at": "2026-12-23T11:02:00Z",
+  "generated_at": "2026-12-23T12:16:49Z",
   "input_digest": "764f8708c957fd9d4abbdaf2d8f6b8f413aed3cef2b77e7332feec2ebdf43fbb",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F07",
-  "output_digest": "d2110c2dd9080e15c50b731269e7b283ba25946afc1d1b2b0fc5f654fd56bab4",
+  "output_digest": "8a9e5e67a52bc9a45ed28ec7bdbffcd42ed902a14a30e209b22aafae36798377",
   "producer": "Main",
   "requirement_ids": "REQ-APGGE-023,REQ-APGGE-052,REQ-APGGE-054",
   "revision": "2026.12.23-r5-apgge-ambp",

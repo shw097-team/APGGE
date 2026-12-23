@@ -14,3 +14,7 @@ Promotion: `MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION` (local full-scope implementati
 
 ## Boundary
 Local results are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; `formal_qualification=false`, `host_authenticity_verified=false`, `can_accept_mission=false`. External independent evaluation, J5/host signature, legal opinion, ruleset administration, store submission and online OSV lookup are OPTIONAL_NONBLOCKING only and never claimed PASS. v0.1.0/v0.1.1 tags and release assets are unchanged.
+
+## Product Release v0.2.0
+
+Owner-authorized APGGE **0.2.0** release (tag `v0.2.0`, `MAIN_PRIMARY_RELEASED_V0_2_0`) packages the R5 full-scope local implementation and evidence. Prior releases `v0.1.0` and `v0.1.1` remain immutable. See `RELEASE-v0.2.0.md` and `evidence/release/v0.2.0/`.

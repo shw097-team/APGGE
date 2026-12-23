@@ -5,7 +5,15 @@ import csv, hashlib, json
 from datetime import datetime, timezone
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]; R5=ROOT/"evidence/loop/r5"; OUT=R5/"closure"
-def sha_file(p: Path)->str: return hashlib.sha256(p.read_bytes()).hexdigest()
+def sha_file(p: Path)->str:
+    d=p.read_bytes()
+    if b"\x00" in d[:4096]:
+        return hashlib.sha256(d).hexdigest()
+    try:
+        d.decode("utf-8")
+    except UnicodeDecodeError:
+        return hashlib.sha256(d).hexdigest()
+    return hashlib.sha256(d.replace(b"\r\n", b"\n")).hexdigest()
 def canon(obj)->bytes: return json.dumps(obj,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()
 REFS={
  "R3-F01":["evidence/loop/r5/oracle-freeze.json","evidence/loop/r5/compiler-provenance.json","evidence/loop/r5/benchmark-a.json"],

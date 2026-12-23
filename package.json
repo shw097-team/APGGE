@@ -1,9 +1,9 @@
 {
   "name": "apgge",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
-  "description": "APGGE — Agentic Procedural Graphics Game Engine playable reference slice (R2-hardened)",
+  "description": "APGGE — Agentic Procedural Graphics Game Engine (R5 full-scope local implementation, 60-PG runtime + GLB pipeline + Benchmarks A/B/C)",
   "engines": {
     "node": ">=22.12.0"
   },

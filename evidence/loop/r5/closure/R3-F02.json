@@ -7,15 +7,15 @@
     "evidence/loop/r5/procedural-assets.json"
   ],
   "evidence_sha256": {
-    "evidence/loop/r5/pg-consumption.json": "7e284448265d38214f8b3edfe3cce3fee0f5d3c777fec1d937ddce7f9fe3beb7",
-    "evidence/loop/r5/procedural-assets.json": "526bd55a2584d915c640b395abbb04ece72586e400cfa1c5a786bd105df72b1d"
+    "evidence/loop/r5/pg-consumption.json": "8dbc57ee2b5a0ddfa0408e5d67bc5f175c547f89a76e640ea7129a66036ae39e",
+    "evidence/loop/r5/procedural-assets.json": "2e6b36c851b8726b1e6fdf8f35a388815b491100482aee9492c4d746258afff8"
   },
   "gate_refs": "HG05,HG08",
-  "generated_at": "2026-12-23T11:02:00Z",
+  "generated_at": "2026-12-23T12:16:49Z",
   "input_digest": "d54194397a3f2d83a4e990aa73d47f27237c35b4acbdea491335e253ec49445f",
   "kind": "APGGE_R5_CLOSURE_RECEIPT",
   "obligation_id": "R3-F02",
-  "output_digest": "95c758c3e871812848ef13c87e0f2b67dd810a2fd45feffe2e5222ade0bf05f8",
+  "output_digest": "75daeb5089904375970cb4f5029f4c7f4b03df8af040a38dbd17262e820afbd8",
   "producer": "Main",
   "requirement_ids": "REQ-APGGE-012,REQ-APGGE-044,REQ-APGGE-054",
   "revision": "2026.12.23-r5-apgge-ambp",

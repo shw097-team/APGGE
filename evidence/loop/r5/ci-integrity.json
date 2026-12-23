@@ -26,5 +26,5 @@
   "unresolved": [],
   "workflow": "github-actions",
   "workflow_path": ".github/workflows/validate.yml",
-  "workflow_sha256": "6410d97675b2aa6e127202c88cb89f8f3dbcc9b1e8eab4f9994c17ed68a2586d"
+  "workflow_sha256": "3847e35e1846ca2bf792dcfec68496ea0d78cc4b73667702ca00fdf59fdc4591"
 }

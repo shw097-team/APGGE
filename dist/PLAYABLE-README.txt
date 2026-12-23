@@ -18,3 +18,6 @@ Geometry, materials, world visuals and game state are generated from source
 code and seeded RNG; sound is synthesized at runtime with Web Audio. No
 imported art assets are shipped. This is a local reference slice, not
 full-scope AMBP acceptance; see AMBP/r2/RESIDUAL-HOLDS.md.
+
+
+APGGE R5: four web games (Breakwater Protocol = Benchmark A, Windforge extra, Signal Vault extra, Tideglass Foundry = revealed Benchmark C) plus Godot 4.8 Benchmark B in benches/windforge-godot. All 60 PG capabilities are consumed at runtime and generated GLB assets are loaded. Local hardware-GPU/structural evidence only.
