@@ -1,4 +1,4 @@
-# HANDOFF — APGGE 0.2.5 / R6 Audit & Remediation over AMBP R5
+# HANDOFF — APGGE 0.2.6 / R6 Audit & Remediation over AMBP R5
 
 ## Fresh-session start
 
@@ -11,7 +11,7 @@
 
 ## Current truth
 
-- Product version: **APGGE 0.2.5** (adds Benchmark B Godot 4.8 legacy-parity remake 40/40 WF cases + both art profiles, QA debug-mutator gating, named-listener/scene resource disposal and Breakwater collected-cell provenance).
+- Product version: **APGGE 0.2.6** (adds Benchmark B Godot 4.8 legacy-parity remake 40/40 WF cases + both art profiles, real-keyboard hazard-loss/retry/F5-F9 save journey, 207 honest digest-bound raw case records, QA debug-mutator gating, named-listener/scene resource disposal and Breakwater collected-cell provenance).
 - AMBP base contract: `2026.12.23-r5-apgge-ambp`; R6 audit overlay under
   `AMBP/r6/`. AMBP R5 tables are retained as historical contract; R6 findings
   record where R5 `PASS_LOCAL` / `CLOSED_LOCAL` claims were unsupported.

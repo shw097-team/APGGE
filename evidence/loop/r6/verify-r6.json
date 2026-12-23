@@ -3,8 +3,8 @@
   "kind": "APGGE_R6_VERIFIER_RESULT",
   "loop_revision": "APGGE-LOOP-R6-FULLSTACK-AUDIT-REMEDIATION",
   "verdict": "STRUCTURAL_PASS_ONLY",
-  "checks_total": 86,
-  "checks_passed": 86,
+  "checks_total": 93,
+  "checks_passed": 93,
   "errors": [],
   "checks": [
     {
@@ -116,6 +116,26 @@
       "name": "findings.open_explicit",
       "ok": true,
       "detail": "no disposition separation"
+    },
+    {
+      "name": "r6.raw_case_index.exists",
+      "ok": true,
+      "detail": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\raw\\INDEX.json"
+    },
+    {
+      "name": "r6.raw.count",
+      "ok": true,
+      "detail": "207/207"
+    },
+    {
+      "name": "r6.raw.files_and_digests",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "r6.raw.honest_statuses",
+      "ok": true,
+      "detail": "{'EXTERNAL_CUSTODY_OPEN': 3, 'EXTERNAL_GATE_OPEN': 28, 'LOCAL_PARTIAL': 3, 'LOCAL_STRUCTURAL_PASS': 173}"
     },
     {
       "name": "r6.pg.exists",
@@ -318,6 +338,21 @@
       "detail": "shortcut call found in R6 runner"
     },
     {
+      "name": "r6.benchmark_a_failure.exists",
+      "ok": true,
+      "detail": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r6\\benchmark-a-failure-retry-save.json"
+    },
+    {
+      "name": "r6.benchmark_a.failure_retry_save",
+      "ok": true,
+      "detail": "PASS_LOCAL"
+    },
+    {
+      "name": "r6.benchmark_a.production_no_mutators",
+      "ok": true,
+      "detail": "{'debugKeys': ['cellVisuals', 'position'], 'exposedMutators': [], 'loadIsStub': True}"
+    },
+    {
       "name": "r6.benchmark_b_legacy.exists",
       "ok": true,
       "detail": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r6\\benchmark-b-legacy.json"
@@ -380,7 +415,7 @@
     {
       "name": "r6.secret.history",
       "ok": true,
-      "detail": "{'deny_file_requested': True, 'deny_file_used': True, 'scanned': 654, 'skipped_too_large': 0, 'skipped_unreadable': 0, 'token_rules': ['aws_access_key', 'github_classic_pat', 'github_fine_grained_pat', 'google_api_key_like', 'jwt_like', 'openai_key_like', 'private_key_block', 'slack_token_like'], 'suffixes': ['.cfg', '.cjs', '.css', '.gitattributes', '.gitignore', '.html', '.js', '.json', '.md', '.mjs', '.ps1', '.py', '.toml', '.ts', '.tsv', '.tsx', '.txt', '.yaml', '.yml'], 'history_scan_performed': True, 'history_commits_scanned': 29}"
+      "detail": "{'deny_file_requested': True, 'deny_file_used': True, 'scanned': 657, 'skipped_too_large': 0, 'skipped_unreadable': 0, 'token_rules': ['aws_access_key', 'github_classic_pat', 'github_fine_grained_pat', 'google_api_key_like', 'jwt_like', 'openai_key_like', 'private_key_block', 'slack_token_like'], 'suffixes': ['.cfg', '.cjs', '.css', '.gitattributes', '.gitignore', '.html', '.js', '.json', '.md', '.mjs', '.ps1', '.py', '.toml', '.ts', '.tsv', '.tsx', '.txt', '.yaml', '.yml'], 'history_scan_performed': True, 'history_commits_scanned': 30}"
     },
     {
       "name": "r6.product_mutations.exists",

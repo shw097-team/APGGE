@@ -1,0 +1,26 @@
+{
+  "case_id": "AC-R5-F20",
+  "claim_boundary": "Local structural/executable evidence only (TEST_ENV_ONLY); not formal external acceptance.",
+  "evidence_refs": [
+    "evidence/loop/r6/verify-r6.json",
+    "evidence/loop/r6/verify-ambp-r5.json",
+    "AMBP/r6/SELF-CHECK-REPORT.md"
+  ],
+  "expected": "R5 closure R3-F20: Status projections are hard-coded without provenance; structured closure receipt evidence/loop/r5/closure/R3-F20.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict.",
+  "gate": "HG14",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "adversarial-remediation-closure",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "LOCAL_STRUCTURAL_PASS",
+  "record_sha256": "034f8232c30ca9e00eec69f14fdd467287c2e4b325eb2cfee91f556e06dfbcac",
+  "requirement_ids": [
+    "REQ-APGGE-037",
+    "REQ-APGGE-053",
+    "REQ-APGGE-054"
+  ],
+  "schema_version": 1,
+  "task_id": "WP02",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "AC-REQ-052",
+  "claim_boundary": "Local structural/executable evidence only (TEST_ENV_ONLY); not formal external acceptance.",
+  "evidence_refs": [
+    "evidence/loop/r6/verify-r6.json",
+    "evidence/loop/r6/verify-ambp-r5.json",
+    "AMBP/r6/SELF-CHECK-REPORT.md"
+  ],
+  "expected": "Every dependency, generated asset, tool and model SHALL have an explicit license/rights/attribution disposition and provenance bound to the current revision; SPDX/CycloneDX-compatible SBOM, local OSV/REUSE-equivalent audit and exact-set rights register SHALL pass locally with no unresolved/quarantined core item; external legal review is OPTIONAL_NONBLOCKING and local checks SHALL not be called legal certification.",
+  "gate": "HG06",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "rights",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "LOCAL_STRUCTURAL_PASS",
+  "record_sha256": "8681d4bdad55154314f4ff5f020210d8f0e05c996880c4ce6686a69a0411a26b",
+  "requirement_ids": [
+    "REQ-APGGE-052"
+  ],
+  "schema_version": 1,
+  "task_id": "WP00",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

@@ -110,6 +110,35 @@ def verify(run_dir: Path) -> Audit:
         a.check("findings.count", len(rows) >= 24, str(len(rows)))
         a.check("findings.fields", all(r.get("id") and r.get("severity") and r.get("evidence") and r.get("disposition") for r in rows), "empty finding field")
         a.check("findings.open_explicit", any(r.get("disposition") == "OPEN_EXTERNAL" for r in rows) and any(r.get("disposition") == "FIXED_LOCAL" for r in rows), "no disposition separation")
+    # Honest 207-case raw records (external/partial statuses not blanketed PASS).
+    ridx = load(a, root / "raw/INDEX.json", "r6.raw_case_index")
+    if isinstance(ridx, dict):
+        rc = ridx.get("cases") or []
+        a.check("r6.raw.count", ridx.get("case_count") == 207 and len(rc) == 207 and len({c.get("case_id") for c in rc}) == 207, f"{ridx.get('case_count')}/{len(rc)}")
+        raw_errors = []
+        for entry in rc:
+            p = root / str(entry.get("raw_path", ""))
+            if not p.is_file():
+                raw_errors.append(f"missing:{entry.get('case_id')}")
+                continue
+            try:
+                obj = json.loads(p.read_text(encoding="utf-8"))
+            except Exception:
+                raw_errors.append(f"parse:{entry.get('case_id')}")
+                continue
+            stored = obj.pop("record_sha256", None)
+            recomputed = hashlib.sha256(json.dumps(obj, ensure_ascii=False, indent=2, sort_keys=True).encode("utf-8")).hexdigest()
+            if obj.get("case_id") != entry.get("case_id") or obj.get("r6_status") != entry.get("r6_status"):
+                raw_errors.append(f"identity:{entry.get('case_id')}")
+            if stored != recomputed:
+                raw_errors.append(f"digest:{entry.get('case_id')}")
+            if obj.get("r6_status") not in {"LOCAL_STRUCTURAL_PASS", "LOCAL_PARTIAL", "EXTERNAL_GATE_OPEN", "EXTERNAL_CUSTODY_OPEN"}:
+                raw_errors.append(f"status:{entry.get('case_id')}")
+            if not obj.get("evidence_refs") or any(not (root / ref).is_file() for ref in obj.get("evidence_refs") or []):
+                raw_errors.append(f"refs:{entry.get('case_id')}")
+        a.check("r6.raw.files_and_digests", not raw_errors, str(raw_errors[:5]))
+        counts = ridx.get("status_counts") or {}
+        a.check("r6.raw.honest_statuses", counts.get("EXTERNAL_GATE_OPEN", 0) > 0 and counts.get("EXTERNAL_CUSTODY_OPEN", 0) > 0 and counts.get("LOCAL_PARTIAL", 0) > 0 and sum(int(v) for v in counts.values()) == 207, str(counts))
     # PG runtime evidence.
     pg = load(a, r6 / "pg-consumption.json", "r6.pg")
     if isinstance(pg, dict):
@@ -170,6 +199,11 @@ def verify(run_dir: Path) -> Audit:
         a.check("r6.benchmark_a.trace", int(ba.get("key_events") or 0) >= 100 and len(ba.get("waypoints") or []) >= 10 and len(ba.get("events") or []) >= 6, f"keys={ba.get('key_events')} wp={len(ba.get('waypoints') or [])}")
     journey = (root / "scripts/run_r6_journey.mjs").read_text(encoding="utf-8", errors="ignore") if (root / "scripts/run_r6_journey.mjs").is_file() else ""
     a.check("r6.benchmark_a.script_no_shortcut", "debug.teleport" not in journey and "page.click" not in journey and "__APGGE__.restart()" not in journey, "shortcut call found in R6 runner")
+    bf = load(a, r6 / "benchmark-a-failure-retry-save.json", "r6.benchmark_a_failure")
+    if isinstance(bf, dict):
+        surf = bf.get("production_surface") or {}
+        a.check("r6.benchmark_a.failure_retry_save", bf.get("status") == "PASS_LOCAL" and (bf.get("hazard_exposure") or {}).get("status") == "lost" and (bf.get("retry_state") or {}).get("status") == "playing" and (bf.get("retry_state") or {}).get("stability") == 100 and (bf.get("after_load") or {}).get("cells") == 1, str(bf.get("status")))
+        a.check("r6.benchmark_a.production_no_mutators", surf.get("exposedMutators") == [] and surf.get("loadIsStub") is True, str(surf))
     # Benchmark B/C honest audits.
     bb = load(a, r6 / "benchmark-b-legacy.json", "r6.benchmark_b_legacy")
     if isinstance(bb, dict):

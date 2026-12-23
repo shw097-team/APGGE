@@ -1,0 +1,25 @@
+{
+  "case_id": "AC-R3-F28",
+  "claim_boundary": "Local structural/executable evidence only (TEST_ENV_ONLY); not formal external acceptance.",
+  "evidence_refs": [
+    "evidence/loop/r6/verify-r6.json",
+    "evidence/loop/r6/verify-ambp-r5.json",
+    "AMBP/r6/SELF-CHECK-REPORT.md"
+  ],
+  "expected": "Current vs historical controls are unambiguous, stale numeric claims fail lint, package/manifest exact-set is synchronized and bundle-size budget is tracked.",
+  "gate": "HG12",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "adversarial-remediation",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "LOCAL_STRUCTURAL_PASS",
+  "record_sha256": "58f8c86c0a17b92413e37b8f9885839c9400dd7ba53cd4272af060d789a5301d",
+  "requirement_ids": [
+    "REQ-APGGE-036",
+    "REQ-APGGE-037"
+  ],
+  "schema_version": 1,
+  "task_id": "WP21",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

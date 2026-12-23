@@ -1,5 +1,5 @@
 
-> apgge@0.2.5 build
+> apgge@0.2.6 build
 > tsc --noEmit && vite build
 
 vite v8.4.5 building client environment for production...
@@ -18,7 +18,7 @@ dist/assets/input-7RGIIwuX.js            1.42 kB │ gzip:   0.66 kB │ map:   
 dist/assets/geometry-MN3kRgDo.js         5.73 kB │ gzip:   2.40 kB │ map:    24.96 kB
 dist/assets/sealedHoldout-ZAmZppGN.js   10.80 kB │ gzip:   4.52 kB │ map:    39.06 kB
 dist/assets/windforge-DVUko5b8.js       15.79 kB │ gzip:   6.66 kB │ map:    63.23 kB
-dist/assets/breakwater-BBFFQawI.js      16.59 kB │ gzip:   6.90 kB │ map:    64.21 kB
+dist/assets/breakwater-B_b55Qq2.js      16.82 kB │ gzip:   6.93 kB │ map:    65.08 kB
 dist/assets/holdout-zn6-fQtD.js         17.74 kB │ gzip:   7.37 kB │ map:    69.73 kB
 dist/assets/menu-DJZrDK46.js            27.81 kB │ gzip:  11.35 kB │ map:   111.78 kB
 dist/assets/hud-bqx-1kb8.js            802.90 kB │ gzip: 215.99 kB │ map: 3,777.76 kB
@@ -28,6 +28,6 @@ dist/assets/hud-bqx-1kb8.js            802.90 kB │ gzip: 215.99 kB │ map: 3,
 - Using dynamic import() to code-split the application
 - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
-✓ built in 279ms
+✓ built in 276ms
 
 EXIT_CODE=0

@@ -1,0 +1,25 @@
+{
+  "case_id": "AC-REQ-047",
+  "claim_boundary": "Benchmark A real-keyboard success/failure/retry/save evidence exists locally; 600-1200s full content remains open.",
+  "evidence_refs": [
+    "evidence/loop/r6/benchmark-a.json",
+    "evidence/loop/r6/benchmark-a-failure-retry-save.json",
+    "AMBP/r6/FINDINGS.tsv",
+    "evidence/loop/r6/verify-r6.json"
+  ],
+  "expected": "Benchmark A SHALL be the complete original Breakwater Protocol industrial exploration game with frozen full journey, progression, win/lose/retry/replay, documented controls, HUD/audio/motion feedback and visual gates, exercised through real input without teleport or direct-state shortcuts; a partial prototype SHALL not substitute.",
+  "gate": "HG02",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "functional+visual",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "LOCAL_PARTIAL",
+  "record_sha256": "702bad3f03887d3cf2b08da532c1fd5cd6f7ec0029ff9ef940758daf22e7a513",
+  "requirement_ids": [
+    "REQ-APGGE-047"
+  ],
+  "schema_version": 1,
+  "task_id": "WP09",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

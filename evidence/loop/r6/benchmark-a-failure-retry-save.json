@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "kind": "APGGE_R6_BENCHMARK_A_FAILURE_RETRY_SAVE",
+  "loop_revision": "APGGE-LOOP-R6-FULLSTACK-AUDIT-REMEDIATION",
+  "status": "PASS_LOCAL",
+  "started_at": "2026-12-23T14:09:14.686Z",
+  "waypoints": [
+    {
+      "label": "hazard-east-lane",
+      "target": [
+        10,
+        10.5
+      ],
+      "reached": [
+        9.43,
+        10.84
+      ],
+      "tolerance": 0.7,
+      "taps": 30,
+      "seconds": 2.43
+    },
+    {
+      "label": "hazard-entry",
+      "target": [
+        10,
+        9.2
+      ],
+      "reached": [
+        9.79,
+        9.31
+      ],
+      "tolerance": 0.5,
+      "taps": 5,
+      "seconds": 0.4
+    },
+    {
+      "label": "center-lane-z6",
+      "target": [
+        0,
+        6
+      ],
+      "reached": [
+        0,
+        6.43
+      ],
+      "tolerance": 0.5,
+      "taps": 18,
+      "seconds": 1.42
+    },
+    {
+      "label": "cell-left",
+      "target": [
+        -12,
+        6
+      ],
+      "reached": [
+        -11.43,
+        6.43
+      ],
+      "tolerance": 0.85,
+      "taps": 31,
+      "seconds": 2.96
+    }
+  ],
+  "events": [],
+  "errors": [],
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_HARDWARE_GPU",
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "production_surface": {
+    "debugKeys": [
+      "cellVisuals",
+      "position"
+    ],
+    "exposedMutators": [],
+    "loadIsStub": true
+  },
+  "hazard_exposure": {
+    "status": "lost",
+    "stability": 0,
+    "seconds": 8.07
+  },
+  "retry_state": {
+    "status": "playing",
+    "stability": 100,
+    "cells": 0,
+    "breakers": [
+      false,
+      false,
+      false
+    ]
+  },
+  "after_collect": {
+    "status": "playing",
+    "cells": 1,
+    "cellActive": [
+      true,
+      false,
+      false
+    ]
+  },
+  "after_reset": {
+    "status": "playing",
+    "cells": 0
+  },
+  "after_load": {
+    "status": "playing",
+    "cells": 1,
+    "collectedCells": [
+      true,
+      false,
+      false
+    ]
+  },
+  "key_events": 89,
+  "console_errors": [],
+  "page_errors": [],
+  "finished_at": "2026-12-23T14:09:40.044Z"
+}

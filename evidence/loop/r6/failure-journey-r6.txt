@@ -1,0 +1,36 @@
+{
+  "status": "PASS_LOCAL",
+  "key_events": 89,
+  "hazard": {
+    "status": "lost",
+    "stability": 0,
+    "seconds": 8.07
+  },
+  "retry": {
+    "status": "playing",
+    "stability": 100,
+    "cells": 0,
+    "breakers": [
+      false,
+      false,
+      false
+    ]
+  },
+  "after_load": {
+    "status": "playing",
+    "cells": 1,
+    "collectedCells": [
+      true,
+      false,
+      false
+    ]
+  },
+  "production_surface": {
+    "debugKeys": [
+      "cellVisuals",
+      "position"
+    ],
+    "exposedMutators": [],
+    "loadIsStub": true
+  }
+}

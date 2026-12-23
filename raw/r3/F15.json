@@ -1,0 +1,24 @@
+{
+  "case_id": "AC-R3-F15",
+  "claim_boundary": "Local structural/executable evidence only (TEST_ENV_ONLY); not formal external acceptance.",
+  "evidence_refs": [
+    "evidence/loop/r6/verify-r6.json",
+    "evidence/loop/r6/verify-ambp-r5.json",
+    "AMBP/r6/SELF-CHECK-REPORT.md"
+  ],
+  "expected": "Runtime HUD/menu/docs never mislabel prototypes as Benchmark B/C or formal acceptance; claims lint rejects runtime UI contradictions.",
+  "gate": "HG01",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "adversarial-remediation",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "LOCAL_STRUCTURAL_PASS",
+  "record_sha256": "7e128432cd5c769178b61dd3ea41d12a605fa536729c7667ea2d1c4bb0252ec4",
+  "requirement_ids": [
+    "REQ-APGGE-038"
+  ],
+  "schema_version": 1,
+  "task_id": "WP01",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

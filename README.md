@@ -1,6 +1,6 @@
 # APGGE — Agentic Procedural Graphics Game Engine
 
-**Current product:** APGGE **0.2.5** — R6 full-stack audit and remediation hardening (Benchmark B legacy parity + QA gating + lifecycle hardening)
+**Current product:** APGGE **0.2.6** — R6 full-stack audit and remediation hardening (Benchmark B legacy parity + failure/retry/save journey + honest raw cases + QA/lifecycle/provenance)
 **AMBP base contract:** `2026.12.23-r5-apgge-ambp` (R6 audit overlay under `AMBP/r6/`)
 **Control plane:** AES `0.11.0` / AMBP `2026.12.22-r12`; CKRS `0.6.0` explicit readback
 **Claim ceiling:** local `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; `formal_qualification=false`, `host_authenticity_verified=false`, `can_accept_mission=false`
@@ -58,6 +58,9 @@ generated GLB assets and real hardware-GPU capture support.
 - **Breakwater provenance:** state tracks `collectedCells` + indexed
   `cell-collected:<i>` events; v2 save wrapper validates exact `cellActive`,
   rejecting same-count cell swaps.
+- **Honest raw case records:** `raw/INDEX.json` + 207 digest-bound per-case
+  records generated from `cases.tsv`; external/partial obligations remain
+  `EXTERNAL_GATE_OPEN` / `EXTERNAL_CUSTODY_OPEN` / `LOCAL_PARTIAL`.
 
 ## Current test / evidence status
 
@@ -138,12 +141,14 @@ node scripts\run_r6_journey.mjs
 | `evidence/loop/r6/visual-oracle.json` | 74-check raw-PNG recomputed local self-check |
 | `evidence/loop/r6/candidate-captures/` | candidate captures, explicitly not acceptance golden |
 | `evidence/loop/r6/benchmark-a.json` | instrumented real-keyboard Breakwater journey |
+| `evidence/loop/r6/benchmark-a-failure-retry-save.json` | production hazard-loss → KeyR retry → F5/F9 save/load + zero exposed mutators |
 | `evidence/loop/r6/benchmark-b-legacy.json` | R6 Godot 4.8 legacy parity: 40/40 WF cases + both art profiles |
 | `evidence/loop/r6/benchmark-b-audit.json` | historical R5 legacy-gap audit (superseded by R6 legacy parity) |
 | `evidence/loop/r6/benchmark-c-audit.json` | honest local-simulated custody audit (`sealed=false`) |
 | `evidence/loop/r6/secret-scan-history.json` | secret scan with git history coverage |
 | `evidence/loop/r6/product-mutations.json` | 8/8 rejected product mutations |
 | `evidence/loop/r6/verify-r6.json` | R6 fail-closed verifier result |
+| `raw/INDEX.json` | 207 honest per-case records with digests and explicit external/partial statuses |
 
 Historical R5 evidence remains under `evidence/loop/r5/` and archived R1-R4 AMBP
 data under `AMBP/r1`...`r4`; do not rewrite historical tags/releases

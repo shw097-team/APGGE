@@ -1,0 +1,24 @@
+{
+  "case_id": "AC-REQ-039",
+  "claim_boundary": "Local structural/executable evidence only (TEST_ENV_ONLY); not formal external acceptance.",
+  "evidence_refs": [
+    "evidence/loop/r6/verify-r6.json",
+    "evidence/loop/r6/verify-ambp-r5.json",
+    "AMBP/r6/SELF-CHECK-REPORT.md"
+  ],
+  "expected": "Every game state deserializer MUST enforce complete semantic invariants and reject invalid payloads with load=false without mutating state or visuals; documented controls, focus/blur, HUD mute/aria/toast/restart and replay MUST be tested; deterministic replay MUST use fixed-step simulation and unified seeded streams.",
+  "gate": "HG02",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "functional",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "LOCAL_STRUCTURAL_PASS",
+  "record_sha256": "22cdedbd24c77b5e9e2f81af5055c6c34f326215af407387f679dd1d19fdf3aa",
+  "requirement_ids": [
+    "REQ-APGGE-039"
+  ],
+  "schema_version": 1,
+  "task_id": "WP04",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "AC-REQ-020",
+  "claim_boundary": "Local structural/executable evidence only (TEST_ENV_ONLY); not formal external acceptance.",
+  "evidence_refs": [
+    "evidence/loop/r6/verify-r6.json",
+    "evidence/loop/r6/verify-ambp-r5.json",
+    "AMBP/r6/SELF-CHECK-REPORT.md"
+  ],
+  "expected": "Save/load/schema compatibility and required legacy active behavior are regression-tested; added and removed requirements use exact updated suites and an immutable oracle.",
+  "gate": "HG03",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "structural",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "LOCAL_STRUCTURAL_PASS",
+  "record_sha256": "53a4e4f28ff8349470db36397cef2d34178f8b6152071a8055b8d76cface0316",
+  "requirement_ids": [
+    "REQ-APGGE-020"
+  ],
+  "schema_version": 1,
+  "task_id": "WP09",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

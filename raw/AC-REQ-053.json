@@ -1,0 +1,24 @@
+{
+  "case_id": "AC-REQ-053",
+  "claim_boundary": "Local structural/executable evidence only (TEST_ENV_ONLY); not formal external acceptance.",
+  "evidence_refs": [
+    "evidence/loop/r6/verify-r6.json",
+    "evidence/loop/r6/verify-ambp-r5.json",
+    "AMBP/r6/SELF-CHECK-REPORT.md"
+  ],
+  "expected": "CI and evidence SHALL fail closed: pinned least-privilege workflow, same-SHA and merge_group coverage, committed LF/CRLF-normalized manifest verification, aggregate no-skip/no-cancel/no-neutral, isolated concurrent mutation suites, claims/rights/secret negative fixtures, and receipts binding revision, producer, run id, command, input/output SHA-256 and status; stale, forged or R2/R4-only receipts SHALL not close R5.",
+  "gate": "HG14",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "ci+governance",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "LOCAL_STRUCTURAL_PASS",
+  "record_sha256": "32608ff3247121973692813b645be3d24ab9394da927999331365924c32ac1a0",
+  "requirement_ids": [
+    "REQ-APGGE-053"
+  ],
+  "schema_version": 1,
+  "task_id": "WP02",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

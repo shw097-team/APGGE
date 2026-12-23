@@ -1,0 +1,24 @@
+{
+  "case_id": "AC-R3-F27",
+  "claim_boundary": "Local structural/executable evidence only (TEST_ENV_ONLY); not formal external acceptance.",
+  "evidence_refs": [
+    "evidence/loop/r6/verify-r6.json",
+    "evidence/loop/r6/verify-ambp-r5.json",
+    "AMBP/r6/SELF-CHECK-REPORT.md"
+  ],
+  "expected": "Secret scan fails closed on missing deny-file, covers .env/extensionless/history/high-signal secrets, records coverage and rejects fake-secret fixtures; deeper adapter/UI tests exist.",
+  "gate": "HG12",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "adversarial-remediation",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "LOCAL_STRUCTURAL_PASS",
+  "record_sha256": "4d9f49cba63ed84a21e1341eb0b7c97748d7d7340dfc48d1ebd56ecbe8be8688",
+  "requirement_ids": [
+    "REQ-APGGE-041"
+  ],
+  "schema_version": 1,
+  "task_id": "WP12",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

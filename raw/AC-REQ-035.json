@@ -1,0 +1,24 @@
+{
+  "case_id": "AC-REQ-035",
+  "claim_boundary": "Local structural/executable evidence only (TEST_ENV_ONLY); not formal external acceptance.",
+  "evidence_refs": [
+    "evidence/loop/r6/verify-r6.json",
+    "evidence/loop/r6/verify-ambp-r5.json",
+    "AMBP/r6/SELF-CHECK-REPORT.md"
+  ],
+  "expected": "Delivery pack contains playable build, complete source, recipes, provenance, GDD/art direction, controls/user guide, quality evidence, reproduction instructions and LKG.",
+  "gate": "HG02",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "structural",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "LOCAL_STRUCTURAL_PASS",
+  "record_sha256": "efff78e54b794f84044cf51cc714ad7d861d9f9bff7918d4f0dc28cbfdc15ff5",
+  "requirement_ids": [
+    "REQ-APGGE-035"
+  ],
+  "schema_version": 1,
+  "task_id": "WP17",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

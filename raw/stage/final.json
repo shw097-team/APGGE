@@ -1,0 +1,26 @@
+{
+  "case_id": "AC-STAGE-FINAL",
+  "claim_boundary": "Authentic AES FSAR/trusted-runner/same-digest Mission Gate is external and not claimed locally.",
+  "evidence_refs": [
+    "AMBP/r6/EXTERNAL-GATES.md",
+    "AMBP/r6/FINDINGS.tsv",
+    "evidence/loop/r6/verify-r6.json"
+  ],
+  "expected": "All mandatory WPs, PG dispositions, A/B/C benchmarks and HG01-HG15 exact cases pass; final full-scope acceptance is not satisfied by any earlier stage.",
+  "gate": "HG15",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "stage-convergence",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "EXTERNAL_GATE_OPEN",
+  "record_sha256": "0ae00e64b31a5f53a60b37d32e6003df5e2b734e8038ae112d02d4c97d210b23",
+  "requirement_ids": [
+    "REQ-APGGE-042",
+    "REQ-APGGE-034",
+    "REQ-APGGE-024"
+  ],
+  "schema_version": 1,
+  "task_id": "WP22",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

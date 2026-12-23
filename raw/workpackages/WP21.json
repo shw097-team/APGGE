@@ -1,0 +1,24 @@
+{
+  "case_id": "AC-WP21",
+  "claim_boundary": "Authentic AES FSAR/trusted-runner/same-digest Mission Gate is external and not claimed locally.",
+  "evidence_refs": [
+    "AMBP/r6/EXTERNAL-GATES.md",
+    "AMBP/r6/FINDINGS.tsv",
+    "evidence/loop/r6/verify-r6.json"
+  ],
+  "expected": "WP21 exit gate passes with exact raw evidence, no stale or self-signed receipt.",
+  "gate": "HG14",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "multi-oracle",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "EXTERNAL_GATE_OPEN",
+  "record_sha256": "fc3e937adbc8bf9ba008e5c489cf2ea1921b09826277a2554834446aa7971434",
+  "requirement_ids": [
+    "REQ-APGGE-024"
+  ],
+  "schema_version": 1,
+  "task_id": "WP21",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

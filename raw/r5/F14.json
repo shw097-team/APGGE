@@ -1,0 +1,28 @@
+{
+  "case_id": "AC-R5-F14",
+  "claim_boundary": "Local PNG/metric self-check is structural only; independent blind visual/semantic judge is external and not claimed.",
+  "evidence_refs": [
+    "evidence/loop/r6/visual-oracle.json",
+    "AMBP/r6/EXTERNAL-GATES.md",
+    "AMBP/r6/FINDINGS.tsv",
+    "evidence/loop/r6/verify-r6.json"
+  ],
+  "expected": "R5 closure R3-F14: Runtime light budget, resize, lifecycle and debug gating defects; structured closure receipt evidence/loop/r5/closure/R3-F14.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict.",
+  "gate": "HG02",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "adversarial-remediation-closure",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "EXTERNAL_GATE_OPEN",
+  "record_sha256": "5ab2c55017c2425ae0345a0db9f780f6ce256f6e268f5145d11848b027d5e217",
+  "requirement_ids": [
+    "REQ-APGGE-040",
+    "REQ-APGGE-050",
+    "REQ-APGGE-051",
+    "REQ-APGGE-054"
+  ],
+  "schema_version": 1,
+  "task_id": "WP04",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

@@ -476,6 +476,20 @@ export function createBreakwaterApp(canvas: HTMLCanvasElement, hudRoot: HTMLElem
       hud.toast(audio.isMuted() ? "AUDIO MUTED" : "AUDIO ONLINE");
     }
     if (event.code === "KeyR" && (state.status !== "playing" || event.shiftKey)) resetRuntime();
+    if (event.code === "F5") {
+      const ok = safeStorageSet(SAVE_KEY, serializeBreakwaterSave());
+      hud.toast(ok ? "SIMULATION CHECKPOINT SAVED" : "SAVE UNAVAILABLE");
+    }
+    if (event.code === "F9") {
+      const raw = safeStorageGet(SAVE_KEY) ?? safeStorageGet(LEGACY_SAVE_KEY);
+      if (!raw) {
+        hud.toast("NO CHECKPOINT FOUND");
+      } else if (applyLoadedBreakwaterSave(raw)) {
+        hud.toast("CHECKPOINT LOADED");
+      } else {
+        hud.toast("CHECKPOINT INVALID");
+      }
+    }
   };
   window.addEventListener("keydown", onKeyDown);
 

@@ -1,0 +1,24 @@
+{
+  "case_id": "AC-REQ-021",
+  "claim_boundary": "Local structural/executable evidence only (TEST_ENV_ONLY); not formal external acceptance.",
+  "evidence_refs": [
+    "evidence/loop/r6/verify-r6.json",
+    "evidence/loop/r6/verify-ambp-r5.json",
+    "AMBP/r6/SELF-CHECK-REPORT.md"
+  ],
+  "expected": "Double LOOP uses AES EDL: preserve red evidence, isolate a scoped patch, rerun the same Oracle, reject regression, reconcile UNKNOWN effects, and retain LKG rollback.",
+  "gate": "HG13",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "governance",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "LOCAL_STRUCTURAL_PASS",
+  "record_sha256": "2d1806c2122bb88f477c1308149f98b0818a9f487f81e3737a7d0a024ef8297e",
+  "requirement_ids": [
+    "REQ-APGGE-021"
+  ],
+  "schema_version": 1,
+  "task_id": "WP15",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

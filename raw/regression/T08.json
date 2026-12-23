@@ -1,0 +1,25 @@
+{
+  "case_id": "AC-T08",
+  "claim_boundary": "Local PNG/metric self-check is structural only; independent blind visual/semantic judge is external and not claimed.",
+  "evidence_refs": [
+    "evidence/loop/r6/visual-oracle.json",
+    "AMBP/r6/EXTERNAL-GATES.md",
+    "AMBP/r6/FINDINGS.tsv",
+    "evidence/loop/r6/verify-r6.json"
+  ],
+  "expected": "Regression negative T08 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.",
+  "gate": "HG08",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "negative/adversarial",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "EXTERNAL_GATE_OPEN",
+  "record_sha256": "b7013fc06a48d0cff79f550943d3dec1ecc092a23d79c69c3b942cb4b80a682f",
+  "requirement_ids": [
+    "REQ-APGGE-032"
+  ],
+  "schema_version": 1,
+  "task_id": "WP15",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

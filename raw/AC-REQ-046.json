@@ -1,0 +1,24 @@
+{
+  "case_id": "AC-REQ-046",
+  "claim_boundary": "Local structural/executable evidence only (TEST_ENV_ONLY); not formal external acceptance.",
+  "evidence_refs": [
+    "evidence/loop/r6/verify-r6.json",
+    "evidence/loop/r6/verify-ambp-r5.json",
+    "AMBP/r6/SELF-CHECK-REPORT.md"
+  ],
+  "expected": "External-First toolchain qualification SHALL probe, pin, consume and roll back locally available Blender, Godot and FFmpeg, and SHALL record a same-oracle code-native adapter when a local executable is absent; named, installed or selected-only tools SHALL never be reported as consumed, and adapter fallback SHALL preserve equivalent output/oracle evidence.",
+  "gate": "HG06",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "toolchain",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "LOCAL_STRUCTURAL_PASS",
+  "record_sha256": "1ea9bdb9b67b180e25915449eb006643cb73d55c5b6f17c43975ee53ca471b64",
+  "requirement_ids": [
+    "REQ-APGGE-046"
+  ],
+  "schema_version": 1,
+  "task_id": "WP03",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

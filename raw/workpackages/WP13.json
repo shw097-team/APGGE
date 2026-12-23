@@ -1,0 +1,25 @@
+{
+  "case_id": "AC-WP13",
+  "claim_boundary": "Local PNG/metric self-check is structural only; independent blind visual/semantic judge is external and not claimed.",
+  "evidence_refs": [
+    "evidence/loop/r6/visual-oracle.json",
+    "AMBP/r6/EXTERNAL-GATES.md",
+    "AMBP/r6/FINDINGS.tsv",
+    "evidence/loop/r6/verify-r6.json"
+  ],
+  "expected": "WP13 exit gate passes with exact raw evidence, no stale or self-signed receipt.",
+  "gate": "HG14",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "multi-oracle",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "EXTERNAL_GATE_OPEN",
+  "record_sha256": "bd7a49ae6e4184ed49aab0c55b5f128c09fb2c2e8fff6173404ef7e13f4b5332",
+  "requirement_ids": [
+    "REQ-APGGE-014"
+  ],
+  "schema_version": 1,
+  "task_id": "WP13",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

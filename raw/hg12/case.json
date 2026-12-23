@@ -1,0 +1,24 @@
+{
+  "case_id": "AC-HG-12",
+  "claim_boundary": "Local structural/executable evidence only (TEST_ENV_ONLY); not formal external acceptance.",
+  "evidence_refs": [
+    "evidence/loop/r6/verify-r6.json",
+    "evidence/loop/r6/verify-ambp-r5.json",
+    "AMBP/r6/SELF-CHECK-REPORT.md"
+  ],
+  "expected": "HG12 Target GPU performance passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.",
+  "gate": "HG12",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "multi-oracle",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "LOCAL_STRUCTURAL_PASS",
+  "record_sha256": "36a1ff9b6cb8251c0aae3dd5223287dd648b336dba1fb2ee0044f719e6ccb028",
+  "requirement_ids": [
+    "REQ-APGGE-015"
+  ],
+  "schema_version": 1,
+  "task_id": "WP15",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

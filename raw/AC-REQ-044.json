@@ -1,0 +1,24 @@
+{
+  "case_id": "AC-REQ-044",
+  "claim_boundary": "Local structural/executable evidence only (TEST_ENV_ONLY); not formal external acceptance.",
+  "evidence_refs": [
+    "evidence/loop/r6/verify-r6.json",
+    "evidence/loop/r6/verify-ambp-r5.json",
+    "AMBP/r6/SELF-CHECK-REPORT.md"
+  ],
+  "expected": "All 60 PG capability IDs SHALL be required and consumed at runtime: every PG01..PG60 SHALL have a deterministic recipe implementation, an actual game geometry/material/lighting/animation/audio/UX consumer call and per-ID trace evidence; catalog-only, test-only, preview-only or vacuous collection SHALL fail.",
+  "gate": "HG05",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "structural+visual",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "LOCAL_STRUCTURAL_PASS",
+  "record_sha256": "e57af32f032596c3b730b353b5203105ef6f9f8bf71c746125b530490880ebc5",
+  "requirement_ids": [
+    "REQ-APGGE-044"
+  ],
+  "schema_version": 1,
+  "task_id": "WP05",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

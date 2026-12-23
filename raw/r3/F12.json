@@ -1,0 +1,24 @@
+{
+  "case_id": "AC-R3-F12",
+  "claim_boundary": "Local structural/executable evidence only (TEST_ENV_ONLY); not formal external acceptance.",
+  "evidence_refs": [
+    "evidence/loop/r6/verify-r6.json",
+    "evidence/loop/r6/verify-ambp-r5.json",
+    "AMBP/r6/SELF-CHECK-REPORT.md"
+  ],
+  "expected": "Acceptance uses an unassisted real-input journey with trace/video, full documented control matrix and zero debug teleport or direct-state shortcuts.",
+  "gate": "HG02",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "adversarial-remediation",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "LOCAL_STRUCTURAL_PASS",
+  "record_sha256": "c8dba2588ea71d0c2f975c8832bf50f3d87e51a0977587c5d1fd015b95c6bfb0",
+  "requirement_ids": [
+    "REQ-APGGE-018"
+  ],
+  "schema_version": 1,
+  "task_id": "WP12",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

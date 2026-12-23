@@ -1,0 +1,26 @@
+{
+  "case_id": "AC-R5-F27",
+  "claim_boundary": "Local structural/executable evidence only (TEST_ENV_ONLY); not formal external acceptance.",
+  "evidence_refs": [
+    "evidence/loop/r6/verify-r6.json",
+    "evidence/loop/r6/verify-ambp-r5.json",
+    "AMBP/r6/SELF-CHECK-REPORT.md"
+  ],
+  "expected": "R5 closure R3-F27: Secret scanner and test depth insufficient; structured closure receipt evidence/loop/r5/closure/R3-F27.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict.",
+  "gate": "HG12",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "adversarial-remediation-closure",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "LOCAL_STRUCTURAL_PASS",
+  "record_sha256": "ec00d0bb08dbc9d3e3cba17f143fa1fbfcc1586f201d787869900b1cda7b9a4a",
+  "requirement_ids": [
+    "REQ-APGGE-041",
+    "REQ-APGGE-053",
+    "REQ-APGGE-054"
+  ],
+  "schema_version": 1,
+  "task_id": "WP12",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

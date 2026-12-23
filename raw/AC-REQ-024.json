@@ -1,0 +1,24 @@
+{
+  "case_id": "AC-REQ-024",
+  "claim_boundary": "Authentic AES FSAR/trusted-runner/same-digest Mission Gate is external and not claimed locally.",
+  "evidence_refs": [
+    "AMBP/r6/EXTERNAL-GATES.md",
+    "AMBP/r6/FINDINGS.tsv",
+    "evidence/loop/r6/verify-r6.json"
+  ],
+  "expected": "Formal delivery requires authentic AES full-scope FSAR/trusted-runner registration, same-digest acceptance binding, Mission Gate receipt and tested LKG/rollback.",
+  "gate": "HG14",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "governance",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "EXTERNAL_GATE_OPEN",
+  "record_sha256": "7e4fd84a976115895c21b9fe7c00ec13ccc5d82d8d20e024ea3d8a1414e5bcc0",
+  "requirement_ids": [
+    "REQ-APGGE-024"
+  ],
+  "schema_version": 1,
+  "task_id": "WP21",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

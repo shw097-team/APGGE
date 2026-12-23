@@ -1,0 +1,24 @@
+{
+  "case_id": "AC-REQ-051",
+  "claim_boundary": "Local structural/executable evidence only (TEST_ENV_ONLY); not formal external acceptance.",
+  "evidence_refs": [
+    "evidence/loop/r6/verify-r6.json",
+    "evidence/loop/r6/verify-ambp-r5.json",
+    "AMBP/r6/SELF-CHECK-REPORT.md"
+  ],
+  "expected": "Performance acceptance SHALL use the local target profile NVIDIA GeForce GTX 1080 with ANGLE/D3D11 WebGL2 in real Chrome/Chromium and SHALL record cold/hot load, memory, p50/p95/p99 frame times, stability and zero crash against frozen budgets; SwiftShader or another software renderer SHALL fail HG12.",
+  "gate": "HG12",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "performance",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "LOCAL_STRUCTURAL_PASS",
+  "record_sha256": "4579ce53dfd3f0ad16d19863e99fa7ba1b8851c3f64f234ce1e2ff1d2baeb389",
+  "requirement_ids": [
+    "REQ-APGGE-051"
+  ],
+  "schema_version": 1,
+  "task_id": "WP04",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

@@ -1,0 +1,26 @@
+{
+  "case_id": "AC-R3-F10",
+  "claim_boundary": "Local structural/executable evidence only (TEST_ENV_ONLY); not formal external acceptance.",
+  "evidence_refs": [
+    "evidence/loop/r6/verify-r6.json",
+    "evidence/loop/r6/verify-ambp-r5.json",
+    "AMBP/r6/SELF-CHECK-REPORT.md"
+  ],
+  "expected": "Recipe/provider pipeline produces validated GLB/material bundles with UV/PBR/LOD/rig/animation/collision provenance and actual runtime consumption.",
+  "gate": "HG05",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "adversarial-remediation",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "LOCAL_STRUCTURAL_PASS",
+  "record_sha256": "d952d23c0ac273682d535a9ab6f830064b094522c8fc4183e938de442201506e",
+  "requirement_ids": [
+    "REQ-APGGE-010",
+    "REQ-APGGE-011",
+    "REQ-APGGE-013"
+  ],
+  "schema_version": 1,
+  "task_id": "WP05",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}

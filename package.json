@@ -1,9 +1,9 @@
 {
   "name": "apgge",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "private": true,
   "type": "module",
-  "description": "APGGE — Agentic Procedural Graphics Game Engine (v0.2.5 R6 hardening with Benchmark B Godot legacy-parity remake, QA debug gating, lifecycle disposal and Breakwater provenance; local structural claims only)",
+  "description": "APGGE — Agentic Procedural Graphics Game Engine (v0.2.6 R6 hardening with Benchmark B legacy parity, real-keyboard failure/retry/save journey, honest 207 raw case records, QA gating and lifecycle/provenance fixes; local structural claims only)",
   "engines": {
     "node": ">=22.12.0"
   },

@@ -1,0 +1,26 @@
+{
+  "case_id": "AC-R3-F11",
+  "claim_boundary": "Benchmark A real-keyboard success/failure/retry/save evidence exists locally; 600-1200s full content remains open.",
+  "evidence_refs": [
+    "evidence/loop/r6/benchmark-a.json",
+    "evidence/loop/r6/benchmark-a-failure-retry-save.json",
+    "AMBP/r6/FINDINGS.tsv",
+    "evidence/loop/r6/verify-r6.json"
+  ],
+  "expected": "Benchmark A delivers the frozen 10-20 minute industrial journey, content map, progression and visual gates without teleport.",
+  "gate": "HG02",
+  "generated_at": "2026-12-23T14:10:18Z",
+  "kind": "APGGE_R6_RAW_CASE_RECORD",
+  "missing_evidence_refs": [],
+  "oracle": "adversarial-remediation",
+  "r5_declared_state": "PASS_LOCAL",
+  "r6_status": "LOCAL_PARTIAL",
+  "record_sha256": "07e7614f4ac30f814dc9564bfff066b23f2238018b34e72aad8341988ed6f99c",
+  "requirement_ids": [
+    "REQ-APGGE-002",
+    "REQ-APGGE-022"
+  ],
+  "schema_version": 1,
+  "task_id": "WP09",
+  "verified_by": "scripts/build_r6_raw_cases.py + scripts/verify_r6.py"
+}
