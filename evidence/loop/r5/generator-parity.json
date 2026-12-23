@@ -5,8 +5,8 @@
   "canonical_files": 27,
   "rebuilt_files": 27,
   "changed_files": [],
-  "canonical_manifest_digest": "dcfec98acbaf7768aa9f5109e0319a88a242979d4a2079d92ae8b2577a6a7561",
-  "rebuilt_manifest_digest": "dcfec98acbaf7768aa9f5109e0319a88a242979d4a2079d92ae8b2577a6a7561",
+  "canonical_manifest_digest": "2a9d7ee91a600373017513edd8fddd635a1bfbff9621a9b3d5c8eaeecb8d75bc",
+  "rebuilt_manifest_digest": "2a9d7ee91a600373017513edd8fddd635a1bfbff9621a9b3d5c8eaeecb8d75bc",
   "commands": [
     {
       "command": "python -B scripts/extract_source_tables.py",
@@ -29,7 +29,7 @@
     {
       "command": "python -B scripts/build_openspec_spec.py",
       "exit": 0,
-      "stdout": "wrote C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{661fc898-f8a0-46e9-80d3-05f15e0da280}\\Temp\\apgge-r5-parity-fkd6csgk\\repo\\AMBP\\openspec\\changes\\build-apgge\\specs\\apgge\\spec.md (57 requirements, 207 cases)\n",
+      "stdout": "wrote AMBP/openspec/changes/build-apgge/specs/apgge/spec.md (57 requirements, 207 cases)\n",
       "stderr": ""
     }
   ],

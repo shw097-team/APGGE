@@ -1,5 +1,5 @@
 
-> apgge@0.2.2 build
+> apgge@0.2.3 build
 > tsc --noEmit && vite build
 
 vite v8.4.5 building client environment for production...
@@ -28,6 +28,6 @@ dist/assets/hud-CznvKFEc.js            802.25 kB │ gzip: 215.72 kB │ map: 3,
 - Using dynamic import() to code-split the application
 - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
-✓ built in 260ms
+✓ built in 268ms
 
 EXIT_CODE=0

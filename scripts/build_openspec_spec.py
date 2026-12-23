@@ -118,7 +118,7 @@ def main() -> int:
         )
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text("\n".join(out).rstrip() + "\n", encoding="utf-8")
-    print(f"wrote {OUT} ({len(reqs)} requirements, {len(cases)} cases)")
+    print(f"wrote {OUT.relative_to(ROOT).as_posix()} ({len(reqs)} requirements, {len(cases)} cases)")
     return 0
 
 

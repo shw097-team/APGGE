@@ -1,6 +1,6 @@
 # APGGE — Agentic Procedural Graphics Game Engine
 
-**Current product:** APGGE **0.2.2** — R6 full-stack audit and remediation hardening (cross-OS deterministic package fix)
+**Current product:** APGGE **0.2.3** — R6 full-stack audit and remediation hardening (cross-OS deterministic package/parity fix)
 **AMBP base contract:** `2026.12.23-r5-apgge-ambp` (R6 audit overlay under `AMBP/r6/`)
 **Control plane:** AES `0.11.0` / AMBP `2026.12.22-r12`; CKRS `0.6.0` explicit readback
 **Claim ceiling:** local `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; `formal_qualification=false`, `host_authenticity_verified=false`, `can_accept_mission=false`

@@ -25,6 +25,17 @@ def sha_bytes(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
+def canonical_bytes(data: bytes) -> bytes:
+    """Normalize UTF-8 text line endings so Windows/Linux parity digests agree."""
+    if b"\x00" in data[:4096]:
+        return data
+    try:
+        data.decode("utf-8")
+    except UnicodeDecodeError:
+        return data
+    return data.replace(b"\r\n", b"\n")
+
+
 def generated_paths(root: Path) -> list[str]:
     paths: set[str] = set(GENERATED_FILES)
     for rel_dir in GENERATED_DIRS:
@@ -43,7 +54,7 @@ def digest_set(root: Path) -> tuple[list[dict], str]:
         if not p.is_file():
             rows.append({"path": rel, "exists": False})
             continue
-        data = p.read_bytes()
+        data = canonical_bytes(p.read_bytes())
         rows.append({"path": rel, "exists": True, "bytes": len(data), "sha256": sha_bytes(data)})
     canonical = json.dumps(rows, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
     return rows, sha_bytes(canonical)

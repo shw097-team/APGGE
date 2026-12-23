@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Package the APGGE v0.2.2 R6-hardened web, source and evidence archives."""
+"""Package the APGGE v0.2.3 R6-hardened web, source and evidence archives."""
 
 from __future__ import annotations
 
@@ -82,7 +82,7 @@ def main() -> int:
             "GOAL.md", "PLAN.md", "task-list.tsv", "DAG.tsv", "LICENSE",
             "THIRD_PARTY_NOTICES.md", "sbom.json", "ASSET-MANIFEST.json",
             "DELIVERY-MANIFEST.json", "CLOSEOUT.md", "HANDOFF.md",
-            "RELEASE-v0.1.0.md", "RELEASE-v0.1.1.md", "RELEASE-v0.2.0.md", "RELEASE-v0.2.1.md", "RELEASE-v0.2.2.md",
+            "RELEASE-v0.1.0.md", "RELEASE-v0.1.1.md", "RELEASE-v0.2.0.md", "RELEASE-v0.2.1.md", "RELEASE-v0.2.2.md", "RELEASE-v0.2.3.md",
         ]
         for name in source_names:
             p = ROOT / name
@@ -101,7 +101,7 @@ def main() -> int:
         evidence_files = 0
         evidence_names = [
             "README.md", "AGENTS.md", "CLOSEOUT.md", "HANDOFF.md",
-            "RELEASE-v0.1.0.md", "RELEASE-v0.1.1.md", "RELEASE-v0.2.0.md", "RELEASE-v0.2.1.md", "RELEASE-v0.2.2.md",
+            "RELEASE-v0.1.0.md", "RELEASE-v0.1.1.md", "RELEASE-v0.2.0.md", "RELEASE-v0.2.1.md", "RELEASE-v0.2.2.md", "RELEASE-v0.2.3.md",
             "DELIVERY-MANIFEST.json", "LICENSE", "docs/RIGHTS.md",
         ]
         for name in evidence_names:
