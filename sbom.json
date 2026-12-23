@@ -3,7 +3,7 @@
   "format": "APGGE-LOCAL-SBOM-NOT-CERTIFIED",
   "project": {
     "name": "apgge",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "license": "OWNER_LICENSE_PENDING"
   },
   "generated_from": "package-lock.json",

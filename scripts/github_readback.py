@@ -56,6 +56,7 @@ def main() -> int:
     args = ap.parse_args()
     root = args.root.resolve()
     token = args.credential_file.read_text(encoding="utf-8").strip()
+    version = json.loads((root / "package.json").read_text(encoding="utf-8"))["version"]
     api = "https://api.github.com"
     repo_meta, _ = request(f"{api}/repos/{args.repo}", token)
     ref = repo_meta.get("default_branch", "main")
@@ -96,7 +97,9 @@ def main() -> int:
         "holdout.html",
         "dist/index.html",
         "evidence/implementation/qa-report.json",
-        "deliverables/apgge-0.1.0-web.zip",
+        f"deliverables/apgge-{version}-web.zip",
+        f"RELEASE-v{version}.md",
+        f"docs/releases/v{version}.md",
         "package-lock.json",
         "src/engine/recipes.ts",
         "AMBP/r2/ACCEPTANCE-RECONCILIATION.md",
@@ -142,11 +145,12 @@ def main() -> int:
     key_files = [
         "index.html", "breakwater.html", "windforge.html", "holdout.html",
         "dist/index.html", "evidence/implementation/qa-report.json",
-        "deliverables/apgge-0.1.0-web.zip", "deliverables/apgge-0.1.0-source.zip",
+        f"deliverables/apgge-{version}-web.zip", f"deliverables/apgge-{version}-source.zip",
         "package-lock.json", "src/engine/recipes.ts", "docs/IMPLEMENTATION-REPORT.md",
         "DELIVERY-MANIFEST.json", "AMBP/r2/SELF-CHECK-REPORT.md",
         "scripts/test_product_mutations.py", "evidence/loop/r2/product-mutations.json",
         "orchestration/loop-r2/task-list.tsv",
+        f"RELEASE-v{version}.md", f"evidence/release/v{version}/readback.json",
     ]
     tree_sha = {x["path"]: x["sha"] for x in blobs}
     for rel in key_files:

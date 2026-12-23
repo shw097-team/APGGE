@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "packages": [
     {
       "kind": "playable-web-build",
-      "path": "deliverables/apgge-0.1.0-web.zip",
+      "path": "deliverables/apgge-0.1.1-web.zip",
       "bytes": 868766,
-      "sha256": "5012ba0a1f65945d6b3a7849191b65fa17c6715553250dc1bdfd791bce957f60",
+      "sha256": "7053c85d57e5bd41fd0975bc55af6e8f38520b2795e570a1ca09202ca78e695c",
       "files": 20
     },
     {
       "kind": "reproducible-source",
-      "path": "deliverables/apgge-0.1.0-source.zip",
-      "bytes": 213558,
-      "sha256": "357812cc3533ee333bc94f3e8148cd1155b73dc4eea0a6dbe89ef45fdebdb21d",
-      "files": 91
+      "path": "deliverables/apgge-0.1.1-source.zip",
+      "bytes": 220788,
+      "sha256": "aee89464e5b69fc2bd5c6fbeba34dbdf5b08e5beb1ca5140d3103564cf5d4e56",
+      "files": 94
     },
     {
       "kind": "test-evidence-bundle",
-      "path": "deliverables/apgge-0.1.0-evidence.zip",
-      "bytes": 5468253,
-      "sha256": "617fe9cb76d994dbc64d024bcf17b181d21385b6b1d703c1c332ec4d12bcef7f",
-      "files": 107
+      "path": "deliverables/apgge-0.1.1-evidence.zip",
+      "bytes": 5456560,
+      "sha256": "c3c2d4fd07643515f4cedb6dfc0d53ade9b064775bef55ee825c0048fe3efcce",
+      "files": 106
     },
     {
       "kind": "sha256-checksums",
       "path": "deliverables/SHA256SUMS.txt",
       "bytes": 269,
-      "sha256": "709f574ed5a9db101f4864d72aac5aa487a01ba2a8e9f9fdd44300fe4b9e8b41",
+      "sha256": "5ad051960ae80324cc2da53ba065f90070411f0e28094d796b75a518f2cc6e89",
       "files": 1
     }
   ],

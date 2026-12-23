@@ -1,4 +1,4 @@
-# APGGE 0.1.0 — Game Design Document (Reference Slice)
+# APGGE 0.1.1 — Game Design Document (Reference Slice)
 
 > This GDD describes the three web prototypes actually present in this
 > repository. It does not redefine AMBP Benchmark B (Godot legacy Windforge

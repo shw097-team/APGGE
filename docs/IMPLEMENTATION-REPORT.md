@@ -1,11 +1,11 @@
-# APGGE 0.1.0 — Implementation Report (R2 Truthful Status)
+# APGGE 0.1.1 — Implementation Report (R2-Hardened Truthful Status)
 
-Promotion/release status: `MAIN_PRIMARY_RELEASED_V0_1_0` (product release of a
-web reference slice). Full-scope AMBP acceptance: **NOT ACHIEVED**.
+Promotion/release status: `MAIN_PRIMARY_RELEASED_V0_1_1` (product release of a
+R2-hardened web reference slice). Full-scope AMBP acceptance: **NOT ACHIEVED**.
 
 ## 1. Delivered Product
 
-APGGE 0.1.0 is a working Three.js/TypeScript procedural **reference slice** with
+APGGE 0.1.1 is a working Three.js/TypeScript procedural **reference slice** with
 a launcher and three original playable web prototypes:
 
 | Prototype | Route | Genre / Camera | Art direction | Win condition |

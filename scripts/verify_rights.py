@@ -32,7 +32,7 @@ def main() -> int:
             errors.append("LICENSE_STATUS_MUST_REMAIN_PENDING")
     if (ROOT / "LICENSE-PENDING.md").is_file():
         # A pending Owner license is allowed, but no doc may claim HG07 PASS.
-        for rel in ("README.md", "RELEASE-v0.1.0.md", "CLOSEOUT.md", "HANDOFF.md"):
+        for rel in ("README.md", "RELEASE-v0.1.0.md", "RELEASE-v0.1.1.md", "CLOSEOUT.md", "HANDOFF.md"):
             p = ROOT / rel
             if p.is_file():
                 text = p.read_text(encoding="utf-8", errors="ignore")

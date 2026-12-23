@@ -10,6 +10,8 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def main() -> int:
+    pkg = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
+    version = pkg.get("version", "0.0.0")
     lock = json.loads((ROOT / "package-lock.json").read_text(encoding="utf-8"))
     packages = []
     for key, meta in sorted(lock.get("packages", {}).items()):
@@ -27,7 +29,7 @@ def main() -> int:
     sbom = {
         "schema_version": 1,
         "format": "APGGE-LOCAL-SBOM-NOT-CERTIFIED",
-        "project": {"name": "apgge", "version": "0.1.0", "license": "OWNER_LICENSE_PENDING"},
+        "project": {"name": "apgge", "version": version, "license": "OWNER_LICENSE_PENDING"},
         "generated_from": "package-lock.json",
         "tool": "scripts/generate_sbom.py (local deterministic generator; not Syft/CycloneDX certified)",
         "packages": packages,
@@ -53,7 +55,7 @@ def main() -> int:
         "",
         "Direct runtime dependency: `three@0.188.0` (MIT).",
         "Direct build/test dependencies are listed in `package.json` and pinned in `package-lock.json`.",
-        "No third-party art, model, texture, audio or asset pack is imported by the APGGE 0.1.0 product.",
+        f"No third-party art, model, texture, audio or asset pack is imported by the APGGE {version} product.",
     ]
     (ROOT / "THIRD_PARTY_NOTICES.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(json.dumps({"ok": True, "packages": len(packages), "sbom": "sbom.json", "notices": "THIRD_PARTY_NOTICES.md"}))

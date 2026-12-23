@@ -104,4 +104,4 @@ The APGGE repository license remains pending Owner selection (`LICENSE-PENDING.m
 
 Direct runtime dependency: `three@0.188.0` (MIT).
 Direct build/test dependencies are listed in `package.json` and pinned in `package-lock.json`.
-No third-party art, model, texture, audio or asset pack is imported by the APGGE 0.1.0 product.
+No third-party art, model, texture, audio or asset pack is imported by the APGGE 0.1.1 product.

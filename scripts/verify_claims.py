@@ -61,10 +61,12 @@ def main() -> int:
     scan = [
         ROOT / "README.md",
         ROOT / "RELEASE-v0.1.0.md",
+        ROOT / "RELEASE-v0.1.1.md",
         ROOT / "CLOSEOUT.md",
         ROOT / "HANDOFF.md",
         ROOT / "docs" / "IMPLEMENTATION-REPORT.md",
         ROOT / "docs" / "releases" / "v0.1.0.md",
+        ROOT / "docs" / "releases" / "v0.1.1.md",
         ROOT / "docs" / "reproduction.md",
         ROOT / "src" / "main-menu.ts",
         ROOT / "public" / "PLAYABLE-README.txt",

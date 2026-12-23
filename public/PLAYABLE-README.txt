@@ -1,4 +1,4 @@
-APGGE 0.1.0 — Playable Procedural Worlds (Reference Slice)
+APGGE 0.1.1 — Playable Procedural Worlds (Reference Slice)
 ==========================================================
 
 Serve this folder with any static HTTP server, for example:

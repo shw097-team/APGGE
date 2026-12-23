@@ -1,28 +1,43 @@
-# APGGE — Playable Procedural Worlds (Reference Slice)
+# APGGE — Playable Procedural Worlds
 
-**APGGE 0.1.0** is a buildable, playable **Three.js reference slice** for the
-Agentic Procedural Graphics Game Engine blueprint. It contains one launcher
-and three original web prototypes built from one deterministic TypeScript +
-Vite codebase. Geometry, CanvasTexture materials, world visuals and gameplay
-state machines are generated from source and seeds; sound is synthesized with
-Web Audio at runtime. No imported art asset, model, texture, audio pack, remote
-API or agent runtime is required to play.
+**APGGE 0.1.1 (R2-hardened reference slice)** is a buildable, playable Three.js
+procedural game reference implementation. It contains one launcher and three
+original web prototypes built from a deterministic TypeScript + Vite codebase.
+Geometry, CanvasTexture materials, world visuals and gameplay state machines
+are generated from source and seeds; sound is synthesized with Web Audio at
+runtime. No imported art asset, model, texture, audio pack, remote API or agent
+runtime is required to play.
 
-## Status and claim boundary
+## Release status
 
-- Owner-authorized product promotion: `MAIN_PRIMARY_RELEASED_V0_1_0` on
-  `main`, tag `v0.1.0`, release
-  <https://github.com/shw097-team/APGGE/releases/tag/v0.1.0>.
-- This is a **product release of a reference slice**, not full-scope AMBP
-  acceptance. See `AMBP/r2/ACCEPTANCE-RECONCILIATION.md`,
-  `AMBP/r2/requirements-status.tsv`, `AMBP/r2/hard-gates-status.tsv` and
-  `AMBP/r2/RESIDUAL-HOLDS.md`.
-- Local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; no external J5,
-  host attestation, target-GPU 60 FPS, blind art review or AES Mission Gate is
-  claimed.
-- The three web prototypes are **not** AMBP Benchmark B (authorized Godot
-  legacy Windforge remake) or Benchmark C (externally sealed unseen holdout).
-  Signal Vault is an in-repository tactics prototype.
+- Promotion state: **`MAIN_PRIMARY_RELEASED_V0_1_1`**
+- Canonical branch: `main`
+- Release tag: `v0.1.1`
+- GitHub Release: <https://github.com/shw097-team/APGGE/releases/tag/v0.1.1>
+- Previous immutable release: `v0.1.0`
+
+This is an Owner-authorized product release of a **reference slice**, not
+full-scope AMBP acceptance. Local receipts remain `TEST_ENV_ONLY` /
+`STRUCTURAL_PASS_ONLY`; no external J5, host attestation, target-GPU 60 FPS,
+blind art acceptance or AES Mission Gate is claimed.
+
+## What changed in 0.1.1
+
+R2 independently audited APGGE 0.1.0 with three fresh subagent lanes and
+repaired the bounded gaps found in the reference slice:
+
+- Fixed dead HUD `PLAY AGAIN` / `RESTART` dispatch and added real UI E2E tests.
+- Added deep fail-closed Breakwater/Windforge save validation and negative tests.
+- Preserved exact Breakwater collected-cell visuals across save/load.
+- Fixed false Holdout capture feedback and Windforge empty-pulse VFX.
+- Replaced game-world `Math.random()` with seeded RNG.
+- Added real keyboard/HUD E2E paths for core actions, mute, restart and replay.
+- Added a 5-case product-layer mutation suite and extended structural mutations
+  to 49 cases; fixed CI ordering so Linux runs `npm ci` before product mutations.
+- Corrected overclaims: 60 PG entries are numeric calculators `NOT_CONSUMED`,
+  not 60 delivered procedural capabilities; Benchmark B/C labels were removed.
+- Added SBOM/notices, asset manifest, GDD, Art Direction, oracle NOT_FROZEN
+  record, toolchain dispositions and truthful R2 status projections.
 
 ## Play now
 
@@ -39,7 +54,7 @@ Open `http://127.0.0.1:4173/` for the launcher, or open the built pages:
   reach the extraction gate before storm time/stability expires.
 - `/windforge.html` — **Windforge: Ember Line** (extra original web prototype):
   harvest ember ore, pulse drones, repair the forge core and survive three
-  waves. Not the Godot Benchmark B remake.
+  waves. Not the Godot legacy Benchmark B remake.
 - `/holdout.html` — **Signal Vault** (in-repo 2.5D tactics prototype): spend AP
   to move, strike adjacent wardens and capture three relays. Not an externally
   sealed Benchmark C.
@@ -59,16 +74,17 @@ prototypes support win/lose, HUD Save/Load, Sound mute, Restart and Play Again.
   delivered procedural graphics capabilities; status is `NOT_CONSUMED`.
 - **Three playable web prototypes** (`src/games/`): pure TypeScript state
   machines with unit tests plus Three.js world/render/input/audio/HUD adapters.
-- **Chrome/WebGL E2E** (`tests/qa/e2e.mjs`): real browser smoke journey with
+- **Chrome/WebGL E2E** (`tests/qa/e2e.mjs`): local browser smoke journey with
   real keyboard/HUD input for core actions, 9 screenshots and proxy
-  palette/luminance/edge checks. It is local smoke evidence, not a full
-  independent six-Oracle acceptance suite.
-- **Delivery** (`scripts/package_apgge.py`, `deliverables/`): web/source/evidence
-  ZIPs and `SHA256SUMS.txt`.
+  palette/luminance/edge checks. It is not a full independent six-Oracle
+  acceptance suite.
+- **Delivery** (`scripts/package_apgge.py`, `deliverables/`): versioned web,
+  source and evidence ZIPs plus `SHA256SUMS.txt`.
 
 ## Verify
 
 ```powershell
+npm ci
 npm run build
 npm run test:unit
 npm run test:e2e
@@ -87,20 +103,26 @@ python -B scripts\build_manifest.py --root . --out DELIVERY-MANIFEST.json --veri
 
 ## Design authority and traceability
 
-- `AMBP/MASTER-BLUEPRINT.md` and `AMBP/acceptance/` remain the full-scope design
-  contract; `AMBP/r1/` is the frozen construction-baseline audit.
-- `AMBP/r2/` is the current post-release truthful reconciliation overlay.
-- `orchestration/loop-r2/` holds the R2 GoalCard/PLAN/task-list/DAG/JIT/HARNESS
-  control pack.
-- `workstreams/loop-r2/A6..A8` are fresh internal subagent audit lanes.
-- `docs/IMPLEMENTATION-REPORT.md` maps implemented evidence and open gaps;
-  `docs/GDD.md`, `docs/ART-DIRECTION.md`, `THIRD_PARTY_NOTICES.md`, `sbom.json`
-  and `ASSET-MANIFEST.json` document the slice and its limits.
+- `AGENTS.md`: current engineering rules, authority, promotion and hygiene
+  protocol for fresh sessions.
+- `AMBP/MASTER-BLUEPRINT.md` and `AMBP/acceptance/`: full-scope design contract;
+  `AMBP/r1/` is the frozen construction-baseline audit.
+- `AMBP/r2/`: current truthful post-release reconciliation, status projections,
+  residual holds and release promotion audit.
+- `orchestration/loop-r2/`: R2 GoalCard/PLAN/task-list/DAG/JIT/HARNESS control
+  pack; `workstreams/loop-r2/A6..A8` are fresh internal audit lanes.
+- `evidence/loop/r2/`: R2 raw evidence; intermediate process logs are under
+  `evidence/loop/r2/history/`.
+- `docs/IMPLEMENTATION-REPORT.md`, `docs/GDD.md`, `docs/ART-DIRECTION.md`,
+  `sbom.json`, `THIRD_PARTY_NOTICES.md`, `ASSET-MANIFEST.json`: implementation,
+  design, rights metadata and asset provenance.
+- `CLOSEOUT.md` and `HANDOFF.md`: current session closeout and fresh-session
+  handoff.
 
 ## Open holds
 
-Owner license selection, formal rights/OSV/REUSE, Godot Benchmark B, external
-sealed Benchmark C, 60 PG runtime consumption, frozen Target/Golden art,
-calibrated blind visual review, physical target-GPU performance, external
+Owner license selection, formal rights/OSV/REUSE, Godot legacy Benchmark B,
+external sealed Benchmark C, 60 PG runtime consumption, frozen Target/Golden
+art, calibrated blind visual review, physical target-GPU performance, external
 provider qualification and AES FSAR/Mission Gate remain open. They are listed
 in `AMBP/r2/RESIDUAL-HOLDS.md` and must not be reported as PASS.

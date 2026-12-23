@@ -1,18 +1,18 @@
 
-> apgge@0.1.0 test:unit
+> apgge@0.1.1 test:unit
 > vitest run
 
 
  RUN  v5.1.2 C:/Projects/Agent_Workspace/APGGE_Workspace
 
- ✓ tests/unit/holdout-state.test.ts (6 tests) 8ms
- ✓ tests/unit/windforge-state.test.ts (6 tests) 14ms
- ✓ tests/unit/recipes.test.ts (4 tests) 15ms
+ ✓ tests/unit/windforge-state.test.ts (6 tests) 13ms
  ✓ tests/unit/breakwater-state.test.ts (6 tests) 8ms
- ✓ tests/unit/core.test.ts (4 tests) 5ms
+ ✓ tests/unit/holdout-state.test.ts (6 tests) 9ms
+ ✓ tests/unit/core.test.ts (4 tests) 6ms
+ ✓ tests/unit/recipes.test.ts (4 tests) 14ms
 
  Test Files  5 passed (5)
       Tests  26 passed (26)
-   Start at  08:14:46
-   Duration  305ms (import 44%, transform 22%, tests 18%, worker 16%, environment 1%)
+   Start at  09:08:14
+   Duration  299ms (import 43%, transform 21%, tests 19%, worker 17%, environment 1%)
 

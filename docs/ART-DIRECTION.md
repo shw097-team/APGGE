@@ -1,4 +1,4 @@
-# APGGE 0.1.0 — Art Direction (Reference Slice)
+# APGGE 0.1.1 — Art Direction (Reference Slice)
 
 > Status: descriptive design record only. No Owner-approved frozen Target Art,
 > Golden Art, blind paired review, or calibrated visual judge exists yet.

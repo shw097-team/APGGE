@@ -2,7 +2,7 @@
 
 本指南重建 APGGE AMBP 的結構與證據；它不執行遊戲施工，也不宣告產品已驗收。
 
-## 0. APGGE 0.1.0 playable implementation
+## 0. APGGE 0.1.1 playable implementation
 
 ```powershell
 npm ci

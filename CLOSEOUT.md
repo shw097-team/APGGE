@@ -1,63 +1,75 @@
-# CLOSEOUT — APGGE 0.1.0 Session and R2 Audit
+# CLOSEOUT — APGGE 0.1.1 / R2 Hardening and Promotion
 
 Date: 2026-12-23  
 Repository: `https://github.com/shw097-team/APGGE`  
-Promotion state: `MAIN_PRIMARY_RELEASED_V0_1_0` (product release of a web reference slice)  
-Release tag: `v0.1.0` (target commit `6d70f45c892d72658ed72e2dbb049a8a210abe96`)  
-GitHub Release: `https://github.com/shw097-team/APGGE/releases/tag/v0.1.0`
+Canonical local folder: `C:\Projects\Agent_Workspace\APGGE_Workspace`  
+Promotion state: `MAIN_PRIMARY_RELEASED_V0_1_1`  
+Release tag: `v0.1.1`  
+GitHub Release: `https://github.com/shw097-team/APGGE/releases/tag/v0.1.1`  
+Previous immutable release: `v0.1.0`
 
 ## 1. Session result
 
-The earlier session compiled the full-scope AMBP construction baseline and
-built/published APGGE 0.1.0, a Three.js reference slice with three original web
-prototypes. The R2 AES full-stack LOOP audited that work independently and
-corrected overclaims and bounded code gaps.
+This session completed the AES full-stack R2 audit of APGGE 0.1.0, repaired
+bounded code/test/governance gaps, promoted the R2-hardened upgrade to
+`MAIN_PRIMARY` as **APGGE 0.1.1**, merged it on `main`, published the versioned
+release and evidence, and refactored `README.md` and `AGENTS.md` for the new
+version and truthful claim boundary.
 
-## 2. Current truthful status
+## 2. Reviewed items promoted to main
 
-- APGGE 0.1.0 is a real, buildable, playable **Three.js reference slice**.
-- It is **not** a full-scope AMBP implementation: Benchmark B (Godot legacy
-  Windforge remake), Benchmark C (externally sealed unseen game), 60 consumed
-  PG capabilities, six-Oracle acceptance, 15 Hard Gates, formal rights, target
-  GPU performance and AES Mission Gate remain open.
-- The 60 PG entries are deterministic numeric calculators (`NOT_CONSUMED`), not
-  60 delivered procedural capabilities.
-- Local receipts remain `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; no J5 or host
-  attestation is claimed.
+- R2 audit/reconciliation: `AMBP/r2/`
+- R2 control pack: `orchestration/loop-r2/`
+- Fresh review lanes: `workstreams/loop-r2/A6..A8`
+- R2 raw evidence and history: `evidence/loop/r2/`
+- Product fixes: HUD replay/restart, deep save validation, exact Breakwater
+  collected-cell visuals, truthful Holdout/Windforge feedback, seeded RNG,
+  real keyboard/HUD E2E paths.
+- Test expansion: 26 unit tests, 68 Chrome assertions, 49 structural mutations,
+  5 product-layer mutations, CI ordering fix.
+- Truthful metadata: SBOM/notices, asset manifest, GDD, Art Direction, oracle
+  NOT_FROZEN record, toolchain dispositions, residual holds.
 
-See `AMBP/r2/ACCEPTANCE-RECONCILIATION.md`, `AMBP/r2/requirements-status.tsv`,
-`AMBP/r2/hard-gates-status.tsv`, `AMBP/r2/pg-status.tsv` and
-`AMBP/r2/RESIDUAL-HOLDS.md`.
+No reviewed product artifact was left in a candidate/discard layer. The raw
+`workstreams/` audit lanes remain intentionally non-canonical provenance;
+`evidence/*/history/` preserves superseded intermediate logs; `node_modules/`
+is an ignored local cache. See `AMBP/r2/HYGIENE-AUDIT.md`.
 
-## 3. R2 repairs and evidence
+## 3. Engineering hygiene
 
-R2 fixed the dead HUD Play Again/Restart dispatch, strengthened Breakwater and
-Windforge save validation, preserved exact Breakwater collected-cell visuals,
-fixed false Holdout/Windforge feedback, replaced game-world `Math.random()` with
-seeded RNG, added real keyboard/HUD E2E paths, added negative tests, corrected
-claims/labels, expanded toolchain dispositions, generated local SBOM/notices,
-added GDD/Art Direction records and recorded three fresh internal subagent
-audit lanes (A6/A7/A8).
+- Superseded R2 intermediate logs were moved to `evidence/loop/r2/history/`.
+- Current build/unit/E2E final logs were regenerated for `0.1.1`.
+- `dist/` was rebuilt; `sbom.json` and notices were regenerated for `0.1.1`.
+- `deliverables/apgge-0.1.0-*` was preserved as immutable previous-release
+  history; `deliverables/apgge-0.1.1-*` was generated alongside it.
+- Duplicate R2 JSON members were removed from the evidence package builder.
+- `DELIVERY-MANIFEST.json` was rebuilt and verified.
+- Temporary product-mutation directories are cleaned automatically; none remain.
 
-Final raw counts are recorded in `AMBP/r2/SELF-CHECK-REPORT.md` and
-`evidence/loop/r2/`; the receipt ceiling is local structural/smoke evidence.
-Local commit `6b50c28` contains the complete R2 audit and repairs. Remote push
-and readback completed after explicit Owner approval: commit `b033261` was
-pushed to `shw097-team/APGGE` `main` and GitHub API readback returned
-`REMOTE_MATCH` (280 blobs; bundle/manifest byte and digest match).
+## 4. Verification and release evidence
 
-## 4. Release and publication boundary
+- Local build/unit/E2E and structural gates are recorded under
+  `evidence/loop/r2/` and `evidence/implementation/`.
+- Remote readback, release assets and CI evidence are recorded under
+  `evidence/release/v0.1.1/` and `evidence/github/`.
+- Local receipts remain `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; no formal J5,
+  host attestation, physical target-GPU 60 FPS, blind visual acceptance or AES
+  Mission Gate is claimed.
 
-The release tag and GitHub Release remain the Owner-authorized publication of
-the web reference slice. R2 post-release changes on `main` do not move the tag
-and do not convert the slice into full AMBP acceptance. License selection,
-SBOM/OSV/REUSE, Godot Benchmark B, external sealed Benchmark C, frozen
-Target/Golden art, calibrated blind review, physical target-GPU measurement,
-external provider qualification and AES FSAR/Mission Gate remain open holds.
+## 5. Open holds
 
-## 5. Rollback / recovery
+Owner license selection, formal rights/OSV/REUSE, Godot legacy Benchmark B,
+external sealed Benchmark C, 60 PG runtime consumption, frozen Target/Golden
+art, calibrated blind visual review, physical target-GPU performance, external
+provider qualification and AES FSAR/Mission Gate remain open. See
+`AMBP/r2/RESIDUAL-HOLDS.md`; do not relabel these as PASS.
 
-To recover the tag-time release, check out `v0.1.0` or revert the offending
-commit. Re-run build, unit, E2E, R2 claim/rights/secret checks, AMBP verifier,
-mutation suite and manifest verification before claiming recovery. No threshold
-may be lowered to hide a failure.
+## 6. Rollback / recovery
+
+- Current release: tag `v0.1.1`.
+- Previous immutable release: tag `v0.1.0`; its assets remain preserved in
+  `deliverables/apgge-0.1.0-*` and the GitHub Release.
+- To recover an earlier release, check out its tag or revert the offending
+  commit. Re-run build, unit, E2E, claims/rights/secret checks, AMBP verifier,
+  mutation suites and manifest verification before claiming recovery.
+- Never move or overwrite an existing release tag; never force-push history.
