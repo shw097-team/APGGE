@@ -59,13 +59,13 @@ All local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
 
 ## Remote release readback
 
-- Final release: **v0.2.4**; release commit
-  `5490323e006c5fa1adbf70b958a34a3f531e3916`; GitHub Release id `494641623`
-  at `https://github.com/shw097-team/APGGE/releases/tag/v0.2.4`.
-- Assets uploaded: `apgge-0.2.4-web.zip`, `apgge-0.2.4-source.zip`,
-  `apgge-0.2.4-evidence.zip`, `SHA256SUMS.txt`; remote digests match local files.
-- CI on release commit: main run `51345452779` success; tag run `51345446307`
+- Current release: **v0.2.5**; release commit
+  `676d3e2e5aac977ae98d677a1f3db23a7552b9bd`; GitHub Release id `494677707`
+  at `https://github.com/shw097-team/APGGE/releases/tag/v0.2.5`.
+- Assets uploaded: `apgge-0.2.5-web.zip`, `apgge-0.2.5-source.zip`,
+  `apgge-0.2.5-evidence.zip`, `SHA256SUMS.txt`; remote digests match local files.
+- CI on release commit: main run `51350648406` success; tag run `51350653190`
   success.
 - Branch protection remains `protected=false` (open external admin gate).
 - Readback evidence: `evidence/loop/r6/remote-readback.json`,
-  `evidence/release/v0.2.4/readback.json`.
+  `evidence/release/v0.2.5/readback.json`.

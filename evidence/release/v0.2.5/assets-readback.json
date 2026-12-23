@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "release_tag": "v0.2.5",
+  "release_id": 494677707,
+  "all_assets_uploaded": true,
+  "assets": [
+    {
+      "name": "apgge-0.2.5-evidence.zip",
+      "id": 928366539,
+      "size": 18297017,
+      "state": "uploaded",
+      "digest": "sha256:4c3479049136651704072e90aaf28cbae38abb18cd46d17dba9ce2f83fe41ea8",
+      "browser_download_url": "https://github.com/shw097-team/APGGE/releases/download/v0.2.5/apgge-0.2.5-evidence.zip"
+    },
+    {
+      "name": "apgge-0.2.5-source.zip",
+      "id": 928366280,
+      "size": 1505504,
+      "state": "uploaded",
+      "digest": "sha256:26ed29eec5e8ec08627d6827453bffbd491b65876b3864cd0d06a91c4bd87dee",
+      "browser_download_url": "https://github.com/shw097-team/APGGE/releases/download/v0.2.5/apgge-0.2.5-source.zip"
+    },
+    {
+      "name": "apgge-0.2.5-web.zip",
+      "id": 928366012,
+      "size": 1416152,
+      "state": "uploaded",
+      "digest": "sha256:36230ee536b5d7d9eb83a47b80018fbd28e23f3a55ef6f08f4eff54ce1bfa0da",
+      "browser_download_url": "https://github.com/shw097-team/APGGE/releases/download/v0.2.5/apgge-0.2.5-web.zip"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "id": 928369184,
+      "size": 269,
+      "state": "uploaded",
+      "digest": "sha256:7373d19d5643f974e1f8466363e22b1e6aa4a4fdf61dcca637ab152e020742b8",
+      "browser_download_url": "https://github.com/shw097-team/APGGE/releases/download/v0.2.5/SHA256SUMS.txt"
+    }
+  ]
+}
