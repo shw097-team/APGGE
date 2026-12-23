@@ -44,6 +44,7 @@ python -B scripts\verify_rights.py
 python -B scripts\verify_claims.py
 python -B scripts\verify_ambp.py --root . --out evidence\loop\r2\verify-raw.json
 python -B scripts\test_mutations.py --root . --out evidence\loop\r2\destructive-gap-tests.json
+python -B scripts\test_product_mutations.py --root . --out evidence\loop\r2\product-mutations.json
 python -B scripts\secret_scan.py --root . --out evidence\loop\r2\secret-scan.json
 python -B scripts\package_apgge.py
 python -B scripts\build_manifest.py --root . --out DELIVERY-MANIFEST.json

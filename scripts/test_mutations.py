@@ -267,6 +267,9 @@ def mutations() -> list[tuple[str, str, str, str, callable]]:
         p = r / "src/games/breakwater/world.ts"
         p.write_text(p.read_text(encoding="utf-8") + "\n// Math.random()\n", encoding="utf-8")
 
+    def m50(r):
+        (r / "evidence/loop/r2/product-mutations.json").unlink()
+
     return [
         ("M01", "delete PACK01", "AMBP/bundle/packs/01-intent-outcomes.md", "bundle.file.packs/01-intent-outcomes.md.exists", m01),
         ("M02", "tamper PACK01 bytes without manifest update", "AMBP/bundle/packs/01-intent-outcomes.md", "bundle.file.packs/01-intent-outcomes.md.sha256", m02),
@@ -316,6 +319,7 @@ def mutations() -> list[tuple[str, str, str, str, callable]]:
         ("M47", "claim PG consumption without evidence", "AMBP/r2/pg-status.tsv", "loopr2.pg-status.tsv.unconsumed", m47),
         ("M48", "delete SBOM artifact", "sbom.json", "loopr2.deliverable.sbom.json.exists", m48),
         ("M49", "inject Math.random into deterministic game world", "src/games/breakwater/world.ts", "loopr2.determinism.src/games/breakwater/world.ts", m49),
+        ("M50", "delete product mutation evidence", "evidence/loop/r2/product-mutations.json", "loopr2.product_mutations.exists", m50),
     ]
 
 

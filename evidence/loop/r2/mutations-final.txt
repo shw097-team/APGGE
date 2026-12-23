@@ -1,1 +1,1 @@
-{"verdict": "STRUCTURAL_PASS_ONLY", "total_mutations": 48, "mutations_rejected_with_expected_reason": 48, "unexpected_pass": [], "reason_mismatch": []}
+{"verdict": "STRUCTURAL_PASS_ONLY", "total_mutations": 49, "mutations_rejected_with_expected_reason": 49, "unexpected_pass": [], "reason_mismatch": []}

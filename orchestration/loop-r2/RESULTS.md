@@ -34,12 +34,14 @@ or explicit residual holds in `AMBP/r2/RESIDUAL-HOLDS.md`.
 - Claims corrected; 60 PG marked `NOT_CONSUMED`; B/C benchmark labels removed.
 - Toolchain rows corrected/expanded; SBOM/notices/asset manifest/GDD/Art
   Direction/oracle NOT_FROZEN/environment evidence added.
-- R2 verifier checks added; structural mutations extended from 42 to 48.
+- R2 verifier checks added; structural mutations extended from 42 to 49.
+- Product mutation suite added: 5/5 source mutations rejected by unit tests.
 
 ## Regression
 
 Build exit 0; unit 26/26; E2E 68 assertions / 9 screenshots / 0 errors;
-AMBP verifier 1,248/1,248; mutations 48/48 rejected; claims PASS_LOCAL;
+AMBP verifier 1,252/1,252; structural mutations 49/49 rejected; product
+mutations 5/5 rejected; claims PASS_LOCAL;
 rights local structural pass with license HOLD; secret scan CLEAN.
 Final counts are re-verified after packaging/manifest and recorded in
 `AMBP/r2/SELF-CHECK-REPORT.md`.

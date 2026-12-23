@@ -4,8 +4,8 @@
   "can_accept_mission": false,
   "host_authenticity_verified": false,
   "evidence_environment": "TEST_ENV_ONLY",
-  "checks_total": 1248,
-  "checks_passed": 1248,
+  "checks_total": 1252,
+  "checks_passed": 1252,
   "errors": [],
   "checks": [
     {
@@ -6247,6 +6247,26 @@
       "name": "loopr2.tools.extra.godot_gut",
       "ok": true,
       "detail": "missing EXTRA tool disposition"
+    },
+    {
+      "name": "loopr2.product_mutations.exists",
+      "ok": true,
+      "detail": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r2\\product-mutations.json"
+    },
+    {
+      "name": "loopr2.product_mutations.script",
+      "ok": true,
+      "detail": "missing product mutation script"
+    },
+    {
+      "name": "loopr2.product_mutations.verdict",
+      "ok": true,
+      "detail": "PRODUCT_MUTATIONS_REJECTED_LOCAL"
+    },
+    {
+      "name": "loopr2.product_mutations.rejected",
+      "ok": true,
+      "detail": "total=5 rejected=5"
     }
   ]
 }

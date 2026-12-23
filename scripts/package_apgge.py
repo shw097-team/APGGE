@@ -93,7 +93,7 @@ def main() -> int:
                 evidence_items.append(p)
     for name in ("evidence/loop/verify-raw.json", "evidence/loop/bundle-info.txt",
                  "evidence/loop/r2/verify-raw.json", "evidence/loop/r2/destructive-gap-tests.json",
-                 "evidence/loop/r2/secret-scan.json",
+                 "evidence/loop/r2/secret-scan.json", "evidence/loop/r2/product-mutations.json",
                  "evidence/secret-scan.json", "docs/IMPLEMENTATION-REPORT.md",
                  "docs/GDD.md", "docs/ART-DIRECTION.md", "docs/releases/v0.1.0.md",
                  "evidence/oracle-freeze.json"):

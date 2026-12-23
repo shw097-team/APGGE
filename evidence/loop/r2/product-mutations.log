@@ -1,0 +1,1 @@
+{"verdict": "PRODUCT_MUTATIONS_REJECTED_LOCAL", "total_mutations": 5, "mutations_rejected_with_expected_reason": 5, "unexpected_pass": [], "reason_mismatch": []}

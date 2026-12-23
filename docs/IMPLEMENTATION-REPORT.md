@@ -92,6 +92,8 @@ Key explicit non-claims:
 - `evidence/loop/r2/verify-raw.json`: AMBP structural verifier result (see final
   self-check for count).
 - `evidence/loop/r2/destructive-gap-tests.json`: structural mutation result.
+- `evidence/loop/r2/product-mutations.json`: 5/5 product-layer source mutations
+  rejected by unit tests with expected failure reasons.
 - `evidence/loop/r2/secret-scan.json`: secret scan result.
 - `sbom.json`, `THIRD_PARTY_NOTICES.md`, `ASSET-MANIFEST.json`: local SBOM,
   notices and procedural asset manifest.

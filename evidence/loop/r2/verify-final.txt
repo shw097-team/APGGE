@@ -1,1 +1,1 @@
-{"verdict": "STRUCTURAL_PASS_ONLY", "checks_total": 1248, "checks_passed": 1248, "errors": [], "can_accept_mission": false}
+{"verdict": "STRUCTURAL_PASS_ONLY", "checks_total": 1252, "checks_passed": 1252, "errors": [], "can_accept_mission": false}

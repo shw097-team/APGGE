@@ -31,6 +31,13 @@ All local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
      extra rows and environment readback.
    - Green: `verify_claims.py` PASS_LOCAL, `verify_rights.py` local structural
      pass with license HOLD, secret scan CLEAN.
+5. **Product tests lacked a mutation oracle**
+   - A7 found 42/42 mutations only covered AMBP documents, not product code.
+   - Repair: added `scripts/test_product_mutations.py`, which mutates five
+     product invariants in temp copies and requires the unit suite to fail with
+     the expected test reason.
+   - Green: `evidence/loop/r2/product-mutations.json` — 5/5 rejected, 0
+     unexpected pass, 0 reason mismatch.
 
 ## Final regression results
 
@@ -39,8 +46,9 @@ All local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
 | `npm run build` | exit 0 | `evidence/loop/r2/build-final.txt` |
 | `npm run test:unit` | 5 files / 26 tests pass | `evidence/loop/r2/unit-final.txt` |
 | `npm run test:e2e` | 68 assertions, 9 screenshots, 0 console/page errors, all 3 `won` | `evidence/implementation/qa-report.json` |
-| `scripts/verify_ambp.py` | 1,248/1,248 checks, `STRUCTURAL_PASS_ONLY` | `evidence/loop/r2/verify-raw.json` |
-| `scripts/test_mutations.py` | 48/48 rejected, 0 unexpected pass, 0 reason mismatch | `evidence/loop/r2/destructive-gap-tests.json` |
+| `scripts/verify_ambp.py` | 1,252/1,252 checks, `STRUCTURAL_PASS_ONLY` | `evidence/loop/r2/verify-raw.json` |
+| `scripts/test_mutations.py` | 49/49 rejected, 0 unexpected pass, 0 reason mismatch | `evidence/loop/r2/destructive-gap-tests.json` |
+| `scripts/test_product_mutations.py` | 5/5 product mutations rejected, 0 unexpected pass, 0 reason mismatch | `evidence/loop/r2/product-mutations.json` |
 | `scripts/verify_claims.py` | `PASS_LOCAL` | `evidence/loop/r2/verify-claims.txt` |
 | `scripts/verify_rights.py` | local structural pass with license HOLD | `evidence/loop/r2/verify-rights.txt` |
 | `scripts/secret_scan.py --deny-file ...` | CLEAN, 0 findings | `evidence/loop/r2/secret-scan.json` |

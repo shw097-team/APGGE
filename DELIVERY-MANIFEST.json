@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "root_label": "APGGE",
-  "file_count": 276,
-  "total_bytes": 18868639,
+  "file_count": 279,
+  "total_bytes": 18885826,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
-      "bytes": 2688,
-      "sha256": "e9c117ae8ef3ad3a1cee07d65da2fe0f54b9943ab36cb813b9340f1490005c6e"
+      "bytes": 2897,
+      "sha256": "10e69da5ef3ff9de2eddeb116678f37336241df5e08f6eb45862c09bd7432df1"
     },
     {
       "path": ".gitignore",
@@ -261,8 +261,8 @@
     },
     {
       "path": "AMBP/r2/ACCEPTANCE-RECONCILIATION.md",
-      "bytes": 3700,
-      "sha256": "5e19220813c67967ef4b808a8a00cb331bd36093d05d2d48f32820773c1a973f"
+      "bytes": 3840,
+      "sha256": "3d211048506d7f251b35e2fb05369fc4af8f5db15f5917375fcd467248ea6916"
     },
     {
       "path": "AMBP/r2/hard-gates-status.tsv",
@@ -286,8 +286,8 @@
     },
     {
       "path": "AMBP/r2/REGRESSION-REPORT.md",
-      "bytes": 2947,
-      "sha256": "fbe97c5e72c1929f4ea1f2e2291c9903db4f1ab6e9b570ef86d7e4715516635d"
+      "bytes": 3526,
+      "sha256": "74cd646f766de99719272d0234f155c08dd658d31dee56e917f9f4b893cb54c2"
     },
     {
       "path": "AMBP/r2/requirements-status.tsv",
@@ -301,8 +301,8 @@
     },
     {
       "path": "AMBP/r2/SELF-CHECK-REPORT.md",
-      "bytes": 1615,
-      "sha256": "a58b3df12cfb6988523a46a8d11b424bdfc2c77d8cbd9ce7ed620993f10453c6"
+      "bytes": 1731,
+      "sha256": "710aaeaafa88866e0d70f3113199329eb67b8b61118718265180927280c4ce32"
     },
     {
       "path": "AMBP/r2/SOURCE-REVERSE-SUPPLEMENT.md",
@@ -356,13 +356,13 @@
     },
     {
       "path": "deliverables/apgge-0.1.0-evidence.zip",
-      "bytes": 5464715,
-      "sha256": "7bee6600f3504c8efdd6db7f8019ead2dfbae2f881e8568ff19af9d2a5317808"
+      "bytes": 5467227,
+      "sha256": "81763c9c6af849114e8d4688bae96d54b85d2bcaf2d4267fe9b55677c1f6bf66"
     },
     {
       "path": "deliverables/apgge-0.1.0-source.zip",
-      "bytes": 209160,
-      "sha256": "e826f73c6f4fb17acad5ce7446503f500fcb09c4b42dd737dfb74362db3e1890"
+      "bytes": 211999,
+      "sha256": "d7089fff255286154c96174a7505933fc29a2f2abcbc4aaf3b04767874c31bf4"
     },
     {
       "path": "deliverables/apgge-0.1.0-web.zip",
@@ -372,7 +372,7 @@
     {
       "path": "deliverables/SHA256SUMS.txt",
       "bytes": 269,
-      "sha256": "2fa6f752c65a6f01f7e6a3a24c712898f7ef489ef0a1aaf6d519f155877e4491"
+      "sha256": "3a9e038e220a957c32c3b23d7bface9855c07e74890dfbdb9c96608e378c9410"
     },
     {
       "path": "dist/assets/breakwater-De6iatI1.js",
@@ -486,8 +486,8 @@
     },
     {
       "path": "docs/IMPLEMENTATION-REPORT.md",
-      "bytes": 7412,
-      "sha256": "8060a0a4d499913be27bd5849f1212d8a9698390c627d856745b65d82667f14e"
+      "bytes": 7548,
+      "sha256": "8103c979389571f41b9d4219f43d5c57a7bd8acce82cc818ec601a0c6c997a87"
     },
     {
       "path": "docs/releases/v0.1.0.md",
@@ -567,7 +567,7 @@
     {
       "path": "evidence/implementation/package-receipt.json",
       "bytes": 1165,
-      "sha256": "9ac9ab6a636b39d81c0fc8d829af9171facc881b3917cdd03ff20bc58da4d392"
+      "sha256": "44196cde7503555254d0e9b30c824eac86a6ab280b90d191e4f380a8c8fa06eb"
     },
     {
       "path": "evidence/implementation/qa-report.json",
@@ -731,8 +731,8 @@
     },
     {
       "path": "evidence/loop/r2/destructive-gap-tests.json",
-      "bytes": 32966,
-      "sha256": "8e39c0ba3d8780e728b35a99472910e8e4ced03185e3c355cb62b77225c83cd2"
+      "bytes": 33709,
+      "sha256": "59668138fcdcbbbef9ae778bc79dcac4fbd69a0a86678979b15da2b222acb8ef"
     },
     {
       "path": "evidence/loop/r2/e2e-after-hud-fixes.txt",
@@ -767,7 +767,17 @@
     {
       "path": "evidence/loop/r2/mutations-final.txt",
       "bytes": 153,
-      "sha256": "b03d07cd49d41f772c36a49bc2dfcb6ff5391b02c9784c0e10b5f1ab31baf546"
+      "sha256": "6197152a5ee15971318a293e232b03f1037c5282bfd88e481af889f37ed4418b"
+    },
+    {
+      "path": "evidence/loop/r2/product-mutations.json",
+      "bytes": 1867,
+      "sha256": "97f4bff8f36ebf40140f5c7bfec27bee8c7c9adb162b2213af469523f6d81b54"
+    },
+    {
+      "path": "evidence/loop/r2/product-mutations.log",
+      "bytes": 163,
+      "sha256": "7511fac1c4c5b4d810272a0ff876151b39d812760b7dc0d606de519212ea7f4e"
     },
     {
       "path": "evidence/loop/r2/red/unit-save-validation-red.txt",
@@ -777,12 +787,12 @@
     {
       "path": "evidence/loop/r2/secret-scan-final.txt",
       "bytes": 86,
-      "sha256": "c04b4a1966823715a518edf76d137eef6bc505b4ea9be707f8ac08af7126b9aa"
+      "sha256": "d70624e98e37deb1851ba9d12153220d69d3017f2f0e1a6f26904b3d247f698d"
     },
     {
       "path": "evidence/loop/r2/secret-scan.json",
       "bytes": 101,
-      "sha256": "8d2ad275609f566c2bc9284f6a4eb9a7644985c4909ac53071e8ec078c79287b"
+      "sha256": "d8067c763b160c328608a0d1e28d64c2d6df5fdbec137b5ee438ae39502f7c0c"
     },
     {
       "path": "evidence/loop/r2/source-hashes.json",
@@ -812,12 +822,12 @@
     {
       "path": "evidence/loop/r2/verify-final.txt",
       "bytes": 125,
-      "sha256": "7c46e4aac5bf4b17385897b30884840667bca2941fad3d8383ce5141379fe786"
+      "sha256": "25e9acdc374dba7383937a338a491f6be4a29fbcf861dbf73b5ffb4640d26c22"
     },
     {
       "path": "evidence/loop/r2/verify-raw.json",
-      "bytes": 158556,
-      "sha256": "95dfed14d8cb6ec1dc78617e678bddf12161eb8761bb2bd34199f322af9ddfc9"
+      "bytes": 159146,
+      "sha256": "9bdbbe0910dd40305eac05fa2dcc510aff06ad6dad8ff4efabb0a0839b01908d"
     },
     {
       "path": "evidence/loop/r2/verify-rights.txt",
@@ -847,7 +857,7 @@
     {
       "path": "evidence/secret-scan.json",
       "bytes": 101,
-      "sha256": "8d2ad275609f566c2bc9284f6a4eb9a7644985c4909ac53071e8ec078c79287b"
+      "sha256": "d8067c763b160c328608a0d1e28d64c2d6df5fdbec137b5ee438ae39502f7c0c"
     },
     {
       "path": "evidence/source/source-inventory.json",
@@ -936,8 +946,8 @@
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 3850,
-      "sha256": "156e36c03a0817af182784f025d3ebf437cb801f3b971b1e47661cfa936f733f"
+      "bytes": 3949,
+      "sha256": "8409264acaf73d44140376cb5fe1b97130209394c93d5df5eca0b2270ebb923d"
     },
     {
       "path": "holdout.html",
@@ -1031,8 +1041,8 @@
     },
     {
       "path": "orchestration/loop-r2/RESULTS.md",
-      "bytes": 2591,
-      "sha256": "9624947e93ae77799cb61331c1c6e1f46e43f254026500f55e655e6ec520ce68"
+      "bytes": 2711,
+      "sha256": "785f89099e7e7da525a39878530f8b980e78cf08258b09cfaa1b8db23f83974f"
     },
     {
       "path": "orchestration/loop-r2/task-list.tsv",
@@ -1081,8 +1091,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5079,
-      "sha256": "05168469bcbe30b84d460f934713ce07a6640d88ab0d8deb371d866bce54ae62"
+      "bytes": 5178,
+      "sha256": "4ba46e6caecdad4ffbc44ce80356c5c158ab3fd9a4eb0b4e47d950e96850622e"
     },
     {
       "path": "RELEASE-v0.1.0.md",
@@ -1136,8 +1146,8 @@
     },
     {
       "path": "scripts/package_apgge.py",
-      "bytes": 5496,
-      "sha256": "46a9e06a44498799fa8aa511cfe80b160caf972f752cf3b6da77cc2e3b80b902"
+      "bytes": 5539,
+      "sha256": "07d53ebe86cfa743c72c9fbbfc8a94d8df9adf4f7f76da3573d3dd659af9262e"
     },
     {
       "path": "scripts/secret_scan.py",
@@ -1146,13 +1156,18 @@
     },
     {
       "path": "scripts/test_mutations.py",
-      "bytes": 20317,
-      "sha256": "fca7e0f1ea100c879141be98f9ca9edd25638f1d9174bdbb2d6837b791163b0a"
+      "bytes": 20535,
+      "sha256": "6b1efda51ea2d9633f00f3138c31091230a4a87e3b29505dbedf47a2439dd57d"
+    },
+    {
+      "path": "scripts/test_product_mutations.py",
+      "bytes": 5742,
+      "sha256": "5844cbb37d25036c2c75d865db5846e02f602558d47389e2c0cdc63af6f6c87c"
     },
     {
       "path": "scripts/verify_ambp.py",
-      "bytes": 32016,
-      "sha256": "d5ce7be785e4134bae73bace66c3c1162959a3546776fbce49608c543c77e219"
+      "bytes": 32988,
+      "sha256": "912c36ff7ee1bb3d8766b58b64e28e82978bdf540b911d0cbbf1f65d5b5715be"
     },
     {
       "path": "scripts/verify_claims.py",
@@ -1385,5 +1400,5 @@
       "sha256": "73c45ea5d4d4362b400344f62c401e830de1d1c44cf42cf10775bcdcfcdc2e9d"
     }
   ],
-  "manifest_digest": "feaf3a0ba5df1ce68be373a9f59831cd16de318c3d4b12464b9dd5037960ea03"
+  "manifest_digest": "855980dead087a1931cc47e690a5ab7f39dfb1516c3ad21befea4259c5a76272"
 }

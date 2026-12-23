@@ -12,22 +12,22 @@
     {
       "kind": "reproducible-source",
       "path": "deliverables/apgge-0.1.0-source.zip",
-      "bytes": 209160,
-      "sha256": "e826f73c6f4fb17acad5ce7446503f500fcb09c4b42dd737dfb74362db3e1890",
-      "files": 90
+      "bytes": 211999,
+      "sha256": "d7089fff255286154c96174a7505933fc29a2f2abcbc4aaf3b04767874c31bf4",
+      "files": 91
     },
     {
       "kind": "test-evidence-bundle",
       "path": "deliverables/apgge-0.1.0-evidence.zip",
-      "bytes": 5464715,
-      "sha256": "7bee6600f3504c8efdd6db7f8019ead2dfbae2f881e8568ff19af9d2a5317808",
-      "files": 104
+      "bytes": 5467227,
+      "sha256": "81763c9c6af849114e8d4688bae96d54b85d2bcaf2d4267fe9b55677c1f6bf66",
+      "files": 107
     },
     {
       "kind": "sha256-checksums",
       "path": "deliverables/SHA256SUMS.txt",
       "bytes": 269,
-      "sha256": "2fa6f752c65a6f01f7e6a3a24c712898f7ef489ef0a1aaf6d519f155877e4491",
+      "sha256": "3a9e038e220a957c32c3b23d7bface9855c07e74890dfbdb9c96608e378c9410",
       "files": 1
     }
   ],

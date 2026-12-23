@@ -5,9 +5,11 @@
 
 ## Structural and regression totals
 
-- AMBP verifier: **1,248/1,248 checks passed**, 0 errors,
+- AMBP verifier: **1,252/1,252 checks passed**, 0 errors,
   verdict `STRUCTURAL_PASS_ONLY`.
-- Structural mutation suite: **48/48 rejected** with expected reason,
+- Structural mutation suite: **49/49 rejected** with expected reason,
+  0 unexpected pass, 0 reason mismatch.
+- Product mutation suite: **5/5 rejected** with expected unit-test failure,
   0 unexpected pass, 0 reason mismatch.
 - Product build: exit 0.
 - Unit tests: 5 files / **26 tests passed**.

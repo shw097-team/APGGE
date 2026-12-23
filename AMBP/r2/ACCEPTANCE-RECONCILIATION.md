@@ -60,6 +60,8 @@ acceptance, target-GPU verification, independent visual qualification, or J5.
    no GPU 60 FPS claim remains, and Benchmark B/C labels were removed.
 8. Toolchain table, SBOM/notices, asset manifest, GDD/Art Direction, fresh
    internal subagent review and r2 status projections were added.
+9. Product-layer mutation suite added: five source mutations in temp copies must
+   make the unit suite fail with the expected test reason.
 
 ## 5. Not repaired / not faked
 

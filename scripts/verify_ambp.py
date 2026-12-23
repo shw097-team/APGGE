@@ -548,6 +548,21 @@ def validate_loop_r2(a: Audit, root: Path) -> None:
         for extra in ("effigy", "spiffy asset studio", "assetfurnace", "dream loop", "optuna", "pymoo", "threejs-generator", "procedural texture lab", "poly haven", "godot gut"):
             a.check(f"loopr2.tools.extra.{extra.replace(' ', '_')}", extra in names, "missing EXTRA tool disposition")
 
+    product_mut = root / "evidence" / "loop" / "r2" / "product-mutations.json"
+    a.check("loopr2.product_mutations.exists", product_mut.is_file(), str(product_mut))
+    a.check("loopr2.product_mutations.script", (root / "scripts" / "test_product_mutations.py").is_file(), "missing product mutation script")
+    if product_mut.is_file():
+        try:
+            obj = json.loads(product_mut.read_text(encoding="utf-8"))
+            a.check("loopr2.product_mutations.verdict", obj.get("verdict") == "PRODUCT_MUTATIONS_REJECTED_LOCAL", str(obj.get("verdict")))
+            a.check(
+                "loopr2.product_mutations.rejected",
+                obj.get("total_mutations") == 5 and obj.get("mutations_rejected_with_expected_reason") == 5,
+                f"total={obj.get('total_mutations')} rejected={obj.get('mutations_rejected_with_expected_reason')}",
+            )
+        except Exception as exc:
+            a.fail("loopr2.product_mutations.parse", str(exc))
+
 
 def verify(root: Path) -> dict:
     a = Audit()

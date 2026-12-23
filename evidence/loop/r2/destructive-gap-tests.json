@@ -10,8 +10,8 @@
     "errors": [],
     "passed": true
   },
-  "total_mutations": 48,
-  "mutations_rejected_with_expected_reason": 48,
+  "total_mutations": 49,
+  "mutations_rejected_with_expected_reason": 49,
   "unexpected_pass": [],
   "reason_mismatch": [],
   "mutations": [
@@ -417,7 +417,7 @@
       "expected_reason": "contract.evidence.schema.json.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "contract.evidence.schema.json.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{865d424d-8bfc-43bd-8632-11c1dc59a0fb}\\Temp\\apgge-M26-ymhx40kl\\repo\\AMBP\\contracts\\evidence.schema.json"
+        "contract.evidence.schema.json.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{6983500e-d35e-4a16-9724-fdc2c6ff396b}\\Temp\\apgge-M26-_f49kfx5\\repo\\AMBP\\contracts\\evidence.schema.json"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -447,7 +447,7 @@
       "expected_reason": "openspec.specs/apgge/spec.md.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "openspec.specs/apgge/spec.md.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{865d424d-8bfc-43bd-8632-11c1dc59a0fb}\\Temp\\apgge-M28-7l3nkp4x\\repo\\AMBP\\openspec\\changes\\build-apgge\\specs\\apgge\\spec.md"
+        "openspec.specs/apgge/spec.md.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{6983500e-d35e-4a16-9724-fdc2c6ff396b}\\Temp\\apgge-M28-lfep9x0f\\repo\\AMBP\\openspec\\changes\\build-apgge\\specs\\apgge\\spec.md"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -535,12 +535,12 @@
       "mutation_id": "M34",
       "name": "delete CI workflow",
       "target": ".github/workflows/validate.yml",
-      "before_sha256": "e9c117ae8ef3ad3a1cee07d65da2fe0f54b9943ab36cb813b9340f1490005c6e",
+      "before_sha256": "10e69da5ef3ff9de2eddeb116678f37336241df5e08f6eb45862c09bd7432df1",
       "after_sha256": "MISSING",
       "expected_reason": "ci.workflow.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "ci.workflow.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{865d424d-8bfc-43bd-8632-11c1dc59a0fb}\\Temp\\apgge-M34-dbdsj_pt\\repo\\.github\\workflows\\validate.yml"
+        "ci.workflow.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{6983500e-d35e-4a16-9724-fdc2c6ff396b}\\Temp\\apgge-M34-4jfmsrsf\\repo\\.github\\workflows\\validate.yml"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -673,12 +673,12 @@
       "mutation_id": "M44",
       "name": "delete R2 acceptance reconciliation",
       "target": "AMBP/r2/ACCEPTANCE-RECONCILIATION.md",
-      "before_sha256": "5e19220813c67967ef4b808a8a00cb331bd36093d05d2d48f32820773c1a973f",
+      "before_sha256": "3d211048506d7f251b35e2fb05369fc4af8f5db15f5917375fcd467248ea6916",
       "after_sha256": "MISSING",
       "expected_reason": "loopr2.r2.ACCEPTANCE-RECONCILIATION.md.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "loopr2.r2.ACCEPTANCE-RECONCILIATION.md.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{865d424d-8bfc-43bd-8632-11c1dc59a0fb}\\Temp\\apgge-M44-x6jfh96n\\repo\\AMBP\\r2\\ACCEPTANCE-RECONCILIATION.md"
+        "loopr2.r2.ACCEPTANCE-RECONCILIATION.md.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{6983500e-d35e-4a16-9724-fdc2c6ff396b}\\Temp\\apgge-M44-5hiurfop\\repo\\AMBP\\r2\\ACCEPTANCE-RECONCILIATION.md"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -740,7 +740,7 @@
       "expected_reason": "loopr2.deliverable.sbom.json.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "loopr2.deliverable.sbom.json.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{865d424d-8bfc-43bd-8632-11c1dc59a0fb}\\Temp\\apgge-M48-ew0ulq7v\\repo\\sbom.json"
+        "loopr2.deliverable.sbom.json.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{6983500e-d35e-4a16-9724-fdc2c6ff396b}\\Temp\\apgge-M48-3t4oziyc\\repo\\sbom.json"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -756,6 +756,21 @@
       "observed_exit": 1,
       "observed_errors": [
         "loopr2.determinism.src/games/breakwater/world.ts: Math.random found in game-world source"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M50",
+      "name": "delete product mutation evidence",
+      "target": "evidence/loop/r2/product-mutations.json",
+      "before_sha256": "97f4bff8f36ebf40140f5c7bfec27bee8c7c9adb162b2213af469523f6d81b54",
+      "after_sha256": "MISSING",
+      "expected_reason": "loopr2.product_mutations.exists",
+      "observed_exit": 1,
+      "observed_errors": [
+        "loopr2.product_mutations.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{6983500e-d35e-4a16-9724-fdc2c6ff396b}\\Temp\\apgge-M50-dyjdlmmc\\repo\\evidence\\loop\\r2\\product-mutations.json"
       ],
       "observed_reason_match": true,
       "rejected": true,
