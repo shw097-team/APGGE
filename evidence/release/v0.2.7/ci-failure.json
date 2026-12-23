@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "kind": "APGGE_R6_V027_CI_FAILURE_RECORD",
+  "recorded_at": "2026-12-23T14:31:51Z",
+  "repo": "https://github.com/shw097-team/APGGE",
+  "tag": "v0.2.7",
+  "release_id": 494708508,
+  "release_commit": "8483735d848cd772f2c32b8aa0bd2aaaef2f5971",
+  "immutability": "v0.2.7 tag, release and assets are preserved unchanged; v0.2.8 is the fixed successor release",
+  "runs": [
+    {
+      "id": 51355167879,
+      "name": "APGGE AMBP R5 / R6 hardening validation",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/shw097-team/APGGE/actions/runs/51355167879"
+    },
+    {
+      "id": 51355175496,
+      "name": "APGGE AMBP R5 / R6 hardening validation",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/shw097-team/APGGE/actions/runs/51355175496"
+    }
+  ],
+  "failing_job": {
+    "name": "APGGE local structural validation (R6 hardening)",
+    "job_ids": [158660696792, 158660723477],
+    "failing_step": "Verify R6 audit/remediation evidence",
+    "error": "r6.evidence_index.exact: rows=207 reqs=57 bad=['AC-BENCH-A', 'AC-BENCH-B', 'AC-BENCH-C', 'AC-EDL-01', 'AC-EDL-02']",
+    "passing_before_failure": [
+      "delivery manifest verify ok file_count=1034",
+      "verify_claims PASS_LOCAL",
+      "verify_rights PASS_LOCAL_STRUCTURAL_NOT_LEGAL_CERT",
+      "verify_ambp 1986/1986 STRUCTURAL_PASS_ONLY"
+    ],
+    "aggregate_job_ids": [158660989884, 158660998470]
+  },
+  "root_cause": "AMBP/r6/EVIDENCE-INDEX.tsv recorded SHA-256 and byte length of Windows CRLF working-tree bytes (e.g. AC-BENCH-A 908 bytes) while the ubuntu-latest checkout has LF blobs (884 bytes). The local Windows verifier also hashed raw CRLF bytes, so it passed locally while Linux CI failed closed.",
+  "remediation": "scripts/build_r6_gate_union_index.py writes SHA-256/byte length of canonical LF bytes for text evidence; scripts/verify_r6.py verifies the same canonical LF bytes; EVIDENCE-INDEX.tsv regenerated; v0.2.8 published as the replacement while v0.2.7 remains immutable.",
+  "local_evidence": [
+    "scripts/build_r6_gate_union_index.py",
+    "scripts/verify_r6.py",
+    "AMBP/r6/EVIDENCE-INDEX.tsv",
+    "AMBP/r6/FINDINGS.tsv (R6-F26)",
+    "AMBP/r6/R6-AUDIT-RCA.md (RC-R6-07)"
+  ],
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "formal_qualification": false,
+  "host_authenticity_verified": false
+}

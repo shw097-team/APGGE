@@ -589,7 +589,7 @@
   "checks_passed": 74,
   "checks_total": 74,
   "claim_scope": "TEST_ENV_ONLY_LOCAL_HARDWARE_GPU_STRUCTURAL_SELF_CHECK",
-  "evaluated_at": "2026-12-23T13:55:22Z",
+  "evaluated_at": "2026-12-23T14:35:02Z",
   "formal_qualification": false,
   "hardware_renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1080 (0x00001B80) Direct3D11 vs_5_0 ps_5_0, D3D11)",
   "host_authenticity_verified": false,

@@ -48,7 +48,7 @@ jobs:
         run: python3 -B scripts/test_product_mutations.py --root . --out /tmp/r5-product-mutations.json
       - name: TypeScript and Vite production build
         run: npm run build
-      - name: Unit tests (43 tests incl. 60-PG runtime, determinism, sealed holdout)
+      - name: Unit tests (44 tests incl. 60-PG runtime, determinism, sealed holdout)
         run: npm run test:unit
       - name: Chrome WebGL E2E
         run: npm run test:e2e

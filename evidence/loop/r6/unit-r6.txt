@@ -1,25 +1,24 @@
 
-> apgge@0.2.4 test:unit
+> apgge@0.2.8 test:unit
 > vitest run
 
 
  RUN  v5.1.2 C:/Projects/Agent_Workspace/APGGE_Workspace
 
- ✓ tests/unit/breakwater-state.test.ts (7 tests) 10ms
- ✓ tests/unit/windforge-state.test.ts (6 tests) 15ms
- ✓ tests/unit/determinism.test.ts (2 tests) 25ms
+ ✓ tests/unit/determinism.test.ts (2 tests) 24ms
+ ✓ tests/unit/windforge-state.test.ts (6 tests) 14ms
  ✓ tests/unit/recipes.test.ts (4 tests) 17ms
- ✓ tests/unit/holdout-state.test.ts (7 tests) 13ms
  ✓ tests/unit/sealed-holdout.test.ts (5 tests) 14ms
+ ✓ tests/unit/holdout-state.test.ts (7 tests) 10ms
+ ✓ tests/unit/breakwater-state.test.ts (7 tests) 10ms
  ✓ tests/unit/core.test.ts (5 tests) 5ms
- ✓ tests/unit/pg-runtime.test.ts (8 tests) 1775ms
+ ✓ tests/unit/pg-runtime.test.ts (8 tests) 1937ms
    ✓ 60-PG runtime consumption (8)
-     ✓ validates additional seed values 853ms
+     ✓ validates additional seed values 906ms
 
  Test Files  8 passed (8)
       Tests  44 passed (44)
-   Start at  21:53:21
-   Duration  2.18s (tests 76%, import 13%, transform 8%, worker 3%)
-
+   Start at  22:32:21
+   Duration  2.41s (tests 79%, import 13%, transform 4%, worker 4%)
 
 EXIT_CODE=0

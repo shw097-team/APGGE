@@ -34,6 +34,18 @@ def sha(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def canonical_lf_bytes(path: Path) -> bytes:
+    """Return text-normalized bytes so CRLF and LF checkouts share one digest."""
+    data = path.read_bytes()
+    if b"\x00" in data[:4096]:
+        return data
+    try:
+        data.decode("utf-8")
+    except UnicodeDecodeError:
+        return data
+    return data.replace(b"\r\n", b"\n")
+
+
 def load(a: Audit, path: Path, label: str):
     if not a.check(f"{label}.exists", path.is_file(), str(path)):
         return None
@@ -168,7 +180,13 @@ def verify(run_dir: Path) -> Audit:
             bad_ev = []
             for row in ev:
                 p = root / row["path"]
-                if not p.is_file() or sha(p) != row["sha256"] or p.stat().st_size != int(row["bytes"]):
+                if not p.is_file():
+                    bad_ev.append(row["case_id"])
+                    continue
+                # EVIDENCE-INDEX records canonical LF byte length and digest so
+                # Windows/CRLF and Linux/LF checkouts verify identically.
+                data = canonical_lf_bytes(p)
+                if hashlib.sha256(data).hexdigest() != row["sha256"] or len(data) != int(row["bytes"]):
                     bad_ev.append(row["case_id"])
                 if row["status"] not in {"LOCAL_STRUCTURAL_PASS", "LOCAL_PARTIAL", "EXTERNAL_GATE_OPEN", "EXTERNAL_CUSTODY_OPEN"}:
                     bad_ev.append("status:" + row["case_id"])

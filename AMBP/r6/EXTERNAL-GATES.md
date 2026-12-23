@@ -13,7 +13,7 @@ as PASS.
 | EXT-04 | External independent Benchmark C custodian and unseen package | OPEN_EXTERNAL | Independent custodian outside candidate repo |
 | EXT-05 | Benchmark B CNPGP Windforge old/new paired art review (gameplay/save legacy parity now implemented locally: 40/40 WF cases + scene boot for both profiles) | OPEN_OWNER | Owner / visual reviewer paired art acceptance |
 | EXT-06 | Benchmark A 600-1200 second complete journey incl. lose/retry/save/replay | OPEN_LOCAL_SCOPE | Owner-approved scenario scope; local game content expansion |
-| EXT-07 | 207 exact-case raw evidence and full evidence-index closure | OPEN_LOCAL_EVIDENCE | Rebuild raw evidence/index; do not fabricate |
+| EXT-07 | 207 exact-case raw evidence and full evidence-index closure | LOCAL_REBUILD_DONE_PARTIAL_EXTERNAL_OPEN | Rebuild 207 raw records + exact gate union/index is complete locally (173 local structural pass, 3 local partial, 28 external gate open, 3 external custody open) and digest-bound with canonical LF bytes; formal closure of the 34 external/partial cases remains OPEN_EXTERNAL and must not be fabricated |
 | EXT-08 | Remote GitHub ruleset/branch protection/required-check administration | OPEN_EXTERNAL_ADMIN | Repository admin |
 | EXT-09 | Online OSV vulnerability lookup / real REUSE-equivalent receipt | OPEN_EXTERNAL_NETWORK | Network or approved offline DB + REUSE tool |
 | EXT-10 | Owner GDD required/N/A triage for PG capability scope and External-First provider budget | OPEN_OWNER | Owner CR / GDD decision |
@@ -23,8 +23,10 @@ Locally closed in R6: Benchmark B gameplay/save legacy parity (3 zones, 3
 resources, 3 repairs, 3 upgrades, gates, combat, Mire Colossus, extraction,
 save v2, deterministic replay; 40/40 WF cases for both art profiles); QA debug
 mutator gating (`?qa=1` / localStorage), listener cleanup and scene resource
-disposal; Breakwater collected-cell provenance. These remain local structural
-receipts, not formal acceptance.
+disposal; Breakwater collected-cell provenance; 207 honest per-case raw records
+with exact 15-gate union and 57-requirement evidence index (canonical-LF digests
+so Windows and Linux verify identically). These remain local structural
+receipts, not formal acceptance; EXT-07's external/partial cases remain open.
 
 R6 local receipts demonstrate local engineering remediation only:
 `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; `formal_qualification=false`,

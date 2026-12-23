@@ -1,4 +1,4 @@
-# HANDOFF — APGGE 0.2.7 / R6 Audit & Remediation over AMBP R5
+# HANDOFF — APGGE 0.2.8 / R6 Audit & Remediation over AMBP R5
 
 ## Fresh-session start
 
@@ -11,7 +11,7 @@
 
 ## Current truth
 
-- Product version: **APGGE 0.2.7** (adds Benchmark B Godot 4.8 legacy-parity remake 40/40 WF cases + both art profiles, real-keyboard hazard-loss/retry/F5-F9 save journey, 207 honest digest-bound raw case records, exact R6 gate-union/evidence-index/TRC delta overlays, QA debug-mutator gating, named-listener/scene resource disposal and Breakwater collected-cell provenance).
+- Product version: **APGGE 0.2.8** (adds canonical-LF cross-OS R6 evidence-index digests so Linux CI verifies the same 207-case/57-requirement index as Windows, explicit **多子代理並行協作** GOAL/PLAN/task-list/JIT routing with A1-A4 parallel lanes, plus carried 0.2.5-0.2.7 work: Benchmark B Godot 4.8 legacy-parity remake 40/40 WF cases + both art profiles, real-keyboard hazard-loss/retry/F5-F9 save journey, 207 honest digest-bound raw case records, exact R6 gate-union/TRC delta overlays, QA debug-mutator gating, named-listener/scene resource disposal and Breakwater collected-cell provenance).
 - AMBP base contract: `2026.12.23-r5-apgge-ambp`; R6 audit overlay under
   `AMBP/r6/`. AMBP R5 tables are retained as historical contract; R6 findings
   record where R5 `PASS_LOCAL` / `CLOSED_LOCAL` claims were unsupported.
@@ -44,13 +44,17 @@ does **not** conceal the remaining Owner/external gates.
 - Determinism: seeded audio noise, engine+games lint, determinism test, P08
   product mutation.
 - Save invariants: Holdout/Sealed/Windforge fail-closed semantic validation and
-  invalid corpora; 43 unit tests pass.
+  invalid corpora; 44 unit tests pass.
 - Lifecycle: camera resize aspect tracking; Sealed R/M after end; Sealed rest
   action (+4 stability, 1 AP).
 - Evidence/oracle: R6 pre-capture target freeze; raw PNG decode/metric
   recomputation; candidate captures separated and marked non-independent.
 - Secret/CI: secret scan `--history`, deny-file negative fixture, CI diff drift
-  check.
+  check. v0.2.7's Linux CI failed `r6.evidence_index.exact` because
+  `EVIDENCE-INDEX.tsv` hashed Windows CRLF working-tree bytes; v0.2.8 makes
+  the builder/verifier hash canonical LF bytes and rebuilds the index. The
+  immutable v0.2.7 tag/release is preserved with its failed CI runs recorded
+  in `evidence/release/v0.2.7/ci-failure.json`.
 - Benchmark truth: A instrumented real-keyboard journey with all mutator counts
   zero; B legacy-parity Godot scene with 40/40 WF cases + scene boot for both
   art profiles; C key removed/quarantined, builder requires external custodian
@@ -87,24 +91,43 @@ node scripts\run_r6_journey.mjs
 See `AMBP/r6/EXTERNAL-GATES.md`: independent blind visual/semantic review;
 external oracle anchor; authentic AES FSAR/trusted-runner/Mission Gate;
 external Benchmark C custodian; paired old/new human art review for Benchmark B;
-600-1200s Benchmark A journey; 207 raw exact-case coverage/evidence-index
-rebuild; Owner GDD 60-PG required/N-A and provider triage; remote GitHub ruleset
-admin; online OSV/REUSE.
+600-1200s Benchmark A journey; formal closure of the externally gated/partial
+raw cases (local 207-case records + exact gate union/evidence index are already
+rebuilt and digest-bound: 173 local structural pass, 3 local partial, 28
+external gate open, 3 external custody open); Owner GDD 60-PG required/N-A and
+provider triage; remote GitHub ruleset admin; online OSV/REUSE.
+
+## Multi-subagent parallel execution
+
+The active thread GOAL already mandates 多子代理; the R6 operational GOAL-CARD
+(`orchestration/loop-r6/GOAL-CARD.json`), PLAN, task list, DAG and JIT routing
+explicitly require **多子代理並行協作**. Main launched four parallel subagent
+lanes concurrently via `multi_agent_v1__spawn_agent`:
+
+- A1 product/runtime audit → `workstreams/loop-r6/A1-product-runtime-audit.md`
+- A2 toolchain/governance audit → `workstreams/loop-r6/A2-toolchain-governance-audit.md`
+- A3 acceptance/oracle audit → `workstreams/loop-r6/A3-acceptance-oracle-audit.md`
+- A4 source drift audit → `workstreams/loop-r6/A4-source-drift-audit.md`
+
+Main integrated the lanes in `workstreams/loop-r6/CONSOLIDATED.md` and remained
+the single canonical writer.
 
 ## Remote readback
 
-- Current release: **v0.2.6** at release commit
-  `e26c49036312e2fda67252f059add2adf8cc17f3`; GitHub Release id `494696889`
-  (`https://github.com/shw097-team/APGGE/releases/tag/v0.2.6`).
-- Assets uploaded and SHA-256 matched local deliverables:
-  `apgge-0.2.6-web.zip`, `apgge-0.2.6-source.zip`, `apgge-0.2.6-evidence.zip`,
-  `SHA256SUMS.txt`.
-- GitHub Actions on release commit: main run `51353404673` success; tag run
-  `51353411574` success.
+- Current release: **v0.2.8** at release commit `v0.2.8` tag (the exact commit
+  SHA, GitHub Release id, asset SHA-256 readback and CI run IDs are recorded
+  in `evidence/loop/r6/remote-readback.json` and
+  `evidence/release/v0.2.8/readback.json` by the evidence-only follow-up commit
+  after publication).
+- Historical releases `v0.2.1`-`v0.2.7` are immutable; `v0.2.6` was the last
+  earlier green release and `v0.2.7` remains published with its Linux CI
+  failure explicitly recorded in `evidence/release/v0.2.7/ci-failure.json`
+  (fixed in `v0.2.8`).
 - Remote branch protection remains `protected=false` — ruleset administration
   is an open external admin gate (see `AMBP/r6/EXTERNAL-GATES.md`).
 - Full readback: `evidence/loop/r6/remote-readback.json` and
-  `evidence/release/v0.2.6/readback.json`; an evidence-only commit may advance
-  `main` without moving tag `v0.2.6`.
-- Historical CI drift-fix iterations: `v0.2.1`/`v0.2.2`/`v0.2.3` remain as
-  immutable historical tags/releases; `v0.2.6` is the current R6 release.
+  `evidence/release/v0.2.8/readback.json`; an evidence-only commit may advance
+  `main` without moving tag `v0.2.8`.
+- Historical CI drift-fix iterations: `v0.2.1`/`v0.2.2`/`v0.2.3` and the
+  `v0.2.7` Linux-CI failure remain immutable historical tags/releases;
+  `v0.2.8` is the current R6 release.

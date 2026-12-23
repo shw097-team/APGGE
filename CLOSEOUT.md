@@ -1,18 +1,19 @@
-# CLOSEOUT — APGGE 0.2.7 R6 Full-Stack Audit & Remediation
+# CLOSEOUT — APGGE 0.2.8 R6 Full-Stack Audit & Remediation
 
 Date: 2026-12-23
 Repository: `https://github.com/shw097-team/APGGE`
 Workspace: `C:\Projects\Agent_Workspace\APGGE_Workspace`
-Product: **APGGE 0.2.7** (R6 hardening over APGGE 0.2.0 / AMBP
+Product: **APGGE 0.2.8** (R6 hardening over APGGE 0.2.0 / AMBP
 `2026.12.23-r5-apgge-ambp`)
 Prior immutable releases: `v0.2.0`, `v0.1.1`, `v0.1.0`
 
 ## Session result
 
 This session started from the R5 handoff and both APGGE x AES assessment/
-acceptance reports, launched four parallel read-only audit lanes (A1 product
-runtime, A2 toolchain/governance, A3 oracle/evidence, A4 source drift), then
-repaired locally-fixable gaps and recorded remaining Owner/external gates.
+acceptance reports, executed **多子代理並行協作** by launching four parallel
+read-only audit lanes concurrently (A1 product runtime, A2 toolchain/governance,
+A3 oracle/evidence, A4 source drift), then had Main integrate and repair
+locally-fixable gaps while recording remaining Owner/external gates.
 
 R6 conclusion: R5's full-scope/formal acceptance claim was **not supported**.
 R6 fixes local code/evidence defects and reports the remaining gates honestly;
@@ -40,16 +41,22 @@ R6 also rebuilt Benchmark B as a Godot 4.8 legacy-parity implementation with
 - Product mutations **8/8** rejected; R5 structural gate remains historical;
   R6 verifier result in `evidence/loop/r6/verify-r6.json`.
 - Secret scan with history + deny-file input: CLEAN; SBOM/assets regenerated
-  for v0.2.7; claims/rights lints pass local structural checks.
+  for v0.2.8; claims/rights lints pass local structural checks.
+- v0.2.7 Linux CI failure RCA (R6-R1): `EVIDENCE-INDEX.tsv` hashed CRLF
+  working-tree bytes; builder and verifier now hash canonical LF bytes and the
+  index was rebuilt (207 cases / 57 requirements). v0.2.7 tag/release is
+  preserved immutable with failed CI recorded; v0.2.8 is the replacement
+  release and must pass Linux CI before closeout readback is final.
 
 ## Remaining gaps
 
 `AMBP/r6/EXTERNAL-GATES.md` is authoritative. Highlights: independent blind
 visual/semantic review; external oracle anchor; authentic AES FSAR/Mission
 Gate; external Benchmark C custodian; paired old/new human art review for
-Benchmark B; 600-1200s Benchmark A complete journey; 207 raw exact-case evidence
-and exact gate union; Owner GDD/provider triage; remote ruleset administration;
-online OSV/REUSE.
+Benchmark B; 600-1200s Benchmark A complete journey; formal closure of
+externally gated/partial raw cases (local 207-case evidence and exact gate
+union/index are rebuilt and digest-bound); Owner GDD/provider triage; remote
+ruleset administration; online OSV/REUSE.
 
 ## Boundary
 
@@ -59,13 +66,13 @@ All local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
 
 ## Remote release readback
 
-- Current release: **v0.2.6**; release commit
-  `e26c49036312e2fda67252f059add2adf8cc17f3`; GitHub Release id `494696889`
-  at `https://github.com/shw097-team/APGGE/releases/tag/v0.2.6`.
-- Assets uploaded: `apgge-0.2.6-web.zip`, `apgge-0.2.6-source.zip`,
-  `apgge-0.2.6-evidence.zip`, `SHA256SUMS.txt`; remote digests match local files.
-- CI on release commit: main run `51353404673` success; tag run `51353411574`
-  success.
+- Current release: **v0.2.8** at tag `v0.2.8`; commit SHA, GitHub Release id,
+  uploaded asset digests and CI run IDs are recorded after publication in
+  `evidence/loop/r6/remote-readback.json` and
+  `evidence/release/v0.2.8/readback.json` by an evidence-only follow-up commit.
+- Historical `v0.2.6` was the last earlier green release; `v0.2.7` remains
+  immutable with its failed Linux CI recorded at
+  `evidence/release/v0.2.7/ci-failure.json`; `v0.2.8` supersedes it.
 - Branch protection remains `protected=false` (open external admin gate).
 - Readback evidence: `evidence/loop/r6/remote-readback.json`,
-  `evidence/release/v0.2.6/readback.json`.
+  `evidence/release/v0.2.8/readback.json`.

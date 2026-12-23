@@ -100,7 +100,7 @@
     {
       "name": "control.dag.ids",
       "ok": true,
-      "detail": "11"
+      "detail": "12"
     },
     {
       "name": "control.dag.deps",
@@ -125,7 +125,7 @@
     {
       "name": "findings.count",
       "ok": true,
-      "detail": "25"
+      "detail": "26"
     },
     {
       "name": "findings.fields",

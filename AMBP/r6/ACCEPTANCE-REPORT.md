@@ -1,13 +1,17 @@
 # APGGE R6 Acceptance Report
 
+Product: APGGE 0.2.8 (R6 remediation revision R6-6)
+
 ## Disposition
 
 **LOCAL_REMEDIATION_VERIFIED / FORMAL_FULL_SCOPE_ACCEPTANCE_NOT_CLAIMED**
 
-The R6 four-lane audit rejected R5's full-scope/formal acceptance claim. R6
-then repaired the locally-fixable runtime, evidence, verifier, determinism,
-save, lifecycle and secret/CI defects, and verified them with fresh local
-receipts. Remaining Owner/external obligations are explicitly open in
+The R6 four-lane audit — executed as **多子代理並行協作** with A1-A4 launched
+concurrently by Main — rejected R5's full-scope/formal acceptance claim. R6
+then had Main integrate and repair the locally-fixable runtime, evidence,
+verifier, determinism, save, lifecycle and secret/CI defects, and verified
+them with fresh local receipts. Remaining Owner/external obligations are
+explicitly open in
 `AMBP/r6/EXTERNAL-GATES.md`; no local receipt closes them.
 
 ## Acceptance basis
@@ -20,6 +24,8 @@ receipts. Remaining Owner/external obligations are explicitly open in
   and partial obligations explicitly marked (not blanket PASS).
 - R6 evidence index covers 207 cases / 57 requirements with file digests; R6
   gate union is recomputed exactly from `cases.tsv` and R5 deltas recorded.
+  v0.2.8 hashes canonical LF bytes so Windows CRLF and Linux LF checkouts
+  verify the same index (v0.2.7 Linux CI failure preserved as history).
 - PG runtime: 60/60 live objects, 10 per group, zero anchor-only.
 - Hardware capture: GTX 1080 ANGLE/D3D11; 74/74 local structural visual checks;
   independent visual acceptance false.
@@ -36,8 +42,11 @@ receipts. Remaining Owner/external obligations are explicitly open in
 Independent blind visual/semantic review; external oracle anchor; authentic AES
 FSAR/trusted-runner/same-digest Mission Gate; external Benchmark C custodian;
 paired old/new human art review for Benchmark B; 600-1200s Benchmark A complete
-journey; evidence-index/gate-union exact rebuild; Owner GDD/provider triage;
-remote GitHub ruleset administration; online OSV/REUSE.
+journey; formal closure of the externally gated/partial raw cases (local
+207-case raw records and exact evidence-index/gate-union rebuild are complete,
+but 28 external gate + 3 external custody + 3 partial statuses remain open);
+Owner GDD/provider triage; remote GitHub ruleset administration; online
+OSV/REUSE.
 
 ## Claim boundary
 

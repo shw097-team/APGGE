@@ -7,9 +7,10 @@
     {"id": "ckrs-explicit-0.6.0", "trigger": "source/RCA research", "status": "INVOKED", "owner": "Main", "evidence": "workstreams/loop-r6/A4-source-drift-audit.md"},
     {"id": "blueprint-compiler-contract", "trigger": "AMBP/evidence validation", "status": "INVOKED", "owner": "Main", "evidence": "evidence/loop/r6/"},
     {"id": "fde-stack-contract", "trigger": "goal/assure/deliver governance", "status": "INVOKED", "owner": "Main", "evidence": "orchestration/loop-r6/"},
-    {"id": "multi-subagent", "trigger": "parallel adversarial audit lanes", "status": "INVOKED", "owner": "A1-A4", "evidence": "workstreams/loop-r6/"},
+    {"id": "multi-subagent", "trigger": "mandatory 多子代理並行協作 (parallel adversarial audit lanes A1-A4 launched concurrently by Main)", "status": "INVOKED", "owner": "A1-A4; Main merge", "evidence": "workstreams/loop-r6/CONSOLIDATED.md", "parallel": true, "lanes": ["A1", "A2", "A3", "A4"], "merge_owner": "Main"},
     {"id": "blender-godot-ffmpeg-chrome", "trigger": "Benchmark/asset/performance verification", "status": "INVOKED", "owner": "Main", "evidence": "evidence/loop/r6/"},
     {"id": "github-push-readback", "trigger": "Owner-authorized publication", "status": "INVOKED", "owner": "Main", "evidence": "evidence/loop/r6/remote-readback.json"},
+    {"id": "cross-os-evidence-digest", "trigger": "v0.2.7 Linux CI failure RCA", "status": "INVOKED", "owner": "Main", "evidence": "evidence/release/v0.2.7/ci-failure.json"},
     {"id": "external-independent-visual-legal-host-acceptance", "trigger": "formal external gates", "status": "BLOCKED_EXTERNAL_NOT_CLAIMED", "owner": "Owner/external", "evidence": "AMBP/r6/EXTERNAL-GATES.md"}
   ]
 }

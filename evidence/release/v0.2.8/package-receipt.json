@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "kind": "APGGE_RELEASE_PACKAGE_RECEIPT",
+  "version": "0.2.8",
+  "release_tag": "v0.2.8",
+  "ambp_revision": "2026.12.23-r5-apgge-ambp",
+  "packages": [
+    {
+      "kind": "playable-web-build",
+      "path": "deliverables/apgge-0.2.8-web.zip",
+      "bytes": 1416298,
+      "sha256": "4f3894b60fe5f66e5265a68057626dba25a0c39f7101a2ff54f675da26e87ec9",
+      "files": 38
+    },
+    {
+      "kind": "reproducible-source",
+      "path": "deliverables/apgge-0.2.8-source.zip",
+      "bytes": 1555974,
+      "sha256": "9454fae4bca27d42efd4faa69c08508693693e0ec6282aa76463d59585160087",
+      "files": 337
+    },
+    {
+      "kind": "test-evidence-bundle",
+      "path": "deliverables/apgge-0.2.8-evidence.zip",
+      "bytes": 19790036,
+      "sha256": "3c3dc0b25a4b23fee3245ebb26c7d8d78ce806f5ced00915f5170aca63445dbd",
+      "files": 334
+    },
+    {
+      "kind": "sha256-checksums",
+      "path": "deliverables/SHA256SUMS.txt",
+      "bytes": 269,
+      "sha256": "09722c17faabb68dcbc4dad474dd5770f9f6e93b66b22c4a215a943d27fc5ffe",
+      "files": 1
+    }
+  ],
+  "notes": "Web package serves directly; source package includes R5 AMBP plus R6 audit/remediation code, tests, scripts, assets and benchmarks; evidence package includes R5/R6 local evidence and closeout. Previous v0.1.0/v0.1.1/v0.2.0 deliverables are preserved unchanged. Local structural claims only.",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "formal_qualification": false,
+  "host_authenticity_verified": false
+}

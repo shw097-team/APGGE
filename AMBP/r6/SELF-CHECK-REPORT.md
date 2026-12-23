@@ -1,6 +1,6 @@
 # APGGE R6 Self-Check Report
 
-> Product: APGGE 0.2.7 (R6 audit/remediation hardening)  
+> Product: APGGE 0.2.8 (R6 audit/remediation hardening)  
 > AMBP base: `2026.12.23-r5-apgge-ambp`  
 > Claim ceiling: `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
 > `formal_qualification=false`, `host_authenticity_verified=false`,
@@ -20,7 +20,7 @@
 | `python scripts/test_product_mutations.py` | **8/8** product mutations rejected |
 | `python scripts/verify_claims.py` | PASS_LOCAL |
 | `python scripts/verify_rights.py` | PASS_LOCAL_STRUCTURAL_NOT_LEGAL_CERT; 95 packages; 13 GLB |
-| `python scripts/secret_scan.py --history` | CLEAN; 24 history commits scanned; deny-file used |
+| `python scripts/secret_scan.py --history` | CLEAN; full git history scanned; deny-file used |
 | `python scripts/check_ambp_parity.py` | GENERATOR_PARITY_PASS; 27/27 unchanged |
 | R6 hardware GPU capture | ANGLE GTX 1080 D3D11; p50 16.7ms, p95 16.8ms; ready 2.5-4.7s |
 | R6 visual self-check | 74/74 local structural checks; independent visual acceptance=false |
@@ -29,6 +29,7 @@
 | R6 Benchmark B legacy parity | Godot 4.8 40/40 WF cases + scene boot; both art profiles |
 | R6 honest raw cases | 207 digest-bound records in `raw/` (173 local structural, 3 local partial, 28 external gate open, 3 external custody open) |
 | R6 exact coverage | `AMBP/r6/GATE-UNION.tsv` 15 gates/207 cases exact; `AMBP/r6/EVIDENCE-INDEX.tsv` 207 cases/57 requirements digest-bound |
+| v0.2.7 Linux CI RCA → v0.2.8 | `r6.evidence_index.exact` failed on CRLF-vs-LF raw byte hashes; builder/verifier now hash canonical LF bytes; 207/57 index rebuilt; Windows and LF-archive checks pass; `v0.2.7` immutable, `v0.2.8` replacement release |
 | Benchmark C Sealed tests | 5/5 local tests; audit `sealed=false` |
 
 ## Fixed in R6
@@ -47,14 +48,20 @@
 - QA debug mutators gated behind explicit QA mode; named listeners removed on
   unload; scene geometries/materials/textures disposed; Breakwater collected-cell
   provenance validated against indexed events and save wrapper.
-- SBOM/assets regenerated for version 0.2.7; v0.2.1-v0.2.3 were superseded while closing CRLF/LF, absolute-path, and cross-OS bundle/zip metadata differences exposed by the CI drift gate.
+- SBOM/assets regenerated for version 0.2.8; v0.2.1-v0.2.3 were superseded while closing CRLF/LF, absolute-path, and cross-OS bundle/zip metadata differences exposed by the CI drift gate; v0.2.7 was superseded by v0.2.8 after Linux CI exposed CRLF/LF raw-byte digest differences in `EVIDENCE-INDEX.tsv` (v0.2.7 remains immutable and its failed CI is recorded in `evidence/release/v0.2.7/ci-failure.json`).
+- Execution method: **多子代理並行協作** — A1 (product/runtime), A2
+  (toolchain/governance), A3 (acceptance/oracle) and A4 (source drift) were
+  launched concurrently by Main; their disjoint reports are integrated in
+  `workstreams/loop-r6/CONSOLIDATED.md`, with Main the sole canonical writer.
 
 ## Open gates (not claimed as PASS)
 
 `AMBP/r6/EXTERNAL-GATES.md`: independent blind visual/semantic review;
 external oracle anchor; authentic AES FSAR/Mission Gate; external Benchmark C
 custodian; paired old/new human art review for Benchmark B; 600-1200s
-Benchmark A journey; 207 raw exact-case coverage; Owner GDD/provider triage;
+Benchmark A journey; formal closure of externally gated/partial raw cases
+(local 207-case raw records and exact index/gate union rebuilt; 28 external
+gate open, 3 external custody open, 3 partial remain open); Owner GDD/provider triage;
 remote ruleset; online OSV/REUSE.
 
 ## Boundary

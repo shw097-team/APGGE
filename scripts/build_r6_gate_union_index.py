@@ -63,7 +63,9 @@ def main() -> int:
         c = by_case[case_id]
         entry = raw_by_case[case_id]
         p = ROOT / entry["raw_path"]
-        data = p.read_bytes()
+        # Hash canonical LF bytes: Windows/CRLF checkouts and Linux/LF checkouts
+        # must produce the same EVIDENCE-INDEX digest (CI runs on Linux).
+        data = p.read_bytes().replace(b"\r\n", b"\n")
         index_rows.append([
             f"R6-CASE-{case_id}",
             case_id,

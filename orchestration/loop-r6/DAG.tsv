@@ -10,3 +10,4 @@ R6-07	R6-05,R6-06	scripts/,docs/,README.md,AGENTS.md,AMBP/r6/	governance/claims/
 R6-08	R6-07	AMBP/r6/,docs/,README.md,AGENTS.md,HANDOFF.md,CLOSEOUT.md	R6 reports and docs
 R6-09	R6-08	package.json,package-lock.json,dist/,deliverables/,DELIVERY-MANIFEST.json,evidence/loop/r6/	regression/package/manifest/commit
 R6-10	R6-09	evidence/loop/r6/,evidence/github/,HANDOFF.md	remote readback
+R6-11	R6-10	scripts/build_r6_gate_union_index.py,scripts/verify_r6.py,AMBP/r6/EVIDENCE-INDEX.tsv,orchestration/loop-r6/,AMBP/r6/	v0.2.8 canonical-LF index + CI success + readback

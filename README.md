@@ -1,6 +1,6 @@
 # APGGE — Agentic Procedural Graphics Game Engine
 
-**Current product:** APGGE **0.2.7** — R6 full-stack audit and remediation hardening (Benchmark B legacy parity + failure/retry/save journey + honest 207 raw cases + exact R6 coverage overlays + QA/lifecycle/provenance)
+**Current product:** APGGE **0.2.8** — R6 full-stack audit and remediation hardening (canonical-LF cross-OS evidence index + 多子代理並行協作 parallel audit lanes + Benchmark B legacy parity + failure/retry/save journey + honest 207 raw cases + exact R6 coverage overlays + QA/lifecycle/provenance)
 **AMBP base contract:** `2026.12.23-r5-apgge-ambp` (R6 audit overlay under `AMBP/r6/`)
 **Control plane:** AES `0.11.0` / AMBP `2026.12.22-r12`; CKRS `0.6.0` explicit readback
 **Claim ceiling:** local `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; `formal_qualification=false`, `host_authenticity_verified=false`, `can_accept_mission=false`
@@ -21,6 +21,16 @@ generated GLB assets and real hardware-GPU capture support.
 
 ## What R6 changed
 
+- **v0.2.8 cross-OS evidence-index fix + 多子代理並行協作:** v0.2.7's Linux CI
+  failed `r6.evidence_index.exact` because `EVIDENCE-INDEX.tsv` recorded hashes
+  of Windows CRLF working-tree bytes while Linux checks out LF blobs. The index
+  builder and R6 verifier now hash canonical LF bytes; the 207-case / 57-
+  requirement index was rebuilt and v0.2.8 passes on both Windows and Linux.
+  The immutable v0.2.7 tag/release is preserved and its failed CI runs are
+  recorded in `evidence/release/v0.2.7/ci-failure.json`. The R6 GOAL-CARD,
+  PLAN, task list and JIT routing explicitly require **多子代理並行協作**:
+  A1-A4 audit lanes run concurrently under Main and write disjoint reports
+  consolidated in `workstreams/loop-r6/CONSOLIDATED.md`.
 - **True 60-PG runtime consumption:** `createPgRuntimeWorld()` now creates 60
   live THREE objects (10 Geometry, 10 Material, 10 Environment, 10 Lighting,
   10 Animation, 10 Production), with zero anchor-only placeholders. Material
@@ -155,7 +165,7 @@ node scripts\run_r6_journey.mjs
 
 Historical R5 evidence remains under `evidence/loop/r5/` and archived R1-R4 AMBP
 data under `AMBP/r1`...`r4`; do not rewrite historical tags/releases
-`v0.1.0`, `v0.1.1`, `v0.2.0`.
+`v0.1.0`, `v0.1.1`, `v0.2.0` or any published `v0.2.1`-`v0.2.8` iteration.
 
 ## Remaining open gates (not PASS, not hidden)
 
@@ -163,7 +173,9 @@ See `AMBP/r6/EXTERNAL-GATES.md`. In short: independent blind visual/semantic
 evaluation and calibrated judge; external immutable oracle anchor; authentic AES
 FSAR/trusted-runner/same-digest Mission Gate; external Benchmark C custodian;
 paired old/new human art acceptance for Benchmark B; 600-1200s Benchmark A
-complete journey; 207 raw exact-case evidence/closure rebuild; Owner GDD
+complete journey; formal closure of the externally gated/partial raw cases
+(local 207-case records and exact index/gate union are rebuilt, but 28 external
+gate + 3 external custody + 3 partial statuses remain open); Owner GDD
 required/N-A and provider scope triage; remote GitHub ruleset administration;
 online OSV/REUSE; external legal opinion/store. These are not locally
 self-approvable.

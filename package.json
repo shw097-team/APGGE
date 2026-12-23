@@ -1,9 +1,9 @@
 {
   "name": "apgge",
-  "version": "0.2.7",
+  "version": "0.2.8",
   "private": true,
   "type": "module",
-  "description": "APGGE — Agentic Procedural Graphics Game Engine (v0.2.7 R6 hardening with Benchmark B legacy parity, failure/retry/save journey, 207 raw case records, exact R6 evidence-index/gate-union/TRC delta, QA gating and lifecycle/provenance; local structural claims only)",
+  "description": "APGGE — Agentic Procedural Graphics Game Engine (v0.2.8 R6 hardening with cross-OS canonical-LF evidence index, 多子代理並行協作 parallel audit lanes, Benchmark B legacy parity, failure/retry/save journey, 207 raw case records, exact R6 gate-union/TRC delta, QA gating and lifecycle/provenance; local structural claims only)",
   "engines": {
     "node": ">=22.12.0"
   },

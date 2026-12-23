@@ -4,6 +4,10 @@ Date: 2026-12-23
 Audited baseline: `APGGE 0.2.0` / `5f90fddd561b590337a98416b5b993147fcf0fb6`  
 Control plane: AES `0.11.0` / AMBP `2026.12.22-r12`; CKRS `0.6.0` explicit readback.  
 Claim ceiling: `TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY`.
+Execution method: **多子代理並行協作** — A1 product/runtime, A2 toolchain/
+governance, A3 acceptance/oracle and A4 source drift were launched concurrently
+by Main with disjoint read-only lane reports; Main consolidated findings and
+is the sole canonical writer. Release revision R6-6 = APGGE 0.2.8.
 
 ## 1. Verdict
 
@@ -28,6 +32,7 @@ records the remaining source/owner/external gaps explicitly in
 | RC-R6-04 Verification trust gap | R5 verifier checked field shapes but did not recompute raw PNG/metrics/stdout/closures; secret scan skipped history; CI did not reject generated-tree drift | R6-F03, F14, F17 |
 | RC-R6-05 Scope/authority drift | R5 rewrote 60-PG required/N-A triage and treated external independent review/AES Mission as optional, without a new Owner CR defining those gates as local-only | R6-F12, F18, F19, F20 |
 | RC-R6-06 Save/lifecycle hardening gaps | Validators checked types/partial invariants only; cameras did not track resize; Sealed rest rule missing | R6-F08, F09, F21, F22 |
+| RC-R6-07 Cross-OS checkout byte normalization | `EVIDENCE-INDEX.tsv` was built from Windows CRLF working-tree bytes; Linux CI checks out LF blobs and rejected all rows (`r6.evidence_index.exact`) | R6-F26 |
 
 ## 3. Locally-fixed R6 changes
 
@@ -45,7 +50,7 @@ records the remaining source/owner/external gaps explicitly in
    reject a reintroduced `Math.random()`.
 3. **Save invariants** — Holdout, Sealed and Windforge deserializers enforce
    fixed limits, unique IDs/positions, energy/status/score/layout consistency
-   and canonical Sealed layout; invalid corpora added; 43 unit tests pass.
+   and canonical Sealed layout; invalid corpora added; 44 unit tests pass.
 4. **Runtime lifecycle** — `GameRuntime.trackCamera` updates camera aspect on
    resize; Sealed supports R/M after end and implements `rest` (+4 stability,
    1 AP) to match the revealed spec.
@@ -79,16 +84,28 @@ records the remaining source/owner/external gaps explicitly in
 11. **Audit trail** — four lane reports, consolidated findings, R6 verifier and
    explicit external gates are checked in under `workstreams/loop-r6/` and
    `AMBP/r6/`.
+12. **Cross-OS evidence index & v0.2.8 revision (R6-6)** — v0.2.7 Linux CI
+   failed `r6.evidence_index.exact` because `EVIDENCE-INDEX.tsv` recorded
+   SHA-256/byte lengths of CRLF working-tree bytes (908 bytes) while the Linux
+   checkout has LF blobs (884 bytes). `scripts/build_r6_gate_union_index.py`
+   and `scripts/verify_r6.py` now hash canonical LF text bytes; the 207-case /
+   57-requirement index was rebuilt. v0.2.7 tag/release/assets remain
+   immutable and its failed CI (runs 51355167879, 51355175496) is recorded in
+   `evidence/release/v0.2.7/ci-failure.json`; v0.2.8 is the replacement
+   release. Multi-subagent parallel execution is explicitly stated in the R6
+   GOAL-CARD, PLAN, task list, DAG and JIT routing.
 
 ## 4. Remaining gaps (not silently closed)
 
 The source/owner/external gaps in `EXTERNAL-GATES.md` remain open: independent
 blind visual/semantic review, external immutable golden anchor, authentic AES
 FSAR/Mission Gate, external Benchmark C custodian, paired old/new human art
-review for Benchmark B, 600-1200s Benchmark A content, 207 raw exact-case
-coverage, owner GDD/provider triage, remote GitHub ruleset admin and online
-OSV/REUSE. Locally fixed items are tracked in `FINDINGS.tsv` with
-`FIXED_LOCAL` disposition.
+review for Benchmark B, 600-1200s Benchmark A content, formal closure of the
+externally gated/partial raw cases (207 raw records + exact gate union/index
+are locally rebuilt and digest-bound, with 28 external gate open, 3 external
+custody open and 3 local partial statuses preserved), owner GDD/provider
+triage, remote GitHub ruleset admin and online OSV/REUSE. Locally fixed items
+are tracked in `FINDINGS.tsv` with `FIXED_LOCAL` disposition.
 
 ## 5. Boundary
 
@@ -96,4 +113,6 @@ All R6 outputs are local engineering evidence. They do not claim formal AES
 Mission acceptance, host attestation, independent blind art acceptance,
 external legal certification, or safe-to-release status beyond an
 Owner-authorized new version. Historical tags/releases `v0.1.0`, `v0.1.1`,
-`v0.2.0` and archived AMBP r1-r4 remain immutable.
+`v0.2.0` and all published `v0.2.1`-`v0.2.8` iterations, plus archived AMBP
+r1-r4, remain immutable; `v0.2.7` remains published with its Linux CI failure
+recorded and fixed in `v0.2.8`.

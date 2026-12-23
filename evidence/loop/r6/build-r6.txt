@@ -1,5 +1,5 @@
 
-> apgge@0.2.7 build
+> apgge@0.2.8 build
 > tsc --noEmit && vite build
 
 vite v8.4.5 building client environment for production...
@@ -28,6 +28,5 @@ dist/assets/hud-bqx-1kb8.js            802.90 kB │ gzip: 215.99 kB │ map: 3,
 - Using dynamic import() to code-split the application
 - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
-✓ built in 301ms
-
+✓ built in 275ms
 EXIT_CODE=0
