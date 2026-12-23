@@ -35,6 +35,18 @@ def git_blob_sha(data: bytes) -> str:
     return hashlib.sha1(f"blob {len(data)}\0".encode("utf-8") + data).hexdigest()
 
 
+def normalize_lf(data: bytes) -> bytes:
+    """Compare Git-normalized text bytes across Windows CRLF working trees."""
+    return data.replace(b"\r\n", b"\n")
+
+
+BINARY_SUFFIXES = {".zip", ".png", ".jpg", ".jpeg", ".gif", ".webp"}
+
+
+def git_bytes(rel: str, data: bytes) -> bytes:
+    return data if Path(rel).suffix.lower() in BINARY_SUFFIXES else normalize_lf(data)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--credential-file", type=Path, required=True)
@@ -64,6 +76,13 @@ def main() -> int:
     remote_master_meta, _ = request(f"{api}/repos/{args.repo}/contents/AMBP/MASTER-BLUEPRINT.md?ref={ref}", token)
     remote_master_bytes = base64.b64decode(remote_master_meta["content"])
 
+    local_manifest = root / "DELIVERY-MANIFEST.json"
+    local_manifest_bytes = local_manifest.read_bytes()
+    local_manifest_obj = json.loads(local_manifest_bytes.decode("utf-8"))
+    remote_manifest_meta, _ = request(f"{api}/repos/{args.repo}/contents/DELIVERY-MANIFEST.json?ref={ref}", token)
+    remote_manifest_bytes = base64.b64decode(remote_manifest_meta["content"])
+    remote_manifest_obj = json.loads(remote_manifest_bytes.decode("utf-8"))
+
     required = [
         "AMBP/MASTER-BLUEPRINT.md",
         "AMBP/bundle/bundle.json",
@@ -80,6 +99,12 @@ def main() -> int:
         "deliverables/apgge-0.1.0-web.zip",
         "package-lock.json",
         "src/engine/recipes.ts",
+        "AMBP/r2/ACCEPTANCE-RECONCILIATION.md",
+        "AMBP/r2/SELF-CHECK-REPORT.md",
+        "orchestration/loop-r2/RESULTS.md",
+        "workstreams/loop-r2/A7-product-acceptance-audit.md",
+        "sbom.json",
+        "docs/GDD.md",
     ]
     local_tracked = []
     git_index = root / ".git" / "index"
@@ -96,13 +121,21 @@ def main() -> int:
         "required_paths_present": {p: (p in blob_paths) for p in required},
         "local_bundle_sha256": sha256(local_bundle_bytes),
         "remote_bundle_sha256": sha256(remote_bundle_bytes),
-        "bundle_byte_match": local_bundle_bytes == remote_bundle_bytes,
+        "bundle_byte_match": normalize_lf(local_bundle_bytes) == normalize_lf(remote_bundle_bytes),
         "local_bundle_digest": local_bundle_obj.get("bundle_digest"),
         "remote_bundle_digest": remote_bundle_obj.get("bundle_digest"),
         "bundle_digest_match": local_bundle_obj.get("bundle_digest") == remote_bundle_obj.get("bundle_digest"),
         "local_master_sha256": sha256(local_master.read_bytes()),
         "remote_master_sha256": sha256(remote_master_bytes),
-        "master_byte_match": local_master.read_bytes() == remote_master_bytes,
+        "master_byte_match": normalize_lf(local_master.read_bytes()) == normalize_lf(remote_master_bytes),
+        "local_manifest_sha256": sha256(local_manifest_bytes),
+        "remote_manifest_sha256": sha256(remote_manifest_bytes),
+        "manifest_byte_match": normalize_lf(local_manifest_bytes) == normalize_lf(remote_manifest_bytes),
+        "local_manifest_digest": local_manifest_obj.get("manifest_digest"),
+        "remote_manifest_digest": remote_manifest_obj.get("manifest_digest"),
+        "manifest_digest_match": local_manifest_obj.get("manifest_digest") == remote_manifest_obj.get("manifest_digest"),
+        "local_manifest_file_count": local_manifest_obj.get("file_count"),
+        "remote_manifest_file_count": remote_manifest_obj.get("file_count"),
         "key_git_blob_matches": {},
         "note": "Readback performed after push; this evidence file may be committed in a later commit than verified_commit_sha.",
     }
@@ -111,12 +144,15 @@ def main() -> int:
         "dist/index.html", "evidence/implementation/qa-report.json",
         "deliverables/apgge-0.1.0-web.zip", "deliverables/apgge-0.1.0-source.zip",
         "package-lock.json", "src/engine/recipes.ts", "docs/IMPLEMENTATION-REPORT.md",
+        "DELIVERY-MANIFEST.json", "AMBP/r2/SELF-CHECK-REPORT.md",
+        "scripts/test_product_mutations.py", "evidence/loop/r2/product-mutations.json",
+        "orchestration/loop-r2/task-list.tsv",
     ]
     tree_sha = {x["path"]: x["sha"] for x in blobs}
     for rel in key_files:
         p = root / rel
         report["key_git_blob_matches"][rel] = bool(
-            p.is_file() and tree_sha.get(rel) == git_blob_sha(p.read_bytes())
+            p.is_file() and tree_sha.get(rel) == git_blob_sha(git_bytes(rel, p.read_bytes()))
         )
     all_ok = (
         report["private"] is False
@@ -124,13 +160,15 @@ def main() -> int:
         and report["bundle_byte_match"]
         and report["bundle_digest_match"]
         and report["master_byte_match"]
+        and report["manifest_byte_match"]
+        and report["manifest_digest_match"]
         and all(report["key_git_blob_matches"].values())
     )
     report["verdict"] = "REMOTE_MATCH" if all_ok else "REMOTE_MISMATCH"
     out = args.out if args.out.is_absolute() else root / args.out
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps({k: report[k] for k in ("verdict", "default_branch", "verified_commit_sha", "remote_blob_count", "bundle_digest_match", "bundle_byte_match", "master_byte_match")}, ensure_ascii=False))
+    print(json.dumps({k: report[k] for k in ("verdict", "default_branch", "verified_commit_sha", "remote_blob_count", "bundle_digest_match", "bundle_byte_match", "master_byte_match", "manifest_digest_match", "manifest_byte_match")}, ensure_ascii=False))
     return 0 if all_ok else 1
 
 

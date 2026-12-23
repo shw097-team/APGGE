@@ -38,6 +38,17 @@ All local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
      the expected test reason.
    - Green: `evidence/loop/r2/product-mutations.json` — 5/5 rejected, 0
      unexpected pass, 0 reason mismatch.
+6. **Remote CI exposed workflow ordering bug**
+   - Red: GitHub Actions run `51208593020` on commit `b033261` failed at
+     "Reject every product-layer mutation"; job log showed `npm ci` ran after
+     the product mutation step, so Linux runner had no `node_modules`/vitest.
+   - RCA: local node_modules masked the step-order defect; the product
+     mutation script also lacked an explicit missing-dependency diagnostic.
+   - Repair: moved "Install locked dependencies" before product mutations in
+     `.github/workflows/validate.yml`; added fail-closed guard in
+     `scripts/test_product_mutations.py` when vitest is missing.
+   - Regression: local product mutation suite remains 5/5 rejected; remote CI
+     rerun is pending push of this fix.
 
 ## Final regression results
 
@@ -52,6 +63,8 @@ All local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
 | `scripts/verify_claims.py` | `PASS_LOCAL` | `evidence/loop/r2/verify-claims.txt` |
 | `scripts/verify_rights.py` | local structural pass with license HOLD | `evidence/loop/r2/verify-rights.txt` |
 | `scripts/secret_scan.py --deny-file ...` | CLEAN, 0 findings | `evidence/loop/r2/secret-scan.json` |
+| GitHub API remote readback | `REMOTE_MATCH`, commit `b033261`, 280 blobs, bundle/manifest digests match | `evidence/github/r2-remote-readback.json` |
+| GitHub Actions CI | **FAIL before fix** (run `51208593020`, npm ci ordering); fix committed locally, rerun pending push | CI run `51208593020` / workflow diff |
 
 E2E observed software FPS: Breakwater 4.1, Windforge 4.3, Signal Vault 1.5
 (SwiftShader); this is not target-GPU evidence and HG12 remains open.

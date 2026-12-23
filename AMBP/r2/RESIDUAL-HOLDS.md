@@ -17,9 +17,9 @@ All items below remain open and must not be represented as PASS.
 | H-R2-11 | Godot legacy / controller / pause / full accessibility | `NOT_IMPLEMENTED` | Future WP; not claimed in 0.1.0 |
 | H-R2-12 | Blueprint Compiler 0.5.0 executable runtime | `SKILL_CONTRACT_ONLY` — bundle compiled with pa-ases 0.1.0 | WP00 prove/install 0.5.0 executable or approve pin |
 | H-R2-13 | CKRS 0.6.0 vs 0.7.0 dual mount | `0.6.0 live binding verified; 0.7.0 not selected` | Owner/plugin hygiene decision; do not silently switch |
-| H-R2-14 | GitHub ruleset/required checks/remote CI readback | `NOT_VERIFIED` in offline sandbox | Authenticated network readback + ruleset evidence |
+| H-R2-14 | GitHub ruleset/required checks/remote CI readback | `HOLD_CI_RERUN` — b033261 CI run `51208593020` failed on npm-ci step ordering; fix committed locally, rerun pending push approval; ruleset still not verified | Push fix, verify new Actions run success, capture ruleset readback |
 | H-R2-15 | `discovery.json` empty refs and turn locators | `HOLD` — compiler-generated drift | Recompile with locator-bearing sources under approved compiler |
-| H-R2-16 | GitHub push and remote readback | `HOLD_PUSH_APPROVAL` — local commit `6b50c28` complete; tool approval rejected broad push pending explicit user confirmation for exact repo `shw097-team/APGGE` main | User explicitly approves exact destination/payload; then push and record remote readback |
+| H-R2-16 | GitHub push and remote readback | `CLOSED_REMOTE_MATCH` — commit `b033261` pushed to `shw097-team/APGGE` main after explicit Owner approval; remote readback `REMOTE_MATCH` | Evidence: `evidence/github/r2-remote-readback.json`; follow-up evidence commit may advance main without moving verified commit |
 
 Local structural passes (`verify_ambp.py`, mutations, unit, E2E, manifest)
 do not close any item in this table.

@@ -18,8 +18,16 @@
 - Claims lint: `PASS_LOCAL`, 0 errors.
 - Rights/SBOM lint: local structural pass with Owner license HOLD.
 - Secret scan: CLEAN, 0 findings.
-- Local commit: `6b50c28` (plus follow-up hold record).
-- Remote push/readback: `HOLD_PUSH_APPROVAL`; see `RESIDUAL-HOLDS.md` H-R2-16.
+- Local commits: `6b50c28`, `39f1c8b`, `b033261` (plus final evidence commit).
+- Remote push/readback: commit `b0332615c70e3237594d3b728f04d9a242dc4e71`
+  pushed to `shw097-team/APGGE` `main`; GitHub API readback verdict
+  `REMOTE_MATCH`, 280 remote blobs, bundle byte/digest match, manifest
+  byte/digest match, master byte match; evidence
+  `evidence/github/r2-remote-readback.json`. A later evidence-only commit may
+  advance `main` without changing the verified commit.
+- Remote CI finding: Actions run `51208593020` failed on `b033261` because
+  product-layer mutation ran before `npm ci`; local workflow/script fix is in
+  the follow-up commit, and remote CI rerun remains pending push approval.
 - Bundle digest unchanged from frozen AMBP r1:
   `dbaaca94bb25715f06743ec4b27a254375dc3eab26deb426e9d367610dedc5f0`.
 

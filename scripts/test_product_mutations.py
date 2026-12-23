@@ -32,6 +32,8 @@ def run_unit(dst: Path) -> tuple[int, str]:
     if not node:
         raise RuntimeError("node executable not found")
     vitest = ROOT / "node_modules" / "vitest" / "vitest.mjs"
+    if not vitest.is_file():
+        raise RuntimeError("node_modules/vitest missing; run npm ci before product mutations")
     proc = subprocess.run(
         [node, str(vitest), "run", "--config", str(dst / "vitest.config.ts")],
         cwd=str(dst), text=True, capture_output=True, timeout=120,

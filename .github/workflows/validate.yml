@@ -41,11 +41,11 @@ jobs:
       - name: Reject every destructive mutation
         run: |
           python3 -B scripts/test_mutations.py --root . --out AMBP/r1/DESTRUCTIVE-GAP-TESTS.json
+      - name: Install locked dependencies
+        run: npm ci --no-audit --no-fund
       - name: Reject every product-layer mutation
         run: |
           python3 -B scripts/test_product_mutations.py --root . --out /tmp/product-mutations-ci.json
-      - name: Install locked dependencies
-        run: npm ci --no-audit --no-fund
       - name: TypeScript and Vite production build
         run: npm run build
       - name: Unit tests

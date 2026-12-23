@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "root_label": "APGGE",
-  "file_count": 279,
-  "total_bytes": 18885826,
+  "file_count": 280,
+  "total_bytes": 18896043,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
       "bytes": 2897,
-      "sha256": "10e69da5ef3ff9de2eddeb116678f37336241df5e08f6eb45862c09bd7432df1"
+      "sha256": "9685b7ac38ce227c3ccc02b52d09d6dc5eeb28749fb380205b987e22a0f2b162"
     },
     {
       "path": ".gitignore",
@@ -286,8 +286,8 @@
     },
     {
       "path": "AMBP/r2/REGRESSION-REPORT.md",
-      "bytes": 3526,
-      "sha256": "74cd646f766de99719272d0234f155c08dd658d31dee56e917f9f4b893cb54c2"
+      "bytes": 4590,
+      "sha256": "4819784c733b478d224b2f9ede08cc06e0bc2779e5755db0b2e4824bfb5f1091"
     },
     {
       "path": "AMBP/r2/requirements-status.tsv",
@@ -296,13 +296,13 @@
     },
     {
       "path": "AMBP/r2/RESIDUAL-HOLDS.md",
-      "bytes": 2871,
-      "sha256": "ab3db09c505d4b69bdefa405f04efd9db4d2656251da67869437f2c0f9eee946"
+      "bytes": 3025,
+      "sha256": "76d32f6c9c7033758a04ed85b4338f2f51f710d1cb5422ab1fe308d1af5fd352"
     },
     {
       "path": "AMBP/r2/SELF-CHECK-REPORT.md",
-      "bytes": 1731,
-      "sha256": "710aaeaafa88866e0d70f3113199329eb67b8b61118718265180927280c4ce32"
+      "bytes": 2298,
+      "sha256": "8da1189259c2ef072552328e78153a9b8ead1a21d536c4651277429227565482"
     },
     {
       "path": "AMBP/r2/SOURCE-REVERSE-SUPPLEMENT.md",
@@ -346,8 +346,8 @@
     },
     {
       "path": "CLOSEOUT.md",
-      "bytes": 3142,
-      "sha256": "41ee5914d68cc91553f594eeb593fda8deeffc7cb9ea744940d6f7c2e5cfa057"
+      "bytes": 3215,
+      "sha256": "29a843b4e8bf8e55aa5c0781100f067da2f2b161b246f2326c4864aa8f73c072"
     },
     {
       "path": "DAG.tsv",
@@ -356,13 +356,13 @@
     },
     {
       "path": "deliverables/apgge-0.1.0-evidence.zip",
-      "bytes": 5467227,
-      "sha256": "81763c9c6af849114e8d4688bae96d54b85d2bcaf2d4267fe9b55677c1f6bf66"
+      "bytes": 5468253,
+      "sha256": "617fe9cb76d994dbc64d024bcf17b181d21385b6b1d703c1c332ec4d12bcef7f"
     },
     {
       "path": "deliverables/apgge-0.1.0-source.zip",
-      "bytes": 211999,
-      "sha256": "d7089fff255286154c96174a7505933fc29a2f2abcbc4aaf3b04767874c31bf4"
+      "bytes": 213558,
+      "sha256": "357812cc3533ee333bc94f3e8148cd1155b73dc4eea0a6dbe89ef45fdebdb21d"
     },
     {
       "path": "deliverables/apgge-0.1.0-web.zip",
@@ -372,7 +372,7 @@
     {
       "path": "deliverables/SHA256SUMS.txt",
       "bytes": 269,
-      "sha256": "3a9e038e220a957c32c3b23d7bface9855c07e74890dfbdb9c96608e378c9410"
+      "sha256": "709f574ed5a9db101f4864d72aac5aa487a01ba2a8e9f9fdd44300fe4b9e8b41"
     },
     {
       "path": "dist/assets/breakwater-De6iatI1.js",
@@ -515,6 +515,11 @@
       "sha256": "c1dec7d60341e4479c57aca68fc837afdcd0cdf10cde34992e778ece0710bcd7"
     },
     {
+      "path": "evidence/github/r2-remote-readback.json",
+      "bytes": 3195,
+      "sha256": "9aefde1c0c36894f83e5540aa33d1c68b39921ec0b71848c49b6a1baec9fe66e"
+    },
+    {
       "path": "evidence/github/remote-readback.json",
       "bytes": 1434,
       "sha256": "18cc963559abfa621ca3e7d7d8b21db68abc8fa958b28b51fe220ac9e70de6f7"
@@ -567,7 +572,7 @@
     {
       "path": "evidence/implementation/package-receipt.json",
       "bytes": 1165,
-      "sha256": "44196cde7503555254d0e9b30c824eac86a6ab280b90d191e4f380a8c8fa06eb"
+      "sha256": "d771300c28b6772b18e3704156128f3471d2ad2429ac8396e0ea15833a75fcd1"
     },
     {
       "path": "evidence/implementation/qa-report.json",
@@ -787,12 +792,12 @@
     {
       "path": "evidence/loop/r2/secret-scan-final.txt",
       "bytes": 86,
-      "sha256": "d70624e98e37deb1851ba9d12153220d69d3017f2f0e1a6f26904b3d247f698d"
+      "sha256": "5ad90662fe98e962c66edec6132410c4e65ece69e25e05d37652197ad95f5724"
     },
     {
       "path": "evidence/loop/r2/secret-scan.json",
       "bytes": 101,
-      "sha256": "d8067c763b160c328608a0d1e28d64c2d6df5fdbec137b5ee438ae39502f7c0c"
+      "sha256": "98d303f562f7b2ab997f27d98ae32654bc50dcaaafdd43ab7897c94fff7bd458"
     },
     {
       "path": "evidence/loop/r2/source-hashes.json",
@@ -857,7 +862,7 @@
     {
       "path": "evidence/secret-scan.json",
       "bytes": 101,
-      "sha256": "d8067c763b160c328608a0d1e28d64c2d6df5fdbec137b5ee438ae39502f7c0c"
+      "sha256": "98d303f562f7b2ab997f27d98ae32654bc50dcaaafdd43ab7897c94fff7bd458"
     },
     {
       "path": "evidence/source/source-inventory.json",
@@ -946,8 +951,8 @@
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 3949,
-      "sha256": "8409264acaf73d44140376cb5fe1b97130209394c93d5df5eca0b2270ebb923d"
+      "bytes": 4014,
+      "sha256": "02accfb00a78d50736988ea49a7f8764936025887372edc57785261e8c836198"
     },
     {
       "path": "holdout.html",
@@ -1041,13 +1046,13 @@
     },
     {
       "path": "orchestration/loop-r2/RESULTS.md",
-      "bytes": 2711,
-      "sha256": "785f89099e7e7da525a39878530f8b980e78cf08258b09cfaa1b8db23f83974f"
+      "bytes": 2988,
+      "sha256": "dab0614605e6ad64538ebd2cb624ae32602af2952dd78024929128016f13089c"
     },
     {
       "path": "orchestration/loop-r2/task-list.tsv",
-      "bytes": 1521,
-      "sha256": "2ee78df0467346d6d1b177a2c5bbfb8eb81f4b56f2c47e56ce7ac943f7ed5682"
+      "bytes": 1507,
+      "sha256": "d9d430e8b7562624e9d9ab97b4fb743a1bed1312ff5256a7be9c1f07c6b5aeea"
     },
     {
       "path": "orchestration/plan-revision-r2.json",
@@ -1141,8 +1146,8 @@
     },
     {
       "path": "scripts/github_readback.py",
-      "bytes": 5881,
-      "sha256": "99ecc79b8a06b56ba2e7b9871bfe9445f6ad9fa85312203af0fc1f084c7f53aa"
+      "bytes": 8008,
+      "sha256": "e4e0ce438c8e7b994a0eea738f3f93c6f027bd7f05a208b5d366038ccd43afd2"
     },
     {
       "path": "scripts/package_apgge.py",
@@ -1161,8 +1166,8 @@
     },
     {
       "path": "scripts/test_product_mutations.py",
-      "bytes": 5742,
-      "sha256": "5844cbb37d25036c2c75d865db5846e02f602558d47389e2c0cdc63af6f6c87c"
+      "bytes": 5866,
+      "sha256": "f40cec23287295e15d3f523ae9b59326e70e19c2627768a6ae8f2df9af0c8539"
     },
     {
       "path": "scripts/verify_ambp.py",
@@ -1400,5 +1405,5 @@
       "sha256": "73c45ea5d4d4362b400344f62c401e830de1d1c44cf42cf10775bcdcfcdc2e9d"
     }
   ],
-  "manifest_digest": "855980dead087a1931cc47e690a5ab7f39dfb1516c3ad21befea4259c5a76272"
+  "manifest_digest": "e7a7705013df4928519ebbb333310117ef0b09648599c5313ca706c8d0fa0a72"
 }

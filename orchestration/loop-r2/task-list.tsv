@@ -7,4 +7,4 @@ R2-04	L2	Adversarial destructive-gap and mutation audit	R2-01,R2-02,R2-03	Main	s
 R2-05	L2	Integrate findings, RCA and disposition	R2-04	Main	AMBP/r2/,evidence/loop/r2/	each finding has RCA, severity, owner and disposition	DONE
 R2-06	L3	Minimal canonical repair of verified gaps	R2-05	Main	src/,tests/,scripts/,AMBP/,docs/,orchestration/	verified gaps fixed without scope shrinkage	DONE
 R2-07	L3	Full regression: build/unit/E2E/verify/mutations/secret/manifest	R2-06	Main	evidence/loop/r2/,evidence/implementation/	zero failures; fresh raw evidence	DONE
-R2-08	L4	Fresh acceptance, publish and remote readback	R2-07	Main	AMBP/r2/,docs/,DELIVERY-MANIFEST.json,evidence/github/	remote SHA/tree/digest match local	HOLD_PUSH_APPROVAL
+R2-08	L4	Fresh acceptance, publish and remote readback	R2-07	Main	AMBP/r2/,docs/,DELIVERY-MANIFEST.json,evidence/github/	remote SHA/tree/digest match local	DONE

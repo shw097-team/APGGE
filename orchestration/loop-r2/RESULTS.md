@@ -48,7 +48,13 @@ Final counts are re-verified after packaging/manifest and recorded in
 
 ## Publication state
 
-- Local commit: `6b50c28` (plus follow-up evidence/hold commit).
-- Remote push/readback: `HOLD_PUSH_APPROVAL`; the tool permission layer
-  rejected the broad push to `shw097-team/APGGE` main pending explicit user
-  confirmation of the exact destination and payload. No workaround was used.
+- Local commits: `6b50c28`, `39f1c8b`, `b033261` (plus final evidence commit).
+- Remote push: succeeded after explicit Owner approval —
+  `c756473..b033261 main -> main`.
+- Remote readback: `REMOTE_MATCH` at commit
+  `b0332615c70e3237594d3b728f04d9a242dc4e71`, 280 remote blobs, bundle
+  byte/digest match, manifest byte/digest match; evidence
+  `evidence/github/r2-remote-readback.json`.
+- Remote CI: run `51208593020` failed on `b033261` because product-layer
+  mutation ran before `npm ci`; workflow ordering fixed locally, remote rerun
+  pending push approval.
