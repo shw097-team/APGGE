@@ -43,3 +43,10 @@ AMBP verifier 1,248/1,248; mutations 48/48 rejected; claims PASS_LOCAL;
 rights local structural pass with license HOLD; secret scan CLEAN.
 Final counts are re-verified after packaging/manifest and recorded in
 `AMBP/r2/SELF-CHECK-REPORT.md`.
+
+## Publication state
+
+- Local commit: `6b50c28` (plus follow-up evidence/hold commit).
+- Remote push/readback: `HOLD_PUSH_APPROVAL`; the tool permission layer
+  rejected the broad push to `shw097-team/APGGE` main pending explicit user
+  confirmation of the exact destination and payload. No workaround was used.

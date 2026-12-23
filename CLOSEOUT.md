@@ -41,6 +41,9 @@ audit lanes (A6/A7/A8).
 
 Final raw counts are recorded in `AMBP/r2/SELF-CHECK-REPORT.md` and
 `evidence/loop/r2/`; the receipt ceiling is local structural/smoke evidence.
+Local commit `6b50c28` contains the complete R2 audit and repairs. Remote push
+and readback remain `HOLD_PUSH_APPROVAL` pending explicit user confirmation of
+the exact destination/payload (`shw097-team/APGGE` `main`).
 
 ## 4. Release and publication boundary
 

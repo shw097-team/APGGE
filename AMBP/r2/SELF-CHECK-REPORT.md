@@ -16,6 +16,8 @@
 - Claims lint: `PASS_LOCAL`, 0 errors.
 - Rights/SBOM lint: local structural pass with Owner license HOLD.
 - Secret scan: CLEAN, 0 findings.
+- Local commit: `6b50c28` (plus follow-up hold record).
+- Remote push/readback: `HOLD_PUSH_APPROVAL`; see `RESIDUAL-HOLDS.md` H-R2-16.
 - Bundle digest unchanged from frozen AMBP r1:
   `dbaaca94bb25715f06743ec4b27a254375dc3eab26deb426e9d367610dedc5f0`.
 

@@ -19,6 +19,7 @@ All items below remain open and must not be represented as PASS.
 | H-R2-13 | CKRS 0.6.0 vs 0.7.0 dual mount | `0.6.0 live binding verified; 0.7.0 not selected` | Owner/plugin hygiene decision; do not silently switch |
 | H-R2-14 | GitHub ruleset/required checks/remote CI readback | `NOT_VERIFIED` in offline sandbox | Authenticated network readback + ruleset evidence |
 | H-R2-15 | `discovery.json` empty refs and turn locators | `HOLD` — compiler-generated drift | Recompile with locator-bearing sources under approved compiler |
+| H-R2-16 | GitHub push and remote readback | `HOLD_PUSH_APPROVAL` — local commit `6b50c28` complete; tool approval rejected broad push pending explicit user confirmation for exact repo `shw097-team/APGGE` main | User explicitly approves exact destination/payload; then push and record remote readback |
 
 Local structural passes (`verify_ambp.py`, mutations, unit, E2E, manifest)
 do not close any item in this table.

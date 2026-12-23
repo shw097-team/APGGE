@@ -2,7 +2,7 @@
   "schema_version": 1,
   "root_label": "APGGE",
   "file_count": 276,
-  "total_bytes": 18866173,
+  "total_bytes": 18868639,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
@@ -296,13 +296,13 @@
     },
     {
       "path": "AMBP/r2/RESIDUAL-HOLDS.md",
-      "bytes": 2565,
-      "sha256": "d2082ea5f30f7da1cea4983f20ee1189c74a0dc81bfc9dcc74f622796d0e4f1c"
+      "bytes": 2871,
+      "sha256": "ab3db09c505d4b69bdefa405f04efd9db4d2656251da67869437f2c0f9eee946"
     },
     {
       "path": "AMBP/r2/SELF-CHECK-REPORT.md",
-      "bytes": 1480,
-      "sha256": "caabc20fa8ae40fe3e7f1f2351ab0cafe2a6421aaae477dd7232a7b7640bd322"
+      "bytes": 1615,
+      "sha256": "a58b3df12cfb6988523a46a8d11b424bdfc2c77d8cbd9ce7ed620993f10453c6"
     },
     {
       "path": "AMBP/r2/SOURCE-REVERSE-SUPPLEMENT.md",
@@ -346,8 +346,8 @@
     },
     {
       "path": "CLOSEOUT.md",
-      "bytes": 2924,
-      "sha256": "946e869168f30942fc01ffdfecd006fc7829d4f974b6d335854e7d9cc4e50997"
+      "bytes": 3142,
+      "sha256": "41ee5914d68cc91553f594eeb593fda8deeffc7cb9ea744940d6f7c2e5cfa057"
     },
     {
       "path": "DAG.tsv",
@@ -356,13 +356,13 @@
     },
     {
       "path": "deliverables/apgge-0.1.0-evidence.zip",
-      "bytes": 5464085,
-      "sha256": "fe2465e2d46da2066e7c603fcb6f68baabdfd4b552c225a625fc3b4f2afcd32c"
+      "bytes": 5464715,
+      "sha256": "7bee6600f3504c8efdd6db7f8019ead2dfbae2f881e8568ff19af9d2a5317808"
     },
     {
       "path": "deliverables/apgge-0.1.0-source.zip",
-      "bytes": 208530,
-      "sha256": "ccc1b2fb4a6935f000180f4c63e799118a285afe53f8936e4ef702264b2c815c"
+      "bytes": 209160,
+      "sha256": "e826f73c6f4fb17acad5ce7446503f500fcb09c4b42dd737dfb74362db3e1890"
     },
     {
       "path": "deliverables/apgge-0.1.0-web.zip",
@@ -372,7 +372,7 @@
     {
       "path": "deliverables/SHA256SUMS.txt",
       "bytes": 269,
-      "sha256": "55e650c664832fe3b81a71acf0ce326ba84babe04a5b0db77146996bef431643"
+      "sha256": "2fa6f752c65a6f01f7e6a3a24c712898f7ef489ef0a1aaf6d519f155877e4491"
     },
     {
       "path": "dist/assets/breakwater-De6iatI1.js",
@@ -567,7 +567,7 @@
     {
       "path": "evidence/implementation/package-receipt.json",
       "bytes": 1165,
-      "sha256": "6e1d2d7da63e928bf6ece641104104c42a28b8741dfaa72d7882c17621746195"
+      "sha256": "9ac9ab6a636b39d81c0fc8d829af9171facc881b3917cdd03ff20bc58da4d392"
     },
     {
       "path": "evidence/implementation/qa-report.json",
@@ -936,8 +936,8 @@
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 3623,
-      "sha256": "700173d5d27a54b21ba11b52713b31a02c075893ae4503bea5c00b49b218e524"
+      "bytes": 3850,
+      "sha256": "156e36c03a0817af182784f025d3ebf437cb801f3b971b1e47661cfa936f733f"
     },
     {
       "path": "holdout.html",
@@ -1031,13 +1031,13 @@
     },
     {
       "path": "orchestration/loop-r2/RESULTS.md",
-      "bytes": 2278,
-      "sha256": "3c4bbdcc71a9bca2095ba4e76e0b79ab6259a761169485ad63d288965e79d1f1"
+      "bytes": 2591,
+      "sha256": "9624947e93ae77799cb61331c1c6e1f46e43f254026500f55e655e6ec520ce68"
     },
     {
       "path": "orchestration/loop-r2/task-list.tsv",
-      "bytes": 1514,
-      "sha256": "ed708f566a84d4e03920299105120f98698b6fed5cb5d1811d3b6649cdc20379"
+      "bytes": 1521,
+      "sha256": "2ee78df0467346d6d1b177a2c5bbfb8eb81f4b56f2c47e56ce7ac943f7ed5682"
     },
     {
       "path": "orchestration/plan-revision-r2.json",
@@ -1385,5 +1385,5 @@
       "sha256": "73c45ea5d4d4362b400344f62c401e830de1d1c44cf42cf10775bcdcfcdc2e9d"
     }
   ],
-  "manifest_digest": "0978840ace54f69b5a73c95aa4e25790d4907834824e856374cb394343fed487"
+  "manifest_digest": "feaf3a0ba5df1ce68be373a9f59831cd16de318c3d4b12464b9dd5037960ea03"
 }

@@ -86,3 +86,7 @@ Chrome path can be overridden with `CHROME_PATH`; local default is
 
 Read `AMBP/r2/RESIDUAL-HOLDS.md` before planning any follow-up. Do not relabel
 open holds as PASS and do not move or overwrite tag `v0.1.0`.
+
+Publication hold: local commit `6b50c28` is complete, but the broad remote push
+to `shw097-team/APGGE` `main` is `HOLD_PUSH_APPROVAL` pending explicit user
+confirmation; no remote readback is claimed until that push succeeds.
