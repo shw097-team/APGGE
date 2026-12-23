@@ -2,8 +2,8 @@
   "schema_version": 1,
   "root_label": "APGGE",
   "hash_policy": "text_lf_binary_raw",
-  "file_count": 1156,
-  "total_bytes": 305868266,
+  "file_count": 1157,
+  "total_bytes": 305878294,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
@@ -907,8 +907,8 @@
     },
     {
       "path": "APGGE_0.2.5_一鍵啟動.html",
-      "bytes": 6492559,
-      "sha256": "cfa306d1f61056f4931659afc3b3d089adac2690acd5373088c6f74a393a88e8",
+      "bytes": 6501603,
+      "sha256": "8194ff1c4a4828b12c6e7540d286c86d16ad6f6196ecb9ce51d09850b0e507c8",
       "hash_mode": "text_lf"
     },
     {
@@ -3189,6 +3189,12 @@
       "path": "evidence/loop/r58/baseline/SUBJECT-SNAPSHOT.json",
       "bytes": 4798,
       "sha256": "d631707660e1ac518224ec7e65277880f88ba2124ca519d0219d1697385bf330",
+      "hash_mode": "text_lf"
+    },
+    {
+      "path": "evidence/loop/r58/ci-failure-rca.json",
+      "bytes": 984,
+      "sha256": "8bb0d4c701ac634945ad3634ff9489fbda663b4833ebe811d727254604d964ce",
       "hash_mode": "text_lf"
     },
     {
@@ -6942,5 +6948,5 @@
       "hash_mode": "text_lf"
     }
   ],
-  "manifest_digest": "527780edcc284a02e60731e4699b2d90b7193f70bd13f50db33a5b9a9609609a"
+  "manifest_digest": "0aab6e3a6538ee6b77a9ec359048bb19f272ecf9a9f3eb8c4feb056e7aa51509"
 }

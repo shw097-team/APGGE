@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "kind": "APGGE_R58_CI_FAILURE_RCA",
+  "failed_commit": "47d3e2d87d1fc7fcfa9b0a04ae697a89d2a20248",
+  "run_id": 51382634286,
+  "url": "https://github.com/shw097-team/APGGE/actions/runs/51382634286",
+  "failed_step": "Verify committed delivery manifest before any generated step",
+  "root_cause": "DELIVERY-MANIFEST.json was generated from the dirty local worktree, so it recorded the pre-existing uncommitted modification of APGGE_0.2.5_一鍵啟動.html. A clean CI checkout contains the committed blobs, so manifest verification fails DRIFT for that file.",
+  "fix": "Rebuild DELIVERY-MANIFEST.json from the staged Git tree (or clean HEAD tree) without changing or committing the pre-existing launcher modification.",
+  "checks": [
+    "git write-tree -> git archive tree -> scripts/build_manifest.py --root <clean-tree> -> copy manifest -> commit",
+    "verify manifest against the clean extracted tree",
+    "wait for GitHub Actions on fix commit"
+  ]
+}
