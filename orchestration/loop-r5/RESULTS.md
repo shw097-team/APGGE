@@ -14,3 +14,5 @@
 - Evidence root: `evidence/loop/r5/`; final remote readback: `evidence/loop/r5/remote-readback.json` (after push).
 - Optional nonblocking external (never HOLD/blocker/PASS): external independent evaluation, J5/host signature or attestation, OSS license legal opinion, GitHub ruleset/branch-protection administration, store submission, online OSV lookup.
 - Boundary: local `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; `formal_qualification=false`, `host_authenticity_verified=false`, `can_accept_mission=false`.
+
+- Remote readback: implementation commit `6715e141bbf98abf25272d1c5678a2df75b1a5fc` pushed to `shw097-team/APGGE` main; `evidence/loop/r5/remote-readback.json` records main/tags (`v0.1.0`, `v0.1.1` tags unchanged).

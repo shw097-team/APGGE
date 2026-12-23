@@ -3,7 +3,7 @@
   "root_label": "APGGE",
   "hash_policy": "text_lf_binary_raw",
   "file_count": 643,
-  "total_bytes": 50940150,
+  "total_bytes": 50941059,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
@@ -15,12 +15,6 @@
       "path": ".gitignore",
       "bytes": 68,
       "sha256": "b9a933e6bb70394986ccd53bd25a6231e954e64f1694bfb36e4690d1cf3fcbfa",
-      "hash_mode": "text_lf"
-    },
-    {
-      "path": ".tmp-s.txt",
-      "bytes": 613,
-      "sha256": "99d3b77de4f7a2dd50fa12fb5974c60210da733b7507386b9dd3c60635c5e822",
       "hash_mode": "text_lf"
     },
     {
@@ -2658,6 +2652,12 @@
       "hash_mode": "text_lf"
     },
     {
+      "path": "evidence/loop/r5/remote-readback.json",
+      "bytes": 1306,
+      "sha256": "055234637a3fcb1d227e2abd58869372537f316e8474701e3610265b5010f521",
+      "hash_mode": "text_lf"
+    },
+    {
       "path": "evidence/loop/r5/rights/osv.json",
       "bytes": 729,
       "sha256": "37d4753eb053839d32bd6e6a75b93a0203d8307ed113b57a6cbe560ba53d4b00",
@@ -3157,8 +3157,8 @@
     },
     {
       "path": "orchestration/loop-r5/RESULTS.md",
-      "bytes": 2250,
-      "sha256": "f09cc0eff9cf507ffc75b95e7abde90c4ab707ea945e529849b74aa321effbf8",
+      "bytes": 2466,
+      "sha256": "e7eed2244c9373aa0995ccc386d65c0e8dd8556a2ab2b9aa8aed743274932fd7",
       "hash_mode": "text_lf"
     },
     {
@@ -3864,5 +3864,5 @@
       "hash_mode": "text_lf"
     }
   ],
-  "manifest_digest": "692ccf61756438643e6201a1b7a6c88c843a5585397a716c486b5efaf339315c"
+  "manifest_digest": "b6fb6aa6b6f924c02c2fbb104f21b6c8b89db7baf182ff3cc732ab885ef077d6"
 }

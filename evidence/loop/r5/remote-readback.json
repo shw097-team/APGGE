@@ -1,0 +1,33 @@
+{
+  "bundle_digest": "cd6e599615315e72ef9937130ca94eea56b590104327ea963db0cd3da4d040fd",
+  "captured_at": "2026-12-23T11:03:10Z",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "exit_code": 0,
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "implementation_commit": "6715e141bbf98abf25272d1c5678a2df75b1a5fc",
+  "kind": "APGGE_R5_REMOTE_READBACK",
+  "main_matches_local": true,
+  "optional_nonblocking_external": [
+    "external independent evaluation",
+    "J5/host signature",
+    "OSS license legal opinion",
+    "GitHub ruleset/branch-protection administration",
+    "store submission",
+    "online OSV lookup"
+  ],
+  "r4_archive_digest": "f112ae8923eb8980c9fcf0d11fe5a474531ac59b97dbc507dd702b9a36843f55",
+  "refs": {
+    "refs/heads/main": "6715e141bbf98abf25272d1c5678a2df75b1a5fc",
+    "refs/tags/v0.1.0": "f30c5e88d0d890b7a64473f34d7fb307e9aa2eb9",
+    "refs/tags/v0.1.1": "e45e57017cf466e57a16accc90f693ff352003dd"
+  },
+  "remote": "https://github.com/shw097-team/APGGE.git",
+  "remote_main": "6715e141bbf98abf25272d1c5678a2df75b1a5fc",
+  "revision": "2026.12.23-r5-apgge-ambp",
+  "schema_version": 1,
+  "tags_observed": {
+    "refs/tags/v0.1.0": "f30c5e88d0d890b7a64473f34d7fb307e9aa2eb9",
+    "refs/tags/v0.1.1": "e45e57017cf466e57a16accc90f693ff352003dd"
+  }
+}
