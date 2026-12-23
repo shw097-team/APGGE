@@ -45,6 +45,17 @@ and does not move `v0.1.0` / `v0.1.1` tags.
 
 ## Publication
 
-Initial R4 code/doc/evidence commit is prepared on `main`; remote readback and
-evidence-only follow-up commit will be recorded in
-`evidence/github/r4-remote-readback.json`.
+- R4 upgrade commit chain pushed to `shw097-team/APGGE` `main`:
+  - `f9bb9723eac6b105b7505e5680a2936cd4f8e5d2` — R4 AMBP upgrade, bundle and evidence
+  - `3abb9b0df2375f57b8e98d2fac81e29557e08beb` — LF-normalized generator hash for Linux parity
+  - `ac2065222fccd381c53ae91d4401670db1e6aef1` — historical R2 status projection scoped to 35 requirements
+- Remote readback (`evidence/github/r4-remote-readback.json`) at verified
+  commit `ac20652…`: remote main matched local, tree 504 entries, bundle digest
+  `21b88a52…` matched, all key file hashes matched, all four v0.1.1 release
+  asset digests matched, tag v0.1.1 still targeted release commit `a8e9d66…`.
+- CI run `51275522069` on verified commit `ac20652…`: completed / **success**.
+- Earlier CI runs exposed two real portability/regression issues and were
+  repaired in the two fix commits above: LF-normalized source hashing in the
+  generator and R2 historical projection filtering new R4 requirements.
+- A final evidence-only commit may advance `main` with this readback and closed
+  task list; it does not move release tags or change the R4 bundle.

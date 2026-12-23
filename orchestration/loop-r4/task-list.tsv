@@ -8,5 +8,5 @@ R4-05	L2	Upgrade verifier and destructive mutation suite	R4-04	Main	scripts/veri
 R4-06	L3	Rewrite PACKs, master blueprint, GOAL/README/OpenSpec/r4 overlay	R4-04,R4-05	Main	AMBP/MASTER-BLUEPRINT.md,AMBP/GOAL.md,AMBP/blueprint/,AMBP/openspec/,AMBP/r4/	coherent full-scope executable-construction revision	DONE
 R4-07	L3	Compile r4 bundle and validate digests	R4-06	Main	AMBP/bundle/,evidence/loop/r4/	pa-ases compile + bundle-info valid with r4 revision/base_ref	DONE
 R4-08	L4	Run adversarial audits, mutations and full repo regression	R4-07	Main	AMBP/r4/,evidence/loop/r4/	all audits and gates green with preserved claim ceiling	DONE
-R4-09	L4	Promote AMBP to main + executable construction and publish	R4-08	Main	AMBP/r4/OWNER-AUTHORITY-PROMOTION.json,AMBP/README.md,DELIVERY-MANIFEST.json,evidence/github/r4-remote-readback.json	remote push/readback and promotion evidence complete	IN_PROGRESS
-R4-10	L4	Close control pack, handoff and final consistency check	R4-09	Main	orchestration/loop-r4/RESULTS.md,AMBP/HANDOFF-R4.md,AMBP/r4/	all states consistent and no release tag moved	PENDING
+R4-09	L4	Promote AMBP to main + executable construction and publish	R4-08	Main	AMBP/r4/OWNER-AUTHORITY-PROMOTION.json,AMBP/README.md,DELIVERY-MANIFEST.json,evidence/github/r4-remote-readback.json	remote push/readback and promotion evidence complete	DONE
+R4-10	L4	Close control pack, handoff and final consistency check	R4-09	Main	orchestration/loop-r4/RESULTS.md,AMBP/HANDOFF-R4.md,AMBP/r4/	all states consistent and no release tag moved	DONE

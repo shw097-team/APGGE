@@ -1,17 +1,18 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-23T07:15:42.070178+00:00",
+  "captured_at": "2026-12-23T07:26:34.423460+00:00",
   "repository": "shw097-team/APGGE",
   "auth": "token_from_authorized_local_file_read_into_memory_only",
-  "local_head_before_readback": "f9bb9723eac6b105b7505e5680a2936cd4f8e5d2",
-  "remote_main_sha": "f9bb9723eac6b105b7505e5680a2936cd4f8e5d2",
+  "local_head_before_readback": "ac2065222fccd381c53ae91d4401670db1e6aef1",
+  "remote_main_sha": "ac2065222fccd381c53ae91d4401670db1e6aef1",
   "remote_head_matches_local": true,
-  "commit_message": "feat(ambp): upgrade to r4 full-scope executable construction",
-  "tree_sha": "af2db060ac13bc3b12ca7e6571206bc7bba192ce",
+  "commit_message": "fix(ci): scope historical r2 status projection to 35 requirements",
+  "tree_sha": "fdadb94758cdfb6e7411caebdc8ffe3ae3a34203",
   "tree_truncated": false,
-  "tree_entry_count": 503,
+  "tree_entry_count": 504,
   "bundle_digest_local": "21b88a52bdb0e6b6fa5217da630849f2c36403fbeaf70045f7e34a55bb49d882",
   "bundle_digest_remote": "21b88a52bdb0e6b6fa5217da630849f2c36403fbeaf70045f7e34a55bb49d882",
+  "bundle_digest_match": true,
   "branch_protected": false,
   "rulesets_api": {
     "status": 200,
@@ -91,19 +92,19 @@
       "api_status": 200
     },
     "AMBP/r4/OWNER-AUTHORITY-PROMOTION.json": {
-      "local_sha256": "2c39ce3c81ba45dc225d39b0d29e48a97faff2e26a4c74634226aefeb5c08978",
-      "local_bytes": 1824,
-      "remote_sha256": "2fc2255eecc2d6635184408bc1534e9d977c14ed7e3471c17dc95ea43a0a187e",
+      "local_sha256": "09dcaad92494453ba2e0e1b45b3c199d00eb8a0baa6a608d54ef2ddc06ad37c6",
+      "local_bytes": 1794,
+      "remote_sha256": "09dcaad92494453ba2e0e1b45b3c199d00eb8a0baa6a608d54ef2ddc06ad37c6",
       "remote_bytes": 1794,
-      "byte_match": false,
+      "byte_match": true,
       "lf_normalized_match": true,
       "api_status": 200
     },
     "DELIVERY-MANIFEST.json": {
-      "local_sha256": "c87653f453537fc188a070da4c715521e7e9043bed048d4a63986e9fff7eb29f",
-      "local_bytes": 88340,
-      "remote_sha256": "8d2e352c60fed1db6cef47f98217418ce8b40bc465dce199715d0a697d95e382",
-      "remote_bytes": 85768,
+      "local_sha256": "d42f76f4f1f6cc30b8851c4333eb39cbb878e7c0ddcb0581581e80e561f941f9",
+      "local_bytes": 88550,
+      "remote_sha256": "547c2d73d0c442c76d2741682bebd25330366c2ab488783fa3a5a3f4ced9cb81",
+      "remote_bytes": 85972,
       "byte_match": false,
       "lf_normalized_match": true,
       "api_status": 200
@@ -111,13 +112,13 @@
   },
   "workflow_runs_for_head": [
     {
-      "id": 51273954983,
+      "id": 51275522069,
       "name": "APGGE AMBP validation",
-      "status": "queued",
-      "conclusion": null,
-      "head_sha": "f9bb9723eac6b105b7505e5680a2936cd4f8e5d2",
-      "updated_at": "2026-12-23T07:15:29Z",
-      "html_url": "https://github.com/shw097-team/APGGE/actions/runs/51273954983"
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "ac2065222fccd381c53ae91d4401670db1e6aef1",
+      "updated_at": "2026-12-23T07:25:56Z",
+      "html_url": "https://github.com/shw097-team/APGGE/actions/runs/51275522069"
     }
   ],
   "verdict": "REMOTE_MATCH",
