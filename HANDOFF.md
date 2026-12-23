@@ -55,5 +55,5 @@ python -B scripts\\build_manifest.py --root . --out DELIVERY-MANIFEST.json --ver
 ## Remote / provenance
 
 - Repository: `https://github.com/shw097-team/APGGE`，branch `main`；tag `v0.3.0` 與歷史 `v0.1.0..v0.3.0` 全部不可動。
-- 本 session 遠端 readback 與 commit SHA 記錄在 `evidence/loop/r58/remote-readback.json`（由 docs readback commit 更新）。
+- 本 session 已推送 `origin/main`：session commit `47d3e2d`；manifest 修正 commit `8d505ce`；GitHub Actions run `51383240759` 結論 **success**。完整 readback 在 `evidence/loop/r58/remote-readback.json`；首次 `47d3e2d` 的 CI 失敗與 dirty-HTML manifest 根因在 `evidence/loop/r58/ci-failure-rca.json`。
 - 舊 v0.3.0 / R6 的原始 HANDOFF 已在 git 歷史 `6e95cea`，本檔保留其產品基線並新增 R58 continuation contract。

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "kind": "APGGE_R58_REMOTE_READBACK",
+  "session": "APGGE-LOOP-R58-FULLSTACK-AUDIT-REMEDY",
+  "repository": "https://github.com/shw097-team/APGGE",
+  "branch": "main",
+  "remote_before": "6e95cea194d5adf42d628130492b393a8da7964d",
+  "session_commit": "47d3e2d87d1fc7fcfa9b0a04ae697a89d2a20248",
+  "manifest_fix_commit": "8d505cedda52c2a2693e16eef2fa5cb2e83e5669",
+  "initial_run": {
+    "id": 51382634286,
+    "head_sha": "47d3e2d87d1fc7fcfa9b0a04ae697a89d2a20248",
+    "status": "completed",
+    "conclusion": "failure",
+    "failed_step": "Verify committed delivery manifest before any generated step",
+    "root_cause": "DELIVERY-MANIFEST.json was built from dirty worktree including pre-existing uncommitted APGGE_0.2.5_一鍵啟動.html",
+    "url": "https://github.com/shw097-team/APGGE/actions/runs/51382634286"
+  },
+  "fix_run": {
+    "id": 51383240759,
+    "head_sha": "8d505cedda52c2a2693e16eef2fa5cb2e83e5669",
+    "status": "completed",
+    "conclusion": "success",
+    "event": "push",
+    "url": "https://github.com/shw097-team/APGGE/actions/runs/51383240759"
+  },
+  "local_remote_match": {
+    "local": "8d505cedda52c2a2693e16eef2fa5cb2e83e5669",
+    "remote": "8d505cedda52c2a2693e16eef2fa5cb2e83e5669"
+  },
+  "claim_boundary": "Remote readback only; external blind review, Benchmark C custodian, authentic AES Mission acceptance and legal certification remain OPEN."
+}

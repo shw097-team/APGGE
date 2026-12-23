@@ -2,8 +2,8 @@
   "schema_version": 1,
   "root_label": "APGGE",
   "hash_policy": "text_lf_binary_raw",
-  "file_count": 1157,
-  "total_bytes": 305878294,
+  "file_count": 1158,
+  "total_bytes": 305880030,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
@@ -1081,8 +1081,8 @@
     },
     {
       "path": "CLOSEOUT.md",
-      "bytes": 5182,
-      "sha256": "0467c77e2e6ea1e9f5a6588cd55308ebd007583188569141fd5c775e928c65c4",
+      "bytes": 5316,
+      "sha256": "d0c6184c3e4b1e31c9bab8cecf9b2843a0b0fcb9e32d231b2412510785e31a12",
       "hash_mode": "text_lf"
     },
     {
@@ -3426,6 +3426,12 @@
       "hash_mode": "text_lf"
     },
     {
+      "path": "evidence/loop/r58/remote-readback.json",
+      "bytes": 1412,
+      "sha256": "d96257a7e88f770f930e67d2ca2064d46dc2d0ba6faeb8e08a5afa8b0860fb39",
+      "hash_mode": "text_lf"
+    },
+    {
       "path": "evidence/loop/r58/rights-post.json",
       "bytes": 717,
       "sha256": "9d4b36ee93d73f9e813d63aa86f9a488945a78d57fb2df2717077402b86ab5a1",
@@ -4351,8 +4357,8 @@
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 7244,
-      "sha256": "4a7e89cd2af8c47fa5a6616ced908098fdbeb0d04da44b7e7494a26e76120329",
+      "bytes": 7434,
+      "sha256": "511c655c0ade334a4c961be423fb6cad836d21f43def9101d485472bb2dd5129",
       "hash_mode": "text_lf"
     },
     {
@@ -6948,5 +6954,5 @@
       "hash_mode": "text_lf"
     }
   ],
-  "manifest_digest": "0aab6e3a6538ee6b77a9ec359048bb19f272ecf9a9f3eb8c4feb056e7aa51509"
+  "manifest_digest": "9e042bc7e1b06ca12f88ddfcf7ff0c166d3874b9c70d1d225385941cdc4f9416"
 }

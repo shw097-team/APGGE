@@ -57,4 +57,4 @@ R58 完成原創規劃、APGGE 0.2.8 低美術／低可玩性 RCA、v0.3.0/R6 �
 
 ## Claim boundary
 
-Local receipts remain `TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY`; `formal_qualification=false`, `host_authenticity_verified=false`, `can_accept_mission=false`. No product release, external visual acceptance, external custody, authentic AES FSAR/Mission Gate or legal certification is claimed. Remote readback to be appended by docs(readback) commit.
+Local receipts remain `TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY`; `formal_qualification=false`, `host_authenticity_verified=false`, `can_accept_mission=false`. No product release, external visual acceptance, external custody, authentic AES FSAR/Mission Gate or legal certification is claimed. Remote readback completed: session commit `47d3e2d`, manifest fix `8d505ce`, GitHub Actions run `51383240759` success; see `evidence/loop/r58/remote-readback.json` and `ci-failure-rca.json`.
