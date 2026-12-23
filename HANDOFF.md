@@ -114,15 +114,20 @@ the single canonical writer.
 
 ## Remote readback
 
-- Current release: **v0.2.8** at release commit `v0.2.8` tag (the exact commit
-  SHA, GitHub Release id, asset SHA-256 readback and CI run IDs are recorded
-  in `evidence/loop/r6/remote-readback.json` and
-  `evidence/release/v0.2.8/readback.json` by the evidence-only follow-up commit
-  after publication).
+- Current release: **v0.2.8** at release commit
+  `8c742d4ecdb90b231cdd637c11a2f747816a864d`; GitHub Release id `494734000`
+  at `https://github.com/shw097-team/APGGE/releases/tag/v0.2.8`.
+- Assets uploaded and SHA-256 matched local deliverables:
+  `apgge-0.2.8-web.zip`, `apgge-0.2.8-source.zip`, `apgge-0.2.8-evidence.zip`,
+  `SHA256SUMS.txt` (`assets_match_local_sha256=true`).
+- GitHub Actions on release commit: runs `51358873374` and `51358878914`
+  both success. Remote `main` matched the release commit at readback.
 - Historical releases `v0.2.1`-`v0.2.7` are immutable; `v0.2.6` was the last
   earlier green release and `v0.2.7` remains published with its Linux CI
   failure explicitly recorded in `evidence/release/v0.2.7/ci-failure.json`
-  (fixed in `v0.2.8`).
+  (tag object `170150f2a7ca267aa196574ae76db2224e8958b9`, peeled commit
+  `8483735d848cd772f2c32b8aa0bd2aaaef2f5971`, release id `494708508`;
+  historical tag refs preserved, fixed in `v0.2.8`).
 - Remote branch protection remains `protected=false` — ruleset administration
   is an open external admin gate (see `AMBP/r6/EXTERNAL-GATES.md`).
 - Full readback: `evidence/loop/r6/remote-readback.json` and

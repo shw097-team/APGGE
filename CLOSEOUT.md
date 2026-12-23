@@ -66,13 +66,18 @@ All local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
 
 ## Remote release readback
 
-- Current release: **v0.2.8** at tag `v0.2.8`; commit SHA, GitHub Release id,
-  uploaded asset digests and CI run IDs are recorded after publication in
-  `evidence/loop/r6/remote-readback.json` and
-  `evidence/release/v0.2.8/readback.json` by an evidence-only follow-up commit.
+- Current release: **v0.2.8**; release commit
+  `8c742d4ecdb90b231cdd637c11a2f747816a864d`; GitHub Release id `494734000`
+  at `https://github.com/shw097-team/APGGE/releases/tag/v0.2.8`.
+- Assets uploaded and SHA-256 matched local deliverables (`assets_match_local_sha256=true`):
+  `apgge-0.2.8-web.zip`, `apgge-0.2.8-source.zip`, `apgge-0.2.8-evidence.zip`,
+  `SHA256SUMS.txt`.
+- CI on release commit: runs `51358873374` and `51358878914` both success.
 - Historical `v0.2.6` was the last earlier green release; `v0.2.7` remains
   immutable with its failed Linux CI recorded at
   `evidence/release/v0.2.7/ci-failure.json`; `v0.2.8` supersedes it.
 - Branch protection remains `protected=false` (open external admin gate).
 - Readback evidence: `evidence/loop/r6/remote-readback.json`,
-  `evidence/release/v0.2.8/readback.json`.
+  `evidence/release/v0.2.8/readback.json`,
+  `evidence/release/v0.2.8/github-release.json`,
+  `evidence/release/v0.2.8/assets-readback.json`.

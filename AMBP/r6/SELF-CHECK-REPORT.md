@@ -29,7 +29,7 @@
 | R6 Benchmark B legacy parity | Godot 4.8 40/40 WF cases + scene boot; both art profiles |
 | R6 honest raw cases | 207 digest-bound records in `raw/` (173 local structural, 3 local partial, 28 external gate open, 3 external custody open) |
 | R6 exact coverage | `AMBP/r6/GATE-UNION.tsv` 15 gates/207 cases exact; `AMBP/r6/EVIDENCE-INDEX.tsv` 207 cases/57 requirements digest-bound |
-| v0.2.7 Linux CI RCA → v0.2.8 | `r6.evidence_index.exact` failed on CRLF-vs-LF raw byte hashes; builder/verifier now hash canonical LF bytes; 207/57 index rebuilt; Windows and LF-archive checks pass; `v0.2.7` immutable, `v0.2.8` replacement release |
+| v0.2.7 Linux CI RCA → v0.2.8 | `r6.evidence_index.exact` failed on CRLF-vs-LF raw byte hashes; builder/verifier now hash canonical LF bytes; 207/57 index rebuilt; Windows and LF-archive checks pass; v0.2.8 Linux CI runs 51358873374 and 51358878914 success; `v0.2.7` immutable, `v0.2.8` replacement release |
 | Benchmark C Sealed tests | 5/5 local tests; audit `sealed=false` |
 
 ## Fixed in R6

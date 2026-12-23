@@ -2,8 +2,8 @@
   "schema_version": 1,
   "root_label": "APGGE",
   "hash_policy": "text_lf_binary_raw",
-  "file_count": 1043,
-  "total_bytes": 255550030,
+  "file_count": 1045,
+  "total_bytes": 255570336,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
@@ -859,8 +859,8 @@
     },
     {
       "path": "AMBP/r6/FINDINGS.tsv",
-      "bytes": 8233,
-      "sha256": "659090603073129a08daf49f6bc98982f1928d9a654c389ab79758128443b951",
+      "bytes": 8310,
+      "sha256": "e7a553f768b9b5c27e1d4a53a0f18693dfefc2e41a93bd641e551328e4daf9a5",
       "hash_mode": "text_lf"
     },
     {
@@ -883,8 +883,8 @@
     },
     {
       "path": "AMBP/r6/SELF-CHECK-REPORT.md",
-      "bytes": 4853,
-      "sha256": "9f81a5f9ce0deeba15b83871f14b82ff3e4ad160ff9ae302bda210c618818027",
+      "bytes": 4911,
+      "sha256": "2286b63126379fef16dbf877e5627b514d176b8d498eb357851c793ff4e6d56f",
       "hash_mode": "text_lf"
     },
     {
@@ -1081,8 +1081,8 @@
     },
     {
       "path": "CLOSEOUT.md",
-      "bytes": 4143,
-      "sha256": "e560e011820d662fd64c14cc31e66b4790185825809af8f5ecc31314dd124d5a",
+      "bytes": 4418,
+      "sha256": "0a87a3084cfd96e6bb73029cef709a474525fd82822899b9ce51037d1aabef2e",
       "hash_mode": "text_lf"
     },
     {
@@ -3511,8 +3511,8 @@
     },
     {
       "path": "evidence/loop/r6/remote-readback.json",
-      "bytes": 3350,
-      "sha256": "fe1ab93f5c53eb1cfe2ef0d7a5809198d36f8444f9d448f3d047d269e7b63695",
+      "bytes": 4658,
+      "sha256": "5bf406f06eee94b56300b5f18c952ee2fa5146ce4cd00dc093e5400f8fd1dab5",
       "hash_mode": "text_lf"
     },
     {
@@ -3530,7 +3530,7 @@
     {
       "path": "evidence/loop/r6/secret-scan-history.json",
       "bytes": 867,
-      "sha256": "08cde8396886916004d89da3e4a33729b6d0167b1918e93b3f95c9c937068279",
+      "sha256": "10ee82e4eaf1b13d485d315de8a482427f6f9b19de43be82373f24b60b48550b",
       "hash_mode": "text_lf"
     },
     {
@@ -3572,7 +3572,7 @@
     {
       "path": "evidence/loop/r6/verify-r6.json",
       "bytes": 15525,
-      "sha256": "c829f22ed75de25308d207cd3c4fac247a048a5bf75ec7e58300d457f6d8f4a5",
+      "sha256": "eafa97883b0ce4527c1fdd368c2305d09d04f99f2e72c2915be80e59c557ad2a",
       "hash_mode": "text_lf"
     },
     {
@@ -3756,6 +3756,18 @@
       "hash_mode": "text_lf"
     },
     {
+      "path": "evidence/release/v0.2.8/assets-readback.json",
+      "bytes": 1390,
+      "sha256": "f188473332998f2451c84f5422b0d6b72641db420eb290ef3b99fd949ca1ef5f",
+      "hash_mode": "text_lf"
+    },
+    {
+      "path": "evidence/release/v0.2.8/github-release.json",
+      "bytes": 12560,
+      "sha256": "0db5a6331b0012f9160c4200ae2fd91d5b6ebaba0e506be1b6e7d21980acec97",
+      "hash_mode": "text_lf"
+    },
+    {
       "path": "evidence/release/v0.2.8/package-receipt.json",
       "bytes": 1515,
       "sha256": "5fb306ba035468ba4661745371984a64df6d5296422f4e93baa2defe5d4cc16e",
@@ -3763,8 +3775,8 @@
     },
     {
       "path": "evidence/release/v0.2.8/readback.json",
-      "bytes": 402,
-      "sha256": "4f712e68ccc8aa066b527cd719289af04eb5bb01be06c3dd57338ca39e33cc4c",
+      "bytes": 4658,
+      "sha256": "5bf406f06eee94b56300b5f18c952ee2fa5146ce4cd00dc093e5400f8fd1dab5",
       "hash_mode": "text_lf"
     },
     {
@@ -3877,8 +3889,8 @@
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 7370,
-      "sha256": "530ccda9b73f22188efdc59d0bce5411d830b1ccb053530b9dee29416450e459",
+      "bytes": 7759,
+      "sha256": "b0fddd71e8427f08f5b9533a4500f60b8c5d9e34c3861bfd45082c104a163547",
       "hash_mode": "text_lf"
     },
     {
@@ -4159,8 +4171,8 @@
     },
     {
       "path": "orchestration/loop-r6/task-list.tsv",
-      "bytes": 3057,
-      "sha256": "3fe1a858f86b6989b2c14cfab05eeff5e39834b0edbac13a9127aeeac64bcdfd",
+      "bytes": 3050,
+      "sha256": "fa18363e94df2c76bd4b8ffed56128c820cb474e313b1cb3b03745bbe0148d73",
       "hash_mode": "text_lf"
     },
     {
@@ -6264,5 +6276,5 @@
       "hash_mode": "text_lf"
     }
   ],
-  "manifest_digest": "2ed6c9025e4c4eaa635392417611bf10eb12294021cdd2bc79cc656259e7ecee"
+  "manifest_digest": "8f4c29387baac68f9d1be3775b0c294eb22829b5956df4cca1767c65baedc731"
 }
