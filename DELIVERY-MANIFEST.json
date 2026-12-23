@@ -2,8 +2,8 @@
   "schema_version": 1,
   "root_label": "APGGE",
   "hash_policy": "text_lf_binary_raw",
-  "file_count": 1055,
-  "total_bytes": 279306952,
+  "file_count": 1057,
+  "total_bytes": 279328129,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
@@ -835,8 +835,8 @@
     },
     {
       "path": "AMBP/r6/ACCEPTANCE-REPORT.md",
-      "bytes": 3395,
-      "sha256": "de750971f044f2a313297c4fbf5e3e56dddff8b713a3b42c8dab217cf5947f9d",
+      "bytes": 3676,
+      "sha256": "d211da0676080a987410f1f5f2e23626c59877162a70be7dfaa13025fc971613",
       "hash_mode": "text_lf"
     },
     {
@@ -883,8 +883,8 @@
     },
     {
       "path": "AMBP/r6/SELF-CHECK-REPORT.md",
-      "bytes": 5809,
-      "sha256": "a749530a35013a7d966bfcdb4001e7aac381688299a728be0f93c5937ae848d9",
+      "bytes": 6088,
+      "sha256": "aca34eb175a0fa9792e168a355ab93df9769719459f514996ac3cd54388638f7",
       "hash_mode": "text_lf"
     },
     {
@@ -1081,8 +1081,8 @@
     },
     {
       "path": "CLOSEOUT.md",
-      "bytes": 5017,
-      "sha256": "73d4430ccd51b55fc90b6b504356b371d0cebf3a72b0576a25202fb5f7f86185",
+      "bytes": 5307,
+      "sha256": "b750fc43e1a42666634454528c5185dfab489541ecd2f89556612c82c3af4494",
       "hash_mode": "text_lf"
     },
     {
@@ -3547,8 +3547,8 @@
     },
     {
       "path": "evidence/loop/r6/remote-readback.json",
-      "bytes": 4658,
-      "sha256": "5bf406f06eee94b56300b5f18c952ee2fa5146ce4cd00dc093e5400f8fd1dab5",
+      "bytes": 5200,
+      "sha256": "b400f68026ec4e4a0101113aa7d460361e98ac86904100f1f3eaff2de1c18082",
       "hash_mode": "text_lf"
     },
     {
@@ -3566,7 +3566,7 @@
     {
       "path": "evidence/loop/r6/secret-scan-history.json",
       "bytes": 867,
-      "sha256": "1739a56ee194085637bf54253b39dfd99834360eb6fa5f78b7654467a671d5e9",
+      "sha256": "6c8db71e570bb160213195d2d34bc73a217fc0060150c6c338cc30781cd574b3",
       "hash_mode": "text_lf"
     },
     {
@@ -3816,6 +3816,18 @@
       "hash_mode": "text_lf"
     },
     {
+      "path": "evidence/release/v0.2.9/assets-readback.json",
+      "bytes": 1390,
+      "sha256": "50459e73c4300a8e11188dbd37ddbcf2dada1cdd81a97258b76535c604a95503",
+      "hash_mode": "text_lf"
+    },
+    {
+      "path": "evidence/release/v0.2.9/github-release.json",
+      "bytes": 13300,
+      "sha256": "7302b0ed992057c0f16b4042f1267c9ce04e83e3f86e1b0002f9a59087aeaf50",
+      "hash_mode": "text_lf"
+    },
+    {
       "path": "evidence/release/v0.2.9/package-receipt.json",
       "bytes": 1515,
       "sha256": "602c847a29022f51100a71f0797ae6bdaaa27f4f7ac694ca2e61ae7442a8facd",
@@ -3823,8 +3835,8 @@
     },
     {
       "path": "evidence/release/v0.2.9/readback.json",
-      "bytes": 402,
-      "sha256": "ce7d92f50673e974f4ab0baf671534d266e3e6a6affc6018f6fe6e97f7ef5db1",
+      "bytes": 5200,
+      "sha256": "b400f68026ec4e4a0101113aa7d460361e98ac86904100f1f3eaff2de1c18082",
       "hash_mode": "text_lf"
     },
     {
@@ -3937,8 +3949,8 @@
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 8434,
-      "sha256": "6962cc03d77b36c802f04e8c77432731405f8ef98231cd2982a0e42b6ea042ca",
+      "bytes": 8738,
+      "sha256": "78c591bd2a80ac357e6c7bdd1067415acc117d222e5fe3314bf9ff8f6a09d4b6",
       "hash_mode": "text_lf"
     },
     {
@@ -4219,8 +4231,8 @@
     },
     {
       "path": "orchestration/loop-r6/task-list.tsv",
-      "bytes": 3620,
-      "sha256": "f73e1bafbfa41b839697fefd4994a8b59025ebc08676126287cd8a13bfdecaae",
+      "bytes": 3613,
+      "sha256": "6bb8c86042afbb13e49cd728cf082d588dab96bc0c14921d455f0c5898bf52b8",
       "hash_mode": "text_lf"
     },
     {
@@ -6336,5 +6348,5 @@
       "hash_mode": "text_lf"
     }
   ],
-  "manifest_digest": "bb70bd6418776398b88c57db8e1d646dbbef75aec2fbd76980ecd6c83ea786be"
+  "manifest_digest": "3020a7bba9f673bd9137516f4e3d008dbe30292ab052faecd984f8ae8c1c9bd7"
 }

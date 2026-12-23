@@ -31,6 +31,7 @@
 | R6 honest raw cases | 207 digest-bound records in `raw/` (173 local structural, 3 local partial, 28 external gate open, 3 external custody open) |
 | R6 exact coverage | `AMBP/r6/GATE-UNION.tsv` 15 gates/207 cases exact; `AMBP/r6/EVIDENCE-INDEX.tsv` 207 cases/57 requirements digest-bound |
 | v0.2.7 Linux CI RCA → v0.2.8 | `r6.evidence_index.exact` failed on CRLF-vs-LF raw byte hashes; builder/verifier now hash canonical LF bytes; 207/57 index rebuilt; Windows and LF-archive checks pass; v0.2.8 Linux CI runs 51358873374 and 51358878914 success; `v0.2.7` immutable, `v0.2.8` replacement release |
+| v0.2.9 release readback | GitHub Release id `494770063`; tag/commit `v0.2.9` = `0904c6e504ca729b3bfe16ecbd8530b08a86f440`; Linux CI runs `51364136023` and `51364141511` success; 4 assets uploaded with local SHA-256 match; `protection_enabled=true`; historical tags preserved |
 | Benchmark C Sealed tests | 5/5 local tests; audit `sealed=false` |
 
 ## Fixed in R6

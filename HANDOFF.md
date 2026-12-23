@@ -123,16 +123,21 @@ the single canonical writer.
 
 ## Remote readback
 
-- Current release: **v0.2.9** at tag `v0.2.9` (exact commit SHA, GitHub
-  Release id, uploaded asset SHA-256 and CI run IDs are recorded after
-  publication in `evidence/loop/r6/remote-readback.json` and
-  `evidence/release/v0.2.9/readback.json` by the evidence-only follow-up commit).
-- Historical releases `v0.2.1`-`v0.2.7` are immutable; `v0.2.6` was the last
+- Current release: **v0.2.9** at release commit
+  `0904c6e504ca729b3bfe16ecbd8530b08a86f440`; GitHub Release id `494770063`
+  at `https://github.com/shw097-team/APGGE/releases/tag/v0.2.9`.
+- Assets uploaded and SHA-256 matched local deliverables:
+  `apgge-0.2.9-web.zip`, `apgge-0.2.9-source.zip`, `apgge-0.2.9-evidence.zip`,
+  `SHA256SUMS.txt` (`assets_match_local_sha256=true`).
+- GitHub Actions on release commit: runs `51364136023` and `51364141511`
+  both success. Remote `main` matched the release commit at readback.
+- Historical releases `v0.2.1`-`v0.2.8` are immutable; `v0.2.6` was the last
   earlier green release and `v0.2.7` remains published with its Linux CI
   failure explicitly recorded in `evidence/release/v0.2.7/ci-failure.json`
   (tag object `170150f2a7ca267aa196574ae76db2224e8958b9`, peeled commit
   `8483735d848cd772f2c32b8aa0bd2aaaef2f5971`, release id `494708508`;
-  historical tag refs preserved, fixed in `v0.2.8`).
+  historical tag refs preserved, fixed in `v0.2.8`; `v0.2.8` remains green
+  and immutable at release id `494734000`).
 - Remote branch protection is **active** (`protection_enabled=true`): required
   checks `APGGE local structural validation (R6 hardening)` and
   `APGGE local structural gate`, strict=true, force pushes/deletions disabled,

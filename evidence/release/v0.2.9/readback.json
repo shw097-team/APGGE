@@ -1,8 +1,135 @@
 {
   "schema_version": 1,
   "kind": "APGGE_R6_REMOTE_READBACK",
-  "status": "PENDING_REMOTE_PUBLICATION",
-  "note": "This placeholder is replaced by the actual remote readback in the evidence-only follow-up commit after the v0.2.9 release push, asset upload and CI completion.",
+  "generated_at": "2026-12-23T15:09:52Z",
+  "repo": "https://github.com/shw097-team/APGGE",
+  "main_sha": "0904c6e504ca729b3bfe16ecbd8530b08a86f440",
+  "protection_enabled": true,
+  "branch_protection": {
+    "required_status_checks_contexts": [
+      "APGGE local structural validation (R6 hardening)",
+      "APGGE local structural gate"
+    ],
+    "strict": true,
+    "enforce_admins": false,
+    "allow_force_pushes": false,
+    "allow_deletions": false
+  },
+  "tag_refs": {
+    "v0.2.0": "b223a8ef39a3601145b1a250feff2bf27802d2e0",
+    "v0.2.6": "5214d3d3640246a48b313ae7425b1713ec3b7104",
+    "v0.2.5": "9319a004b4c3c1aaa15e414616d7986cdba9f3ed",
+    "v0.2.9": "0904c6e504ca729b3bfe16ecbd8530b08a86f440",
+    "v0.2.1": "f5722ed92220a5d17cd5b4c1b4fbf2d9ffcd75d5",
+    "v0.2.3": "b44618b5c5027a56be55ebb245ec50b0d7bcadbe",
+    "v0.2.8": "8c742d4ecdb90b231cdd637c11a2f747816a864d",
+    "v0.2.7": "170150f2a7ca267aa196574ae76db2224e8958b9",
+    "v0.2.2": "e9ce25e688d5553bac47aed85a224fec5f344186",
+    "v0.1.1": "e45e57017cf466e57a16accc90f693ff352003dd",
+    "v0.1.0": "f30c5e88d0d890b7a64473f34d7fb307e9aa2eb9",
+    "v0.2.4": "d6b7268a9f7f2cb9ab8b3b300234c427f638bd94"
+  },
+  "tag_peeled_refs": {
+    "v0.2.0": "d983a8afeb014d09f32650c70a0dd092e98e3d98",
+    "v0.2.6": "e26c49036312e2fda67252f059add2adf8cc17f3",
+    "v0.2.5": "676d3e2e5aac977ae98d677a1f3db23a7552b9bd",
+    "v0.2.9": "0904c6e504ca729b3bfe16ecbd8530b08a86f440",
+    "v0.2.1": "f5d311f44214009e89103366cff45c8cc4bd6388",
+    "v0.2.3": "a68b746051e5c22c625964465a2da4aa1eeed830",
+    "v0.2.8": "8c742d4ecdb90b231cdd637c11a2f747816a864d",
+    "v0.2.7": "8483735d848cd772f2c32b8aa0bd2aaaef2f5971",
+    "v0.2.2": "a0163152e3775036ab50d9653ddb7006b61b5389",
+    "v0.1.1": "a8e9d66a5d93d67010e3dcc06700b3a24e74218e",
+    "v0.1.0": "6d70f45c892d72658ed72e2dbb049a8a210abe96",
+    "v0.2.4": "5490323e006c5fa1adbf70b958a34a3f531e3916"
+  },
+  "release": {
+    "id": 494770063,
+    "tag": "v0.2.9",
+    "url": "https://github.com/shw097-team/APGGE/releases/tag/v0.2.9",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2026-12-23T15:06:12Z",
+    "assets": [
+      {
+        "name": "apgge-0.2.9-evidence.zip",
+        "id": 928691751,
+        "size": 20259490,
+        "state": "uploaded",
+        "digest": "sha256:c5ed0bb2793cd12820cec6bafa4dd80cc0a8b3c6059f44c68e5e851be6cc28eb",
+        "local_sha256_matches": true,
+        "browser_download_url": "https://github.com/shw097-team/APGGE/releases/download/v0.2.9/apgge-0.2.9-evidence.zip"
+      },
+      {
+        "name": "apgge-0.2.9-source.zip",
+        "id": 928691511,
+        "size": 1568240,
+        "state": "uploaded",
+        "digest": "sha256:ac4efaaf7a970c16222fa89f75c004b81a96599ba7fff5873f89e9aa6c87b446",
+        "local_sha256_matches": true,
+        "browser_download_url": "https://github.com/shw097-team/APGGE/releases/download/v0.2.9/apgge-0.2.9-source.zip"
+      },
+      {
+        "name": "apgge-0.2.9-web.zip",
+        "id": 928691347,
+        "size": 1416298,
+        "state": "uploaded",
+        "digest": "sha256:4f3894b60fe5f66e5265a68057626dba25a0c39f7101a2ff54f675da26e87ec9",
+        "local_sha256_matches": true,
+        "browser_download_url": "https://github.com/shw097-team/APGGE/releases/download/v0.2.9/apgge-0.2.9-web.zip"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "id": 928696639,
+        "size": 269,
+        "state": "uploaded",
+        "digest": "sha256:9dcb1cfbbb825b3bf871244739dd716dc7abe589ab2e938c034b6e3cb4e0777a",
+        "local_sha256_matches": true,
+        "browser_download_url": "https://github.com/shw097-team/APGGE/releases/download/v0.2.9/SHA256SUMS.txt"
+      }
+    ]
+  },
+  "release_v027_preserved": {
+    "id": 494708508,
+    "tag": "v0.2.7",
+    "target_commitish": "8483735d848cd772f2c32b8aa0bd2aaaef2f5971",
+    "tag_object_sha": "170150f2a7ca267aa196574ae76db2224e8958b9",
+    "peeled_commit_sha": "8483735d848cd772f2c32b8aa0bd2aaaef2f5971",
+    "assets_count": 4,
+    "draft": false,
+    "prerelease": false
+  },
+  "release_v028_preserved": {
+    "id": 494734000,
+    "tag": "v0.2.8",
+    "assets_count": 4,
+    "draft": false,
+    "prerelease": false
+  },
+  "ci_runs": [
+    {
+      "id": 51364136023,
+      "name": "APGGE AMBP R5 / R6 hardening validation",
+      "event": "push",
+      "head_sha": "0904c6e504ca729b3bfe16ecbd8530b08a86f440",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shw097-team/APGGE/actions/runs/51364136023"
+    },
+    {
+      "id": 51364141511,
+      "name": "APGGE AMBP R5 / R6 hardening validation",
+      "event": "push",
+      "head_sha": "0904c6e504ca729b3bfe16ecbd8530b08a86f440",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/shw097-team/APGGE/actions/runs/51364141511"
+    }
+  ],
+  "local_release_commit": "0904c6e504ca729b3bfe16ecbd8530b08a86f440",
+  "remote_main_matches_release": true,
+  "assets_match_local_sha256": true,
+  "historical_tags_preserved": true,
   "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
   "formal_qualification": false,
   "host_authenticity_verified": false

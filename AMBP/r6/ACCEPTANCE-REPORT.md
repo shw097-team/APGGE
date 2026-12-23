@@ -45,6 +45,10 @@ explicitly open in
   `APGGE local structural gate`, strict=true, force pushes/deletions disabled,
   admin bypass kept (`enforce_admins=false`).
 - Secret scan with history: CLEAN; rights/SBOM local structural pass.
+- Remote v0.2.9 publication readback: release id `494770063`, release commit
+  `0904c6e504ca729b3bfe16ecbd8530b08a86f440`, Linux CI runs `51364136023` and
+  `51364141511` both success, asset SHA-256 match local deliverables,
+  `protection_enabled=true`, historical tags preserved.
 
 ## Not accepted locally
 
