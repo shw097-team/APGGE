@@ -2,8 +2,8 @@
   "schema_version": 1,
   "root_label": "APGGE",
   "hash_policy": "text_lf_binary_raw",
-  "file_count": 427,
-  "total_bytes": 37636404,
+  "file_count": 428,
+  "total_bytes": 37641353,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
@@ -26,7 +26,7 @@
     {
       "path": "AMBP/acceptance/build-summary.json",
       "bytes": 398,
-      "sha256": "0ba0ad2ed9888a7fbaa1a34be115168d9177c6643a65f553f4e515c87fa4231f",
+      "sha256": "acb09477dcda248030c9d3800f6ebc375bfa649e4b68e7bf3d32748b35e14385",
       "hash_mode": "text_lf"
     },
     {
@@ -542,7 +542,7 @@
     {
       "path": "AMBP/r4/OWNER-AUTHORITY-PROMOTION.json",
       "bytes": 1794,
-      "sha256": "2fc2255eecc2d6635184408bc1534e9d977c14ed7e3471c17dc95ea43a0a187e",
+      "sha256": "09dcaad92494453ba2e0e1b45b3c199d00eb8a0baa6a608d54ef2ddc06ad37c6",
       "hash_mode": "text_lf"
     },
     {
@@ -849,6 +849,12 @@
       "path": "evidence/github/r3-remote-readback.json",
       "bytes": 5176,
       "sha256": "86f8ad8eae9d410e9f5b1f4a453f239d4dd9ba81ca8f57dd6d461c7aff925933",
+      "hash_mode": "text_lf"
+    },
+    {
+      "path": "evidence/github/r4-remote-readback.json",
+      "bytes": 4778,
+      "sha256": "ccb243bb66e5f993842702a034b3b7dc4e4bf51d641ca537ccc30e4c983bb8cd",
       "hash_mode": "text_lf"
     },
     {
@@ -1586,7 +1592,7 @@
     {
       "path": "evidence/loop/r4/destructive-gap-tests.json",
       "bytes": 47320,
-      "sha256": "496ba79de069098002b4bff3bb733514b196519cf2eaa908a7b17d64d8b3a880",
+      "sha256": "f1a5b9d1eb33e14fe938e3a396e6a5d6510d9cec41d86f65bfddb76df0e6d60c",
       "hash_mode": "text_lf"
     },
     {
@@ -1598,7 +1604,7 @@
     {
       "path": "evidence/loop/r4/generator-parity.json",
       "bytes": 2364,
-      "sha256": "696067f822119d9999c0e97906337e1dedeacecfdff55adfd739fe4507008dab",
+      "sha256": "0784eb26b3aa1ee24c2fa531f4ce58adaaf12e1c6f2da9deec3c74bd0258c011",
       "hash_mode": "text_lf"
     },
     {
@@ -1682,7 +1688,7 @@
     {
       "path": "evidence/loop/r4/secret-scan-deny.json",
       "bytes": 833,
-      "sha256": "f45027e0a8b0e8e28d98e441265beb7eeaf1ccc1edc83879ce712c43c3c25b09",
+      "sha256": "b4bb494be64bee64496186306979e05a87832dee2db62bd943f19a07221d2ef2",
       "hash_mode": "text_lf"
     },
     {
@@ -1694,7 +1700,7 @@
     {
       "path": "evidence/loop/r4/self-check-summary.json",
       "bytes": 3203,
-      "sha256": "81f38e04db9f8afee71c46181e0b03e132d029a3a24d1f0094cdd764eaacba30",
+      "sha256": "2dec95c906e9dc9206c1c61c2a7abd9ead6287b886d2c066c1f59770d2dcf16f",
       "hash_mode": "text_lf"
     },
     {
@@ -1712,7 +1718,7 @@
     {
       "path": "evidence/loop/r4/verify-raw.json",
       "bytes": 204844,
-      "sha256": "ee3c85a5160bfd4cdde7fb0798f0fc78510dcdf793e15c1ade2126d0e6776fb4",
+      "sha256": "1786cd1029952278cc19881a3d99f58854b4019b2fcde46d7fa8daa3910b07b3",
       "hash_mode": "text_lf"
     },
     {
@@ -2161,8 +2167,8 @@
     },
     {
       "path": "scripts/build_ambp_artifacts.py",
-      "bytes": 87461,
-      "sha256": "52434945b2335e86981f2cf8556c43e330a9a5ae6764861aa1501178db463a33",
+      "bytes": 87632,
+      "sha256": "e8ecbb30d47b84085840f329c9d360d089202b6b7eef92d4fb46a4d22d1ff19a",
       "hash_mode": "text_lf"
     },
     {
@@ -2568,5 +2574,5 @@
       "hash_mode": "text_lf"
     }
   ],
-  "manifest_digest": "9b71306bc8e925727ee3511600c118b2a5b1b9b229f4983d06186081b9e9eec9"
+  "manifest_digest": "ed318a9fe05c4fcf7ad1df47cee54e5eddae5ed11c321c627c9d7a98a6dbcbd8"
 }

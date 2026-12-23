@@ -87,7 +87,7 @@
       "observed_errors": [
         "bundle.file.discovery.json.exists: missing file",
         "bundle.actual_exact: unexpected=[]",
-        "r4.discovery.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{7453dd30-6ead-43b8-95a7-2a0d659824b7}\\Temp\\apgge-M05-spk99gnd\\repo\\AMBP\\bundle\\discovery.json"
+        "r4.discovery.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{d8550790-b4cd-44cb-8930-04816adda733}\\Temp\\apgge-M05-41tiaekf\\repo\\AMBP\\bundle\\discovery.json"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -418,7 +418,7 @@
       "expected_reason": "contract.evidence.schema.json.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "contract.evidence.schema.json.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{7453dd30-6ead-43b8-95a7-2a0d659824b7}\\Temp\\apgge-M26-8wa42mlm\\repo\\AMBP\\contracts\\evidence.schema.json"
+        "contract.evidence.schema.json.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{d8550790-b4cd-44cb-8930-04816adda733}\\Temp\\apgge-M26-37by408r\\repo\\AMBP\\contracts\\evidence.schema.json"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -448,7 +448,7 @@
       "expected_reason": "openspec.specs/apgge/spec.md.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "openspec.specs/apgge/spec.md.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{7453dd30-6ead-43b8-95a7-2a0d659824b7}\\Temp\\apgge-M28-54dcy75j\\repo\\AMBP\\openspec\\changes\\build-apgge\\specs\\apgge\\spec.md"
+        "openspec.specs/apgge/spec.md.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{d8550790-b4cd-44cb-8930-04816adda733}\\Temp\\apgge-M28-37_us8ot\\repo\\AMBP\\openspec\\changes\\build-apgge\\specs\\apgge\\spec.md"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -536,12 +536,12 @@
       "mutation_id": "M34",
       "name": "delete CI workflow",
       "target": ".github/workflows/validate.yml",
-      "before_sha256": "9685b7ac38ce227c3ccc02b52d09d6dc5eeb28749fb380205b987e22a0f2b162",
+      "before_sha256": "a0e519614ae285518e0f1d7519040e7edc10bbaabb13ca14af3a2d7c27839967",
       "after_sha256": "MISSING",
       "expected_reason": "ci.workflow.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "ci.workflow.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{7453dd30-6ead-43b8-95a7-2a0d659824b7}\\Temp\\apgge-M34-bmbb2rku\\repo\\.github\\workflows\\validate.yml"
+        "ci.workflow.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{d8550790-b4cd-44cb-8930-04816adda733}\\Temp\\apgge-M34-dncc7ejy\\repo\\.github\\workflows\\validate.yml"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -679,7 +679,7 @@
       "expected_reason": "loopr2.r2.ACCEPTANCE-RECONCILIATION.md.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "loopr2.r2.ACCEPTANCE-RECONCILIATION.md.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{7453dd30-6ead-43b8-95a7-2a0d659824b7}\\Temp\\apgge-M44-5q3z8m9o\\repo\\AMBP\\r2\\ACCEPTANCE-RECONCILIATION.md"
+        "loopr2.r2.ACCEPTANCE-RECONCILIATION.md.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{d8550790-b4cd-44cb-8930-04816adda733}\\Temp\\apgge-M44-rd5xu5qm\\repo\\AMBP\\r2\\ACCEPTANCE-RECONCILIATION.md"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -741,7 +741,7 @@
       "expected_reason": "loopr2.deliverable.sbom.json.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "loopr2.deliverable.sbom.json.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{7453dd30-6ead-43b8-95a7-2a0d659824b7}\\Temp\\apgge-M48-n_szqilw\\repo\\sbom.json"
+        "loopr2.deliverable.sbom.json.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{d8550790-b4cd-44cb-8930-04816adda733}\\Temp\\apgge-M48-0690ps7x\\repo\\sbom.json"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -771,7 +771,7 @@
       "expected_reason": "loopr2.product_mutations.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "loopr2.product_mutations.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{7453dd30-6ead-43b8-95a7-2a0d659824b7}\\Temp\\apgge-M50-fpoqv23t\\repo\\evidence\\loop\\r2\\product-mutations.json"
+        "loopr2.product_mutations.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{d8550790-b4cd-44cb-8930-04816adda733}\\Temp\\apgge-M50-jp6hv0o2\\repo\\evidence\\loop\\r2\\product-mutations.json"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -1020,12 +1020,12 @@
       "mutation_id": "M66",
       "name": "delete R4 promotion authorization",
       "target": "AMBP/r4/OWNER-AUTHORITY-PROMOTION.json",
-      "before_sha256": "1c4f1d198001159cc9dee192716b243f367c98c6a549c777c6b9a9b19541343e",
+      "before_sha256": "2c39ce3c81ba45dc225d39b0d29e48a97faff2e26a4c74634226aefeb5c08978",
       "after_sha256": "MISSING",
       "expected_reason": "r4.promotion.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "r4.promotion.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{7453dd30-6ead-43b8-95a7-2a0d659824b7}\\Temp\\apgge-M66-ce1k8e41\\repo\\AMBP\\r4\\OWNER-AUTHORITY-PROMOTION.json"
+        "r4.promotion.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{d8550790-b4cd-44cb-8930-04816adda733}\\Temp\\apgge-M66-tqxfuxbm\\repo\\AMBP\\r4\\OWNER-AUTHORITY-PROMOTION.json"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -1035,8 +1035,8 @@
       "mutation_id": "M67",
       "name": "promote without product release boundary",
       "target": "AMBP/r4/OWNER-AUTHORITY-PROMOTION.json",
-      "before_sha256": "1c4f1d198001159cc9dee192716b243f367c98c6a549c777c6b9a9b19541343e",
-      "after_sha256": "03831105232880398198d4c9fab594f2bb5894cbda961177410d8ff9c70b33ef",
+      "before_sha256": "2c39ce3c81ba45dc225d39b0d29e48a97faff2e26a4c74634226aefeb5c08978",
+      "after_sha256": "c37b86c9bb47e2922a37b6af0f14c8c3d164f6162cc137fcddb2e1c8a475ab6d",
       "expected_reason": "r4.promotion.boundary",
       "observed_exit": 1,
       "observed_errors": [
@@ -1050,12 +1050,12 @@
       "mutation_id": "M68",
       "name": "delete generator parity evidence",
       "target": "evidence/loop/r4/generator-parity.json",
-      "before_sha256": "1df4cfeedfe2ccbe0a19a16218a44d7ae95f523c24961aad635112d718777010",
+      "before_sha256": "87ac443ce1d084c4092c2219f75117038cc71d8747b8828e28edeb05277742cf",
       "after_sha256": "MISSING",
       "expected_reason": "r4.generator_parity.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "r4.generator_parity.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{7453dd30-6ead-43b8-95a7-2a0d659824b7}\\Temp\\apgge-M68-2iia07bt\\repo\\evidence\\loop\\r4\\generator-parity.json"
+        "r4.generator_parity.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{d8550790-b4cd-44cb-8930-04816adda733}\\Temp\\apgge-M68-bq50929b\\repo\\evidence\\loop\\r4\\generator-parity.json"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -1065,8 +1065,8 @@
       "mutation_id": "M69",
       "name": "set generator parity verdict fail",
       "target": "evidence/loop/r4/generator-parity.json",
-      "before_sha256": "1df4cfeedfe2ccbe0a19a16218a44d7ae95f523c24961aad635112d718777010",
-      "after_sha256": "2d8c31b1b8119af6c5d469842754310f196c4fdfeef6351ce497781acb90fdd5",
+      "before_sha256": "87ac443ce1d084c4092c2219f75117038cc71d8747b8828e28edeb05277742cf",
+      "after_sha256": "090319d70d8c518551dcaf467c183eb6df637867a62ba6648a9ac12cd6582bc7",
       "expected_reason": "r4.generator_parity.verdict",
       "observed_exit": 1,
       "observed_errors": [

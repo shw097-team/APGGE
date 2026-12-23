@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-12-23T07:15:42.070178+00:00",
+  "repository": "shw097-team/APGGE",
+  "auth": "token_from_authorized_local_file_read_into_memory_only",
+  "local_head_before_readback": "f9bb9723eac6b105b7505e5680a2936cd4f8e5d2",
+  "remote_main_sha": "f9bb9723eac6b105b7505e5680a2936cd4f8e5d2",
+  "remote_head_matches_local": true,
+  "commit_message": "feat(ambp): upgrade to r4 full-scope executable construction",
+  "tree_sha": "af2db060ac13bc3b12ca7e6571206bc7bba192ce",
+  "tree_truncated": false,
+  "tree_entry_count": 503,
+  "bundle_digest_local": "21b88a52bdb0e6b6fa5217da630849f2c36403fbeaf70045f7e34a55bb49d882",
+  "bundle_digest_remote": "21b88a52bdb0e6b6fa5217da630849f2c36403fbeaf70045f7e34a55bb49d882",
+  "branch_protected": false,
+  "rulesets_api": {
+    "status": 200,
+    "ok": true,
+    "count": 0
+  },
+  "branch_protection_api": {
+    "status": 404,
+    "ok": false
+  },
+  "tag_v0_1_1": {
+    "ref_object_type": "tag",
+    "ref_object_sha": "e45e57017cf466e57a16accc90f693ff352003dd",
+    "target_commit_sha": "a8e9d66a5d93d67010e3dcc06700b3a24e74218e"
+  },
+  "release": {
+    "id": 493839990,
+    "tag_name": "v0.1.1",
+    "immutable": false,
+    "assets": [
+      {
+        "name": "apgge-0.1.1-evidence.zip",
+        "size": 5456560,
+        "remote_digest": "sha256:c3c2d4fd07643515f4cedb6dfc0d53ade9b064775bef55ee825c0048fe3efcce",
+        "local_sha256": "c3c2d4fd07643515f4cedb6dfc0d53ade9b064775bef55ee825c0048fe3efcce",
+        "match": true
+      },
+      {
+        "name": "apgge-0.1.1-source.zip",
+        "size": 220788,
+        "remote_digest": "sha256:aee89464e5b69fc2bd5c6fbeba34dbdf5b08e5beb1ca5140d3103564cf5d4e56",
+        "local_sha256": "aee89464e5b69fc2bd5c6fbeba34dbdf5b08e5beb1ca5140d3103564cf5d4e56",
+        "match": true
+      },
+      {
+        "name": "apgge-0.1.1-web.zip",
+        "size": 868766,
+        "remote_digest": "sha256:7053c85d57e5bd41fd0975bc55af6e8f38520b2795e570a1ca09202ca78e695c",
+        "local_sha256": "7053c85d57e5bd41fd0975bc55af6e8f38520b2795e570a1ca09202ca78e695c",
+        "match": true
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 269,
+        "remote_digest": "sha256:5ad051960ae80324cc2da53ba065f90070411f0e28094d796b75a518f2cc6e89",
+        "local_sha256": "5ad051960ae80324cc2da53ba065f90070411f0e28094d796b75a518f2cc6e89",
+        "match": true
+      }
+    ]
+  },
+  "file_checks": {
+    "AMBP/bundle/bundle.json": {
+      "local_sha256": "c1023f3030b3529153f915a60a9fb067b26de8039acb53fd266200b65f9dd4a5",
+      "local_bytes": 2288,
+      "remote_sha256": "c1023f3030b3529153f915a60a9fb067b26de8039acb53fd266200b65f9dd4a5",
+      "remote_bytes": 2288,
+      "byte_match": true,
+      "lf_normalized_match": true,
+      "api_status": 200
+    },
+    "AMBP/MASTER-BLUEPRINT.md": {
+      "local_sha256": "740cc5238b4c7a1f7fb6e85da8c8da4c9fb2a332338cd2004496a607d15b531d",
+      "local_bytes": 30434,
+      "remote_sha256": "740cc5238b4c7a1f7fb6e85da8c8da4c9fb2a332338cd2004496a607d15b531d",
+      "remote_bytes": 30434,
+      "byte_match": true,
+      "lf_normalized_match": true,
+      "api_status": 200
+    },
+    "AMBP/acceptance/cases.tsv": {
+      "local_sha256": "15d9e9addff762ac295f890389e88729a3cff613f88bb2215f2b1f0db8005959",
+      "local_bytes": 36188,
+      "remote_sha256": "15d9e9addff762ac295f890389e88729a3cff613f88bb2215f2b1f0db8005959",
+      "remote_bytes": 36188,
+      "byte_match": true,
+      "lf_normalized_match": true,
+      "api_status": 200
+    },
+    "AMBP/r4/OWNER-AUTHORITY-PROMOTION.json": {
+      "local_sha256": "2c39ce3c81ba45dc225d39b0d29e48a97faff2e26a4c74634226aefeb5c08978",
+      "local_bytes": 1824,
+      "remote_sha256": "2fc2255eecc2d6635184408bc1534e9d977c14ed7e3471c17dc95ea43a0a187e",
+      "remote_bytes": 1794,
+      "byte_match": false,
+      "lf_normalized_match": true,
+      "api_status": 200
+    },
+    "DELIVERY-MANIFEST.json": {
+      "local_sha256": "c87653f453537fc188a070da4c715521e7e9043bed048d4a63986e9fff7eb29f",
+      "local_bytes": 88340,
+      "remote_sha256": "8d2e352c60fed1db6cef47f98217418ce8b40bc465dce199715d0a697d95e382",
+      "remote_bytes": 85768,
+      "byte_match": false,
+      "lf_normalized_match": true,
+      "api_status": 200
+    }
+  },
+  "workflow_runs_for_head": [
+    {
+      "id": 51273954983,
+      "name": "APGGE AMBP validation",
+      "status": "queued",
+      "conclusion": null,
+      "head_sha": "f9bb9723eac6b105b7505e5680a2936cd4f8e5d2",
+      "updated_at": "2026-12-23T07:15:29Z",
+      "html_url": "https://github.com/shw097-team/APGGE/actions/runs/51273954983"
+    }
+  ],
+  "verdict": "REMOTE_MATCH",
+  "note": "Follow-up evidence-only commit may advance main after this verified commit; release tag v0.1.1 and its four assets must remain unchanged."
+}

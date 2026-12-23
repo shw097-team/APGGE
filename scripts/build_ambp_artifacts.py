@@ -22,7 +22,10 @@ SRC = ROOT / "source"
 
 
 def sha(path: Path) -> str:
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    # Canonical text hash is LF-normalized; Windows checkout CRLF must not
+    # change source or manifest hashes across CI/Linux.
+    data = path.read_bytes().replace(b"\r\n", b"\n")
+    return hashlib.sha256(data).hexdigest()
 
 
 def write_tsv(name: str, header: list[str], rows: list[dict | list]) -> None:

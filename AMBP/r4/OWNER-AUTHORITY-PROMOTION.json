@@ -25,6 +25,6 @@
     "claims/rights/secret scans and product regression pass with truthful boundaries",
     "fresh remote readback matches exact commit where published"
   ],
-  "self_check_digest": "0e6bad192e14700cf29ef3b51efe35394cda43d3b0cda32bf395162e709d40a6",
+  "self_check_digest": "2dec95c906e9dc9206c1c61c2a7abd9ead6287b886d2c066c1f59770d2dcf16f",
   "self_check_record": "evidence/loop/r4/self-check-summary.json"
 }

@@ -42,8 +42,8 @@
   "generator_parity": {
     "verdict": "GENERATOR_PARITY_PASS",
     "changed_files": [],
-    "canonical_manifest_digest": "1aa2381917d548adc4e2fbdc6f5ad1344307520746bdebb009ca72ef06f9d05d",
-    "rebuilt_manifest_digest": "1aa2381917d548adc4e2fbdc6f5ad1344307520746bdebb009ca72ef06f9d05d"
+    "canonical_manifest_digest": "a7340c13e153f0d80af44e0ff4226e92b0ace869f144b957207a436d11aa4c50",
+    "rebuilt_manifest_digest": "a7340c13e153f0d80af44e0ff4226e92b0ace869f144b957207a436d11aa4c50"
   },
   "e2e": {
     "verdict": "PASS",
@@ -59,22 +59,22 @@
   "rights": "LOCAL_STRUCTURAL_PASS_WITH_LICENSE_HOLD",
   "secret_scan": {
     "verdict": "CLEAN",
-    "scanned_text_files": 384,
+    "scanned_text_files": 385,
     "deny_file_used": true
   },
   "evidence_files": {
     "build.txt": "2548dca1edf4e3c5e8b0a5bea88179ace2a9542713728addaf56806b370db0c4",
     "unit.txt": "28de7464c6705dd9c8018b793a4202858db1d8da477a724a11c0ecf88a9fde52",
     "e2e.txt": "f7564daa4584d58087de6a91649d0892424069001a530032427d08ed56e1cd6b",
-    "verify-raw.json": "8ba88be66cc5863e2628ff3c88ca321df43fd747b1d2419f509c0c79fc9091f6",
-    "destructive-gap-tests.json": "358c08898e2026b12410cb5453be6259f9bf088c40524292bb510f346c51fb13",
+    "verify-raw.json": "210eba5731ceeff8b8466674fb4d28c739e0418b162550472d7cbb53afdc8054",
+    "destructive-gap-tests.json": "8d40f89233afc5ae85d1052bf8f4230faf1edd99987dad1e3f0607416b1fa797",
     "product-mutations.json": "97f4bff8f36ebf40140f5c7bfec27bee8c7c9adb162b2213af469523f6d81b54",
     "destructive-gap-tests-concurrent.json": "038936c3f07d4566c044e5df3c7b7e463371cd5d07fd414b27f37a434c784a76",
     "product-mutations-concurrent.json": "97f4bff8f36ebf40140f5c7bfec27bee8c7c9adb162b2213af469523f6d81b54",
-    "generator-parity.json": "3c292c5c7c36b85eb2fce298b309fa944f77d17e68393ad5d48e866039327808",
+    "generator-parity.json": "0c3aa6c6b0d4ee54daf70cba83f3d0278bbe67ac5255478c6a3e1f5b8e84496e",
     "compile-raw.txt": "e215a8db408b055c6f8ecd1913a6481faa8ab79fb0af74c6ae93f5564ea29c14",
     "bundle-info.txt": "8913fb47515398fedc43b938c0883ebdc5d2576aaf45cfeda193bf9645224e18",
-    "secret-scan-deny.json": "f11562b83ca94c708e6d27d2d9bebed66222bf5f9aab5fb84a8c51b7614e423b",
+    "secret-scan-deny.json": "bcf571918bd14f3b8ad60ba721d0fe755803c71b38d7130b04fd5ede3f7f569e",
     "secret-scan-deny-missing.json": "7f16bc9205162484bef39fbd5ba80e21e5879639f8c02685d1a3784c8cc87b40"
   }
 }
