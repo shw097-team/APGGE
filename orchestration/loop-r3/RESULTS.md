@@ -41,10 +41,21 @@
 
 ## Publication state
 
-- Initial R3 research/evidence commit is prepared on `main`; it does not move
+- Initial R3 research/evidence commit:
+  `1dc702f0dc45c7af8313904b238a0f00f05f49bd` on `main`; it does not move
   `v0.1.0` or `v0.1.1` tags and does not rewrite published release assets.
-- Remote readback will be stored in `evidence/github/r3-remote-readback.json`
-  by the follow-up evidence-only commit, following the repository's existing
-  post-release readback convention.
+- GitHub API readback (`evidence/github/r3-remote-readback.json`): remote
+  `main` matched the local verified commit; tree had 413 entries; bundle,
+  report and findings bytes matched; `DELIVERY-MANIFEST.json` had a known
+  CRLF/LF byte mismatch with LF-normalized match (R3-F22). All four `v0.1.1`
+  release asset digests matched local files.
+- CI for verified commit: run `51266275301` completed with conclusion
+  `success`.
+- GitHub API readback also confirmed branch `protected=false`, rulesets count
+  0, branch protection API 404, and release `immutable=false`; these remain
+  open governance holds, not PASS.
+- A follow-up evidence-only commit may advance `main` with this readback and
+  close the R3 control pack without changing the verified research commit or
+  any release tag.
 - Claim ceiling remains `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
   `host_authenticity_verified=false`.

@@ -71,6 +71,7 @@ Main 沒有直接把三條 lane 的文字當 PASS，而是額外重跑並取得 
 | `secret_scan.py` | `CLEAN` | 最終 312 text files；掃描規則覆蓋有限，見 R3-F27 |
 | AES doctor | 明確 `--ckrs-root 0.6.0` PASS；預設未檢 CKRS；0.7.0 mismatch | 見 `aes-doctor*.json` |
 | CKRS lexical search | 3 個 exact lexical ledgers | 73 / 25 / 41 hits；僅 C02 精確檢索，不冒稱 hybrid/QMD |
+| GitHub API readback | remote main = local `1dc702f`；CI run `51266275301` success；4 release assets digest match | `evidence/github/r3-remote-readback.json`；同時確認 `protected=false`、rulesets=0、branch protection 404、release `immutable=false` |
 
 ### 2.4 本次新重現的兩個紅例
 
@@ -97,7 +98,7 @@ Main 沒有直接把三條 lane 的文字當 PASS，而是額外重跑並取得 
 |---|---|---|
 | 60 PG 的規範地位 | 「原藍圖要求的 60 項正式能力」「0/60」 | 藍圖 L904 明定附錄 A 是需求覆蓋 ID／候選工具，按 GDD 標 required 或核准 N/A；不是無條件 60 個必要新元件。事實是「repo 自建 60 個 numeric calculator 未被消費；required/N-A triage 尚未做」 |
 | E2E 的混合程度 | 「A/B 定位仍用 teleport」 | 實際是 Breakwater 9 處、Windforge 3 處（迴圈多次）teleport，加 2 次直接 `restart()` API；36/68 assertions 是 9 張截圖 × 4 個 proxy metrics；足以證局部互動，不足以證無輔助旅程 |
-| CI/protected 狀態 | 「main protected=false，無 ruleset」 | 本地 repo 無對應 raw API receipt；且 GitHub branch `protected` 欄位不涵蓋 repository ruleset。應寫「本地未取得 ruleset/required checks raw readback」 |
+| CI/protected 狀態 | 「main protected=false，無 ruleset」 | R2 當時 repo 無 raw API receipt；R3 fresh API readback 已確認 `protected=false`、rulesets count=0、branch protection API 404，且 GitHub branch `protected` 不等於 repository ruleset。R3 CI run `51266275301` 已 success，但正式受保護發布治理仍未成立 |
 | R2 狀態投影 | 數字當目前對帳 | 統計正確，但 `build_r2_status.py` 是硬編碼/模板；122/122 cases 與 35/35 REQ baseline 仍 `NOT_RUN`，只能當人工審計意見 |
 | R2 遠端 readback | 引 `r2-remote-readback.json` 背書後續 main/release | 該 receipt 只驗 `b033261`；不能背書 `a8e9d66`、`114a6d2`、`4256dab` |
 | FPS 數字 | 引 HEAD `qa-report` 的 3.0/2.8/4.5 | 引用正確；但 repo 內 `REGRESSION-REPORT.md` 另寫 4.1/4.3/1.5 無 receipt，是 stale 矛盾，兩報告未抓 |

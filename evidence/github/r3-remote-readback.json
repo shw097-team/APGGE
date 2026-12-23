@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-12-23T06:30:08.249779+00:00",
+  "repository": "shw097-team/APGGE",
+  "auth": "token_from_authorized_local_file_read_into_memory_only",
+  "local_head_before_readback": "1dc702f0dc45c7af8313904b238a0f00f05f49bd",
+  "remote_main_sha": "1dc702f0dc45c7af8313904b238a0f00f05f49bd",
+  "remote_head_matches_local": true,
+  "commit_message": "docs(r3): add full-scope RCA, remediation plan and evidence",
+  "tree_sha": "15d0bda38050b7404ff62d6d88e7e1fe2d311ea3",
+  "tree_truncated": false,
+  "tree_entry_count": 413,
+  "branch_protected": false,
+  "branch_api_status": 200,
+  "rulesets_api": {
+    "status": 200,
+    "ok": true,
+    "count": 0,
+    "error": null
+  },
+  "branch_protection_api": {
+    "status": 404,
+    "ok": false,
+    "error": "{\"message\":\"Branch not protected\",\"documentation_url\":\"https://docs.github.com/rest/branches/branch-protection#get-branch-protection\",\"status\":\"404\"}"
+  },
+  "tag_v0_1_1_ref_sha": "e45e57017cf466e57a16accc90f693ff352003dd",
+  "release": {
+    "status": 200,
+    "id": 493839990,
+    "tag_name": "v0.1.1",
+    "immutable": false,
+    "draft": false,
+    "prerelease": false
+  },
+  "release_assets": [
+    {
+      "name": "apgge-0.1.1-evidence.zip",
+      "size": 5456560,
+      "state": "uploaded",
+      "remote_digest": "sha256:c3c2d4fd07643515f4cedb6dfc0d53ade9b064775bef55ee825c0048fe3efcce",
+      "local_sha256": "c3c2d4fd07643515f4cedb6dfc0d53ade9b064775bef55ee825c0048fe3efcce",
+      "match": true
+    },
+    {
+      "name": "apgge-0.1.1-source.zip",
+      "size": 220788,
+      "state": "uploaded",
+      "remote_digest": "sha256:aee89464e5b69fc2bd5c6fbeba34dbdf5b08e5beb1ca5140d3103564cf5d4e56",
+      "local_sha256": "aee89464e5b69fc2bd5c6fbeba34dbdf5b08e5beb1ca5140d3103564cf5d4e56",
+      "match": true
+    },
+    {
+      "name": "apgge-0.1.1-web.zip",
+      "size": 868766,
+      "state": "uploaded",
+      "remote_digest": "sha256:7053c85d57e5bd41fd0975bc55af6e8f38520b2795e570a1ca09202ca78e695c",
+      "local_sha256": "7053c85d57e5bd41fd0975bc55af6e8f38520b2795e570a1ca09202ca78e695c",
+      "match": true
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "size": 269,
+      "state": "uploaded",
+      "remote_digest": "sha256:5ad051960ae80324cc2da53ba065f90070411f0e28094d796b75a518f2cc6e89",
+      "local_sha256": "5ad051960ae80324cc2da53ba065f90070411f0e28094d796b75a518f2cc6e89",
+      "match": true
+    }
+  ],
+  "file_checks": {
+    "AMBP/bundle/bundle.json": {
+      "local_sha256": "4de04903cd4d7560036b339a0d4cc8cb5f0c2247b44f4086a768932950e7dd71",
+      "local_bytes": 2108,
+      "remote_sha256": "4de04903cd4d7560036b339a0d4cc8cb5f0c2247b44f4086a768932950e7dd71",
+      "remote_bytes": 2108,
+      "match": true,
+      "api_status": 200
+    },
+    "DELIVERY-MANIFEST.json": {
+      "local_sha256": "5783c2945d0d07b79e1856a08b8a7c1e0e926f5cd3dc30c51808c45e3dc2765f",
+      "local_bytes": 60510,
+      "remote_sha256": "28df37fc2b3f967f79f9fc1a90e3d65c10641249bbb7e70fe0e7808d7c7d6aec",
+      "remote_bytes": 58766,
+      "match": false,
+      "api_status": 200,
+      "source_of_remote_hash": "GitHub contents API at verified commit; equal to committed git blob",
+      "byte_match": false,
+      "eol_only_mismatch": true,
+      "lf_normalized_local_sha256": "28df37fc2b3f967f79f9fc1a90e3d65c10641249bbb7e70fe0e7808d7c7d6aec",
+      "lf_normalized_remote_sha256": "28df37fc2b3f967f79f9fc1a90e3d65c10641249bbb7e70fe0e7808d7c7d6aec",
+      "lf_normalized_match": true,
+      "known_issue_ref": "R3-F22"
+    },
+    "docs/R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md": {
+      "local_sha256": "bb62132b40c6bb3796017b86a5b82964d2160db1c106bf29079fe5823547354a",
+      "local_bytes": 24387,
+      "remote_sha256": "bb62132b40c6bb3796017b86a5b82964d2160db1c106bf29079fe5823547354a",
+      "remote_bytes": 24387,
+      "match": true,
+      "api_status": 200
+    },
+    "AMBP/r3/FINDINGS.tsv": {
+      "local_sha256": "a07dd9a6c19b342401b566ac60288a4449ef09ad88095a338fc4acf9d9ca0d78",
+      "local_bytes": 21397,
+      "remote_sha256": "a07dd9a6c19b342401b566ac60288a4449ef09ad88095a338fc4acf9d9ca0d78",
+      "remote_bytes": 21397,
+      "match": true,
+      "api_status": 200
+    }
+  },
+  "workflow_runs_for_head": [
+    {
+      "id": 51266275301,
+      "name": "APGGE AMBP validation",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "1dc702f0dc45c7af8313904b238a0f00f05f49bd",
+      "created_at": "2026-12-23T06:29:30Z",
+      "updated_at": "2026-12-23T06:31:44Z",
+      "html_url": "https://github.com/shw097-team/APGGE/actions/runs/51266275301"
+    }
+  ],
+  "verdict": "REMOTE_MATCH_WITH_KNOWN_MANIFEST_EOL_DRIFT",
+  "note": "Follow-up evidence-only commits may advance main after this verified commit; release tag v0.1.1 and its four assets must remain unchanged.",
+  "verdict_explanation": "Remote main SHA matches local commit; bundle/report/findings bytes match; DELIVERY-MANIFEST differs only by CRLF/LF checkout blob normalization, reproducing R3-F22.",
+  "ci_poll": {
+    "run_id": 51266275301,
+    "verified_at": "2026-12-23T06:31:44Z",
+    "status": "completed",
+    "conclusion": "success"
+  }
+}

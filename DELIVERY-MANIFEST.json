@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "root_label": "APGGE",
-  "file_count": 347,
-  "total_bytes": 31577561,
+  "file_count": 349,
+  "total_bytes": 31599782,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
@@ -336,8 +336,8 @@
     },
     {
       "path": "AMBP/r3/FINDINGS.tsv",
-      "bytes": 21397,
-      "sha256": "a07dd9a6c19b342401b566ac60288a4449ef09ad88095a338fc4acf9d9ca0d78"
+      "bytes": 21783,
+      "sha256": "3d5429442870b0f5a5b021c8a5576a1f5ca0e79cd02f117a039a5bfe09c038e7"
     },
     {
       "path": "AMBP/r3/HARD-GATES-CLOSURE.tsv",
@@ -541,8 +541,8 @@
     },
     {
       "path": "docs/R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md",
-      "bytes": 24387,
-      "sha256": "bb62132b40c6bb3796017b86a5b82964d2160db1c106bf29079fe5823547354a"
+      "bytes": 24754,
+      "sha256": "fc5ce2dc1510cf7e176fafe3c90396b7237bcfe798c32a7a6b27dfeadba7aefa"
     },
     {
       "path": "docs/releases/v0.1.0.md",
@@ -578,6 +578,11 @@
       "path": "evidence/github/r2-remote-readback.json",
       "bytes": 3195,
       "sha256": "9aefde1c0c36894f83e5540aa33d1c68b39921ec0b71848c49b6a1baec9fe66e"
+    },
+    {
+      "path": "evidence/github/r3-remote-readback.json",
+      "bytes": 5308,
+      "sha256": "9e86601b205bd456d146cdf53870fff85ad45f99cca84a7fc7422681933de4b9"
     },
     {
       "path": "evidence/github/remote-readback.json",
@@ -1045,6 +1050,11 @@
       "sha256": "75358f7ce9782f0063e541af38d5b408c84d87f1441d27e7d073133d4b746d34"
     },
     {
+      "path": "evidence/loop/r3/r3-report-manifest.json",
+      "bytes": 15538,
+      "sha256": "b98b41a6ee35f97560419cd6fcba996afaca16d924fa67558be59d9c215e8d1a"
+    },
+    {
       "path": "evidence/loop/r3/README.md",
       "bytes": 1244,
       "sha256": "93754b33cecbfa7b7afe568f9483312eaa158a8d69b39374b08ad562a3237cff"
@@ -1057,7 +1067,7 @@
     {
       "path": "evidence/loop/r3/secret-scan-after-r3.json",
       "bytes": 101,
-      "sha256": "b5db6c6b964d4d372962c84b9b04922ff33167860acec95fe1dfa6d2cb86bde8"
+      "sha256": "78638b6d535c659f21b58f29645197c504e3aefedd5121d61724b7916185bc63"
     },
     {
       "path": "evidence/loop/r3/secret-scan.json",
@@ -1351,13 +1361,13 @@
     },
     {
       "path": "orchestration/loop-r3/RESULTS.md",
-      "bytes": 2300,
-      "sha256": "0eedb08aa3b5fa70ca6cf1623835b7f103eb9e74e7b01c0cc710e7741b78afeb"
+      "bytes": 2932,
+      "sha256": "464a1577401e949b6d58152f7dae956e3709e6221aeb2200427dec76b501ec03"
     },
     {
       "path": "orchestration/loop-r3/task-list.tsv",
-      "bytes": 2109,
-      "sha256": "0440e52205c23adc39488cef9440db69bd636199d105d9f823f2bcc3953c9ed2"
+      "bytes": 2099,
+      "sha256": "f9205809bbbbab8dac0ff667ebf3029d8c13f4543ec5fd7c9492e3302024e276"
     },
     {
       "path": "orchestration/plan-revision-r2.json",
@@ -1740,5 +1750,5 @@
       "sha256": "73c45ea5d4d4362b400344f62c401e830de1d1c44cf42cf10775bcdcfcdc2e9d"
     }
   ],
-  "manifest_digest": "a5828cccfc14a3c8a09c5cc6e346c37a73e69b97e69e01cdccf64b75b595fce1"
+  "manifest_digest": "72ab9d276af061310599f4c6661911c9a529dc76d66b57e403c5b6431e7c72fd"
 }
