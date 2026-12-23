@@ -313,6 +313,33 @@ def verify(run_dir: Path) -> Audit:
             and "NOT_SEALED_ACCEPTANCE" in str(bj.get("claim_scope")),
             str(bj.get("claim_scope")),
         )
+    # Real tool receipts replacing the former external-only OSV/REUSE gap.
+    rt_reuse = load(a, r6 / "reuse-lint.json", "r6.rights.reuse")
+    if isinstance(rt_reuse, dict):
+        a.check(
+            "r6.rights.reuse.real_cli",
+            rt_reuse.get("status") == "PASS_LOCAL"
+            and rt_reuse.get("compliant") is True
+            and rt_reuse.get("exit_code") == 0
+            and "6.3.0" in str(rt_reuse.get("tool"))
+            and int(rt_reuse.get("files_total") or 0) > 0
+            and rt_reuse.get("files_with_licensing_info") == rt_reuse.get("files_total")
+            and rt_reuse.get("files_with_copyright_info") == rt_reuse.get("files_total"),
+            f"{rt_reuse.get('status')} files={rt_reuse.get('files_total')}",
+        )
+    rt_osv = load(a, r6 / "osv-online-lookup.json", "r6.rights.osv")
+    if isinstance(rt_osv, dict):
+        a.check(
+            "r6.rights.osv.online",
+            rt_osv.get("status") == "PASS_LOCAL"
+            and rt_osv.get("online_lookup_performed") is True
+            and rt_osv.get("exit_code") == 0
+            and rt_osv.get("packages_scanned") == 95
+            and rt_osv.get("locked_packages") == 95
+            and rt_osv.get("packages_with_vulnerabilities") == 0
+            and not rt_osv.get("vulnerabilities"),
+            f"{rt_osv.get('status')} packages={rt_osv.get('packages_scanned')} vulnerable={rt_osv.get('packages_with_vulnerabilities')}",
+        )
     # Secret scan history, product mutations and unit/E2E summary artifacts.
     sec = load(a, r6 / "secret-scan-history.json", "r6.secret_scan")
     if isinstance(sec, dict):

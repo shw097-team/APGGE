@@ -1,0 +1,13 @@
+APGGE Owner-Controlled Reference Input Notice
+
+Copyright (c) 2026 shw097-team/APGGE Owner.
+
+The files under the `source/` directory are historical Owner-controlled
+reference and assessment documents supplied as inputs to the APGGE project.
+They are excluded from the MIT license that covers repository-authored code,
+scripts, tests, generated assets, evidence, and documentation. No right to
+relicense, redistribute, or sublicense these reference documents is granted
+by the MIT license or by this notice; all rights remain with the Owner.
+
+This notice is a local provenance statement, not a legal opinion or an
+external legal certification.

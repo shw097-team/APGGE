@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "kind": "APGGE_R6_ONLINE_OSV_LOOKUP",
+  "status": "PASS_LOCAL",
+  "tool": "OSV-Scanner 2.8.0 (osv-scalibr 0.5.4)",
+  "command": "osv-scanner scan source --lockfile package-lock.json --all-packages --format json --verbosity error",
+  "online_lookup_performed": true,
+  "exit_code": 0,
+  "recorded_at": "2026-12-23T15:25:38Z",
+  "lockfile": "package-lock.json",
+  "lockfile_sha256": "6dfc361813a6222027f08af775e1beb6acdd497472678e3814045077368a053f",
+  "locked_packages": 95,
+  "packages_scanned": 95,
+  "packages_with_vulnerabilities": 0,
+  "vulnerabilities": [],
+  "raw_output_path": "evidence/loop/r6/osv-online-scan.json",
+  "raw_output_sha256": "eb60b8c56fcefb251e52603da689695eff5304ade0ac33bb0d58a862a45148b4",
+  "blocking": false,
+  "claim_boundary": "Local OSV database query at the recorded time; reflects OSV data only and is not a legal opinion or continuous guarantee."
+}

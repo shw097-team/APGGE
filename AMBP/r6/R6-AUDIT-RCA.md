@@ -8,7 +8,7 @@ Execution method: **多子代理並行協作** — A1 product/runtime, A2 toolch
 governance, A3 acceptance/oracle and A4 source drift were launched concurrently
 by Main with disjoint read-only lane reports; Main consolidated findings and
 is the sole canonical writer. Release revisions: R6-6 = APGGE 0.2.8, R6-7 =
-APGGE 0.2.9 (current).
+APGGE 0.2.9, R6-8 = APGGE 0.3.0 (current).
 
 ## 1. Verdict
 
@@ -109,6 +109,18 @@ records the remaining source/owner/external gaps explicitly in
    readback records `protection_enabled=true` and EXT-08 is closed as remote
    protection active. Raw custody cases cite the journey while remaining
    `EXTERNAL_CUSTODY_OPEN`.
+14. **Real OSV/REUSE receipts (R6-8 / v0.3.0)** — installed OSV-Scanner 2.8.0
+   (`osv-scalibr 0.5.4`) was run online against `package-lock.json`:
+   95 locked packages scanned, 0 packages with vulnerabilities, exit 0; raw
+   output `evidence/loop/r6/osv-online-scan.json` and digest-bound summary
+   `evidence/loop/r6/osv-online-lookup.json`. Installed REUSE 6.3.0
+   (`python -m reuse lint --json`) with `REUSE.toml` + `LICENSES/MIT.txt` +
+   `LICENSES/LicenseRef-Owner-Controlled-Input.txt` exits 0 with
+   `compliant=true`, every scanned file having copyright/licensing info; raw
+   output `evidence/loop/r6/reuse-lint-raw.json` and digest-bound summary
+   `evidence/loop/r6/reuse-lint.json`. `verify_rights.py` and `verify_r6.py`
+   validate both; EXT-09 is closed as real local tool receipts, not a legal
+   opinion, continuous vulnerability guarantee or external certification.
 
 ## 4. Remaining gaps (not silently closed)
 
@@ -119,7 +131,8 @@ review for Benchmark B, 600-1200s Benchmark A content, formal closure of the
 externally gated/partial raw cases (207 raw records + exact gate union/index
 are locally rebuilt and digest-bound, with 28 external gate open, 3 external
 custody open and 3 local partial statuses preserved), owner GDD/provider
-triage and online OSV/REUSE. Locally fixed items
+triage. (Online OSV/REUSE closed in v0.3.0 by real tool receipts; external
+legal opinion/store remains optional nonblocking not claimed.) Locally fixed items
 are tracked in `FINDINGS.tsv` with `FIXED_LOCAL` disposition.
 
 ## 5. Boundary
@@ -128,6 +141,6 @@ All R6 outputs are local engineering evidence. They do not claim formal AES
 Mission acceptance, host attestation, independent blind art acceptance,
 external legal certification, or safe-to-release status beyond an
 Owner-authorized new version. Historical tags/releases `v0.1.0`, `v0.1.1`,
-`v0.2.0` and all published `v0.2.1`-`v0.2.9` iterations, plus archived AMBP
+`v0.2.0` and all published `v0.2.1`-`v0.3.0` iterations, plus archived AMBP
 r1-r4, remain immutable; `v0.2.7` remains published with its Linux CI failure
-recorded and fixed in `v0.2.8`; `v0.2.9` is the current release.
+recorded and fixed in `v0.2.8`; `v0.3.0` is the current release.

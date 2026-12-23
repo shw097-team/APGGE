@@ -14,6 +14,7 @@ Method: JIT orchestration + HARNESS + LOOP + dynamic DAG, executed with mandator
 | R6-5 | R6-09, R6-10 | Full regression, version bump, package, manifest, secret scan, commit/push, remote readback | clean tree + remote SHA/CI readback |
 | R6-6 | R6-11 | Post-release Linux CI failure RCA: canonical-LF EVIDENCE-INDEX digests; preserve v0.2.7 immutable; publish v0.2.8 and verify CI success on Windows checkout and Linux CI | v0.2.8 CI success + readback |
 | R6-7 | R6-12 | Close local Benchmark C browser route gap; enable remote main branch protection; rebuild raw/evidence-index; publish v0.2.9 | real-keyboard Sealed journey PASS_LOCAL (sealed=false); protection active; CI/readback |
+| R6-8 | R6-13 | Run real online OSV lookup + real REUSE CLI lint, add REUSE.toml/LICENSES, bind receipts into verifiers; publish v0.3.0 | EXT-09 closed with real receipts; 106/106 verifier; v0.3.0 CI/readback |
 
 Stages are sequencing only. They never reduce the final mandatory union. If a
 local gap is found in a later stage, Main reopens the owning task and appends a
@@ -58,3 +59,16 @@ Main branch protection on `shw097-team/APGGE` is enabled via Owner-authorized
 admin credential: required status checks `APGGE local structural validation (R6
 hardening)` and `APGGE local structural gate`, strict=true, force pushes and
 deletions disabled, admin bypass kept (`enforce_admins=false`).
+
+## Revision R6-8 (v0.3.0)
+
+Ext-09 is closed with real local tool receipts: OSV-Scanner 2.8.0 (osv-scalibr
+0.5.4) online scan of `package-lock.json` reports 95 locked packages scanned,
+0 packages with vulnerabilities, exit 0; REUSE 6.3.0 `python -m reuse lint
+--json` reports compliant with copyright/licensing info on every file, exit 0,
+using `REUSE.toml` plus `LICENSES/MIT.txt` and
+`LICENSES/LicenseRef-Owner-Controlled-Input.txt`. Raw outputs are retained and
+digest-bound into `evidence/loop/r6/osv-online-lookup.json` and
+`evidence/loop/r6/reuse-lint.json`; `verify_rights.py` and `verify_r6.py`
+validate them. External legal opinion/store submission remains optional
+nonblocking and not claimed.

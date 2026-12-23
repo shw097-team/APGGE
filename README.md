@@ -1,6 +1,6 @@
 # APGGE — Agentic Procedural Graphics Game Engine
 
-**Current product:** APGGE **0.2.9** — R6 full-stack audit and remediation hardening (Benchmark C real-keyboard browser journey + active remote branch protection + canonical-LF cross-OS evidence index + 多子代理並行協作 parallel audit lanes + Benchmark B legacy parity + failure/retry/save journey + honest 207 raw cases + exact R6 coverage overlays + QA/lifecycle/provenance)
+**Current product:** APGGE **0.3.0** — R6 full-stack audit and remediation hardening (real online OSV lookup + real REUSE 6.3.0 compliance receipts + Benchmark C real-keyboard browser journey + active remote branch protection + canonical-LF cross-OS evidence index + 多子代理並行協作 parallel audit lanes + Benchmark B legacy parity + failure/retry/save journey + honest 207 raw cases + exact R6 coverage overlays + QA/lifecycle/provenance)
 **AMBP base contract:** `2026.12.23-r5-apgge-ambp` (R6 audit overlay under `AMBP/r6/`)
 **Control plane:** AES `0.11.0` / AMBP `2026.12.22-r12`; CKRS `0.6.0` explicit readback
 **Claim ceiling:** local `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; `formal_qualification=false`, `host_authenticity_verified=false`, `can_accept_mission=false`
@@ -21,6 +21,13 @@ generated GLB assets and real hardware-GPU capture support.
 
 ## What R6 changed
 
+- **v0.3.0 real OSV + REUSE receipts:** OSV-Scanner 2.8.0 online lookup of
+  `package-lock.json` scanned 95 locked packages with 0 vulnerable packages;
+  real REUSE 6.3.0 lint exits 0 with `compliant=true` and copyright/licensing
+  info on every scanned file using `REUSE.toml` and `LICENSES/` (source/**
+  remains Owner-controlled `LicenseRef-Owner-Controlled-Input`). Raw outputs
+  and digest-bound summaries are under `evidence/loop/r6/`; EXT-09 closes as
+  real local tool receipts (not legal certification or continuous guarantee).
 - **v0.2.9 Benchmark C browser route + remote protection:** a real-keyboard,
   production-page Tideglass Foundry journey wins on turn 12/26 (4 shards,
   3 relays, exit; hazard hit then two X rests restoring stability 100; HUD
@@ -172,7 +179,7 @@ node scripts\run_r6_journey.mjs
 
 Historical R5 evidence remains under `evidence/loop/r5/` and archived R1-R4 AMBP
 data under `AMBP/r1`...`r4`; do not rewrite historical tags/releases
-`v0.1.0`, `v0.1.1`, `v0.2.0` or any published `v0.2.1`-`v0.2.9` iteration.
+`v0.1.0`, `v0.1.1`, `v0.2.0` or any published `v0.2.1`-`v0.3.0` iteration.
 
 ## Remaining open gates (not PASS, not hidden)
 
@@ -183,14 +190,16 @@ paired old/new human art acceptance for Benchmark B; 600-1200s Benchmark A
 complete journey; formal closure of the externally gated/partial raw cases
 (local 207-case records and exact index/gate union are rebuilt, but 28 external
 gate + 3 external custody + 3 partial statuses remain open); Owner GDD
-required/N-A and provider scope triage; online OSV/REUSE; external legal
-opinion/store. These are not locally
+required/N-A and provider scope triage; external legal opinion/store. These are
+not locally
 self-approvable.
 
 ## Rights and boundary
 
 - Repository-authored code, recipes, scripts, tests and generated assets are MIT
-  (`LICENSE`); see `docs/RIGHTS.md`, `sbom.json`, `THIRD_PARTY_NOTICES.md`.
+  (`LICENSE`); see `REUSE.toml`, `LICENSES/`, `docs/RIGHTS.md`, `sbom.json`,
+  `THIRD_PARTY_NOTICES.md`, and the real OSV/REUSE receipts in
+  `evidence/loop/r6/`.
 - `source/` reference documents are Owner-controlled inputs excluded from MIT
   relicensing.
 - R6 never writes credentials to repository files, logs, manifests or argv.

@@ -12,3 +12,4 @@ R6-09	R6-08	package.json,package-lock.json,dist/,deliverables/,DELIVERY-MANIFEST
 R6-10	R6-09	evidence/loop/r6/,evidence/github/,HANDOFF.md	remote readback
 R6-11	R6-10	scripts/build_r6_gate_union_index.py,scripts/verify_r6.py,AMBP/r6/EVIDENCE-INDEX.tsv,orchestration/loop-r6/,AMBP/r6/	v0.2.8 canonical-LF index + CI success + readback
 R6-12	R6-11	scripts/run_r6_sealed_journey.mjs,scripts/build_r6_raw_cases.py,scripts/verify_r6.py,AMBP/r6/,evidence/loop/r6/,README.md,AGENTS.md,HANDOFF.md,CLOSEOUT.md	v0.2.9 Benchmark C browser route + remote branch protection + CI/readback
+R6-13	R6-12	REUSE.toml,LICENSES/,scripts/build_r6_rights_evidence.py,scripts/verify_rights.py,scripts/verify_r6.py,evidence/loop/r6/osv-online-*,evidence/loop/r6/reuse-lint*,docs/RIGHTS.md,AMBP/r6/	v0.3.0 real online OSV + real REUSE CLI receipts + compliance

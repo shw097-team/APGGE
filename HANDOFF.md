@@ -1,4 +1,4 @@
-# HANDOFF — APGGE 0.2.9 / R6 Audit & Remediation over AMBP R5
+# HANDOFF — APGGE 0.3.0 / R6 Audit & Remediation over AMBP R5
 
 ## Fresh-session start
 
@@ -11,7 +11,7 @@
 
 ## Current truth
 
-- Product version: **APGGE 0.2.9** (adds Benchmark C real-keyboard production browser journey — win turn 12/26, 4 shards, 3 relays, rest after hazard, HUD save/restart/load, R replay, 0 production mutators — plus active remote `main` branch protection with required verify/aggregate CI checks, strict checks, no force-push/deletion; carries 0.2.5-0.2.8 work: canonical-LF cross-OS evidence index, explicit **多子代理並行協作** A1-A4 lanes, Benchmark B Godot 4.8 legacy-parity remake 40/40 WF cases + both art profiles, Benchmark A real-keyboard success and hazard-loss/retry/F5-F9 save journeys, 207 honest digest-bound raw case records, exact R6 gate-union/TRC delta overlays, QA debug-mutator gating, named-listener/scene resource disposal and Breakwater collected-cell provenance).
+- Product version: **APGGE 0.3.0** (adds real OSV-Scanner 2.8.0 online lookup — 95 locked packages, 0 vulnerable packages, exit 0 — and real REUSE 6.3.0 lint — compliant=true, exit 0, full copyright/licensing coverage with `REUSE.toml` and `LICENSES/` — closing EXT-09; carries 0.2.5-0.2.9 work: Benchmark C real-keyboard production browser journey, active remote `main` branch protection with required CI checks, canonical-LF cross-OS evidence index, explicit **多子代理並行協作** A1-A4 lanes, Benchmark B Godot 4.8 legacy-parity remake 40/40 WF cases + both art profiles, Benchmark A real-keyboard success and hazard-loss/retry/F5-F9 save journeys, 207 honest digest-bound raw case records, exact R6 gate-union/TRC delta overlays, QA debug-mutator gating, named-listener/scene resource disposal and Breakwater collected-cell provenance).
 - AMBP base contract: `2026.12.23-r5-apgge-ambp`; R6 audit overlay under
   `AMBP/r6/`. AMBP R5 tables are retained as historical contract; R6 findings
   record where R5 `PASS_LOCAL` / `CLOSED_LOCAL` claims were unsupported.
@@ -19,7 +19,7 @@
   readback; local FDE/compiler contracts remain local only.
 - Canonical repo/branch: `https://github.com/shw097-team/APGGE`, `main`.
 - Immutable prior releases: `v0.2.0`, `v0.1.1`, `v0.1.0` and all published
-  `v0.2.1`-`v0.2.9` iteration tags/releases/assets plus archived `AMBP/r1..r4`
+  `v0.2.1`-`v0.3.0` iteration tags/releases/assets plus archived `AMBP/r1..r4`
   must never be moved or overwritten.
 - Boundary: local `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
   `formal_qualification=false`, `host_authenticity_verified=false`,
@@ -67,6 +67,14 @@ does **not** conceal the remaining Owner/external gates.
   status checks `APGGE local structural validation (R6 hardening)` and
   `APGGE local structural gate`, `strict=true`, force pushes/deletions disabled,
   admin bypass retained (`enforce_admins=false`).
+- Real rights tool receipts: installed `OSV-Scanner 2.8.0` (`osv-scalibr
+  0.5.4`) online scan of `package-lock.json` reports 95 packages scanned, 0
+  packages with vulnerabilities, exit 0; installed `REUSE 6.3.0`
+  (`python -m reuse lint --json`) reports compliant=true, exit 0, every scanned
+  file with copyright/licensing info. Raw outputs + canonical-LF digest-bound
+  summaries live under `evidence/loop/r6/osv-online-*` and
+  `evidence/loop/r6/reuse-lint*`; `verify_rights.py` and `verify_r6.py`
+  validate them. Not claimed as legal opinion or continuous guarantee.
 
 ## Reproduce / verify
 
@@ -104,7 +112,8 @@ external Benchmark C custodian; paired old/new human art review for Benchmark B;
 raw cases (local 207-case records + exact gate union/evidence index are already
 rebuilt and digest-bound: 173 local structural pass, 3 local partial, 28
 external gate open, 3 external custody open); Owner GDD 60-PG required/N-A and
-provider triage; online OSV/REUSE.
+provider triage. (Online OSV/REUSE is now closed by real tool receipts; external
+legal opinion/store remains optional nonblocking not claimed.)
 
 ## Multi-subagent parallel execution
 
@@ -123,28 +132,25 @@ the single canonical writer.
 
 ## Remote readback
 
-- Current release: **v0.2.9** at release commit
-  `0904c6e504ca729b3bfe16ecbd8530b08a86f440`; GitHub Release id `494770063`
-  at `https://github.com/shw097-team/APGGE/releases/tag/v0.2.9`.
-- Assets uploaded and SHA-256 matched local deliverables:
-  `apgge-0.2.9-web.zip`, `apgge-0.2.9-source.zip`, `apgge-0.2.9-evidence.zip`,
-  `SHA256SUMS.txt` (`assets_match_local_sha256=true`).
-- GitHub Actions on release commit: runs `51364136023` and `51364141511`
-  both success. Remote `main` matched the release commit at readback.
-- Historical releases `v0.2.1`-`v0.2.8` are immutable; `v0.2.6` was the last
+- Current release: **v0.3.0** at tag `v0.3.0` (exact commit SHA, GitHub
+  Release id, uploaded asset SHA-256 and CI run IDs are recorded after
+  publication in `evidence/loop/r6/remote-readback.json` and
+  `evidence/release/v0.3.0/readback.json` by the evidence-only follow-up commit).
+- Historical releases `v0.2.1`-`v0.2.9` are immutable; `v0.2.6` was the last
   earlier green release and `v0.2.7` remains published with its Linux CI
   failure explicitly recorded in `evidence/release/v0.2.7/ci-failure.json`
   (tag object `170150f2a7ca267aa196574ae76db2224e8958b9`, peeled commit
   `8483735d848cd772f2c32b8aa0bd2aaaef2f5971`, release id `494708508`;
   historical tag refs preserved, fixed in `v0.2.8`; `v0.2.8` remains green
-  and immutable at release id `494734000`).
+  and immutable at release id `494734000`; `v0.2.9` remains green/immutable at
+  release id `494770063`).
 - Remote branch protection is **active** (`protection_enabled=true`): required
   checks `APGGE local structural validation (R6 hardening)` and
   `APGGE local structural gate`, strict=true, force pushes/deletions disabled,
   admin bypass kept (EXT-08 closed as remote protection active).
 - Full readback: `evidence/loop/r6/remote-readback.json` and
-  `evidence/release/v0.2.9/readback.json`; an evidence-only commit may advance
-  `main` without moving tag `v0.2.9`.
+  `evidence/release/v0.3.0/readback.json`; an evidence-only commit may advance
+  `main` without moving tag `v0.3.0`.
 - Historical CI drift-fix iterations: `v0.2.1`/`v0.2.2`/`v0.2.3` and the
   `v0.2.7` Linux-CI failure remain immutable historical tags/releases;
-  `v0.2.9` is the current R6 release.
+  `v0.3.0` is the current R6 release.

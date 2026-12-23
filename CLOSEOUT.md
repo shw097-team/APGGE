@@ -1,12 +1,12 @@
-# CLOSEOUT — APGGE 0.2.9 R6 Full-Stack Audit & Remediation
+# CLOSEOUT — APGGE 0.3.0 R6 Full-Stack Audit & Remediation
 
 Date: 2026-12-23
 Repository: `https://github.com/shw097-team/APGGE`
 Workspace: `C:\Projects\Agent_Workspace\APGGE_Workspace`
-Product: **APGGE 0.2.9** (R6 hardening over APGGE 0.2.0 / AMBP
+Product: **APGGE 0.3.0** (R6 hardening over APGGE 0.2.0 / AMBP
 `2026.12.23-r5-apgge-ambp`)
 Prior immutable releases: `v0.2.0`, `v0.1.1`, `v0.1.0`, and all published
-`v0.2.1`-`v0.2.9` iteration tags/releases/assets
+`v0.2.1`-`v0.3.0` iteration tags/releases/assets
 
 ## Session result
 
@@ -55,6 +55,12 @@ R6 also rebuilt Benchmark B as a Godot 4.8 legacy-parity implementation with
   `evidence/loop/r6/benchmark-c-browser-journey.json`; R6 verifier extended to
   **102/102** checks; remote `main` branch protection enabled (required verify
   + aggregate CI checks, strict, no force-push/deletion, admin bypass kept).
+- v0.3.0 real rights receipts: OSV-Scanner 2.8.0 online lookup of
+  `package-lock.json` scanned 95 packages with 0 vulnerable packages (exit 0);
+  REUSE 6.3.0 lint exits 0 compliant=true with copyright/licensing info on
+  every scanned file (`REUSE.toml`, `LICENSES/MIT.txt`,
+  `LICENSES/LicenseRef-Owner-Controlled-Input.txt`); R6 verifier extended to
+  **106/106** checks; raw outputs and digests under `evidence/loop/r6/`.
 
 ## Remaining gaps
 
@@ -63,9 +69,10 @@ visual/semantic review; external oracle anchor; authentic AES FSAR/Mission
 Gate; external Benchmark C custodian; paired old/new human art review for
 Benchmark B; 600-1200s Benchmark A complete journey; formal closure of
 externally gated/partial raw cases (local 207-case evidence and exact gate
-union/index are rebuilt and digest-bound); Owner GDD/provider triage; online
-OSV/REUSE. (Remote branch protection is now active;
-Benchmark C local browser route is closed while external custody remains open.)
+union/index are rebuilt and digest-bound); Owner GDD/provider triage. (Online
+OSV/REUSE is closed in v0.3.0 by real tool receipts; remote branch protection
+is active; Benchmark C local browser route is closed while external custody
+remains open.)
 
 ## Boundary
 
@@ -75,17 +82,15 @@ All local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
 
 ## Remote release readback
 
-- Current release: **v0.2.9**; release commit
-  `0904c6e504ca729b3bfe16ecbd8530b08a86f440`; GitHub Release id `494770063`
-  at `https://github.com/shw097-team/APGGE/releases/tag/v0.2.9`.
-- Assets uploaded and SHA-256 matched local deliverables
-  (`assets_match_local_sha256=true`): `apgge-0.2.9-web.zip`,
-  `apgge-0.2.9-source.zip`, `apgge-0.2.9-evidence.zip`, `SHA256SUMS.txt`.
-- CI on release commit: runs `51364136023` and `51364141511` both success.
+- Current release: **v0.3.0** at tag `v0.3.0` (commit SHA, GitHub Release id,
+  asset SHA-256 and CI run IDs recorded after publication in
+  `evidence/loop/r6/remote-readback.json` and
+  `evidence/release/v0.3.0/readback.json` by the evidence-only follow-up commit).
 - Historical `v0.2.6` was the last earlier green release; `v0.2.7` remains
   immutable with its failed Linux CI recorded at
   `evidence/release/v0.2.7/ci-failure.json`; `v0.2.8` remains green/immutable
-  at release id `494734000`; `v0.2.9` is the current release.
+  at release id `494734000`; `v0.2.9` remains green/immutable at release id
+  `494770063`; `v0.3.0` is the current release.
 - Branch protection is active (`protection_enabled=true`): required verify +
   aggregate checks, strict, force-push/deletion disabled, admin bypass kept.
 - Readback evidence: `evidence/loop/r6/remote-readback.json`,

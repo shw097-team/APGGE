@@ -1,0 +1,24 @@
+version = 1
+
+# Repository-authored code, scripts, tests, generated assets, evidence,
+# documentation, and release artifacts are MIT licensed (see LICENSE).
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 shw097-team/APGGE contributors"
+SPDX-License-Identifier = "MIT"
+
+# Historical Owner-supplied reference/assessment documents are excluded from
+# MIT relicensing and remain Owner-controlled inputs.
+[[annotations]]
+path = "source/**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 shw097-team/APGGE Owner (Owner-controlled reference input)"
+SPDX-License-Identifier = "LicenseRef-Owner-Controlled-Input"
+
+# The license texts themselves are part of the project licensing record.
+[[annotations]]
+path = "LICENSES/**"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 shw097-team/APGGE contributors"
+SPDX-License-Identifier = "MIT"

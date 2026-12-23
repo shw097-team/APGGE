@@ -1,6 +1,6 @@
 # APGGE R6 Self-Check Report
 
-> Product: APGGE 0.2.9 (R6 audit/remediation hardening)  
+> Product: APGGE 0.3.0 (R6 audit/remediation hardening)  
 > AMBP base: `2026.12.23-r5-apgge-ambp`  
 > Claim ceiling: `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
 > `formal_qualification=false`, `host_authenticity_verified=false`,
@@ -14,12 +14,14 @@
 | `npm run test:unit` | 44 passed / 8 files |
 | `npm run test:e2e` | 68 assertions / 9 screenshots / 0 console-page errors |
 | `node scripts/build_pg_consumption_r6.mjs` | 60/60 live runtime world objects; 10 per group; 0 anchor-only |
-| `python scripts/verify_r6.py` | **102/102** checks, `STRUCTURAL_PASS_ONLY`, errors 0 |
+| `python scripts/verify_r6.py` | **106/106** checks, `STRUCTURAL_PASS_ONLY`, errors 0 |
 | `python scripts/verify_ambp.py` | historical R5 structural contract: **1986/1986**, errors 0 |
 | `python scripts/test_r6_mutations.py` | **8/8** R6 evidence tamper mutations rejected |
 | `python scripts/test_product_mutations.py` | **8/8** product mutations rejected |
 | `python scripts/verify_claims.py` | PASS_LOCAL |
-| `python scripts/verify_rights.py` | PASS_LOCAL_STRUCTURAL_NOT_LEGAL_CERT; 95 packages; 13 GLB |
+| `python scripts/verify_rights.py` | PASS_LOCAL_STRUCTURAL_NOT_LEGAL_CERT; 95 packages; 13 GLB; real OSV online 95 packages/0 vulnerable; real REUSE 6.3.0 compliant all files |
+| Real OSV-Scanner online lookup | OSV-Scanner 2.8.0 / osv-scalibr 0.5.4 online scan of package-lock.json: 95 locked packages scanned, 0 packages with vulnerabilities, exit 0; raw + summary under `evidence/loop/r6/osv-online-*` |
+| Real REUSE 6.3.0 lint | `python -m reuse lint --json`: compliant=true, exit 0, every scanned file with copyright + licensing info; `REUSE.toml` + `LICENSES/MIT.txt` + `LICENSES/LicenseRef-Owner-Controlled-Input.txt`; raw + summary under `evidence/loop/r6/reuse-lint*` |
 | `python scripts/secret_scan.py --history` | CLEAN; full git history scanned; deny-file used |
 | `python scripts/check_ambp_parity.py` | GENERATOR_PARITY_PASS; 27/27 unchanged |
 | R6 hardware GPU capture | ANGLE GTX 1080 D3D11; p50 16.7ms, p95 16.8ms; ready 2.5-4.7s |
@@ -58,7 +60,15 @@
 - Remote `main` branch protection enabled with required verify + aggregate CI
   checks, strict status checks, force-push/deletion disabled, admin bypass kept
   (`enforce_admins=false`); readback records `protection_enabled=true`.
-- SBOM/assets regenerated for version 0.2.9; v0.2.1-v0.2.3 were superseded while closing CRLF/LF, absolute-path, and cross-OS bundle/zip metadata differences exposed by the CI drift gate; v0.2.7 was superseded by v0.2.8 after Linux CI exposed CRLF/LF raw-byte digest differences in `EVIDENCE-INDEX.tsv` (v0.2.7 remains immutable and its failed CI is recorded in `evidence/release/v0.2.7/ci-failure.json`); v0.2.9 adds the Benchmark C browser journey and active remote protection.
+- Real rights tool receipts (v0.3.0): OSV-Scanner 2.8.0 online query of
+  `package-lock.json` scanned 95 packages with 0 vulnerable packages (exit 0);
+  REUSE 6.3.0 lint exits 0 `compliant=true` with copyright/licensing info on
+  all files (`REUSE.toml`, `LICENSES/`; `source/**` is Owner-controlled
+  `LicenseRef-Owner-Controlled-Input`); raw outputs and canonical-LF digests
+  bound in `evidence/loop/r6/osv-online-lookup.json` and
+  `evidence/loop/r6/reuse-lint.json`; EXT-09 closed as real local tools, not
+  legal certification.
+- SBOM/assets regenerated for version 0.3.0; v0.2.1-v0.2.3 were superseded while closing CRLF/LF, absolute-path, and cross-OS bundle/zip metadata differences exposed by the CI drift gate; v0.2.7 was superseded by v0.2.8 after Linux CI exposed CRLF/LF raw-byte digest differences in `EVIDENCE-INDEX.tsv` (v0.2.7 remains immutable and its failed CI is recorded in `evidence/release/v0.2.7/ci-failure.json`); v0.2.9 added the Benchmark C browser journey and active remote protection; v0.3.0 adds real OSV/REUSE receipts.
 - Execution method: **多子代理並行協作** — A1 (product/runtime), A2
   (toolchain/governance), A3 (acceptance/oracle) and A4 (source drift) were
   launched concurrently by Main; their disjoint reports are integrated in
@@ -71,8 +81,8 @@ external oracle anchor; authentic AES FSAR/Mission Gate; external Benchmark C
 custodian; paired old/new human art review for Benchmark B; 600-1200s
 Benchmark A journey; formal closure of externally gated/partial raw cases
 (local 207-case raw records and exact index/gate union rebuilt; 28 external
-gate open, 3 external custody open, 3 partial remain open); Owner GDD/provider triage;
-online OSV/REUSE.
+gate open, 3 external custody open, 3 partial remain open); Owner GDD/provider
+triage. (Online OSV/REUSE closed in v0.3.0 by real tool receipts.)
 
 ## Boundary
 

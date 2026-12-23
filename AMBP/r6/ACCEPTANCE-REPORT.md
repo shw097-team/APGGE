@@ -1,6 +1,6 @@
 # APGGE R6 Acceptance Report
 
-Product: APGGE 0.2.9 (R6 remediation revision R6-7)
+Product: APGGE 0.3.0 (R6 remediation revision R6-8)
 
 ## Disposition
 
@@ -16,7 +16,7 @@ explicitly open in
 
 ## Acceptance basis
 
-- R6 verifier: 102/102 `STRUCTURAL_PASS_ONLY` (see `evidence/loop/r6/verify-r6.json`).
+- R6 verifier: 106/106 `STRUCTURAL_PASS_ONLY` (see `evidence/loop/r6/verify-r6.json`).
 - R6 destructive mutations: 8/8 rejected (`evidence/loop/r6/r6-mutations.json`).
 - Product mutations: 8/8 rejected (`evidence/loop/r6/product-mutations.json`).
 - Unit 44 passed; E2E 68 assertions / 9 screenshots; build PASS.
@@ -44,6 +44,16 @@ explicitly open in
   required status checks `APGGE local structural validation (R6 hardening)` and
   `APGGE local structural gate`, strict=true, force pushes/deletions disabled,
   admin bypass kept (`enforce_admins=false`).
+- Real OSV-Scanner 2.8.0 online lookup of `package-lock.json`: 95 locked
+  packages scanned, 0 packages with vulnerabilities, exit 0; digest-bound in
+  `evidence/loop/r6/osv-online-lookup.json` with raw output
+  `evidence/loop/r6/osv-online-scan.json`.
+- Real REUSE 6.3.0 lint: exit 0, `compliant=true`, every scanned file with
+  copyright/licensing info; `REUSE.toml` + `LICENSES/MIT.txt` +
+  `LICENSES/LicenseRef-Owner-Controlled-Input.txt`; digest-bound in
+  `evidence/loop/r6/reuse-lint.json` with raw output
+  `evidence/loop/r6/reuse-lint-raw.json`. EXT-09 closed as real local tool
+  receipts, not legal certification or continuous guarantee.
 - Secret scan with history: CLEAN; rights/SBOM local structural pass.
 - Remote v0.2.9 publication readback: release id `494770063`, release commit
   `0904c6e504ca729b3bfe16ecbd8530b08a86f440`, Linux CI runs `51364136023` and
@@ -58,7 +68,8 @@ paired old/new human art review for Benchmark B; 600-1200s Benchmark A complete
 journey; formal closure of the externally gated/partial raw cases (local
 207-case raw records and exact evidence-index/gate-union rebuild are complete,
 but 28 external gate + 3 external custody + 3 partial statuses remain open);
-Owner GDD/provider triage; online OSV/REUSE.
+Owner GDD/provider triage. (Online OSV/REUSE is closed by real tool receipts in
+v0.3.0; external legal opinion/store remains optional nonblocking not claimed.)
 
 ## Claim boundary
 

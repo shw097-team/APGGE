@@ -1,16 +1,17 @@
-# APGGE Engineering Rules — v0.2.9 / AMBP R5 + R6 Audit Overlay
+# APGGE Engineering Rules — v0.3.0 / AMBP R5 + R6 Audit Overlay
 
 ## Current truth
 
-- **Product:** APGGE **0.2.9** — local audit/remediation hardening over R5 with Benchmark C real-keyboard browser journey (sealed=false, external custody open), active remote branch protection with required CI checks, canonical-LF cross-OS evidence-index digests, 多子代理並行協作 parallel audit lanes A1-A4, Benchmark B legacy parity, failure/retry/save journey, honest 207 raw case records, exact R6 gate/evidence overlays, QA debug gating, lifecycle disposal and Breakwater provenance.
+- **Product:** APGGE **0.3.0** — local audit/remediation hardening over R5 with real online OSV-Scanner lookup (95 locked packages, 0 vulnerabilities) and real REUSE 6.3.0 compliance receipts (compliant=true), Benchmark C real-keyboard browser journey (sealed=false, external custody open), active remote branch protection with required CI checks, canonical-LF cross-OS evidence-index digests, 多子代理並行協作 parallel audit lanes A1-A4, Benchmark B legacy parity, failure/retry/save journey, honest 207 raw case records, exact R6 gate/evidence overlays, QA debug gating, lifecycle disposal and Breakwater provenance.
 - **AMBP base contract:** `2026.12.23-r5-apgge-ambp`; R6 findings and external
   gates live in `AMBP/r6/`. R6 does not erase R5 history.
 - **Canonical repo/branch:** `https://github.com/shw097-team/APGGE`, `main`.
 - **Immutable releases:** `v0.1.0`, `v0.1.1`, `v0.2.0` and all published
-  `v0.2.1`-`v0.2.9` iteration tags/releases/assets, plus archived AMBP r1-r4,
+  `v0.2.1`-`v0.3.0` iteration tags/releases/assets, plus archived AMBP r1-r4,
   are never moved, deleted or rewritten. `v0.2.7` remains published with its
-  failed Linux CI recorded; `v0.2.8` fixed cross-OS evidence indexing and
-  `v0.2.9` is the current release.
+  failed Linux CI recorded; `v0.2.8` fixed cross-OS evidence indexing,
+  `v0.2.9` added the Benchmark C browser journey/remote protection, and
+  `v0.3.0` is the current release with real OSV/REUSE receipts.
 - **Control plane:** AES `0.11.0` / AMBP `2026.12.22-r12`; CKRS `0.6.0` via
   explicit readback. Do not create a second scheduler, daemon, task store,
   mission state machine or fourth runtime.
@@ -73,7 +74,7 @@ independent blind visual/semantic evaluation; external oracle anchor; authentic
 AES FSAR/trusted-runner/Mission Gate; external Benchmark C custody; CNPGP
 paired old/new human art review for Benchmark B; 600-1200s Benchmark A journey;
 formal closure of externally gated/partial raw cases (local 207-case rebuild
-done); Owner GDD/provider triage; online OSV/REUSE.
+done); Owner GDD/provider triage.
 
 ## Verification gates
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Package the APGGE v0.2.9 R6-hardened web, source and evidence archives."""
+"""Package the APGGE v0.3.0 R6-hardened web, source and evidence archives."""
 
 from __future__ import annotations
 
@@ -82,8 +82,9 @@ def main() -> int:
             "holdout.html", "sealed-holdout.html", "README.md", "AGENTS.md",
             "GOAL.md", "PLAN.md", "task-list.tsv", "DAG.tsv", "LICENSE",
             "THIRD_PARTY_NOTICES.md", "sbom.json", "ASSET-MANIFEST.json",
+            "REUSE.toml", "LICENSES/MIT.txt", "LICENSES/LicenseRef-Owner-Controlled-Input.txt",
             "DELIVERY-MANIFEST.json", "CLOSEOUT.md", "HANDOFF.md",
-            "RELEASE-v0.1.0.md", "RELEASE-v0.1.1.md", "RELEASE-v0.2.0.md", "RELEASE-v0.2.1.md", "RELEASE-v0.2.2.md", "RELEASE-v0.2.3.md", "RELEASE-v0.2.4.md", "RELEASE-v0.2.5.md", "RELEASE-v0.2.6.md", "RELEASE-v0.2.7.md", "RELEASE-v0.2.8.md", "RELEASE-v0.2.9.md",
+            "RELEASE-v0.1.0.md", "RELEASE-v0.1.1.md", "RELEASE-v0.2.0.md", "RELEASE-v0.2.1.md", "RELEASE-v0.2.2.md", "RELEASE-v0.2.3.md", "RELEASE-v0.2.4.md", "RELEASE-v0.2.5.md", "RELEASE-v0.2.6.md", "RELEASE-v0.2.7.md", "RELEASE-v0.2.8.md", "RELEASE-v0.2.9.md", "RELEASE-v0.3.0.md",
         ]
         for name in source_names:
             p = ROOT / name
@@ -102,8 +103,9 @@ def main() -> int:
         evidence_files = 0
         evidence_names = [
             "README.md", "AGENTS.md", "CLOSEOUT.md", "HANDOFF.md",
-            "RELEASE-v0.1.0.md", "RELEASE-v0.1.1.md", "RELEASE-v0.2.0.md", "RELEASE-v0.2.1.md", "RELEASE-v0.2.2.md", "RELEASE-v0.2.3.md", "RELEASE-v0.2.4.md", "RELEASE-v0.2.5.md", "RELEASE-v0.2.6.md", "RELEASE-v0.2.7.md", "RELEASE-v0.2.8.md", "RELEASE-v0.2.9.md",
+            "RELEASE-v0.1.0.md", "RELEASE-v0.1.1.md", "RELEASE-v0.2.0.md", "RELEASE-v0.2.1.md", "RELEASE-v0.2.2.md", "RELEASE-v0.2.3.md", "RELEASE-v0.2.4.md", "RELEASE-v0.2.5.md", "RELEASE-v0.2.6.md", "RELEASE-v0.2.7.md", "RELEASE-v0.2.8.md", "RELEASE-v0.2.9.md", "RELEASE-v0.3.0.md",
             "DELIVERY-MANIFEST.json", "LICENSE", "docs/RIGHTS.md",
+            "REUSE.toml", "LICENSES/MIT.txt", "LICENSES/LicenseRef-Owner-Controlled-Input.txt",
         ]
         for name in evidence_names:
             p = ROOT / name

@@ -16,7 +16,7 @@ as PASS.
 | EXT-06 | Benchmark A 600-1200 second complete journey incl. lose/retry/save/replay | OPEN_LOCAL_SCOPE | Owner-approved scenario scope; local game content expansion |
 | EXT-07 | 207 exact-case raw evidence and full evidence-index closure | LOCAL_REBUILD_DONE_PARTIAL_EXTERNAL_OPEN | Rebuild 207 raw records + exact gate union/index is complete locally (173 local structural pass, 3 local partial, 28 external gate open, 3 external custody open) and digest-bound with canonical LF bytes; formal closure of the 34 external/partial cases remains OPEN_EXTERNAL and must not be fabricated |
 | EXT-08 | Remote GitHub ruleset/branch protection/required-check administration | CLOSED_2026-12-23_REMOTE_PROTECTION_ACTIVE (main: required checks `APGGE local structural validation (R6 hardening)` + `APGGE local structural gate`, strict=true, force-push/deletion disabled, admin bypass kept) | Repository admin (Owner-authorized credential) |
-| EXT-09 | Online OSV vulnerability lookup / real REUSE-equivalent receipt | OPEN_EXTERNAL_NETWORK | Network or approved offline DB + REUSE tool |
+| EXT-09 | Online OSV vulnerability lookup / real REUSE-equivalent receipt | CLOSED_2026-12-23_REAL_TOOLS (OSV-Scanner 2.8.0 online scan of package-lock.json: 95 packages, 0 vulnerable, exit 0; REUSE 6.3.0 lint compliant=true exit 0 with full copyright/licensing coverage via REUSE.toml + LICENSES/) | Real installed tools: cn-tl-osv-scanner 2.8.0; cn-tl-reuse 6.3.0 |
 | EXT-10 | Owner GDD required/N/A triage for PG capability scope and External-First provider budget | OPEN_OWNER | Owner CR / GDD decision |
 | EXT-12 | Legal opinion / store submission | OPTIONAL_NONBLOCKING_NOT_CLAIMED | Owner / legal / store |
 
@@ -31,6 +31,9 @@ browser journey (win/rest/save-load/replay, 0 mutators) — external custody
 remains open; remote `main` branch protection with required verify/aggregate
 checks (EXT-08 closed as remote protection active). These remain local structural
 receipts, not formal acceptance; EXT-07's external/partial cases remain open.
+Also closed in v0.3.0: EXT-09 online OSV lookup and real REUSE 6.3.0 lint
+receipts (raw outputs + canonical-LF digests under `evidence/loop/r6/`), not a
+legal opinion or continuous vulnerability guarantee.
 
 R6 local receipts demonstrate local engineering remediation only:
 `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; `formal_qualification=false`,
