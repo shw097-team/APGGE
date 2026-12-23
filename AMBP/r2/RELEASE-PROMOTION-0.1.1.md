@@ -33,6 +33,9 @@ uploading related evidence.
 - Tag CI run `51215997687`: initial attempt failed on a SwiftShader timing
   flake at the Breakwater W-key movement assertion; rerun attempt 2 succeeded.
   The tag was not moved.
+- Post-release `main` contains E2E timing stabilization (`waitForFunction`
+  bounded waits) for SwiftShader reliability; release tag/assets remain
+  immutable at release commit `a8e9d66`.
 - Release asset SHA-256 values match local files (see
   `evidence/release/v0.1.1/readback.json`).
 - Local receipts remain `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; this product

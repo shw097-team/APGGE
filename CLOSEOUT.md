@@ -57,6 +57,9 @@ is an ignored local cache. See `AMBP/r2/HYGIENE-AUDIT.md`.
 - Main CI run `51215958178`: success. Tag CI run `51215997687`: initial
   attempt hit a SwiftShader timing flake; rerun attempt 2 succeeded; tag was not
   moved.
+- Post-release `main` includes E2E timing stabilization (fixed-millisecond
+  movement/hazard waits replaced by bounded `waitForFunction`) to remove the
+  SwiftShader flake; the release tag remains immutable at `a8e9d66`.
 - Release asset SHA-256 readback: all four assets match local files.
 - Local receipts remain `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; no formal J5,
   host attestation, physical target-GPU 60 FPS, blind visual acceptance or AES

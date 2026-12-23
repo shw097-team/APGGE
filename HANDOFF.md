@@ -96,6 +96,9 @@ Chrome path can be overridden with `CHROME_PATH`; local default is
 - CI status at release: main run `51215958178` success; tag run `51215997687`
   rerun attempt 2 success after initial SwiftShader timing flake. Tag `v0.1.1`
   is immutable; do not move it.
+- Post-release `main` includes E2E timing stabilization (bounded
+  `waitForFunction` instead of fixed millisecond waits) for SwiftShader
+  reliability; the release tag/assets remain at release commit `a8e9d66`.
 
 ## Open holds and next actions
 

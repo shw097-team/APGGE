@@ -190,8 +190,15 @@ async function run() {
 
     const startPos = await page.evaluate(() => window.__APGGE__.debug.position());
     await page.keyboard.down("w");
-    await page.waitForTimeout(550);
-    await page.keyboard.up("w");
+    try {
+      await page.waitForFunction(
+        (startZ) => window.__APGGE__.debug.position().z < startZ - 1,
+        startPos.z,
+        { timeout: 8000 }
+      );
+    } finally {
+      await page.keyboard.up("w");
+    }
     const movedPos = await page.evaluate(() => window.__APGGE__.debug.position());
     assert(movedPos.z < startPos.z - 1, "W keyboard input moves the Breakwater player");
 
@@ -205,7 +212,11 @@ async function run() {
     assert(bwSaveRoundtrip.good === true && bwSaveRoundtrip.bad === false, "Breakwater save/load API is fail-closed");
 
     await page.evaluate(() => window.__APGGE__.debug.teleport(-11, -1));
-    await page.waitForTimeout(1400);
+    await page.waitForFunction(
+      () => window.__APGGE__.getState().stability < 100,
+      null,
+      { timeout: 8000 }
+    );
     const hazardState = await getState(page);
     assert(hazardState.stability < 100, "Breakwater hazard damages stability through live update loop");
 
@@ -296,8 +307,15 @@ async function run() {
 
     const wfBefore = await getState(page);
     await page.keyboard.down("d");
-    await page.waitForTimeout(500);
-    await page.keyboard.up("d");
+    try {
+      await page.waitForFunction(
+        (startX) => window.__APGGE__.getState().player.x > startX + 0.8,
+        wfBefore.player.x,
+        { timeout: 8000 }
+      );
+    } finally {
+      await page.keyboard.up("d");
+    }
     const wfAfterMove = await getState(page);
     assert(wfAfterMove.player.x > wfBefore.player.x + 0.8, "D keyboard input moves the Windforge mech");
 
