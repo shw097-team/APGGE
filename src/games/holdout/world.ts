@@ -5,7 +5,7 @@ import { createDrone, createRelay, limitPointLights } from "../../engine/geometr
 import { createEmissiveMaterial, createMaterial, createSkyDome } from "../../engine/materials";
 import { createAssetState, loadGeneratedGlb } from "../../engine/assets";
 import { attachPgRuntime } from "../../engine/pg-kit";
-import { GameRuntime } from "../../engine/runtime";
+import { GameRuntime, disposeSceneResources } from "../../engine/runtime";
 import { Hud } from "../../ui/hud";
 import {
   HOLDOUT_ENEMY_DAMAGE,
@@ -389,7 +389,7 @@ export function createHoldoutApp(canvas: HTMLCanvasElement, hudRoot: HTMLElement
   });
   window.addEventListener("apgge:restart", resetRuntime);
 
-  canvas.addEventListener("pointermove", (event) => {
+  const onPointerMove = (event: PointerEvent): void => {
     hover = tileFromEvent(event);
     if (hover) {
       const p = gridToWorld(hover.x, hover.y);
@@ -398,17 +398,20 @@ export function createHoldoutApp(canvas: HTMLCanvasElement, hudRoot: HTMLElement
     } else {
       hoverMarker.visible = false;
     }
-  });
-  canvas.addEventListener("pointerleave", () => {
+  };
+  canvas.addEventListener("pointermove", onPointerMove);
+  const onPointerLeave = (): void => {
     hover = null;
     hoverMarker.visible = false;
-  });
-  canvas.addEventListener("pointerdown", (event) => {
+  };
+  canvas.addEventListener("pointerleave", onPointerLeave);
+  const onPointerDown = (event: PointerEvent): void => {
     const tile = tileFromEvent(event);
     if (tile) actOnTile(tile.x, tile.y);
-  });
+  };
+  canvas.addEventListener("pointerdown", onPointerDown);
 
-  window.addEventListener("keydown", (event) => {
+  const onKeyDown = (event: KeyboardEvent): void => {
     if (event.repeat) return;
     if (state.status !== "playing") return;
     if (event.code === "Enter") {
@@ -434,7 +437,8 @@ export function createHoldoutApp(canvas: HTMLCanvasElement, hudRoot: HTMLElement
       event.preventDefault();
       actOnTile(state.player.x + d[0], state.player.y + d[1]);
     }
-  });
+  };
+  window.addEventListener("keydown", onKeyDown);
 
   publishDebug({
     id: "holdout",
@@ -561,7 +565,13 @@ export function createHoldoutApp(canvas: HTMLCanvasElement, hudRoot: HTMLElement
 
   refreshStateVisuals();
   window.addEventListener("beforeunload", () => {
+    window.removeEventListener("apgge:restart", resetRuntime);
+    window.removeEventListener("keydown", onKeyDown);
+    canvas.removeEventListener("pointermove", onPointerMove);
+    canvas.removeEventListener("pointerleave", onPointerLeave);
+    canvas.removeEventListener("pointerdown", onPointerDown);
     audio.dispose();
+    disposeSceneResources(scene);
     runtime.dispose();
   });
 }

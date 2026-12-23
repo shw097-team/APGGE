@@ -23,7 +23,7 @@ export interface ApggeDebugApi {
   getState: () => unknown;
   getMetrics: () => RuntimeMetrics;
   getAssets?: () => { requested: number; loaded: number; failed: string[]; names: string[]; triangles: number; bytes: number; errors: string[] };
-  getPgRuntime?: () => { consumed: number; total: number; version: string; digest: string; groups: Record<string, number> };
+  getPgRuntime?: () => { consumed: number; total: number; version: string; digest: string; groups: Record<string, number>; worldObjects?: number };
   save: () => string;
   load: (payload: string) => boolean;
   restart: () => void;
@@ -70,8 +70,47 @@ export function hashObject(value: unknown): string {
   return hashString(JSON.stringify(value));
 }
 
+const READONLY_DEBUG_KEYS = new Set(["position", "cellVisuals"]);
+
+/**
+ * QA mutators (load/restart/teleport/debug actions) are exposed only when the
+ * page is opened in explicit QA mode (?qa=1 or localStorage apgge_qa_mode=1).
+ * Normal production pages retain read-only state/position/metrics helpers.
+ */
+export function isQaMode(): boolean {
+  if (typeof window === "undefined") return false;
+  try {
+    if (new URLSearchParams(window.location.search).get("qa") === "1") return true;
+  } catch {
+    // ignore malformed URL
+  }
+  try {
+    return window.localStorage.getItem("apgge_qa_mode") === "1";
+  } catch {
+    return false;
+  }
+}
+
 export function publishDebug(api: ApggeDebugApi): void {
-  window.__APGGE__ = api;
+  if (isQaMode()) {
+    window.__APGGE__ = api;
+    return;
+  }
+  const safe: ApggeDebugApi = {
+    ...api,
+    load: () => false,
+    restart: () => {
+      // QA-only mutator; production pages must not expose direct state resets.
+    },
+  };
+  if (api.debug) {
+    const readonly: Record<string, (...args: unknown[]) => unknown> = {};
+    for (const [key, fn] of Object.entries(api.debug)) {
+      if (READONLY_DEBUG_KEYS.has(key)) readonly[key] = fn;
+    }
+    safe.debug = readonly;
+  }
+  window.__APGGE__ = safe;
 }
 
 export function safeStorageGet(key: string): string | null {

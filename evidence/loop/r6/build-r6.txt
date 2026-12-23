@@ -1,5 +1,5 @@
 
-> apgge@0.2.4 build
+> apgge@0.2.5 build
 > tsc --noEmit && vite build
 
 vite v8.4.5 building client environment for production...
@@ -8,26 +8,26 @@ transforming...
 rendering chunks...
 computing gzip size...
 dist/index.html                          0.56 kB │ gzip:   0.34 kB
-dist/holdout.html                        0.79 kB │ gzip:   0.41 kB
+dist/holdout.html                        0.79 kB │ gzip:   0.40 kB
 dist/sealed-holdout.html                 0.82 kB │ gzip:   0.42 kB
 dist/breakwater.html                     0.88 kB │ gzip:   0.42 kB
 dist/windforge.html                      0.88 kB │ gzip:   0.42 kB
 dist/assets/styles-CqpD7wTF.css          6.93 kB │ gzip:   2.21 kB
 dist/assets/styles-DyK7b_ux.js           0.64 kB │ gzip:   0.38 kB
 dist/assets/input-7RGIIwuX.js            1.42 kB │ gzip:   0.66 kB │ map:     4.80 kB
-dist/assets/geometry-SYki66PZ.js         5.73 kB │ gzip:   2.43 kB │ map:    24.97 kB
-dist/assets/sealedHoldout-UmIVwuSR.js   10.74 kB │ gzip:   4.49 kB │ map:    38.86 kB
-dist/assets/windforge-HeanQKjB.js       15.68 kB │ gzip:   6.63 kB │ map:    62.85 kB
-dist/assets/breakwater-DQEmSgHS.js      15.79 kB │ gzip:   6.65 kB │ map:    60.96 kB
-dist/assets/holdout-CHLtKhJR.js         17.47 kB │ gzip:   7.30 kB │ map:    68.77 kB
+dist/assets/geometry-MN3kRgDo.js         5.73 kB │ gzip:   2.40 kB │ map:    24.96 kB
+dist/assets/sealedHoldout-ZAmZppGN.js   10.80 kB │ gzip:   4.52 kB │ map:    39.06 kB
+dist/assets/windforge-DVUko5b8.js       15.79 kB │ gzip:   6.66 kB │ map:    63.23 kB
+dist/assets/breakwater-BBFFQawI.js      16.59 kB │ gzip:   6.90 kB │ map:    64.21 kB
+dist/assets/holdout-zn6-fQtD.js         17.74 kB │ gzip:   7.37 kB │ map:    69.73 kB
 dist/assets/menu-DJZrDK46.js            27.81 kB │ gzip:  11.35 kB │ map:   111.78 kB
-dist/assets/hud-CznvKFEc.js            802.25 kB │ gzip: 215.72 kB │ map: 3,774.41 kB
+dist/assets/hud-bqx-1kb8.js            802.90 kB │ gzip: 215.99 kB │ map: 3,777.76 kB
 
 [plugin builtin:vite-reporter] 
 (!) Some chunks are larger than 500 kB after minification. Consider:
 - Using dynamic import() to code-split the application
 - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
-✓ built in 275ms
+✓ built in 279ms
 
 EXIT_CODE=0

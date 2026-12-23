@@ -1,7 +1,7 @@
 {
   "status": "PASS_LOCAL",
-  "journey_seconds": 31.85,
-  "key_events": 307,
+  "journey_seconds": 31.08,
+  "key_events": 310,
   "waypoints": 15,
   "final": {
     "status": "won",

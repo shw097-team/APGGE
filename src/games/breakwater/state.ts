@@ -5,7 +5,7 @@ export type BreakwaterStatus = "playing" | "won" | "lost";
 export type BreakwaterBreakers = [boolean, boolean, boolean];
 
 export type BreakwaterAction =
-  | { type: "collectCell" }
+  | { type: "collectCell"; index?: number }
   | { type: "repairBreaker"; index: number }
   | { type: "reachExtraction" }
   | { type: "damage"; amount: number }
@@ -18,6 +18,7 @@ export interface BreakwaterState {
   stability: number;
   timeRemaining: number;
   cells: number;
+  collectedCells: BreakwaterBreakers;
   breakers: BreakwaterBreakers;
   gateOpen: boolean;
   score: number;
@@ -36,6 +37,7 @@ function cloneState(state: BreakwaterState): BreakwaterState {
     stability: state.stability,
     timeRemaining: state.timeRemaining,
     cells: state.cells,
+    collectedCells: [state.collectedCells[0], state.collectedCells[1], state.collectedCells[2]],
     breakers: [state.breakers[0], state.breakers[1], state.breakers[2]],
     gateOpen: state.gateOpen,
     score: state.score,
@@ -55,6 +57,7 @@ export function createBreakwaterState(seed = 1): BreakwaterState {
     stability: 100,
     timeRemaining: BREAKWATER_INITIAL_TIME,
     cells: 0,
+    collectedCells: [false, false, false],
     breakers: [false, false, false],
     gateOpen: false,
     score: 0,
@@ -82,12 +85,32 @@ export function applyBreakwaterAction(
       if (state.cells >= BREAKWATER_TOTAL_BREAKERS) {
         return cloneState(state);
       }
+      const requested = action.index;
+      const index =
+        requested === undefined
+          ? state.collectedCells.findIndex((value) => !value)
+          : Math.trunc(requested);
+      if (
+        !Number.isInteger(index) ||
+        index < 0 ||
+        index >= BREAKWATER_TOTAL_BREAKERS ||
+        state.collectedCells[index]
+      ) {
+        return cloneState(state);
+      }
+      const collectedCells: BreakwaterBreakers = [
+        state.collectedCells[0],
+        state.collectedCells[1],
+        state.collectedCells[2]
+      ];
+      collectedCells[index as 0 | 1 | 2] = true;
       return {
         ...cloneState(state),
         cells: state.cells + 1,
+        collectedCells,
         score: state.score + 10,
         steps: state.steps + 1,
-        events: [...state.events, "cell-collected"]
+        events: [...state.events, `cell-collected:${index}`]
       };
     }
 
@@ -223,6 +246,10 @@ export function deserializeBreakwater(serialized: string): BreakwaterState {
   const validEvents =
     Array.isArray(candidate.events) &&
     candidate.events.every((value) => typeof value === "string");
+  const validCollected =
+    Array.isArray(candidate.collectedCells) &&
+    candidate.collectedCells.length === BREAKWATER_TOTAL_BREAKERS &&
+    candidate.collectedCells.every((value) => typeof value === "boolean");
   const numericFields = [
     "stability",
     "timeRemaining",
@@ -235,6 +262,7 @@ export function deserializeBreakwater(serialized: string): BreakwaterState {
   if (
     !validStatus ||
     !validBreakers ||
+    !validCollected ||
     !validEvents ||
     typeof candidate.gateOpen !== "boolean" ||
     !numericFields.every(
@@ -247,6 +275,7 @@ export function deserializeBreakwater(serialized: string): BreakwaterState {
   }
 
   const breakers = candidate.breakers as boolean[];
+  const collectedCells = candidate.collectedCells as boolean[];
   const stability = candidate.stability as number;
   const timeRemaining = candidate.timeRemaining as number;
   const cells = candidate.cells as number;
@@ -256,6 +285,21 @@ export function deserializeBreakwater(serialized: string): BreakwaterState {
   const gateOpen = candidate.gateOpen;
   const status = candidate.status as BreakwaterStatus;
   const gateConsistent = gateOpen === breakers.every(Boolean);
+  const collectedConsistent =
+    collectedCells.filter(Boolean).length ===
+    breakers.filter(Boolean).length + cells;
+  const eventCollected = [false, false, false];
+  let hasIndexedCellEvent = false;
+  for (const event of candidate.events as string[]) {
+    const match = /^cell-collected:([0-2])$/.exec(event);
+    if (match) {
+      hasIndexedCellEvent = true;
+      eventCollected[Number(match[1])] = true;
+    }
+  }
+  const eventProvenanceConsistent =
+    !hasIndexedCellEvent ||
+    eventCollected.every((value, index) => value === collectedCells[index]);
   const statusConsistent =
     (status === "playing" && stability > 0 && timeRemaining > 0) ||
     (status === "won" && gateOpen && stability > 0 && timeRemaining > 0) ||
@@ -273,6 +317,8 @@ export function deserializeBreakwater(serialized: string): BreakwaterState {
     steps < 0 ||
     !Number.isFinite(seed) ||
     !gateConsistent ||
+    !collectedConsistent ||
+    !eventProvenanceConsistent ||
     !statusConsistent
   ) {
     throw new TypeError("Invalid Breakwater state payload: semantic invariant failed");
@@ -283,6 +329,11 @@ export function deserializeBreakwater(serialized: string): BreakwaterState {
     stability,
     timeRemaining,
     cells,
+    collectedCells: [
+      collectedCells[0],
+      collectedCells[1],
+      collectedCells[2]
+    ],
     breakers: [
       breakers[0],
       breakers[1],

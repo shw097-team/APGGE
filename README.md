@@ -1,6 +1,6 @@
 # APGGE — Agentic Procedural Graphics Game Engine
 
-**Current product:** APGGE **0.2.4** — R6 full-stack audit and remediation hardening (final CI/parity hygiene release)
+**Current product:** APGGE **0.2.5** — R6 full-stack audit and remediation hardening (Benchmark B legacy parity + QA gating + lifecycle hardening)
 **AMBP base contract:** `2026.12.23-r5-apgge-ambp` (R6 audit overlay under `AMBP/r6/`)
 **Control plane:** AES `0.11.0` / AMBP `2026.12.22-r12`; CKRS `0.6.0` explicit readback
 **Claim ceiling:** local `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; `formal_qualification=false`, `host_authenticity_verified=false`, `can_accept_mission=false`
@@ -10,13 +10,14 @@ web engine, four playable web games, a Godot 4.8 prototype bench, deterministic
 generated GLB assets and real hardware-GPU capture support.
 
 > **R6 correction notice.** The R6 audit found that R5's claim of full-scope
-> product/formal acceptance was not supported: Benchmark B was not the legacy
+> product/formal acceptance was not supported: R5 Benchmark B was not the legacy
 > CNPGP Windforge remake, Benchmark C was a local self-simulated fixture with a
 > tracked key, R5's 60/60 PG claim had only 40 runtime world objects, engine audio
 > used non-seeded randomness, and the R5 verifier trusted self-reported JSON.
-> R6 repairs locally-fixable defects and records remaining external/owner gaps
-> explicitly. Read `AMBP/r6/R6-AUDIT-RCA.md`, `AMBP/r6/FINDINGS.tsv` and
-> `AMBP/r6/EXTERNAL-GATES.md` before relying on any R5 release claim.
+> R6 repairs the locally-fixable defects (including a new Godot Benchmark B
+> legacy-parity implementation with 40/40 WF cases for both art profiles) and
+> records remaining external/owner gaps explicitly. Read `AMBP/r6/R6-AUDIT-RCA.md`,
+> `AMBP/r6/FINDINGS.tsv` and `AMBP/r6/EXTERNAL-GATES.md`.
 
 ## What R6 changed
 
@@ -42,16 +43,28 @@ generated GLB assets and real hardware-GPU capture support.
   committed manifest/parity and checks generated tracked-file drift.
 - **Benchmark truthfulness:** Benchmark A records post-run mutator
   instrumentation and uses a real-keyboard extraction/restart path; Benchmark B
-  is explicitly marked `LOCAL_PROTOTYPE_NOT_LEGACY_PARITY`; Benchmark C removes
-  the tracked custodian key, requires external custodian inputs in the builder,
-  and is reported as `LOCAL_SIMULATION_ONLY_NOT_SEALED_ACCEPTANCE`.
+  is rebuilt as a Godot 4.8 `LegacyState` game implementing CNPGP Windforge
+  parity (3 zones, scrap/aether/gear, repair 1-3, gates/combat, Storm Edge /
+  Ember Heart / Gale Step, Mire Colossus, extraction, save v2) with 40/40 WF
+  cases and scene boot for `painted-frontier` + `inked-myth`; old/new human
+  paired art acceptance remains external. Benchmark C removes the tracked
+  custodian key, requires external custodian inputs in the builder, and is
+  reported as `LOCAL_SIMULATION_ONLY_NOT_SEALED_ACCEPTANCE`.
+- **QA/debug API & lifecycle:** production pages expose read-only debug helpers
+  only; mutators require explicit QA mode (`?qa=1` or localStorage
+  `apgge_qa_mode=1`). E2E runs in QA mode, production journey has zero mutators.
+  Worlds use named listeners, remove listeners on unload, and dispose scene
+  geometries/materials/textures.
+- **Breakwater provenance:** state tracks `collectedCells` + indexed
+  `cell-collected:<i>` events; v2 save wrapper validates exact `cellActive`,
+  rejecting same-count cell swaps.
 
 ## Current test / evidence status
 
 | Gate | R6 local result |
 |---|---|
 | `npm run build` | PASS (TypeScript + Vite) |
-| `npm run test:unit` | **43 passed / 8 files** |
+| `npm run test:unit` | **44 passed / 8 files** |
 | `npm run test:e2e` | 68 Chrome assertions / 9 screenshots (SwiftShader smoke) |
 | `python -B scripts/verify_ambp.py --root . --out evidence/loop/r6/verify-ambp-r5.json` | historical R5 structural verifier: 1986/1986 `STRUCTURAL_PASS_ONLY` |
 | `python -B scripts/verify_r6.py --root . --out evidence/loop/r6/verify-r6.json` | R6 audit/remediation verifier |
@@ -59,6 +72,7 @@ generated GLB assets and real hardware-GPU capture support.
 | `python -B scripts/secret_scan.py --root . --history --out evidence/loop/r6/secret-scan-history.json` | CLEAN + history coverage |
 | `python -B scripts/build_pg_consumption_r6.mjs` (with `node`) | 60/60 live world objects |
 | R6 hardware capture + `scripts/build_visual_oracle_r6.py` | local structural self-check only; independent visual acceptance false |
+| `python scripts/build_benchmark_b_legacy_evidence.py` | Godot 4.8 legacy parity: **40/40 WF cases + scene boot** for both art profiles |
 
 ## Run locally
 
@@ -71,16 +85,17 @@ npm run preview
 Open `http://127.0.0.1:4173/` (launcher) or:
 `/breakwater.html`, `/windforge.html`, `/holdout.html`, `/sealed-holdout.html`.
 
-Benchmark B Godot prototype:
+Benchmark B Godot 4.8 legacy-parity remake:
 
 ```powershell
 godot --path benches/windforge-godot
-godot --headless --path benches/windforge-godot --script res://tests/run_headless.gd
+godot --headless --path benches/windforge-godot --script res://tests/run_legacy_headless.gd
 ```
 
-Note: this Godot prototype is **not** the CNPGP Windforge Expedition legacy
-remake; see `benches/windforge-godot/README.md` and
-`evidence/loop/r6/benchmark-b-audit.json`.
+It implements the 3-zone Windforge Expedition contract (`LegacyState`) with
+both `painted-frontier` and `inked-myth` procedural art profiles; see
+`benches/windforge-godot/README.md` and
+`evidence/loop/r6/benchmark-b-legacy.json`.
 
 ## R6 verification commands
 
@@ -123,7 +138,8 @@ node scripts\run_r6_journey.mjs
 | `evidence/loop/r6/visual-oracle.json` | 74-check raw-PNG recomputed local self-check |
 | `evidence/loop/r6/candidate-captures/` | candidate captures, explicitly not acceptance golden |
 | `evidence/loop/r6/benchmark-a.json` | instrumented real-keyboard Breakwater journey |
-| `evidence/loop/r6/benchmark-b-audit.json` | honest legacy-parity gap audit |
+| `evidence/loop/r6/benchmark-b-legacy.json` | R6 Godot 4.8 legacy parity: 40/40 WF cases + both art profiles |
+| `evidence/loop/r6/benchmark-b-audit.json` | historical R5 legacy-gap audit (superseded by R6 legacy parity) |
 | `evidence/loop/r6/benchmark-c-audit.json` | honest local-simulated custody audit (`sealed=false`) |
 | `evidence/loop/r6/secret-scan-history.json` | secret scan with git history coverage |
 | `evidence/loop/r6/product-mutations.json` | 8/8 rejected product mutations |
@@ -138,11 +154,11 @@ data under `AMBP/r1`...`r4`; do not rewrite historical tags/releases
 See `AMBP/r6/EXTERNAL-GATES.md`. In short: independent blind visual/semantic
 evaluation and calibrated judge; external immutable oracle anchor; authentic AES
 FSAR/trusted-runner/same-digest Mission Gate; external Benchmark C custodian;
-CNPGP legacy Benchmark B remake; 600-1200s Benchmark A complete journey; 207 raw
-exact-case evidence/closure rebuild; Owner GDD required/N-A and provider scope
-triage; remote GitHub ruleset administration; online OSV/REUSE; QA/debug API
-separation and full listener/resource disposal; Breakwater wrapper cell
-provenance. These are not locally self-approvable.
+paired old/new human art acceptance for Benchmark B; 600-1200s Benchmark A
+complete journey; 207 raw exact-case evidence/closure rebuild; Owner GDD
+required/N-A and provider scope triage; remote GitHub ruleset administration;
+online OSV/REUSE; external legal opinion/store. These are not locally
+self-approvable.
 
 ## Rights and boundary
 

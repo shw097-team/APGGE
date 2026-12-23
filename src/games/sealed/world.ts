@@ -5,7 +5,7 @@ import { InputController } from "../../engine/input";
 import { createEmissiveMaterial, createMaterial, createSkyDome } from "../../engine/materials";
 import { createAssetState, loadGeneratedGlb } from "../../engine/assets";
 import { attachPgRuntime } from "../../engine/pg-kit";
-import { GameRuntime } from "../../engine/runtime";
+import { GameRuntime, disposeSceneResources } from "../../engine/runtime";
 import { Hud } from "../../ui/hud";
 import {
   SEALED_SAVE_KEY,
@@ -293,8 +293,10 @@ export function createSealedApp(canvas: HTMLCanvasElement, hudRoot: HTMLElement)
   }
   syncVisuals();
   window.addEventListener("beforeunload", () => {
+    window.removeEventListener("apgge:restart", reset);
     input.dispose();
     audio.dispose();
+    disposeSceneResources(scene);
     runtime.dispose();
   });
 }

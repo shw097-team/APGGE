@@ -73,10 +73,23 @@ describe("Breakwater Protocol state machine", () => {
       { ...valid, gateOpen: true, breakers: [true, false, false] },
       { ...valid, status: "won", gateOpen: false, breakers: [false, false, false] },
       { ...valid, status: "playing", stability: 0 },
-      { ...valid, status: "lost", stability: 100, timeRemaining: 100 }
+      { ...valid, status: "lost", stability: 100, timeRemaining: 100 },
+      { ...valid, cells: 1, collectedCells: [false, false, false] },
+      { ...valid, collectedCells: [true, false, true], cells: 1 },
+      { ...valid, collectedCells: [true, false] }
     ];
     for (const payload of malformed) {
       expect(() => deserializeBreakwater(JSON.stringify(payload))).toThrow();
     }
+  });
+
+  it("tracks exact collected-cell provenance and rejects a same-count swap", () => {
+    let s = createBreakwaterState(7);
+    s = applyBreakwaterAction(s, { type: "collectCell", index: 1 });
+    expect(s.collectedCells).toEqual([false, true, false]);
+    expect(applyBreakwaterAction(s, { type: "collectCell", index: 1 })).toEqual(s);
+    const bad = JSON.parse(serializeBreakwater(s));
+    bad.collectedCells = [true, false, false];
+    expect(() => deserializeBreakwater(JSON.stringify(bad))).toThrow();
   });
 });

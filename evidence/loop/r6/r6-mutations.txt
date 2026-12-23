@@ -1,1 +1,1 @@
-{"verdict": "R6_MUTATIONS_REJECTED_LOCAL", "total_mutations": 7, "mutations_rejected_with_expected_reason": 7}
+{"verdict": "R6_MUTATIONS_REJECTED_LOCAL", "total_mutations": 8, "mutations_rejected_with_expected_reason": 8}

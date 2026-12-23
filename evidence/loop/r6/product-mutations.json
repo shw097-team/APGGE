@@ -40,9 +40,9 @@
     },
     {
       "mutation_id": "P04",
-      "name": "remove Breakwater gate consistency check",
+      "name": "remove Breakwater collected-cell event provenance check",
       "target": "src/games/breakwater/state.ts",
-      "expected_failure_hint": "rejects semantically invalid save payloads fail-closed",
+      "expected_failure_hint": "tracks exact collected-cell provenance",
       "observed_exit": 1,
       "rejected": true,
       "passed_reason": true

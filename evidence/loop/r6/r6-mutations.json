@@ -5,8 +5,8 @@
     "exit": 0,
     "passed": true
   },
-  "total_mutations": 7,
-  "mutations_rejected_with_expected_reason": 7,
+  "total_mutations": 8,
+  "mutations_rejected_with_expected_reason": 8,
   "mutations": [
     {
       "mutation_id": "R6M01",
@@ -90,6 +90,18 @@
       "passed_reason": true,
       "errors_excerpt": [
         "r6.gpu.shots_hash: shots=5"
+      ]
+    },
+    {
+      "mutation_id": "R6M08",
+      "name": "reduce Benchmark B legacy cases to 39",
+      "target": "evidence/loop/r6/benchmark-b-legacy.json",
+      "expected_reason": "r6.benchmark_b.legacy_parity",
+      "observed_exit": 1,
+      "rejected": true,
+      "passed_reason": true,
+      "errors_excerpt": [
+        "r6.benchmark_b.legacy_parity: PASS_LOCAL cases=39/40"
       ]
     }
   ],

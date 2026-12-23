@@ -11,7 +11,7 @@
   "teleport_used": false,
   "direct_state_mutation": false,
   "keyboard_only_navigation": true,
-  "started_at": "2026-12-23T13:08:40.572Z",
+  "started_at": "2026-12-23T13:55:23.361Z",
   "waypoints": [
     {
       "label": "cell-center",
@@ -38,11 +38,11 @@
       ],
       "reached": [
         0,
-        -10.37
+        -10.38
       ],
       "tolerance": 0.5,
       "taps": 51,
-      "seconds": 4.02,
+      "seconds": 3.98,
       "status": "playing",
       "breakers": 0,
       "cells": 1
@@ -55,11 +55,11 @@
       ],
       "reached": [
         0,
-        5.74
+        5.64
       ],
       "tolerance": 0.5,
-      "taps": 39,
-      "seconds": 3.13,
+      "taps": 40,
+      "seconds": 3.11,
       "status": "playing",
       "breakers": 1,
       "cells": 0
@@ -71,12 +71,12 @@
         6
       ],
       "reached": [
-        -11.49,
-        6
+        -11.51,
+        5.64
       ],
       "tolerance": 0.85,
       "taps": 28,
-      "seconds": 2.72,
+      "seconds": 2.53,
       "status": "playing",
       "breakers": 1,
       "cells": 0
@@ -88,12 +88,12 @@
         6
       ],
       "reached": [
-        -8.2,
-        6
+        -8.27,
+        5.64
       ],
       "tolerance": 0.5,
       "taps": 8,
-      "seconds": 0.65,
+      "seconds": 0.63,
       "status": "playing",
       "breakers": 1,
       "cells": 1
@@ -105,12 +105,12 @@
         -3.55
       ],
       "reached": [
-        -8.2,
-        -3.18
+        -8.02,
+        -3.35
       ],
       "tolerance": 0.5,
-      "taps": 23,
-      "seconds": 1.82,
+      "taps": 22,
+      "seconds": 1.72,
       "status": "playing",
       "breakers": 1,
       "cells": 1
@@ -122,12 +122,12 @@
         0
       ],
       "reached": [
-        -8.2,
-        -0.39
+        -8.02,
+        -0.2
       ],
       "tolerance": 0.5,
-      "taps": 7,
-      "seconds": 0.53,
+      "taps": 8,
+      "seconds": 0.62,
       "status": "playing",
       "breakers": 2,
       "cells": 0
@@ -140,11 +140,11 @@
       ],
       "reached": [
         11.87,
-        -0.39
+        -0.2
       ],
       "tolerance": 0.5,
       "taps": 48,
-      "seconds": 3.8,
+      "seconds": 3.74,
       "status": "playing",
       "breakers": 2,
       "cells": 0
@@ -157,11 +157,11 @@
       ],
       "reached": [
         11.87,
-        4.47
+        4.3
       ],
       "tolerance": 0.85,
-      "taps": 12,
-      "seconds": 0.94,
+      "taps": 11,
+      "seconds": 0.86,
       "status": "playing",
       "breakers": 2,
       "cells": 0
@@ -173,12 +173,12 @@
         5
       ],
       "reached": [
-        8.1,
-        4.92
+        8.3,
+        5.01
       ],
       "tolerance": 0.5,
       "taps": 10,
-      "seconds": 0.8,
+      "seconds": 0.79,
       "status": "playing",
       "breakers": 2,
       "cells": 1
@@ -190,12 +190,12 @@
         -4.55
       ],
       "reached": [
-        8.1,
-        -4.17
+        8.3,
+        -4.44
       ],
       "tolerance": 0.5,
-      "taps": 22,
-      "seconds": 1.72,
+      "taps": 23,
+      "seconds": 1.8,
       "status": "playing",
       "breakers": 2,
       "cells": 1
@@ -207,12 +207,12 @@
         -4.6
       ],
       "reached": [
-        2.61,
-        -4.62
+        2.45,
+        -4.44
       ],
       "tolerance": 0.5,
       "taps": 14,
-      "seconds": 1.13,
+      "seconds": 1.1,
       "status": "playing",
       "breakers": 3,
       "cells": 0
@@ -224,12 +224,12 @@
         -13.4
       ],
       "reached": [
-        2.61,
-        -13.17
+        2.19,
+        -13.22
       ],
       "tolerance": 0.5,
-      "taps": 21,
-      "seconds": 1.63,
+      "taps": 22,
+      "seconds": 1.77,
       "status": "playing",
       "breakers": 3,
       "cells": 0
@@ -241,12 +241,12 @@
         -13.4
       ],
       "reached": [
-        0.2,
-        -13.43
+        0.12,
+        -13.22
       ],
       "tolerance": 0.5,
-      "taps": 6,
-      "seconds": 0.47,
+      "taps": 5,
+      "seconds": 0.39,
       "status": "playing",
       "breakers": 3,
       "cells": 0
@@ -258,11 +258,11 @@
         -18
       ],
       "reached": [
-        0.2,
-        -15.05
+        0.12,
+        -15.02
       ],
       "tolerance": 3,
-      "taps": 4,
+      "taps": 5,
       "status": "won",
       "breakers": 3,
       "cells": 0
@@ -293,7 +293,7 @@
       },
       "at": {
         "x": 0,
-        "z": 10.848100000000004,
+        "z": 10.850799999979884,
         "yaw": 0
       }
     },
@@ -321,7 +321,7 @@
       },
       "at": {
         "x": 0,
-        "z": -10.367420000004026,
+        "z": -10.38092000002414,
         "yaw": 0
       }
     },
@@ -348,8 +348,8 @@
         "gateOpen": false
       },
       "at": {
-        "x": -11.487765720420787,
-        "z": 5.9987057204388945,
+        "x": -11.51442000000403,
+        "z": 5.638179999995978,
         "yaw": 0
       }
     },
@@ -376,8 +376,8 @@
         "gateOpen": false
       },
       "at": {
-        "x": -8.198085720424816,
-        "z": -3.1818342795792147,
+        "x": -8.018272441895595,
+        "z": -3.345987558116481,
         "yaw": 0
       }
     },
@@ -404,8 +404,8 @@
         "gateOpen": false
       },
       "at": {
-        "x": 11.873714279565135,
-        "z": 4.46942572041274,
+        "x": 11.872087558136606,
+        "z": 4.304192441879496,
         "yaw": 0
       }
     },
@@ -432,8 +432,8 @@
         "gateOpen": true
       },
       "at": {
-        "x": 8.103434279559107,
-        "z": -4.170034279579214,
+        "x": 8.295545513008491,
+        "z": -4.4415255130245805,
         "yaw": 0
       }
     }
@@ -448,6 +448,11 @@
     "stability": 100,
     "timeRemaining": 300,
     "cells": 0,
+    "collectedCells": [
+      false,
+      false,
+      false
+    ],
     "breakers": [
       false,
       false,
@@ -462,8 +467,13 @@
   "after_breakers": {
     "status": "playing",
     "stability": 100,
-    "timeRemaining": 278,
+    "timeRemaining": 279,
     "cells": 0,
+    "collectedCells": [
+      true,
+      true,
+      true
+    ],
     "breakers": [
       true,
       true,
@@ -471,11 +481,11 @@
     ],
     "gateOpen": true,
     "score": 330,
-    "steps": 28,
+    "steps": 27,
     "seed": 20261223,
     "events": [
       "ticked:1",
-      "cell-collected",
+      "cell-collected:2",
       "ticked:1",
       "ticked:1",
       "ticked:1",
@@ -487,7 +497,7 @@
       "ticked:1",
       "ticked:1",
       "ticked:1",
-      "cell-collected",
+      "cell-collected:0",
       "ticked:1",
       "ticked:1",
       "breaker-repaired:0",
@@ -496,8 +506,7 @@
       "ticked:1",
       "ticked:1",
       "ticked:1",
-      "ticked:1",
-      "cell-collected",
+      "cell-collected:1",
       "ticked:1",
       "ticked:1",
       "ticked:1",
@@ -510,6 +519,11 @@
     "stability": 100,
     "timeRemaining": 275,
     "cells": 0,
+    "collectedCells": [
+      true,
+      true,
+      true
+    ],
     "breakers": [
       true,
       true,
@@ -521,7 +535,7 @@
     "seed": 20261223,
     "events": [
       "ticked:1",
-      "cell-collected",
+      "cell-collected:2",
       "ticked:1",
       "ticked:1",
       "ticked:1",
@@ -533,7 +547,7 @@
       "ticked:1",
       "ticked:1",
       "ticked:1",
-      "cell-collected",
+      "cell-collected:0",
       "ticked:1",
       "ticked:1",
       "breaker-repaired:0",
@@ -542,8 +556,7 @@
       "ticked:1",
       "ticked:1",
       "ticked:1",
-      "ticked:1",
-      "cell-collected",
+      "cell-collected:1",
       "ticked:1",
       "ticked:1",
       "ticked:1",
@@ -552,11 +565,12 @@
       "ticked:1",
       "ticked:1",
       "ticked:1",
+      "ticked:1",
       "extraction-reached"
     ]
   },
-  "journey_seconds": 31.85,
-  "key_events": 307,
+  "journey_seconds": 31.08,
+  "key_events": 310,
   "mutation_audit": {
     "teleport": 0,
     "interact": 0,
@@ -580,5 +594,5 @@
   },
   "console_errors": [],
   "page_errors": [],
-  "finished_at": "2026-12-23T13:09:19.317Z"
+  "finished_at": "2026-12-23T13:56:00.718Z"
 }

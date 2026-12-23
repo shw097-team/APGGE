@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "APGGE_R6_GPU_PROFILE",
   "loop_revision": "APGGE-LOOP-R6-FULLSTACK-AUDIT-REMEDIATION",
-  "captured_at": "2026-12-23T13:09:41.931Z",
+  "captured_at": "2026-12-23T13:54:40.445Z",
   "base_commit_audited": "5f90fddd561b590337a98416b5b993147fcf0fb6",
   "hardware_profile": {
     "requested_renderer": "ANGLE D3D11 hardware GPU",
@@ -37,7 +37,7 @@
         "pgConsumed": 60,
         "catalogHash": "300d2cc2a4a4913b"
       },
-      "ready_ms_local": 342,
+      "ready_ms_local": 323,
       "metrics": {
         "fps": 0,
         "frames": 1,
@@ -51,15 +51,15 @@
       }
     },
     "breakwater": {
-      "ready_ms": 4733,
+      "ready_ms": 4879,
       "state_summary": {
         "status": "playing",
         "game": "breakwater"
       },
       "metrics": {
-        "fps": 48.4,
-        "frames": 53,
-        "elapsed": 1.07,
+        "fps": 49.7,
+        "frames": 52,
+        "elapsed": 1.04,
         "triangles": 74166,
         "calls": 881,
         "points": 1305,
@@ -96,23 +96,23 @@
       },
       "frame": {
         "frames": 180,
-        "frame_ms_mean": 16.596,
+        "frame_ms_mean": 16.574,
         "frame_ms_p50": 16.7,
-        "frame_ms_p95": 16.8,
+        "frame_ms_p95": 16.7,
         "frame_ms_p99": 16.8,
         "fps_p50": 59.88,
-        "fps_from_mean": 60.26
+        "fps_from_mean": 60.34
       }
     },
     "windforge": {
-      "ready_ms": 4465,
+      "ready_ms": 4389,
       "state_summary": {
         "status": "playing",
         "game": "windforge"
       },
       "metrics": {
-        "fps": 60.8,
-        "frames": 50,
+        "fps": 61.7,
+        "frames": 51,
         "elapsed": 0.92,
         "triangles": 37058,
         "calls": 417,
@@ -150,24 +150,24 @@
       },
       "frame": {
         "frames": 180,
-        "frame_ms_mean": 35.684,
+        "frame_ms_mean": 34.912,
         "frame_ms_p50": 16.7,
         "frame_ms_p95": 16.8,
-        "frame_ms_p99": 16.8,
+        "frame_ms_p99": 16.9,
         "fps_p50": 59.88,
-        "fps_from_mean": 28.02
+        "fps_from_mean": 28.64
       }
     },
     "holdout": {
-      "ready_ms": 3910,
+      "ready_ms": 3764,
       "state_summary": {
         "status": "playing",
         "game": "holdout"
       },
       "metrics": {
-        "fps": 61.7,
+        "fps": 60.7,
         "frames": 51,
-        "elapsed": 0.94,
+        "elapsed": 0.95,
         "triangles": 52792,
         "calls": 327,
         "points": 933,
@@ -204,24 +204,24 @@
       },
       "frame": {
         "frames": 180,
-        "frame_ms_mean": 16.619,
+        "frame_ms_mean": 16.602,
         "frame_ms_p50": 16.7,
-        "frame_ms_p95": 16.8,
+        "frame_ms_p95": 16.7,
         "frame_ms_p99": 16.8,
         "fps_p50": 59.88,
-        "fps_from_mean": 60.17
+        "fps_from_mean": 60.23
       }
     },
     "sealed-holdout": {
-      "ready_ms": 2481,
+      "ready_ms": 2282,
       "state_summary": {
         "status": "playing",
         "game": "sealed-holdout"
       },
       "metrics": {
-        "fps": 39,
-        "frames": 51,
-        "elapsed": 1.04,
+        "fps": 42,
+        "frames": 42,
+        "elapsed": 0.87,
         "triangles": 40828,
         "calls": 180,
         "points": 29,
@@ -258,12 +258,12 @@
       },
       "frame": {
         "frames": 180,
-        "frame_ms_mean": 16.619,
+        "frame_ms_mean": 16.624,
         "frame_ms_p50": 16.7,
         "frame_ms_p95": 16.7,
         "frame_ms_p99": 16.8,
         "fps_p50": 59.88,
-        "fps_from_mean": 60.17
+        "fps_from_mean": 60.15
       }
     }
   },
@@ -285,13 +285,13 @@
     {
       "name": "02-breakwater.png",
       "path": "evidence/loop/r6/captures/02-breakwater.png",
-      "bytes": 868725,
-      "sha256": "79f061f7d6ed3a06197a6a08db38486d963cf1dbc965f40eb3b6a66c829f3f1b",
+      "bytes": 868500,
+      "sha256": "8741be019f8f336538353d321199313e832853067a73eb6bb44bc985144a1182",
       "visual": {
-        "distinct_colors_12bit": 439,
+        "distinct_colors_12bit": 437,
         "mean_luma": 114.98,
         "std_luma": 63.12,
-        "edge_energy": 1187,
+        "edge_energy": 1186.4,
         "saturation_mean": 0.259,
         "bright_fraction": 0.148
       }
@@ -299,13 +299,13 @@
     {
       "name": "03-windforge.png",
       "path": "evidence/loop/r6/captures/03-windforge.png",
-      "bytes": 649712,
-      "sha256": "2428a49d7e2a42a7eea5dd891458ab91dd8d8f3495b4c1cbc8e9f93667c00f7d",
+      "bytes": 649465,
+      "sha256": "475e64c7131734dc0bd1440ac128b8d9bbd266fca511f9f0dd704b55aa9a8a0e",
       "visual": {
-        "distinct_colors_12bit": 461,
+        "distinct_colors_12bit": 464,
         "mean_luma": 171.12,
         "std_luma": 52.06,
-        "edge_energy": 1016.11,
+        "edge_energy": 1016.26,
         "saturation_mean": 0.272,
         "bright_fraction": 0.577
       }
@@ -313,13 +313,13 @@
     {
       "name": "04-holdout.png",
       "path": "evidence/loop/r6/captures/04-holdout.png",
-      "bytes": 310992,
-      "sha256": "66944643d665e086eb00edd6d3e808a5ded55a98c12fdc16bfb8ea242350c0dc",
+      "bytes": 310980,
+      "sha256": "be0ff1214b8bee6007abea1eaec807362f0a623f7abbd393663bb187e7bcd9e7",
       "visual": {
-        "distinct_colors_12bit": 276,
+        "distinct_colors_12bit": 272,
         "mean_luma": 147.69,
         "std_luma": 36.2,
-        "edge_energy": 725.7,
+        "edge_energy": 725.61,
         "saturation_mean": 0.182,
         "bright_fraction": 0.004
       }
@@ -327,10 +327,10 @@
     {
       "name": "05-sealed-holdout.png",
       "path": "evidence/loop/r6/captures/05-sealed-holdout.png",
-      "bytes": 180272,
-      "sha256": "3089f230179a24055eea28a379f4b78ce4a53fc98b6a045948364277d38f89c4",
+      "bytes": 180275,
+      "sha256": "1f6f2b7ab584c8e0d2600ffa458003ccc53a1f85ca3edea1ed3de4d4b438eccc",
       "visual": {
-        "distinct_colors_12bit": 151,
+        "distinct_colors_12bit": 149,
         "mean_luma": 173.12,
         "std_luma": 33.07,
         "edge_energy": 575.19,
@@ -347,5 +347,5 @@
   "host_authenticity_verified": false,
   "can_accept_mission": false,
   "verdict": "PASS",
-  "completed_at": "2026-12-23T13:10:15.909Z"
+  "completed_at": "2026-12-23T13:55:14.060Z"
 }

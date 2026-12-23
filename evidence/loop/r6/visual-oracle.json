@@ -78,7 +78,7 @@
     {
       "detail": "",
       "name": "breakwater-ready-ms",
-      "observed": 4733,
+      "observed": 4879,
       "passed": true
     },
     {
@@ -90,7 +90,7 @@
     {
       "detail": "",
       "name": "breakwater-frame-p95",
-      "observed": 16.8,
+      "observed": 16.7,
       "passed": true
     },
     {
@@ -139,7 +139,7 @@
     {
       "detail": "",
       "name": "windforge-ready-ms",
-      "observed": 4465,
+      "observed": 4389,
       "passed": true
     },
     {
@@ -200,7 +200,7 @@
     {
       "detail": "",
       "name": "holdout-ready-ms",
-      "observed": 3910,
+      "observed": 3764,
       "passed": true
     },
     {
@@ -212,7 +212,7 @@
     {
       "detail": "",
       "name": "holdout-frame-p95",
-      "observed": 16.8,
+      "observed": 16.7,
       "passed": true
     },
     {
@@ -261,7 +261,7 @@
     {
       "detail": "",
       "name": "sealed-holdout-ready-ms",
-      "observed": 2481,
+      "observed": 2282,
       "passed": true
     },
     {
@@ -362,7 +362,7 @@
     {
       "detail": "",
       "name": "02-breakwater.png-hash-bound",
-      "observed": "79f061f7d6ed3a06197a6a08db38486d963cf1dbc965f40eb3b6a66c829f3f1b",
+      "observed": "8741be019f8f336538353d321199313e832853067a73eb6bb44bc985144a1182",
       "passed": true
     },
     {
@@ -377,8 +377,8 @@
       "observed": {
         "recomputed": {
           "bright_fraction": 0.147,
-          "distinct_colors_12bit": 443,
-          "edge_energy": 1159.73,
+          "distinct_colors_12bit": 437,
+          "edge_energy": 1158.29,
           "height": 900,
           "mean_luma": 114.89,
           "saturation_mean": 0.258,
@@ -387,8 +387,8 @@
         },
         "reported": {
           "bright_fraction": 0.148,
-          "distinct_colors_12bit": 439,
-          "edge_energy": 1187,
+          "distinct_colors_12bit": 437,
+          "edge_energy": 1186.4,
           "mean_luma": 114.98,
           "saturation_mean": 0.259,
           "std_luma": 63.12
@@ -399,7 +399,7 @@
     {
       "detail": "",
       "name": "02-breakwater.png-colors",
-      "observed": 443,
+      "observed": 437,
       "passed": true
     },
     {
@@ -411,13 +411,13 @@
     {
       "detail": "",
       "name": "02-breakwater.png-edge",
-      "observed": 1159.73,
+      "observed": 1158.29,
       "passed": true
     },
     {
       "detail": "",
       "name": "03-windforge.png-hash-bound",
-      "observed": "2428a49d7e2a42a7eea5dd891458ab91dd8d8f3495b4c1cbc8e9f93667c00f7d",
+      "observed": "475e64c7131734dc0bd1440ac128b8d9bbd266fca511f9f0dd704b55aa9a8a0e",
       "passed": true
     },
     {
@@ -432,8 +432,8 @@
       "observed": {
         "recomputed": {
           "bright_fraction": 0.575,
-          "distinct_colors_12bit": 453,
-          "edge_energy": 990.88,
+          "distinct_colors_12bit": 452,
+          "edge_energy": 990.99,
           "height": 900,
           "mean_luma": 170.98,
           "saturation_mean": 0.271,
@@ -442,8 +442,8 @@
         },
         "reported": {
           "bright_fraction": 0.577,
-          "distinct_colors_12bit": 461,
-          "edge_energy": 1016.11,
+          "distinct_colors_12bit": 464,
+          "edge_energy": 1016.26,
           "mean_luma": 171.12,
           "saturation_mean": 0.272,
           "std_luma": 52.06
@@ -454,7 +454,7 @@
     {
       "detail": "",
       "name": "03-windforge.png-colors",
-      "observed": 453,
+      "observed": 452,
       "passed": true
     },
     {
@@ -466,13 +466,13 @@
     {
       "detail": "",
       "name": "03-windforge.png-edge",
-      "observed": 990.88,
+      "observed": 990.99,
       "passed": true
     },
     {
       "detail": "",
       "name": "04-holdout.png-hash-bound",
-      "observed": "66944643d665e086eb00edd6d3e808a5ded55a98c12fdc16bfb8ea242350c0dc",
+      "observed": "be0ff1214b8bee6007abea1eaec807362f0a623f7abbd393663bb187e7bcd9e7",
       "passed": true
     },
     {
@@ -487,8 +487,8 @@
       "observed": {
         "recomputed": {
           "bright_fraction": 0.004,
-          "distinct_colors_12bit": 279,
-          "edge_energy": 724.25,
+          "distinct_colors_12bit": 276,
+          "edge_energy": 724.26,
           "height": 900,
           "mean_luma": 147.64,
           "saturation_mean": 0.182,
@@ -497,8 +497,8 @@
         },
         "reported": {
           "bright_fraction": 0.004,
-          "distinct_colors_12bit": 276,
-          "edge_energy": 725.7,
+          "distinct_colors_12bit": 272,
+          "edge_energy": 725.61,
           "mean_luma": 147.69,
           "saturation_mean": 0.182,
           "std_luma": 36.2
@@ -509,7 +509,7 @@
     {
       "detail": "",
       "name": "04-holdout.png-colors",
-      "observed": 279,
+      "observed": 276,
       "passed": true
     },
     {
@@ -521,13 +521,13 @@
     {
       "detail": "",
       "name": "04-holdout.png-edge",
-      "observed": 724.25,
+      "observed": 724.26,
       "passed": true
     },
     {
       "detail": "",
       "name": "05-sealed-holdout.png-hash-bound",
-      "observed": "3089f230179a24055eea28a379f4b78ce4a53fc98b6a045948364277d38f89c4",
+      "observed": "1f6f2b7ab584c8e0d2600ffa458003ccc53a1f85ca3edea1ed3de4d4b438eccc",
       "passed": true
     },
     {
@@ -542,8 +542,8 @@
       "observed": {
         "recomputed": {
           "bright_fraction": 0.415,
-          "distinct_colors_12bit": 149,
-          "edge_energy": 566.58,
+          "distinct_colors_12bit": 151,
+          "edge_energy": 566.61,
           "height": 900,
           "mean_luma": 173.01,
           "saturation_mean": 0.191,
@@ -552,7 +552,7 @@
         },
         "reported": {
           "bright_fraction": 0.414,
-          "distinct_colors_12bit": 151,
+          "distinct_colors_12bit": 149,
           "edge_energy": 575.19,
           "mean_luma": 173.12,
           "saturation_mean": 0.191,
@@ -564,7 +564,7 @@
     {
       "detail": "",
       "name": "05-sealed-holdout.png-colors",
-      "observed": 149,
+      "observed": 151,
       "passed": true
     },
     {
@@ -576,7 +576,7 @@
     {
       "detail": "",
       "name": "05-sealed-holdout.png-edge",
-      "observed": 566.58,
+      "observed": 566.61,
       "passed": true
     },
     {
@@ -589,7 +589,7 @@
   "checks_passed": 74,
   "checks_total": 74,
   "claim_scope": "TEST_ENV_ONLY_LOCAL_HARDWARE_GPU_STRUCTURAL_SELF_CHECK",
-  "evaluated_at": "2026-12-23T13:10:24Z",
+  "evaluated_at": "2026-12-23T13:55:22Z",
   "formal_qualification": false,
   "hardware_renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1080 (0x00001B80) Direct3D11 vs_5_0 ps_5_0, D3D11)",
   "host_authenticity_verified": false,

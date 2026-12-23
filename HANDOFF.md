@@ -1,4 +1,4 @@
-# HANDOFF — APGGE 0.2.4 / R6 Audit & Remediation over AMBP R5
+# HANDOFF — APGGE 0.2.5 / R6 Audit & Remediation over AMBP R5
 
 ## Fresh-session start
 
@@ -11,7 +11,7 @@
 
 ## Current truth
 
-- Product version: **APGGE 0.2.4** (R6 audit/remediation hardening; 0.2.4 finalizes cross-OS parity determinism and a CI gate that checks generated parity without cross-OS Vite bundle-byte noise).
+- Product version: **APGGE 0.2.5** (adds Benchmark B Godot 4.8 legacy-parity remake 40/40 WF cases + both art profiles, QA debug-mutator gating, named-listener/scene resource disposal and Breakwater collected-cell provenance).
 - AMBP base contract: `2026.12.23-r5-apgge-ambp`; R6 audit overlay under
   `AMBP/r6/`. AMBP R5 tables are retained as historical contract; R6 findings
   record where R5 `PASS_LOCAL` / `CLOSED_LOCAL` claims were unsupported.
@@ -52,8 +52,9 @@ does **not** conceal the remaining Owner/external gates.
 - Secret/CI: secret scan `--history`, deny-file negative fixture, CI diff drift
   check.
 - Benchmark truth: A instrumented real-keyboard journey with all mutator counts
-  zero; B explicit legacy-gap audit; C key removed/quarantined, builder requires
-  external custodian inputs, audit says `sealed=false`.
+  zero; B legacy-parity Godot scene with 40/40 WF cases + scene boot for both
+  art profiles; C key removed/quarantined, builder requires external custodian
+  inputs, audit says `sealed=false`.
 
 ## Reproduce / verify
 
@@ -85,11 +86,10 @@ node scripts\run_r6_journey.mjs
 
 See `AMBP/r6/EXTERNAL-GATES.md`: independent blind visual/semantic review;
 external oracle anchor; authentic AES FSAR/trusted-runner/Mission Gate;
-external Benchmark C custodian; CNPGP legacy Benchmark B remake; 600-1200s
-Benchmark A journey; 207 raw exact-case coverage/evidence-index rebuild; Owner
-GDD 60-PG required/N-A and provider triage; remote GitHub ruleset admin; online
-OSV/REUSE; QA/debug API gating and listener/resource disposal; Breakwater wrapper
-cell provenance.
+external Benchmark C custodian; paired old/new human art review for Benchmark B;
+600-1200s Benchmark A journey; 207 raw exact-case coverage/evidence-index
+rebuild; Owner GDD 60-PG required/N-A and provider triage; remote GitHub ruleset
+admin; online OSV/REUSE.
 
 ## Remote readback
 

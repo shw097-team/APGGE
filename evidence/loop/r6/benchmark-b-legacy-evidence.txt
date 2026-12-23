@@ -1,0 +1,1 @@
+{"status": "PASS_LOCAL", "legacy_parity_established": true, "legacy_cases_total": 40, "legacy_cases_passed": 40, "scene_checks_passed": 1, "profiles_verified": ["painted-frontier", "inked-myth"], "tool_version": "4.8.stable.official.6b1d9928d"}

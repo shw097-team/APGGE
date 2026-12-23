@@ -57,11 +57,26 @@ records the remaining source/owner/external gaps explicitly in
    coverage.
 7. **Benchmark truthfulness** — R6 Benchmark A records post-run mutator
    instrumentation counts and uses keyboard KeyR restart; it reports the real
-   coordinate-based extraction path. Benchmark B audit explicitly declares
-   `LOCAL_PROTOTYPE_NOT_LEGACY_PARITY`. Benchmark C removes the tracked
+   coordinate-based extraction path. Benchmark B is rebuilt as a Godot 4.8
+   legacy-parity game (40/40 WF cases + scene boot for both art profiles).
+   Benchmark C removes the tracked
    custodian key, moves custodian inputs outside the repo in the builder, and
    emits `sealed=false` / local-simulation-only audit.
-8. **Audit trail** — four lane reports, consolidated findings, R6 verifier and
+8. **Benchmark B legacy parity** — Godot scene now delegates to `LegacyState`
+   implementing the CNPGP Windforge contract (3 zones, scrap/aether/gear,
+   repair 1-3, gates/combat, Storm Edge/Ember Heart/Gale Step, Mire Colossus,
+   extraction, save v2). `run_legacy_headless.gd` verifies 40/40 WF cases plus
+   scene boot for `painted-frontier` and `inked-myth`; evidence
+   `evidence/loop/r6/benchmark-b-legacy.json`.
+9. **QA/debug gating & lifecycle** — production pages expose only read-only
+   debug helpers; `load/restart/teleport/debug` mutators require explicit QA
+   mode. E2E sets QA mode; benchmark journey runs production with zero mutators.
+   All four worlds use named listeners, remove them on unload, and dispose scene
+   geometries/materials/textures.
+10. **Breakwater cell provenance** — `BreakwaterState.collectedCells` plus
+    indexed `cell-collected:<index>` events are validated against the v2 save
+    wrapper's `cellActive`; same-count swaps are rejected.
+11. **Audit trail** — four lane reports, consolidated findings, R6 verifier and
    explicit external gates are checked in under `workstreams/loop-r6/` and
    `AMBP/r6/`.
 
@@ -69,10 +84,11 @@ records the remaining source/owner/external gaps explicitly in
 
 The source/owner/external gaps in `EXTERNAL-GATES.md` remain open: independent
 blind visual/semantic review, external immutable golden anchor, authentic AES
-FSAR/Mission Gate, external Benchmark C custodian, CNPGP legacy Benchmark B
-remake, 600-1200s Benchmark A content, 207 raw exact-case coverage, owner
-GDD/provider triage, remote GitHub ruleset admin, online OSV/REUSE, QA/debug
-API split and full resource disposal, and Breakwater wrapper cell provenance.
+FSAR/Mission Gate, external Benchmark C custodian, paired old/new human art
+review for Benchmark B, 600-1200s Benchmark A content, 207 raw exact-case
+coverage, owner GDD/provider triage, remote GitHub ruleset admin and online
+OSV/REUSE. Locally fixed items are tracked in `FINDINGS.tsv` with
+`FIXED_LOCAL` disposition.
 
 ## 5. Boundary
 

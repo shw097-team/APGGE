@@ -15,7 +15,7 @@ import { InputController } from "../../engine/input";
 import { createEmissiveMaterial, createMaterial, createSkyDome } from "../../engine/materials";
 import { createAssetState, loadGeneratedGlb } from "../../engine/assets";
 import { attachPgRuntime } from "../../engine/pg-kit";
-import { GameRuntime } from "../../engine/runtime";
+import { GameRuntime, disposeSceneResources } from "../../engine/runtime";
 import { Hud } from "../../ui/hud";
 import {
   BREAKWATER_TOTAL_BREAKERS,
@@ -357,7 +357,7 @@ export function createBreakwaterApp(canvas: HTMLCanvasElement, hudRoot: HTMLElem
       const p = cells[i].position;
       if (Math.hypot(player.x - p.x, player.z - p.z) < 2.35) {
         cellActive[i] = false;
-        state = applyBreakwaterAction(state, { type: "collectCell" });
+        state = applyBreakwaterAction(state, { type: "collectCell", index: i });
         syncCellVisuals();
         audio.chord([420, 630, 840], 0.24, "triangle", 0.08);
         hud.toast(`ENERGY CELL ${i + 1} ACQUIRED · CARRY ${state.cells}/3`);
@@ -417,17 +417,16 @@ export function createBreakwaterApp(canvas: HTMLCanvasElement, hudRoot: HTMLElem
         throw new Error("Invalid Breakwater save: malformed cellActive");
       }
       const loadedState = deserializeBreakwater(JSON.stringify(wrapper.state));
-      const expectedActive = 3 - (loadedState.breakers.filter(Boolean).length + loadedState.cells);
-      if (flags.filter(Boolean).length !== expectedActive) {
+      const expectedActive = loadedState.collectedCells.map((collected) => !collected);
+      if (flags.some((active, index) => active !== expectedActive[index])) {
         throw new Error("Invalid Breakwater save: cellActive/state mismatch");
       }
-      return { state: loadedState, cellActive: [...(flags as boolean[])] };
+      return { state: loadedState, cellActive: expectedActive };
     }
     const legacyState = deserializeBreakwater(raw);
-    const consumed = legacyState.breakers.filter(Boolean).length + legacyState.cells;
     return {
       state: legacyState,
-      cellActive: [0, 1, 2].map((index) => index >= consumed)
+      cellActive: legacyState.collectedCells.map((collected) => !collected)
     };
   }
 
@@ -471,13 +470,14 @@ export function createBreakwaterApp(canvas: HTMLCanvasElement, hudRoot: HTMLElem
   window.addEventListener("apgge:restart", resetRuntime);
 
   // Optional keyboard shortcuts for light/audio controls.
-  window.addEventListener("keydown", (event) => {
+  const onKeyDown = (event: KeyboardEvent): void => {
     if (event.code === "KeyM") {
       audio.setMuted(!audio.isMuted());
       hud.toast(audio.isMuted() ? "AUDIO MUTED" : "AUDIO ONLINE");
     }
     if (event.code === "KeyR" && (state.status !== "playing" || event.shiftKey)) resetRuntime();
-  });
+  };
+  window.addEventListener("keydown", onKeyDown);
 
   applyVisualState();
   publishDebug({
@@ -637,8 +637,11 @@ export function createBreakwaterApp(canvas: HTMLCanvasElement, hudRoot: HTMLElem
   );
 
   window.addEventListener("beforeunload", () => {
+    window.removeEventListener("apgge:restart", resetRuntime);
+    window.removeEventListener("keydown", onKeyDown);
     input.dispose();
     audio.dispose();
+    disposeSceneResources(scene);
     runtime.dispose();
   });
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "started_at": "2026-12-23T13:11:26.345Z",
+  "started_at": "2026-12-23T13:53:31.678Z",
   "base_url": "http://127.0.0.1:4173",
   "chrome_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
   "verdict": "PASS",
@@ -39,11 +39,11 @@
     },
     {
       "ok": true,
-      "message": "02-breakwater-initial.png screenshot is non-empty (660369 bytes)"
+      "message": "02-breakwater-initial.png screenshot is non-empty (660016 bytes)"
     },
     {
       "ok": true,
-      "message": "02-breakwater-initial.png has real visual palette variety (349)"
+      "message": "02-breakwater-initial.png has real visual palette variety (351)"
     },
     {
       "ok": true,
@@ -91,11 +91,11 @@
     },
     {
       "ok": true,
-      "message": "03-breakwater-mid.png screenshot is non-empty (356123 bytes)"
+      "message": "03-breakwater-mid.png screenshot is non-empty (356215 bytes)"
     },
     {
       "ok": true,
-      "message": "03-breakwater-mid.png has real visual palette variety (195)"
+      "message": "03-breakwater-mid.png has real visual palette variety (191)"
     },
     {
       "ok": true,
@@ -103,7 +103,7 @@
     },
     {
       "ok": true,
-      "message": "03-breakwater-mid.png has visible geometry/UI edges (9.98)"
+      "message": "03-breakwater-mid.png has visible geometry/UI edges (9.99)"
     },
     {
       "ok": true,
@@ -115,7 +115,7 @@
     },
     {
       "ok": true,
-      "message": "04-breakwater-win.png screenshot is non-empty (474359 bytes)"
+      "message": "04-breakwater-win.png screenshot is non-empty (474231 bytes)"
     },
     {
       "ok": true,
@@ -143,11 +143,11 @@
     },
     {
       "ok": true,
-      "message": "05-windforge-initial.png screenshot is non-empty (517416 bytes)"
+      "message": "05-windforge-initial.png screenshot is non-empty (517334 bytes)"
     },
     {
       "ok": true,
-      "message": "05-windforge-initial.png has real visual palette variety (421)"
+      "message": "05-windforge-initial.png has real visual palette variety (420)"
     },
     {
       "ok": true,
@@ -155,7 +155,7 @@
     },
     {
       "ok": true,
-      "message": "05-windforge-initial.png has visible geometry/UI edges (12.73)"
+      "message": "05-windforge-initial.png has visible geometry/UI edges (12.74)"
     },
     {
       "ok": true,
@@ -167,11 +167,11 @@
     },
     {
       "ok": true,
-      "message": "06-windforge-mid.png screenshot is non-empty (511219 bytes)"
+      "message": "06-windforge-mid.png screenshot is non-empty (511039 bytes)"
     },
     {
       "ok": true,
-      "message": "06-windforge-mid.png has real visual palette variety (371)"
+      "message": "06-windforge-mid.png has real visual palette variety (382)"
     },
     {
       "ok": true,
@@ -179,7 +179,7 @@
     },
     {
       "ok": true,
-      "message": "06-windforge-mid.png has visible geometry/UI edges (12.31)"
+      "message": "06-windforge-mid.png has visible geometry/UI edges (12.3)"
     },
     {
       "ok": true,
@@ -187,11 +187,11 @@
     },
     {
       "ok": true,
-      "message": "07-windforge-win.png screenshot is non-empty (557910 bytes)"
+      "message": "07-windforge-win.png screenshot is non-empty (557926 bytes)"
     },
     {
       "ok": true,
-      "message": "07-windforge-win.png has real visual palette variety (75)"
+      "message": "07-windforge-win.png has real visual palette variety (76)"
     },
     {
       "ok": true,
@@ -199,7 +199,7 @@
     },
     {
       "ok": true,
-      "message": "07-windforge-win.png has visible geometry/UI edges (5.97)"
+      "message": "07-windforge-win.png has visible geometry/UI edges (5.98)"
     },
     {
       "ok": true,
@@ -215,11 +215,11 @@
     },
     {
       "ok": true,
-      "message": "08-holdout-initial.png screenshot is non-empty (254079 bytes)"
+      "message": "08-holdout-initial.png screenshot is non-empty (254101 bytes)"
     },
     {
       "ok": true,
-      "message": "08-holdout-initial.png has real visual palette variety (231)"
+      "message": "08-holdout-initial.png has real visual palette variety (236)"
     },
     {
       "ok": true,
@@ -227,7 +227,7 @@
     },
     {
       "ok": true,
-      "message": "08-holdout-initial.png has visible geometry/UI edges (9.55)"
+      "message": "08-holdout-initial.png has visible geometry/UI edges (9.53)"
     },
     {
       "ok": true,
@@ -247,7 +247,7 @@
     },
     {
       "ok": true,
-      "message": "09-holdout-win.png screenshot is non-empty (503863 bytes)"
+      "message": "09-holdout-win.png screenshot is non-empty (502998 bytes)"
     },
     {
       "ok": true,
@@ -296,9 +296,9 @@
     {
       "name": "02-breakwater-initial.png",
       "file": "evidence/implementation/screenshots/02-breakwater-initial.png",
-      "bytes": 660369,
+      "bytes": 660016,
       "visual": {
-        "distinct_colors_12bit": 349,
+        "distinct_colors_12bit": 351,
         "mean_luma": 114.3,
         "std_luma": 62.6,
         "edge_energy": 14.62,
@@ -308,19 +308,19 @@
     {
       "name": "03-breakwater-mid.png",
       "file": "evidence/implementation/screenshots/03-breakwater-mid.png",
-      "bytes": 356123,
+      "bytes": 356215,
       "visual": {
-        "distinct_colors_12bit": 195,
+        "distinct_colors_12bit": 191,
         "mean_luma": 138,
         "std_luma": 83.7,
-        "edge_energy": 9.98,
+        "edge_energy": 9.99,
         "bright_fraction": 0.383
       }
     },
     {
       "name": "04-breakwater-win.png",
       "file": "evidence/implementation/screenshots/04-breakwater-win.png",
-      "bytes": 474359,
+      "bytes": 474231,
       "visual": {
         "distinct_colors_12bit": 59,
         "mean_luma": 34.2,
@@ -332,55 +332,55 @@
     {
       "name": "05-windforge-initial.png",
       "file": "evidence/implementation/screenshots/05-windforge-initial.png",
-      "bytes": 517416,
+      "bytes": 517334,
       "visual": {
-        "distinct_colors_12bit": 421,
+        "distinct_colors_12bit": 420,
         "mean_luma": 171.4,
         "std_luma": 52.2,
-        "edge_energy": 12.73,
+        "edge_energy": 12.74,
         "bright_fraction": 0.676
       }
     },
     {
       "name": "06-windforge-mid.png",
       "file": "evidence/implementation/screenshots/06-windforge-mid.png",
-      "bytes": 511219,
+      "bytes": 511039,
       "visual": {
-        "distinct_colors_12bit": 371,
+        "distinct_colors_12bit": 382,
         "mean_luma": 162.2,
         "std_luma": 60.5,
-        "edge_energy": 12.31,
-        "bright_fraction": 0.649
+        "edge_energy": 12.3,
+        "bright_fraction": 0.65
       }
     },
     {
       "name": "07-windforge-win.png",
       "file": "evidence/implementation/screenshots/07-windforge-win.png",
-      "bytes": 557910,
+      "bytes": 557926,
       "visual": {
-        "distinct_colors_12bit": 75,
-        "mean_luma": 51.3,
+        "distinct_colors_12bit": 76,
+        "mean_luma": 51.4,
         "std_luma": 22.2,
-        "edge_energy": 5.97,
+        "edge_energy": 5.98,
         "bright_fraction": 0.003
       }
     },
     {
       "name": "08-holdout-initial.png",
       "file": "evidence/implementation/screenshots/08-holdout-initial.png",
-      "bytes": 254079,
+      "bytes": 254101,
       "visual": {
-        "distinct_colors_12bit": 231,
+        "distinct_colors_12bit": 236,
         "mean_luma": 147.6,
         "std_luma": 36.3,
-        "edge_energy": 9.55,
+        "edge_energy": 9.53,
         "bright_fraction": 0.006
       }
     },
     {
       "name": "09-holdout-win.png",
       "file": "evidence/implementation/screenshots/09-holdout-win.png",
-      "bytes": 503863,
+      "bytes": 502998,
       "visual": {
         "distinct_colors_12bit": 73,
         "mean_luma": 42.9,
@@ -397,6 +397,11 @@
         "stability": 100,
         "timeRemaining": 299,
         "cells": 0,
+        "collectedCells": [
+          true,
+          true,
+          true
+        ],
         "breakers": [
           true,
           true,
@@ -407,21 +412,21 @@
         "steps": 8,
         "seed": 20261223,
         "events": [
-          "cell-collected",
+          "cell-collected:0",
           "breaker-repaired:0",
-          "cell-collected",
+          "cell-collected:1",
           "breaker-repaired:1",
           "ticked:1",
-          "cell-collected",
+          "cell-collected:2",
           "breaker-repaired:2",
           "gate-opened",
           "extraction-reached"
         ]
       },
       "metrics": {
-        "fps": 2.7,
-        "frames": 58,
-        "elapsed": 5.93,
+        "fps": 2.6,
+        "frames": 60,
+        "elapsed": 6.53,
         "triangles": 15430,
         "calls": 12,
         "points": 1200,
@@ -435,15 +440,15 @@
         "status": "won",
         "seed": 40271,
         "player": {
-          "x": -1.979559,
-          "z": 12.010563
+          "x": -1.980794,
+          "z": 12.018052
         },
         "energy": 6,
         "coreIntegrity": 100,
         "wave": 3,
         "wavesCleared": 3,
         "maxWaves": 3,
-        "elapsed": 5.7885,
+        "elapsed": 5.8268,
         "spawnCooldown": 0,
         "ore": [
           {
@@ -522,22 +527,22 @@
         "enemies": [
           {
             "id": "enemy-1-1",
-            "x": 12.219023,
-            "z": -2.01532,
+            "x": 12.216226,
+            "z": -2.014859,
             "hp": 0,
             "active": false
           },
           {
             "id": "enemy-2-2",
-            "x": -9.281197,
-            "z": -8.727328,
+            "x": -9.284257,
+            "z": -8.730205,
             "hp": 0,
             "active": false
           },
           {
             "id": "enemy-3-3",
-            "x": -1.979559,
-            "z": 12.010563,
+            "x": -1.980794,
+            "z": 12.018052,
             "hp": 0,
             "active": false
           }
@@ -575,9 +580,9 @@
         ]
       },
       "metrics": {
-        "fps": 2.1,
-        "frames": 74,
-        "elapsed": 7.75,
+        "fps": 2.4,
+        "frames": 78,
+        "elapsed": 8.02,
         "triangles": 18070,
         "calls": 152,
         "points": 988,
@@ -675,9 +680,9 @@
         ]
       },
       "metrics": {
-        "fps": 2.3,
-        "frames": 32,
-        "elapsed": 3.4,
+        "fps": 3.7,
+        "frames": 33,
+        "elapsed": 3.15,
         "triangles": 25048,
         "calls": 141,
         "points": 933,
@@ -687,5 +692,5 @@
       }
     }
   },
-  "finished_at": "2026-12-23T13:12:27.651Z"
+  "finished_at": "2026-12-23T13:54:30.487Z"
 }

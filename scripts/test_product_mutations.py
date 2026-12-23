@@ -73,11 +73,11 @@ def mutations() -> list[tuple[str, str, str, str, str, str]]:
         ),
         (
             "P04",
-            "remove Breakwater gate consistency check",
+            "remove Breakwater collected-cell event provenance check",
             "src/games/breakwater/state.ts",
-            "    !gateConsistent ||\n",
+            "    !eventProvenanceConsistent ||\n",
             "    false ||\n",
-            "rejects semantically invalid save payloads fail-closed",
+            "tracks exact collected-cell provenance",
         ),
         (
             "P05",

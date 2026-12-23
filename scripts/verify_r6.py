@@ -171,11 +171,14 @@ def verify(run_dir: Path) -> Audit:
     journey = (root / "scripts/run_r6_journey.mjs").read_text(encoding="utf-8", errors="ignore") if (root / "scripts/run_r6_journey.mjs").is_file() else ""
     a.check("r6.benchmark_a.script_no_shortcut", "debug.teleport" not in journey and "page.click" not in journey and "__APGGE__.restart()" not in journey, "shortcut call found in R6 runner")
     # Benchmark B/C honest audits.
-    bb = load(a, r6 / "benchmark-b-audit.json", "r6.benchmark_b_audit")
+    bb = load(a, r6 / "benchmark-b-legacy.json", "r6.benchmark_b_legacy")
     if isinstance(bb, dict):
-        a.check("r6.benchmark_b.honest", bb.get("status") == "LOCAL_PROTOTYPE_NOT_LEGACY_PARITY" and bb.get("legacy_parity_established") is False and len(bb.get("missing_legacy_obligations") or []) >= 6, str(bb.get("status")))
+        a.check("r6.benchmark_b.legacy_parity", bb.get("status") == "PASS_LOCAL" and bb.get("all_passed") is True and bb.get("legacy_parity_established") is True and bb.get("legacy_cases_total") == 40 and bb.get("legacy_cases_passed") == 40 and bb.get("scene_checks_passed") == 1, f"{bb.get('status')} cases={bb.get('legacy_cases_passed')}/{bb.get('legacy_cases_total')}")
+        a.check("r6.benchmark_b.profiles", bb.get("profiles_verified") == ["painted-frontier", "inked-myth"] and "4.8" in str(bb.get("tool_version", "")), f"{bb.get('profiles_verified')} {bb.get('tool_version')}")
+        run_ok = all((p.get("run_ok") is True and p.get("exit_code") == 0 and p.get("scene_boot_ok") is True) for p in bb.get("profile_runs") or [])
+        a.check("r6.benchmark_b.raw_runs", run_ok and len(bb.get("profile_runs") or []) == 2, "profile run failed")
     bcreadme = (root / "benches/windforge-godot/README.md").read_text(encoding="utf-8", errors="ignore") if (root / "benches/windforge-godot/README.md").is_file() else ""
-    a.check("r6.benchmark_b.readme_no_false_claim", "Legacy gameplay preserved" not in bcreadme and "NOT legacy parity" in bcreadme, "Benchmark B README still claims legacy parity")
+    a.check("r6.benchmark_b.readme_legacy", "Legacy-Parity Remake" in bcreadme and "40" in bcreadme and "painted-frontier" in bcreadme and "inked-myth" in bcreadme, "Benchmark B README missing legacy contract disclosure")
     bc = load(a, r6 / "benchmark-c-audit.json", "r6.benchmark_c_audit")
     if isinstance(bc, dict):
         a.check("r6.benchmark_c.honest", bc.get("status") == "LOCAL_SIMULATION_ONLY_NOT_SEALED_ACCEPTANCE" and bc.get("sealed") is False and bc.get("sealed_claim_supported") is False and bc.get("external_custody_required") is True, str(bc.get("status")))

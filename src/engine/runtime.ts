@@ -114,3 +114,29 @@ export function updateCameraAspect(
   camera.aspect = width / height;
   camera.updateProjectionMatrix();
 }
+
+/**
+ * Dispose all geometries, materials and material textures under a scene graph.
+ * Used on page unload/remount so repeated harness runs do not leak GPU objects.
+ */
+export function disposeSceneResources(root: THREE.Object3D): void {
+  root.traverse((obj) => {
+    const renderable = obj as THREE.Object3D & {
+      geometry?: THREE.BufferGeometry;
+      material?: THREE.Material | THREE.Material[];
+    };
+    renderable.geometry?.dispose();
+    const material = renderable.material;
+    const materials = Array.isArray(material) ? material : material ? [material] : [];
+    for (const mat of materials) {
+      const record = mat as unknown as Record<string, unknown>;
+      for (const key of Object.keys(record)) {
+        const value = record[key];
+        if (value && typeof value === "object" && (value as { isTexture?: boolean }).isTexture) {
+          (value as THREE.Texture).dispose();
+        }
+      }
+      mat.dispose();
+    }
+  });
+}

@@ -38,6 +38,7 @@ def main() -> int:
         ("R6M05", "claim Benchmark C sealed=true", "evidence/loop/r6/benchmark-c-audit.json", lambda r: jmut(r, "evidence/loop/r6/benchmark-c-audit.json", lambda d: d.__setitem__("sealed", True)), "r6.benchmark_c.honest"),
         ("R6M06", "reduce product mutations to 7", "evidence/loop/r6/product-mutations.json", lambda r: jmut(r, "evidence/loop/r6/product-mutations.json", lambda d: d.__setitem__("total_mutations", 7)), "r6.mutations.product"),
         ("R6M07", "forge screenshot hash in GPU profile", "evidence/loop/r6/gpu-profile.json", lambda r: jmut(r, "evidence/loop/r6/gpu-profile.json", lambda d: d["screenshots"][0].__setitem__("sha256", "0" * 64)), "r6.gpu.shots_hash"),
+        ("R6M08", "reduce Benchmark B legacy cases to 39", "evidence/loop/r6/benchmark-b-legacy.json", lambda r: jmut(r, "evidence/loop/r6/benchmark-b-legacy.json", lambda d: d.__setitem__("legacy_cases_passed", 39)), "r6.benchmark_b.legacy_parity"),
     ]
     records = []
     with tempfile.TemporaryDirectory(prefix="apgge-r6-positive-") as td:

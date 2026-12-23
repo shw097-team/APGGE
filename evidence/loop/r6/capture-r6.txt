@@ -5,12 +5,12 @@
     "breakwater": {
       "frame": {
         "frames": 180,
-        "frame_ms_mean": 16.596,
+        "frame_ms_mean": 16.574,
         "frame_ms_p50": 16.7,
-        "frame_ms_p95": 16.8,
+        "frame_ms_p95": 16.7,
         "frame_ms_p99": 16.8,
         "fps_p50": 59.88,
-        "fps_from_mean": 60.26
+        "fps_from_mean": 60.34
       },
       "metrics": {
         "triangles": 74166,
@@ -47,12 +47,12 @@
     "windforge": {
       "frame": {
         "frames": 180,
-        "frame_ms_mean": 35.684,
+        "frame_ms_mean": 34.912,
         "frame_ms_p50": 16.7,
         "frame_ms_p95": 16.8,
-        "frame_ms_p99": 16.8,
+        "frame_ms_p99": 16.9,
         "fps_p50": 59.88,
-        "fps_from_mean": 28.02
+        "fps_from_mean": 28.64
       },
       "metrics": {
         "triangles": 37058,
@@ -89,12 +89,12 @@
     "holdout": {
       "frame": {
         "frames": 180,
-        "frame_ms_mean": 16.619,
+        "frame_ms_mean": 16.602,
         "frame_ms_p50": 16.7,
-        "frame_ms_p95": 16.8,
+        "frame_ms_p95": 16.7,
         "frame_ms_p99": 16.8,
         "fps_p50": 59.88,
-        "fps_from_mean": 60.17
+        "fps_from_mean": 60.23
       },
       "metrics": {
         "triangles": 52792,
@@ -131,12 +131,12 @@
     "sealed-holdout": {
       "frame": {
         "frames": 180,
-        "frame_ms_mean": 16.619,
+        "frame_ms_mean": 16.624,
         "frame_ms_p50": 16.7,
         "frame_ms_p95": 16.7,
         "frame_ms_p99": 16.8,
         "fps_p50": 59.88,
-        "fps_from_mean": 60.17
+        "fps_from_mean": 60.15
       },
       "metrics": {
         "triangles": 40828,

@@ -11,14 +11,20 @@ as PASS.
 | EXT-02 | Reference/Target/Golden separation with external immutable anchor | OPEN_EXTERNAL | Owner reference rights + external anchor |
 | EXT-03 | Authentic AES full-scope FSAR, trusted runner registration, same-digest Mission Gate (HG15, WP22, REQ-024) | OPEN_EXTERNAL | AES external trust authority / host signature |
 | EXT-04 | External independent Benchmark C custodian and unseen package | OPEN_EXTERNAL | Independent custodian outside candidate repo |
-| EXT-05 | Benchmark B CNPGP Windforge legacy baseline, save compatibility and paired art review | OPEN_OWNER | Owner scope/rights decision + legacy baseline suite |
+| EXT-05 | Benchmark B CNPGP Windforge old/new paired art review (gameplay/save legacy parity now implemented locally: 40/40 WF cases + scene boot for both profiles) | OPEN_OWNER | Owner / visual reviewer paired art acceptance |
 | EXT-06 | Benchmark A 600-1200 second complete journey incl. lose/retry/save/replay | OPEN_LOCAL_SCOPE | Owner-approved scenario scope; local game content expansion |
 | EXT-07 | 207 exact-case raw evidence and full evidence-index closure | OPEN_LOCAL_EVIDENCE | Rebuild raw evidence/index; do not fabricate |
 | EXT-08 | Remote GitHub ruleset/branch protection/required-check administration | OPEN_EXTERNAL_ADMIN | Repository admin |
 | EXT-09 | Online OSV vulnerability lookup / real REUSE-equivalent receipt | OPEN_EXTERNAL_NETWORK | Network or approved offline DB + REUSE tool |
 | EXT-10 | Owner GDD required/N/A triage for PG capability scope and External-First provider budget | OPEN_OWNER | Owner CR / GDD decision |
-| EXT-11 | Production QA/debug API split and full listener/resource disposal | OPEN_LOCAL_HARDENING | Local follow-up implementation |
 | EXT-12 | Legal opinion / store submission | OPTIONAL_NONBLOCKING_NOT_CLAIMED | Owner / legal / store |
+
+Locally closed in R6: Benchmark B gameplay/save legacy parity (3 zones, 3
+resources, 3 repairs, 3 upgrades, gates, combat, Mire Colossus, extraction,
+save v2, deterministic replay; 40/40 WF cases for both art profiles); QA debug
+mutator gating (`?qa=1` / localStorage), listener cleanup and scene resource
+disposal; Breakwater collected-cell provenance. These remain local structural
+receipts, not formal acceptance.
 
 R6 local receipts demonstrate local engineering remediation only:
 `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; `formal_qualification=false`,

@@ -148,6 +148,13 @@ async function run() {
       deviceScaleFactor: 1
     });
     const page = await context.newPage();
+    await page.addInitScript(() => {
+      try {
+        window.localStorage.setItem("apgge_qa_mode", "1");
+      } catch {
+        // localStorage may be unavailable on opaque origins
+      }
+    });
     page.setDefaultTimeout(20000);
     page.on("pageerror", (error) => report.page_errors.push(String(error)));
     page.on("console", (message) => {

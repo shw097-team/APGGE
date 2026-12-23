@@ -1,8 +1,8 @@
-# APGGE Engineering Rules — v0.2.4 / AMBP R5 + R6 Audit Overlay
+# APGGE Engineering Rules — v0.2.5 / AMBP R5 + R6 Audit Overlay
 
 ## Current truth
 
-- **Product:** APGGE **0.2.4** — local audit/remediation hardening over R5 with cross-OS deterministic parity and CI hygiene.
+- **Product:** APGGE **0.2.5** — local audit/remediation hardening over R5 with Benchmark B legacy parity, QA debug gating, lifecycle disposal, Breakwater provenance and cross-OS deterministic parity.
 - **AMBP base contract:** `2026.12.23-r5-apgge-ambp`; R6 findings and external
   gates live in `AMBP/r6/`. R6 does not erase R5 history.
 - **Canonical repo/branch:** `https://github.com/shw097-team/APGGE`, `main`.
@@ -15,9 +15,10 @@
   `STRUCTURAL_PASS_ONLY`; `formal_qualification=false`,
   `host_authenticity_verified=false`, `can_accept_mission=false`.
 - **R6 correction:** R5's full-scope/formal acceptance claim is not supported.
-  Benchmark B is `LOCAL_PROTOTYPE_NOT_LEGACY_PARITY`; Benchmark C is
-  `LOCAL_SIMULATION_ONLY_NOT_SEALED_ACCEPTANCE`; external visual/AES Mission
-  gates remain open. Never hide these as PASS.
+  R6 Benchmark B now implements local CNPGP legacy gameplay/save parity
+  (40/40 WF cases, both art profiles); paired old/new human art acceptance is
+  external. Benchmark C is `LOCAL_SIMULATION_ONLY_NOT_SEALED_ACCEPTANCE`;
+  external visual/AES Mission gates remain open. Never hide these as PASS.
 
 ## Authority stack
 
@@ -54,17 +55,18 @@ their disjoint files under `workstreams/loop-r6/`.
 - Benchmark C custodian key and plaintext spec MUST stay outside the candidate
   repository. The R5 key was removed/quarantined; `v0.2.0` source ZIP remains
   immutable historical evidence of the leak.
-- Production pages currently still expose QA mutators; this is an open
-  hardening item until QA gating/API split is implemented.
+- Production pages expose read-only debug helpers only; QA mutators require
+  explicit QA mode (`?qa=1` or localStorage `apgge_qa_mode=1`). E2E uses QA
+  mode; production benchmark journey has zero mutator calls.
 
 ## Open external / owner gates
 
 `AMBP/r6/EXTERNAL-GATES.md` is authoritative. At minimum these are NOT PASS:
 independent blind visual/semantic evaluation; external oracle anchor; authentic
 AES FSAR/trusted-runner/Mission Gate; external Benchmark C custody; CNPGP
-legacy Benchmark B remake; 600-1200s Benchmark A journey; 207 raw exact-case
-coverage; Owner GDD/provider triage; remote GitHub ruleset; online OSV/REUSE;
-QA/debug API split and listener/resource disposal.
+paired old/new human art review for Benchmark B; 600-1200s Benchmark A journey;
+207 raw exact-case coverage; Owner GDD/provider triage; remote GitHub ruleset;
+online OSV/REUSE.
 
 ## Verification gates
 

@@ -11,7 +11,7 @@ import { InputController } from "../../engine/input";
 import { createEmissiveMaterial, createMaterial, createSkyDome } from "../../engine/materials";
 import { createAssetState, loadGeneratedGlb } from "../../engine/assets";
 import { attachPgRuntime } from "../../engine/pg-kit";
-import { GameRuntime } from "../../engine/runtime";
+import { GameRuntime, disposeSceneResources } from "../../engine/runtime";
 import { Hud } from "../../ui/hud";
 import {
   WINDFORGE_ARENA_HALF,
@@ -300,7 +300,7 @@ export function createWindforgeApp(canvas: HTMLCanvasElement, hudRoot: HTMLEleme
     hud.toast(audio.isMuted() ? "AUDIO MUTED" : "AUDIO ONLINE");
   });
   window.addEventListener("apgge:restart", resetRuntime);
-  window.addEventListener("keydown", (event) => {
+  const onKeyDown = (event: KeyboardEvent): void => {
     if (event.repeat) return;
     if (event.code === "KeyE") {
       audio.unlock();
@@ -312,7 +312,8 @@ export function createWindforgeApp(canvas: HTMLCanvasElement, hudRoot: HTMLEleme
       audio.setMuted(!audio.isMuted());
       hud.toast(audio.isMuted() ? "AUDIO MUTED" : "AUDIO ONLINE");
     }
-  });
+  };
+  window.addEventListener("keydown", onKeyDown);
 
   publishDebug({
     id: "windforge",
@@ -481,8 +482,11 @@ export function createWindforgeApp(canvas: HTMLCanvasElement, hudRoot: HTMLEleme
   );
 
   window.addEventListener("beforeunload", () => {
+    window.removeEventListener("apgge:restart", resetRuntime);
+    window.removeEventListener("keydown", onKeyDown);
     input.dispose();
     audio.dispose();
+    disposeSceneResources(scene);
     runtime.dispose();
   });
 }

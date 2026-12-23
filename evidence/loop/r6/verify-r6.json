@@ -3,8 +3,8 @@
   "kind": "APGGE_R6_VERIFIER_RESULT",
   "loop_revision": "APGGE-LOOP-R6-FULLSTACK-AUDIT-REMEDIATION",
   "verdict": "STRUCTURAL_PASS_ONLY",
-  "checks_total": 84,
-  "checks_passed": 84,
+  "checks_total": 86,
+  "checks_passed": 86,
   "errors": [],
   "checks": [
     {
@@ -210,7 +210,7 @@
     {
       "name": "r6.gpu.breakwater.frametime",
       "ok": true,
-      "detail": "{'frames': 180, 'frame_ms_mean': 16.596, 'frame_ms_p50': 16.7, 'frame_ms_p95': 16.8, 'frame_ms_p99': 16.8, 'fps_p50': 59.88, 'fps_from_mean': 60.26}"
+      "detail": "{'frames': 180, 'frame_ms_mean': 16.574, 'frame_ms_p50': 16.7, 'frame_ms_p95': 16.7, 'frame_ms_p99': 16.8, 'fps_p50': 59.88, 'fps_from_mean': 60.34}"
     },
     {
       "name": "r6.gpu.windforge.pg60",
@@ -220,7 +220,7 @@
     {
       "name": "r6.gpu.windforge.frametime",
       "ok": true,
-      "detail": "{'frames': 180, 'frame_ms_mean': 35.684, 'frame_ms_p50': 16.7, 'frame_ms_p95': 16.8, 'frame_ms_p99': 16.8, 'fps_p50': 59.88, 'fps_from_mean': 28.02}"
+      "detail": "{'frames': 180, 'frame_ms_mean': 34.912, 'frame_ms_p50': 16.7, 'frame_ms_p95': 16.8, 'frame_ms_p99': 16.9, 'fps_p50': 59.88, 'fps_from_mean': 28.64}"
     },
     {
       "name": "r6.gpu.holdout.pg60",
@@ -230,7 +230,7 @@
     {
       "name": "r6.gpu.holdout.frametime",
       "ok": true,
-      "detail": "{'frames': 180, 'frame_ms_mean': 16.619, 'frame_ms_p50': 16.7, 'frame_ms_p95': 16.8, 'frame_ms_p99': 16.8, 'fps_p50': 59.88, 'fps_from_mean': 60.17}"
+      "detail": "{'frames': 180, 'frame_ms_mean': 16.602, 'frame_ms_p50': 16.7, 'frame_ms_p95': 16.7, 'frame_ms_p99': 16.8, 'fps_p50': 59.88, 'fps_from_mean': 60.23}"
     },
     {
       "name": "r6.gpu.sealed-holdout.pg60",
@@ -240,7 +240,7 @@
     {
       "name": "r6.gpu.sealed-holdout.frametime",
       "ok": true,
-      "detail": "{'frames': 180, 'frame_ms_mean': 16.619, 'frame_ms_p50': 16.7, 'frame_ms_p95': 16.7, 'frame_ms_p99': 16.8, 'fps_p50': 59.88, 'fps_from_mean': 60.17}"
+      "detail": "{'frames': 180, 'frame_ms_mean': 16.624, 'frame_ms_p50': 16.7, 'frame_ms_p95': 16.7, 'frame_ms_p99': 16.8, 'fps_p50': 59.88, 'fps_from_mean': 60.15}"
     },
     {
       "name": "r6.gpu.shots_hash",
@@ -310,7 +310,7 @@
     {
       "name": "r6.benchmark_a.trace",
       "ok": true,
-      "detail": "keys=307 wp=15"
+      "detail": "keys=310 wp=15"
     },
     {
       "name": "r6.benchmark_a.script_no_shortcut",
@@ -318,19 +318,29 @@
       "detail": "shortcut call found in R6 runner"
     },
     {
-      "name": "r6.benchmark_b_audit.exists",
+      "name": "r6.benchmark_b_legacy.exists",
       "ok": true,
-      "detail": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r6\\benchmark-b-audit.json"
+      "detail": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r6\\benchmark-b-legacy.json"
     },
     {
-      "name": "r6.benchmark_b.honest",
+      "name": "r6.benchmark_b.legacy_parity",
       "ok": true,
-      "detail": "LOCAL_PROTOTYPE_NOT_LEGACY_PARITY"
+      "detail": "PASS_LOCAL cases=40/40"
     },
     {
-      "name": "r6.benchmark_b.readme_no_false_claim",
+      "name": "r6.benchmark_b.profiles",
       "ok": true,
-      "detail": "Benchmark B README still claims legacy parity"
+      "detail": "['painted-frontier', 'inked-myth'] 4.8.stable.official.6b1d9928d"
+    },
+    {
+      "name": "r6.benchmark_b.raw_runs",
+      "ok": true,
+      "detail": "profile run failed"
+    },
+    {
+      "name": "r6.benchmark_b.readme_legacy",
+      "ok": true,
+      "detail": "Benchmark B README missing legacy contract disclosure"
     },
     {
       "name": "r6.benchmark_c_audit.exists",
@@ -370,7 +380,7 @@
     {
       "name": "r6.secret.history",
       "ok": true,
-      "detail": "{'deny_file_requested': True, 'deny_file_used': True, 'scanned': 640, 'skipped_too_large': 0, 'skipped_unreadable': 0, 'token_rules': ['aws_access_key', 'github_classic_pat', 'github_fine_grained_pat', 'google_api_key_like', 'jwt_like', 'openai_key_like', 'private_key_block', 'slack_token_like'], 'suffixes': ['.cfg', '.cjs', '.css', '.gitattributes', '.gitignore', '.html', '.js', '.json', '.md', '.mjs', '.ps1', '.py', '.toml', '.ts', '.tsv', '.tsx', '.txt', '.yaml', '.yml'], 'history_scan_performed': True, 'history_commits_scanned': 27}"
+      "detail": "{'deny_file_requested': True, 'deny_file_used': True, 'scanned': 644, 'skipped_too_large': 0, 'skipped_unreadable': 0, 'token_rules': ['aws_access_key', 'github_classic_pat', 'github_fine_grained_pat', 'google_api_key_like', 'jwt_like', 'openai_key_like', 'private_key_block', 'slack_token_like'], 'suffixes': ['.cfg', '.cjs', '.css', '.gitattributes', '.gitignore', '.html', '.js', '.json', '.md', '.mjs', '.ps1', '.py', '.toml', '.ts', '.tsv', '.tsx', '.txt', '.yaml', '.yml'], 'history_scan_performed': True, 'history_commits_scanned': 28}"
     },
     {
       "name": "r6.product_mutations.exists",
@@ -390,7 +400,7 @@
     {
       "name": "r6.mutations.verifier",
       "ok": true,
-      "detail": "7/7"
+      "detail": "8/8"
     },
     {
       "name": "r6.log.unit-r6.txt",

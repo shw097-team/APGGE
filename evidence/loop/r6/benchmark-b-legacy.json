@@ -1,0 +1,1350 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "detail": {
+        "phase": "TITLE"
+      },
+      "id": "WF-CASE-01",
+      "passed": true
+    },
+    {
+      "detail": {
+        "events": [
+          "run_started"
+        ],
+        "phase": "TUTORIAL"
+      },
+      "id": "WF-CASE-02",
+      "passed": true
+    },
+    {
+      "detail": {
+        "phase": "EXPLORE",
+        "stage": 0
+      },
+      "id": "WF-CASE-03",
+      "passed": true
+    },
+    {
+      "detail": {
+        "kinds": [
+          "scrap",
+          "aether"
+        ],
+        "nodes": 4
+      },
+      "id": "WF-CASE-04",
+      "passed": true
+    },
+    {
+      "detail": {
+        "collected": true,
+        "scrap_after": 1,
+        "scrap_before": 0
+      },
+      "id": "WF-CASE-05",
+      "passed": true
+    },
+    {
+      "detail": {
+        "aether_after": 1,
+        "aether_before": 0
+      },
+      "id": "WF-CASE-06",
+      "passed": true
+    },
+    {
+      "detail": {
+        "aether": 1,
+        "repeat_interact": false
+      },
+      "id": "WF-CASE-07",
+      "passed": true
+    },
+    {
+      "detail": {
+        "interact": false,
+        "repair_level": 0
+      },
+      "id": "WF-CASE-08",
+      "passed": true
+    },
+    {
+      "detail": {
+        "ok": true,
+        "repair_level": 1,
+        "resources": {
+          "aether": 0,
+          "gear": 0,
+          "scrap": 0
+        }
+      },
+      "id": "WF-CASE-09",
+      "passed": true
+    },
+    {
+      "detail": {
+        "interact": false,
+        "phase": "EXPLORE"
+      },
+      "id": "WF-CASE-10",
+      "passed": true
+    },
+    {
+      "detail": {
+        "interact": true,
+        "phase": "COMBAT"
+      },
+      "id": "WF-CASE-11",
+      "passed": true
+    },
+    {
+      "detail": {
+        "enemies": 2,
+        "kinds": [
+          "cinder_hound",
+          "slag_sentry"
+        ]
+      },
+      "id": "WF-CASE-12",
+      "passed": true
+    },
+    {
+      "detail": {
+        "attack_serial": 1,
+        "enemies_left": 2,
+        "hp_before": 44.0,
+        "kills": 0
+      },
+      "id": "WF-CASE-13",
+      "passed": true
+    },
+    {
+      "detail": {
+        "enemies": 0,
+        "phase": "UPGRADE"
+      },
+      "id": "WF-CASE-14",
+      "passed": true
+    },
+    {
+      "detail": {
+        "invalid_high": false,
+        "invalid_negative": false
+      },
+      "id": "WF-CASE-15",
+      "passed": true
+    },
+    {
+      "detail": {
+        "damage": 1006.0,
+        "ok": true,
+        "range": 3.05
+      },
+      "id": "WF-CASE-16",
+      "passed": true
+    },
+    {
+      "detail": {
+        "phase": "EXPLORE",
+        "stage": 1
+      },
+      "id": "WF-CASE-17",
+      "passed": true
+    },
+    {
+      "detail": {
+        "cost": {
+          "aether": 0,
+          "gear": 2,
+          "scrap": 3
+        },
+        "resources": {
+          "aether": 1,
+          "gear": 2,
+          "scrap": 3
+        }
+      },
+      "id": "WF-CASE-18",
+      "passed": true
+    },
+    {
+      "detail": {
+        "enemies": 3,
+        "phase": "COMBAT"
+      },
+      "id": "WF-CASE-19",
+      "passed": true
+    },
+    {
+      "detail": {
+        "hp": 0.0,
+        "phase": "DEAD",
+        "ticks": 33
+      },
+      "id": "WF-CASE-20",
+      "passed": true
+    },
+    {
+      "detail": {
+        "can_save": false,
+        "phase": "DEAD"
+      },
+      "id": "WF-CASE-21",
+      "passed": true
+    },
+    {
+      "detail": {
+        "dead_ok": true,
+        "enemies": [
+          "cinder_hound",
+          "slag_sentry"
+        ],
+        "hp": 100.0,
+        "phase": "COMBAT",
+        "retry": true
+      },
+      "id": "WF-CASE-22",
+      "passed": true
+    },
+    {
+      "detail": {
+        "phase": "EXPLORE",
+        "retry_on_explore": false
+      },
+      "id": "WF-CASE-23",
+      "passed": true
+    },
+    {
+      "detail": {
+        "cost": {
+          "aether": 2,
+          "gear": 2,
+          "scrap": 2
+        },
+        "resources": {
+          "aether": 2,
+          "gear": 2,
+          "scrap": 2
+        }
+      },
+      "id": "WF-CASE-24",
+      "passed": true
+    },
+    {
+      "detail": {
+        "boss_spawned": true,
+        "gate_ok": true,
+        "phase": "COMBAT",
+        "repair_level": 3,
+        "repair_ok": true
+      },
+      "id": "WF-CASE-25",
+      "passed": true
+    },
+    {
+      "detail": {
+        "boss_flag": true,
+        "enemies": 1,
+        "kind": "mire_colossus"
+      },
+      "id": "WF-CASE-26",
+      "passed": true
+    },
+    {
+      "detail": {
+        "boss_defeated": true,
+        "phase": "UPGRADE"
+      },
+      "id": "WF-CASE-27",
+      "passed": true
+    },
+    {
+      "detail": {
+        "complete": false,
+        "ok": true,
+        "phase": "EXTRACT"
+      },
+      "id": "WF-CASE-28",
+      "passed": true
+    },
+    {
+      "detail": {
+        "interact": false,
+        "phase": "EXTRACT"
+      },
+      "id": "WF-CASE-29",
+      "passed": true
+    },
+    {
+      "detail": {
+        "ok": true,
+        "phase": "END"
+      },
+      "id": "WF-CASE-30",
+      "passed": true
+    },
+    {
+      "detail": {
+        "complete": true,
+        "events_tail": [
+          "upgrade:Gale Step",
+          "extract_ready",
+          "journey_end"
+        ]
+      },
+      "id": "WF-CASE-31",
+      "passed": true
+    },
+    {
+      "detail": {
+        "collected": [
+          "z0-scrap-a"
+        ],
+        "load": true,
+        "resources": {
+          "aether": 0,
+          "gear": 0,
+          "scrap": 1
+        }
+      },
+      "id": "WF-CASE-32",
+      "passed": true
+    },
+    {
+      "detail": {
+        "hp_ok": true,
+        "kinds": [
+          "cinder_hound",
+          "slag_sentry"
+        ],
+        "load": true,
+        "phase": "COMBAT"
+      },
+      "id": "WF-CASE-33",
+      "passed": true
+    },
+    {
+      "detail": {
+        "malformed_rejected": true
+      },
+      "id": "WF-CASE-34",
+      "passed": true
+    },
+    {
+      "detail": {
+        "wrong_schema_accepted": false
+      },
+      "id": "WF-CASE-35",
+      "passed": true
+    },
+    {
+      "detail": {
+        "resources_rejected": true,
+        "stage_rejected": true,
+        "upgrades_rejected": true
+      },
+      "id": "WF-CASE-36",
+      "passed": true
+    },
+    {
+      "detail": {
+        "length": 484,
+        "same": true
+      },
+      "id": "WF-CASE-37",
+      "passed": true
+    },
+    {
+      "detail": {
+        "changed_seed_diverged": true,
+        "same_seed": true
+      },
+      "id": "WF-CASE-38",
+      "passed": true
+    },
+    {
+      "detail": {
+        "seeds": [
+          {
+            "complete": true,
+            "phase": "END",
+            "repair_level": 3,
+            "seed": 1,
+            "stage": 2,
+            "upgrades": 3
+          },
+          {
+            "complete": true,
+            "phase": "END",
+            "repair_level": 3,
+            "seed": 7,
+            "stage": 2,
+            "upgrades": 3
+          },
+          {
+            "complete": true,
+            "phase": "END",
+            "repair_level": 3,
+            "seed": 42,
+            "stage": 2,
+            "upgrades": 3
+          },
+          {
+            "complete": true,
+            "phase": "END",
+            "repair_level": 3,
+            "seed": 71041,
+            "stage": 2,
+            "upgrades": 3
+          }
+        ]
+      },
+      "id": "WF-CASE-39",
+      "passed": true
+    },
+    {
+      "detail": {
+        "dead": false,
+        "explore": true,
+        "title": false,
+        "tutorial": false
+      },
+      "id": "WF-CASE-40",
+      "passed": true
+    },
+    {
+      "detail": {
+        "art_profile": "painted-frontier",
+        "mesh_count": 26,
+        "phase": "TITLE"
+      },
+      "id": "BOOT-LEGACY-SCENE",
+      "passed": true
+    }
+  ],
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_RUNTIME_STRUCTURAL",
+  "contract": "CNPGP_Workspace/games/windforge-expedition/contracts/gameplay-cases.json",
+  "contract_sha256": "153ee85f0cd4a44a33d58a050a98f337b53f813bfdcd5ad0c6fc0916acc40c1f",
+  "formal_qualification": false,
+  "generated_at": "2026-12-23T13:58:39Z",
+  "godot_binary": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\.toolchain\\installed\\cn-tl-godot-editor\\4.8-stable\\Godot_v4.8-stable_win64_console.exe",
+  "host_authenticity_verified": false,
+  "kind": "APGGE_R6_BENCHMARK_B_LEGACY_PARITY",
+  "legacy_cases_passed": 40,
+  "legacy_cases_total": 40,
+  "legacy_parity_established": true,
+  "loop_revision": "APGGE-LOOP-R6-FULLSTACK-AUDIT-REMEDIATION",
+  "passed": 41,
+  "profile_runs": [
+    {
+      "command": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\.toolchain\\installed\\cn-tl-godot-editor\\4.8-stable\\Godot_v4.8-stable_win64_console.exe --headless --path benches/windforge-godot --script res://tests/run_legacy_headless.gd",
+      "exit_code": 0,
+      "parse_error": "",
+      "profile": "painted-frontier",
+      "run_ok": true,
+      "scene_boot_ok": true,
+      "scene_boot_profile": "painted-frontier",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_tail": "",
+      "stdout_sha256": "d5c7524d930f5e1e62797441b3ab8777713215a3eb105611e2fdb9f5017b8403",
+      "summary": {
+        "all_passed": true,
+        "checks": [
+          {
+            "detail": {
+              "phase": "TITLE"
+            },
+            "id": "WF-CASE-01",
+            "passed": true
+          },
+          {
+            "detail": {
+              "events": [
+                "run_started"
+              ],
+              "phase": "TUTORIAL"
+            },
+            "id": "WF-CASE-02",
+            "passed": true
+          },
+          {
+            "detail": {
+              "phase": "EXPLORE",
+              "stage": 0
+            },
+            "id": "WF-CASE-03",
+            "passed": true
+          },
+          {
+            "detail": {
+              "kinds": [
+                "scrap",
+                "aether"
+              ],
+              "nodes": 4
+            },
+            "id": "WF-CASE-04",
+            "passed": true
+          },
+          {
+            "detail": {
+              "collected": true,
+              "scrap_after": 1,
+              "scrap_before": 0
+            },
+            "id": "WF-CASE-05",
+            "passed": true
+          },
+          {
+            "detail": {
+              "aether_after": 1,
+              "aether_before": 0
+            },
+            "id": "WF-CASE-06",
+            "passed": true
+          },
+          {
+            "detail": {
+              "aether": 1,
+              "repeat_interact": false
+            },
+            "id": "WF-CASE-07",
+            "passed": true
+          },
+          {
+            "detail": {
+              "interact": false,
+              "repair_level": 0
+            },
+            "id": "WF-CASE-08",
+            "passed": true
+          },
+          {
+            "detail": {
+              "ok": true,
+              "repair_level": 1,
+              "resources": {
+                "aether": 0,
+                "gear": 0,
+                "scrap": 0
+              }
+            },
+            "id": "WF-CASE-09",
+            "passed": true
+          },
+          {
+            "detail": {
+              "interact": false,
+              "phase": "EXPLORE"
+            },
+            "id": "WF-CASE-10",
+            "passed": true
+          },
+          {
+            "detail": {
+              "interact": true,
+              "phase": "COMBAT"
+            },
+            "id": "WF-CASE-11",
+            "passed": true
+          },
+          {
+            "detail": {
+              "enemies": 2,
+              "kinds": [
+                "cinder_hound",
+                "slag_sentry"
+              ]
+            },
+            "id": "WF-CASE-12",
+            "passed": true
+          },
+          {
+            "detail": {
+              "attack_serial": 1,
+              "enemies_left": 2,
+              "hp_before": 44.0,
+              "kills": 0
+            },
+            "id": "WF-CASE-13",
+            "passed": true
+          },
+          {
+            "detail": {
+              "enemies": 0,
+              "phase": "UPGRADE"
+            },
+            "id": "WF-CASE-14",
+            "passed": true
+          },
+          {
+            "detail": {
+              "invalid_high": false,
+              "invalid_negative": false
+            },
+            "id": "WF-CASE-15",
+            "passed": true
+          },
+          {
+            "detail": {
+              "damage": 1006.0,
+              "ok": true,
+              "range": 3.05
+            },
+            "id": "WF-CASE-16",
+            "passed": true
+          },
+          {
+            "detail": {
+              "phase": "EXPLORE",
+              "stage": 1
+            },
+            "id": "WF-CASE-17",
+            "passed": true
+          },
+          {
+            "detail": {
+              "cost": {
+                "aether": 0,
+                "gear": 2,
+                "scrap": 3
+              },
+              "resources": {
+                "aether": 1,
+                "gear": 2,
+                "scrap": 3
+              }
+            },
+            "id": "WF-CASE-18",
+            "passed": true
+          },
+          {
+            "detail": {
+              "enemies": 3,
+              "phase": "COMBAT"
+            },
+            "id": "WF-CASE-19",
+            "passed": true
+          },
+          {
+            "detail": {
+              "hp": 0.0,
+              "phase": "DEAD",
+              "ticks": 33
+            },
+            "id": "WF-CASE-20",
+            "passed": true
+          },
+          {
+            "detail": {
+              "can_save": false,
+              "phase": "DEAD"
+            },
+            "id": "WF-CASE-21",
+            "passed": true
+          },
+          {
+            "detail": {
+              "dead_ok": true,
+              "enemies": [
+                "cinder_hound",
+                "slag_sentry"
+              ],
+              "hp": 100.0,
+              "phase": "COMBAT",
+              "retry": true
+            },
+            "id": "WF-CASE-22",
+            "passed": true
+          },
+          {
+            "detail": {
+              "phase": "EXPLORE",
+              "retry_on_explore": false
+            },
+            "id": "WF-CASE-23",
+            "passed": true
+          },
+          {
+            "detail": {
+              "cost": {
+                "aether": 2,
+                "gear": 2,
+                "scrap": 2
+              },
+              "resources": {
+                "aether": 2,
+                "gear": 2,
+                "scrap": 2
+              }
+            },
+            "id": "WF-CASE-24",
+            "passed": true
+          },
+          {
+            "detail": {
+              "boss_spawned": true,
+              "gate_ok": true,
+              "phase": "COMBAT",
+              "repair_level": 3,
+              "repair_ok": true
+            },
+            "id": "WF-CASE-25",
+            "passed": true
+          },
+          {
+            "detail": {
+              "boss_flag": true,
+              "enemies": 1,
+              "kind": "mire_colossus"
+            },
+            "id": "WF-CASE-26",
+            "passed": true
+          },
+          {
+            "detail": {
+              "boss_defeated": true,
+              "phase": "UPGRADE"
+            },
+            "id": "WF-CASE-27",
+            "passed": true
+          },
+          {
+            "detail": {
+              "complete": false,
+              "ok": true,
+              "phase": "EXTRACT"
+            },
+            "id": "WF-CASE-28",
+            "passed": true
+          },
+          {
+            "detail": {
+              "interact": false,
+              "phase": "EXTRACT"
+            },
+            "id": "WF-CASE-29",
+            "passed": true
+          },
+          {
+            "detail": {
+              "ok": true,
+              "phase": "END"
+            },
+            "id": "WF-CASE-30",
+            "passed": true
+          },
+          {
+            "detail": {
+              "complete": true,
+              "events_tail": [
+                "upgrade:Gale Step",
+                "extract_ready",
+                "journey_end"
+              ]
+            },
+            "id": "WF-CASE-31",
+            "passed": true
+          },
+          {
+            "detail": {
+              "collected": [
+                "z0-scrap-a"
+              ],
+              "load": true,
+              "resources": {
+                "aether": 0,
+                "gear": 0,
+                "scrap": 1
+              }
+            },
+            "id": "WF-CASE-32",
+            "passed": true
+          },
+          {
+            "detail": {
+              "hp_ok": true,
+              "kinds": [
+                "cinder_hound",
+                "slag_sentry"
+              ],
+              "load": true,
+              "phase": "COMBAT"
+            },
+            "id": "WF-CASE-33",
+            "passed": true
+          },
+          {
+            "detail": {
+              "malformed_rejected": true
+            },
+            "id": "WF-CASE-34",
+            "passed": true
+          },
+          {
+            "detail": {
+              "wrong_schema_accepted": false
+            },
+            "id": "WF-CASE-35",
+            "passed": true
+          },
+          {
+            "detail": {
+              "resources_rejected": true,
+              "stage_rejected": true,
+              "upgrades_rejected": true
+            },
+            "id": "WF-CASE-36",
+            "passed": true
+          },
+          {
+            "detail": {
+              "length": 484,
+              "same": true
+            },
+            "id": "WF-CASE-37",
+            "passed": true
+          },
+          {
+            "detail": {
+              "changed_seed_diverged": true,
+              "same_seed": true
+            },
+            "id": "WF-CASE-38",
+            "passed": true
+          },
+          {
+            "detail": {
+              "seeds": [
+                {
+                  "complete": true,
+                  "phase": "END",
+                  "repair_level": 3,
+                  "seed": 1,
+                  "stage": 2,
+                  "upgrades": 3
+                },
+                {
+                  "complete": true,
+                  "phase": "END",
+                  "repair_level": 3,
+                  "seed": 7,
+                  "stage": 2,
+                  "upgrades": 3
+                },
+                {
+                  "complete": true,
+                  "phase": "END",
+                  "repair_level": 3,
+                  "seed": 42,
+                  "stage": 2,
+                  "upgrades": 3
+                },
+                {
+                  "complete": true,
+                  "phase": "END",
+                  "repair_level": 3,
+                  "seed": 71041,
+                  "stage": 2,
+                  "upgrades": 3
+                }
+              ]
+            },
+            "id": "WF-CASE-39",
+            "passed": true
+          },
+          {
+            "detail": {
+              "dead": false,
+              "explore": true,
+              "title": false,
+              "tutorial": false
+            },
+            "id": "WF-CASE-40",
+            "passed": true
+          },
+          {
+            "detail": {
+              "art_profile": "painted-frontier",
+              "mesh_count": 26,
+              "phase": "TITLE"
+            },
+            "id": "BOOT-LEGACY-SCENE",
+            "passed": true
+          }
+        ],
+        "contract": "CNPGP_Workspace/games/windforge-expedition/contracts/gameplay-cases.json",
+        "duration_ms": 10,
+        "godot_version": "4.8-stable (official)",
+        "kind": "APGGE_R6_BENCHMARK_B_LEGACY_TESTS",
+        "legacy_cases_passed": 40,
+        "legacy_cases_total": 40,
+        "passed": 41,
+        "scene_checks_passed": 1,
+        "schema_version": 1,
+        "total": 41
+      }
+    },
+    {
+      "command": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\.toolchain\\installed\\cn-tl-godot-editor\\4.8-stable\\Godot_v4.8-stable_win64_console.exe --headless --path benches/windforge-godot --script res://tests/run_legacy_headless.gd",
+      "exit_code": 0,
+      "parse_error": "",
+      "profile": "inked-myth",
+      "run_ok": true,
+      "scene_boot_ok": true,
+      "scene_boot_profile": "inked-myth",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_tail": "",
+      "stdout_sha256": "229ae91646872756ee09c003b77e4d7d032f68ddf8de7422e2ff97836c5371ca",
+      "summary": {
+        "all_passed": true,
+        "checks": [
+          {
+            "detail": {
+              "phase": "TITLE"
+            },
+            "id": "WF-CASE-01",
+            "passed": true
+          },
+          {
+            "detail": {
+              "events": [
+                "run_started"
+              ],
+              "phase": "TUTORIAL"
+            },
+            "id": "WF-CASE-02",
+            "passed": true
+          },
+          {
+            "detail": {
+              "phase": "EXPLORE",
+              "stage": 0
+            },
+            "id": "WF-CASE-03",
+            "passed": true
+          },
+          {
+            "detail": {
+              "kinds": [
+                "scrap",
+                "aether"
+              ],
+              "nodes": 4
+            },
+            "id": "WF-CASE-04",
+            "passed": true
+          },
+          {
+            "detail": {
+              "collected": true,
+              "scrap_after": 1,
+              "scrap_before": 0
+            },
+            "id": "WF-CASE-05",
+            "passed": true
+          },
+          {
+            "detail": {
+              "aether_after": 1,
+              "aether_before": 0
+            },
+            "id": "WF-CASE-06",
+            "passed": true
+          },
+          {
+            "detail": {
+              "aether": 1,
+              "repeat_interact": false
+            },
+            "id": "WF-CASE-07",
+            "passed": true
+          },
+          {
+            "detail": {
+              "interact": false,
+              "repair_level": 0
+            },
+            "id": "WF-CASE-08",
+            "passed": true
+          },
+          {
+            "detail": {
+              "ok": true,
+              "repair_level": 1,
+              "resources": {
+                "aether": 0,
+                "gear": 0,
+                "scrap": 0
+              }
+            },
+            "id": "WF-CASE-09",
+            "passed": true
+          },
+          {
+            "detail": {
+              "interact": false,
+              "phase": "EXPLORE"
+            },
+            "id": "WF-CASE-10",
+            "passed": true
+          },
+          {
+            "detail": {
+              "interact": true,
+              "phase": "COMBAT"
+            },
+            "id": "WF-CASE-11",
+            "passed": true
+          },
+          {
+            "detail": {
+              "enemies": 2,
+              "kinds": [
+                "cinder_hound",
+                "slag_sentry"
+              ]
+            },
+            "id": "WF-CASE-12",
+            "passed": true
+          },
+          {
+            "detail": {
+              "attack_serial": 1,
+              "enemies_left": 2,
+              "hp_before": 44.0,
+              "kills": 0
+            },
+            "id": "WF-CASE-13",
+            "passed": true
+          },
+          {
+            "detail": {
+              "enemies": 0,
+              "phase": "UPGRADE"
+            },
+            "id": "WF-CASE-14",
+            "passed": true
+          },
+          {
+            "detail": {
+              "invalid_high": false,
+              "invalid_negative": false
+            },
+            "id": "WF-CASE-15",
+            "passed": true
+          },
+          {
+            "detail": {
+              "damage": 1006.0,
+              "ok": true,
+              "range": 3.05
+            },
+            "id": "WF-CASE-16",
+            "passed": true
+          },
+          {
+            "detail": {
+              "phase": "EXPLORE",
+              "stage": 1
+            },
+            "id": "WF-CASE-17",
+            "passed": true
+          },
+          {
+            "detail": {
+              "cost": {
+                "aether": 0,
+                "gear": 2,
+                "scrap": 3
+              },
+              "resources": {
+                "aether": 1,
+                "gear": 2,
+                "scrap": 3
+              }
+            },
+            "id": "WF-CASE-18",
+            "passed": true
+          },
+          {
+            "detail": {
+              "enemies": 3,
+              "phase": "COMBAT"
+            },
+            "id": "WF-CASE-19",
+            "passed": true
+          },
+          {
+            "detail": {
+              "hp": 0.0,
+              "phase": "DEAD",
+              "ticks": 33
+            },
+            "id": "WF-CASE-20",
+            "passed": true
+          },
+          {
+            "detail": {
+              "can_save": false,
+              "phase": "DEAD"
+            },
+            "id": "WF-CASE-21",
+            "passed": true
+          },
+          {
+            "detail": {
+              "dead_ok": true,
+              "enemies": [
+                "cinder_hound",
+                "slag_sentry"
+              ],
+              "hp": 100.0,
+              "phase": "COMBAT",
+              "retry": true
+            },
+            "id": "WF-CASE-22",
+            "passed": true
+          },
+          {
+            "detail": {
+              "phase": "EXPLORE",
+              "retry_on_explore": false
+            },
+            "id": "WF-CASE-23",
+            "passed": true
+          },
+          {
+            "detail": {
+              "cost": {
+                "aether": 2,
+                "gear": 2,
+                "scrap": 2
+              },
+              "resources": {
+                "aether": 2,
+                "gear": 2,
+                "scrap": 2
+              }
+            },
+            "id": "WF-CASE-24",
+            "passed": true
+          },
+          {
+            "detail": {
+              "boss_spawned": true,
+              "gate_ok": true,
+              "phase": "COMBAT",
+              "repair_level": 3,
+              "repair_ok": true
+            },
+            "id": "WF-CASE-25",
+            "passed": true
+          },
+          {
+            "detail": {
+              "boss_flag": true,
+              "enemies": 1,
+              "kind": "mire_colossus"
+            },
+            "id": "WF-CASE-26",
+            "passed": true
+          },
+          {
+            "detail": {
+              "boss_defeated": true,
+              "phase": "UPGRADE"
+            },
+            "id": "WF-CASE-27",
+            "passed": true
+          },
+          {
+            "detail": {
+              "complete": false,
+              "ok": true,
+              "phase": "EXTRACT"
+            },
+            "id": "WF-CASE-28",
+            "passed": true
+          },
+          {
+            "detail": {
+              "interact": false,
+              "phase": "EXTRACT"
+            },
+            "id": "WF-CASE-29",
+            "passed": true
+          },
+          {
+            "detail": {
+              "ok": true,
+              "phase": "END"
+            },
+            "id": "WF-CASE-30",
+            "passed": true
+          },
+          {
+            "detail": {
+              "complete": true,
+              "events_tail": [
+                "upgrade:Gale Step",
+                "extract_ready",
+                "journey_end"
+              ]
+            },
+            "id": "WF-CASE-31",
+            "passed": true
+          },
+          {
+            "detail": {
+              "collected": [
+                "z0-scrap-a"
+              ],
+              "load": true,
+              "resources": {
+                "aether": 0,
+                "gear": 0,
+                "scrap": 1
+              }
+            },
+            "id": "WF-CASE-32",
+            "passed": true
+          },
+          {
+            "detail": {
+              "hp_ok": true,
+              "kinds": [
+                "cinder_hound",
+                "slag_sentry"
+              ],
+              "load": true,
+              "phase": "COMBAT"
+            },
+            "id": "WF-CASE-33",
+            "passed": true
+          },
+          {
+            "detail": {
+              "malformed_rejected": true
+            },
+            "id": "WF-CASE-34",
+            "passed": true
+          },
+          {
+            "detail": {
+              "wrong_schema_accepted": false
+            },
+            "id": "WF-CASE-35",
+            "passed": true
+          },
+          {
+            "detail": {
+              "resources_rejected": true,
+              "stage_rejected": true,
+              "upgrades_rejected": true
+            },
+            "id": "WF-CASE-36",
+            "passed": true
+          },
+          {
+            "detail": {
+              "length": 484,
+              "same": true
+            },
+            "id": "WF-CASE-37",
+            "passed": true
+          },
+          {
+            "detail": {
+              "changed_seed_diverged": true,
+              "same_seed": true
+            },
+            "id": "WF-CASE-38",
+            "passed": true
+          },
+          {
+            "detail": {
+              "seeds": [
+                {
+                  "complete": true,
+                  "phase": "END",
+                  "repair_level": 3,
+                  "seed": 1,
+                  "stage": 2,
+                  "upgrades": 3
+                },
+                {
+                  "complete": true,
+                  "phase": "END",
+                  "repair_level": 3,
+                  "seed": 7,
+                  "stage": 2,
+                  "upgrades": 3
+                },
+                {
+                  "complete": true,
+                  "phase": "END",
+                  "repair_level": 3,
+                  "seed": 42,
+                  "stage": 2,
+                  "upgrades": 3
+                },
+                {
+                  "complete": true,
+                  "phase": "END",
+                  "repair_level": 3,
+                  "seed": 71041,
+                  "stage": 2,
+                  "upgrades": 3
+                }
+              ]
+            },
+            "id": "WF-CASE-39",
+            "passed": true
+          },
+          {
+            "detail": {
+              "dead": false,
+              "explore": true,
+              "title": false,
+              "tutorial": false
+            },
+            "id": "WF-CASE-40",
+            "passed": true
+          },
+          {
+            "detail": {
+              "art_profile": "inked-myth",
+              "mesh_count": 26,
+              "phase": "TITLE"
+            },
+            "id": "BOOT-LEGACY-SCENE",
+            "passed": true
+          }
+        ],
+        "contract": "CNPGP_Workspace/games/windforge-expedition/contracts/gameplay-cases.json",
+        "duration_ms": 10,
+        "godot_version": "4.8-stable (official)",
+        "kind": "APGGE_R6_BENCHMARK_B_LEGACY_TESTS",
+        "legacy_cases_passed": 40,
+        "legacy_cases_total": 40,
+        "passed": 41,
+        "scene_checks_passed": 1,
+        "schema_version": 1,
+        "total": 41
+      }
+    }
+  ],
+  "profiles_verified": [
+    "painted-frontier",
+    "inked-myth"
+  ],
+  "remaining_external": "Owner/visual reviewer still needs old/new paired art acceptance for painted-frontier and inked-myth; no external independent evaluation claimed.",
+  "scene_checks_passed": 1,
+  "schema_version": 1,
+  "status": "PASS_LOCAL",
+  "tool_version": "4.8.stable.official.6b1d9928d",
+  "total": 41
+}

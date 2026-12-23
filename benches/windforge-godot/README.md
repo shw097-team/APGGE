@@ -1,81 +1,66 @@
-# Windforge: Legacy Pulse — Godot Prototype (NOT legacy parity)
+# Windforge Expedition — Godot 4.8 Legacy-Parity Remake
 
-A self-contained Godot 4.8 3D action-defense prototype inspired by Windforge.
-Every mesh, material, light, HUD element, and entity is constructed in GDScript at
-runtime; there are no imported art assets or external dependencies.
+APGGE R6 Benchmark B implementation. The playable Godot 4.8 scene delegates
+gameplay to `scripts/legacy_state.gd`, which implements the CNPGP Windforge
+Expedition contract:
 
-## R6 audit: this is not the CNPGP Windforge Expedition legacy remake
+- 3 zones / stages, `scrap`, `aether`, `gear`;
+- workshop repair levels 1–3 with contract costs;
+- powered breach gates, Cinder Hound / Slag Sentry combat waves;
+- forge boons `Storm Edge`, `Ember Heart`, `Gale Step`;
+- Mire Colossus boss, extraction lift and END state;
+- save schema v2 validation, corrupt/tamper rejection, retry and deterministic replay;
+- switchable procedural art profiles `painted-frontier` and `inked-myth`.
 
-The R6 source-reverse audit found this bench does **not** preserve the CNPGP
-`games/windforge-expedition` baseline (three zones, `scrap/aether/gear`,
-three workshop repair levels, gate/combat/upgrade loop, `Storm Edge` /
-`Ember Heart` / `Gale Step`, `mire_colossus`, extraction/END, legacy save v2
-and old/new paired art review). It remains a local Godot prototype only.
-See `evidence/loop/r6/benchmark-b-audit.json` and `AMBP/r6/FINDINGS.tsv`.
+All meshes, materials, lighting and HUD are code-built at runtime from
+`scripts/procedural_art.gd` and `main.gd`; no CNPGP proprietary asset or code is
+imported into the APGGE MIT repository.
 
-## Prototype mechanics
+## Controls
 
-- **Gather ore**: move near a glowing ore node and press `E` (or call `gather_nearest_ore()`).
-  Each node has 3 charges and yields 2 ore per gather.
-- **Repair workshop**: move near the workshop and press `R` (or call `repair_workshop()`).
-  Repairs cost 2 ore and restore 35 workshop integrity.
-- **Pulse attack**: press `Space` (or call `pulse_attack()`). The pulse costs 20 forge
-  energy, has a 0.45 s cooldown, regenerates energy over time, and damages nearby drones.
-- **Three waves + boss**: wave 1 has 2 drones, wave 2 has 3 drones, and wave 3 has
-  2 drones plus a boss with a larger procedural mesh and 8 HP. Clear all three waves
-  to win. If workshop integrity reaches zero, the run is lost.
-- **Retry**: press `Enter` (or call `retry()`) to restart the current seed from wave 1.
-- **Save/load**: `F5` saves to `user://windforge_save.json`; `F9` loads it.
-  JSON payloads are schema-versioned and validated (types, ranges, finite positions,
-  unique ids, ore count, drone count, phase consistency) before any state is changed.
-- **Deterministic RNG**: a serializable Park-Miller RNG drives wave spawn placement,
-  and a separate seeded RNG drives ore layout. Identical seeds + identical actions
-  produce identical state hashes.
+- `ENTER` / `SPACE` — start from TITLE / confirm tutorial
+- `WASD` / arrows — move
+- `E` — collect node / repair workshop / enter gate / extract at lift
+- `SPACE` / `J` — attack in combat
+- `1` / `2` / `3` — choose forge boon in UPGRADE
+- `R` — retry after DEAD
+- `F5` / `F9` — save / load (`user://windforge_legacy_save.json`)
+- `F2` — switch art profile (`painted-frontier` ↔ `inked-myth`)
 
-## Scene and controls
-
-- `WASD` / arrow keys: move
-- `E`: gather ore
-- `R`: repair workshop
-- `Space`: forge pulse
-- `F5`: save
-- `F9`: load
-- `Enter`: retry
-
-Runtime nodes include `Player`, `Workshop`, `ForgeCore`, `OreNodes`, `Drones`,
-`WorldEnvironment`, `Camera`, and the `HUD` canvas layer.
-
-## Files
-
-- `project.godot` — Godot 4.8 project configuration (`gl_compatibility`, 1280x720)
-- `main.tscn` — minimal main scene that attaches `main.gd`
-- `main.gd` — full gameplay, 3D construction, HUD, save/load validation, state hash
-- `scripts/deterministic_rng.gd` — serializable deterministic RNG
-- `scripts/procedural_art.gd` — code-built `ArrayMesh` box/crystal builders and materials
-- `tests/run_headless.gd` — deterministic `SceneTree` test harness
-
-## Run the game
+## Run
 
 ```powershell
 godot --path benches/windforge-godot
 ```
 
-## Run the headless checks
-
-From the repository root (`APGGE_Workspace`), using a Godot 4.8 console binary:
+Optional art profile environment:
 
 ```powershell
-godot --headless --path benches/windforge-godot --script res://tests/run_headless.gd
+$env:WINDFORGE_ART_PROFILE = "inked-myth"
+godot --path benches/windforge-godot
 ```
 
-The harness prints a JSON summary and exits `0` only if all checks pass. It covers:
-boot, HUD state data, gather, repair, three-wave/boss win, lose/retry, save/load
-hash roundtrip, corrupt/tampered save rejection, procedural mesh vertex counts, and
-deterministic replay hash equality.
+## Headless checks
 
-## Evidence scope
+```powershell
+godot --headless --path benches/windforge-godot --script res://tests/run_legacy_headless.gd
+```
 
-`evidence/loop/r5/benchmark-b.json` records the local headless test invocation,
-hashes, exit code, checks, and deterministic state hash. This evidence is
-`TEST_ENV_ONLY_LOCAL_STRUCTURAL`: it does not claim formal product acceptance,
-qualification, or host authenticity.
+`tests/run_headless.gd` is a compatibility copy of the same R6 harness. The
+harness runs all 40 `WF-CASE-01..40` contract cases against `LegacyState` and a
+`BOOT-LEGACY-SCENE` check proving the playable scene consumes `LegacyState`.
+The evidence builder runs the harness for both art profiles:
+
+```powershell
+python -B scripts\build_benchmark_b_legacy_evidence.py
+```
+
+Evidence: `evidence/loop/r6/benchmark-b-legacy.json` — 40/40 legacy contract
+cases + scene boot for `painted-frontier` and `inked-myth`.
+
+## Claim boundary
+
+Local evidence is `TEST_ENV_ONLY_LOCAL_RUNTIME_STRUCTURAL`; formal
+qualification and host authenticity remain false. Old/new paired **human/visual**
+art acceptance of the two profiles is an external Owner/reviewer gate recorded
+in `AMBP/r6/EXTERNAL-GATES.md`.
