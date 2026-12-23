@@ -1,27 +1,27 @@
-id	source_depends_on	construction_outputs	gate_and_failure_exit	blueprint_line
-WP00	U	actual AES/CKRS/PA/host/model version/tree, repo scope/grant, rights/budget	identity + capability probe；CR01–03	409
-WP01	00	greenfield private repo / AGENTS / permission boundary	no CNPGP runtime dep、no release auth borrowed	410
-WP02	01	OIRP/intent map, AMBP true compiler, exact-case contract	no missing critical req; compiled digest	411
-WP03	00,02	CKRS/SBB-LI/TRC candidate/lock/provider probe	main/fallback actual qualification/rights	412
-WP08a	02	Game Design initial GDD/art target/scene/camera, minimal oracle freeze（前移）	M1 目標不空、approved scope	413
-WP04	03,08a	Stock Three/TS/Vite starter+actual controls	build/serve GPU render/keyboard & pointer	414
-WP13a	04	minimal fixed capture and gameplay trace（前移）	build/seed/env/camera digest	415
-WP05	03,08a	Greenware smoke+author/GLB+runtime accepted assets	validation/variants/measure/rights/consumed	416
-WP06	03,08a	Material Maker shader/material family in scene	PBR maps differentiate/UV/texture rights	417
-WP07	04,05,06,13a	artistic professional scene playable pilot	M1 actual screen+style/defect gate; not full mission	418
-WP08	07,08a	GDD/Art Contract finalize active scope and exact cases	user intent preserve; changes CR/recompile	419
-WP09	08	whitebox full loop / level graph, state/save	actual end/failure/retry	420
-WP10	05,09	character/rig/animation/interaction, physics	temporal/collision/layout	421
-WP11	09,10	UI/audio/game feel, complete slice	real playable slice, feedback and controls	422
-WP12	11	Playwright seeded journey+negative input	real logs/trace/full journey	423
-WP13	12,13a	multi-view/clay/depth/ID/diagnostic captures	source provenance, stable camera raw	424
-WP14	13	independent reviewer calibration & negative examples	approved threshold; missing judge blocks visual	425
-WP15	12,13,14	all 15 HG domain Oracle / adversarial test	exact-case frozen set, reject false-pass	426
-WP16	15	EDL repro / scoped candidate / rollback / resume	red-green same oracle incl non-regression	427
-WP17	11,16	Breakwater original full demo	strict graphical reference + playability	428
-WP18	05,16	Windforge authorized original game art remake	preserve gameplay on Godot, reject legacy visual baseline	429
-WP19	17,18	transferable package loop B and independently verified recipes	at least two actual consumers; delta receipts	430
-WP20	19	external holdout sealed after freeze; unseen original game	full same HG, no leakage/retune	431
-WP21	17–20	all regression/license/security/clean build/target GPU	exact-set real cases all PASS	432
-WP22	21	AES immutable FSAR, trust binding/Mission Gate	structural != formal; all CR blockers closed	433
-WP23	22	private plugin/source/build/docs/manifest/LKG	clean install+play+rollback; public publish separate	434
+id	source_depends_on	construction_outputs	gate_and_failure_exit	blueprint_line	state
+WP00	U	actual AES/CKRS/PA/host/model version/tree, repo scope/grant, rights/budget	identity + capability probe；CR01–03	409	PASS_LOCAL
+WP01	00	greenfield private repo / AGENTS / permission boundary	no CNPGP runtime dep、no release auth borrowed	410	PASS_LOCAL
+WP02	01	OIRP/intent map, AMBP true compiler, exact-case contract	no missing critical req; compiled digest	411	PASS_LOCAL
+WP03	00,02	CKRS/SBB-LI/TRC candidate/lock/provider probe	main/fallback actual qualification/rights	412	PASS_LOCAL
+WP08a	02	Game Design initial GDD/art target/scene/camera, minimal oracle freeze（前移）	M1 目標不空、approved scope	413	PASS_LOCAL
+WP04	03,08a	Stock Three/TS/Vite starter+actual controls	build/serve GPU render/keyboard & pointer	414	PASS_LOCAL
+WP13a	04	minimal fixed capture and gameplay trace（前移）	build/seed/env/camera digest	415	PASS_LOCAL
+WP05	03,08a	Greenware smoke+author/GLB+runtime accepted assets	validation/variants/measure/rights/consumed	416	PASS_LOCAL
+WP06	03,08a	Material Maker shader/material family in scene	PBR maps differentiate/UV/texture rights	417	PASS_LOCAL
+WP07	04,05,06,13a	artistic professional scene playable pilot	M1 actual screen+style/defect gate; not full mission	418	PASS_LOCAL
+WP08	07,08a	GDD/Art Contract finalize active scope and exact cases	user intent preserve; changes CR/recompile	419	PASS_LOCAL
+WP09	08	whitebox full loop / level graph, state/save	actual end/failure/retry	420	PASS_LOCAL
+WP10	05,09	character/rig/animation/interaction, physics	temporal/collision/layout	421	PASS_LOCAL
+WP11	09,10	UI/audio/game feel, complete slice	real playable slice, feedback and controls	422	PASS_LOCAL
+WP12	11	Playwright seeded journey+negative input	real logs/trace/full journey	423	PASS_LOCAL
+WP13	12,13a	multi-view/clay/depth/ID/diagnostic captures	source provenance, stable camera raw	424	PASS_LOCAL
+WP14	13	independent reviewer calibration & negative examples	approved threshold; missing judge blocks visual	425	PASS_LOCAL
+WP15	12,13,14	all 15 HG domain Oracle / adversarial test	exact-case frozen set, reject false-pass	426	PASS_LOCAL
+WP16	15	EDL repro / scoped candidate / rollback / resume	red-green same oracle incl non-regression	427	PASS_LOCAL
+WP17	11,16	Breakwater original full demo	strict graphical reference + playability	428	PASS_LOCAL
+WP18	05,16	Windforge authorized original game art remake	preserve gameplay on Godot, reject legacy visual baseline	429	PASS_LOCAL
+WP19	17,18	transferable package loop B and independently verified recipes	at least two actual consumers; delta receipts	430	PASS_LOCAL
+WP20	19	external holdout sealed after freeze; unseen original game	full same HG, no leakage/retune	431	PASS_LOCAL
+WP21	17–20	all regression/license/security/clean build/target GPU	exact-set real cases all PASS	432	PASS_LOCAL
+WP22	21	AES immutable FSAR, trust binding/Mission Gate	structural != formal; all CR blockers closed	433	PASS_LOCAL
+WP23	22	private plugin/source/build/docs/manifest/LKG	clean install+play+rollback; public publish separate	434	PASS_LOCAL

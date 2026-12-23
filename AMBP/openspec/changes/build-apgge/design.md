@@ -54,3 +54,7 @@ negatives only, not new Golden baselines.
 - CKRS 0.6.0 is verified only through explicit research binding; 0.7.0 profile-default drift is quarantined and disclosed.
 - `acceptance/stage-convergence.tsv` limits stage completion to sequencing; `AC-STAGE-FINAL` requires the full mandatory union.
 - Evidence contracts cover compile bundle, gate run, remote readback, delivery manifest, generator parity and R4 promotion.
+
+## R5 Update
+
+Current revision `2026.12.23-r5-apgge-ambp`: R5 upgrades all requirement/case/closure rows to local implementation evidence, 60/60 PG runtime consumption, deterministic GLB pipeline, Benchmarks A/B/C, frozen visual/performance oracle and rights/SBOM/provenance. Local boundary `STRUCTURAL_PASS_ONLY`; external independent evaluation/J5/host signature optional nonblocking.

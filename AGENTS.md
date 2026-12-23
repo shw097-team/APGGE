@@ -173,3 +173,15 @@ python -B scripts\build_manifest.py --root . --out DELIVERY-MANIFEST.json --veri
 - R4 adds REQ-APGGE-036..043, 28 R3 remediation obligations, 165 total exact cases, 7 stage convergence rows, 6 receipt contracts and 12 per-tool TRC rows.
 - Existing release tags `v0.1.0` and `v0.1.1` remain immutable and untouched. Product acceptance, AES Mission acceptance and host attestation remain separate and NOT claimed.
 
+
+
+## R5 Current Status Override (2026-12-23)
+
+- Current AMBP revision is `2026.12.23-r5-apgge-ambp` (`MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION`); R4 and earlier are historical provenance.
+- Current product remains the APGGE 0.1.1 label; tags `v0.1.0` and `v0.1.1` and release assets are immutable.
+- 60/60 PG capabilities are now runtime consumed; generated GLB assets are loaded by the games; Benchmarks A/B/C and the frozen visual/performance oracle are locally implemented and evidenced under `evidence/loop/r5/`.
+- All 57 requirements / 207 exact cases are `PASS_LOCAL`; no core `NOT_RUN`, `PLANNED`, `HOLD`, `CANDIDATE`, `DEFERRED` or gap remains.
+- Local receipts remain `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; `formal_qualification=false`, `host_authenticity_verified=false`, `can_accept_mission=false`.
+- External independent evaluation, J5/host signature, OSS license legal opinion, ruleset administration, store submission and online OSV lookup are `OPTIONAL_NONBLOCKING` only; never report them as HOLD or PASS.
+- License: repository-authored code/recipes/generated assets are MIT (`LICENSE`); source reference documents remain Owner-controlled inputs (`docs/RIGHTS.md`).
+- Verification commands: `verify_ambp.py`, `test_mutations.py`, `check_ambp_parity.py`, `verify_claims.py`, `verify_rights.py`, `secret_scan.py`, `build_manifest.py --verify`; evidence root `evidence/loop/r5/`.

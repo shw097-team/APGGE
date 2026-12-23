@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "mission_id": "APGGE-LOOP-R5-FULLSTACK",
+  "single_owner": "user",
+  "canonical_writer": "Main",
+  "child_write_scopes": {
+    "R5A1": [
+      "src/engine/pg-runtime.ts",
+      "tests/unit/pg-runtime.test.ts"
+    ],
+    "R5A2": [
+      "scripts/build_procedural_assets.py",
+      "assets/generated/",
+      "evidence/loop/r5/procedural-assets.json"
+    ],
+    "R5A3": [
+      "benches/windforge-godot/",
+      "evidence/loop/r5/benchmark-b.json"
+    ],
+    "R5A4": [
+      "workstreams/loop-r5/A4-ambp-r5-design.md"
+    ]
+  },
+  "external_optional_nonblocking": [
+    "external independent evaluation",
+    "J5/host signature/attestation",
+    "Steam/store submission",
+    "OSS license legal choice",
+    "protected CI/ruleset changes"
+  ],
+  "claim_scope": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY"
+}

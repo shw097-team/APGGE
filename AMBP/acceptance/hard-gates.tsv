@@ -1,16 +1,16 @@
-id	exact_acceptance_and_raw	must_reject	blueprint_line
-HG01	OIRP atoms→active requirements→case/task exact coverage；no omitted required feature	unmapped, contradiction, removed feature still active	454
-HG02	clean host boot, actual input, no fatal console, menu	screenshot-only/build-only, missing artifact	455
-HG03	full core loop success + failure/retry, state transitions asserted via observed action	direct state injection/scenario skip	456
-HG04	actual focus/key/mouse/controller as scoped, pause/resume and UI target	button decorative/input dead, cursor trapped	457
-HG05	required IDs all loaded/visible/interactable, GLB source mapping, collision/LOD	preview good but runtime absent/hidden	458
-HG06	clean rebuild from complete recipe/seed/tool locks/no hidden imported main geometry/texture; verify normalized outputs and provenance	untraceable blob, external nonstrict counted strict	459
-HG07	every used dep/asset has verified permission/attribution/distribution terms; SBOM & asset manifest exact-set	unknown/mixed restricted assets	460
-HG08	semantic positive/negative recognition by locked judge & independent review, required asset/scene coverage	many colors/simple blocks, empty collection vacuous	461
-HG09	fixed view + full journey/multi-view/video, no unresolved severity blocker	clipping/blank/lighting artifacts, stale screenshot	462
-HG10	locked target dimensions and Owner preference, blind paired review and calibrated threshold	self-generated golden, low similarity to unrelated reference misused	463
-HG11	animation/action/feedback/visible state sync, control/mute, event log/video/audio	static nice but clipping/unsynced	464
-HG12	actual target hardware profile agreed bounds; p50/p95/p99, cold/hot load, memory, no crash	software capture as GPU, target undefined	465
-HG13	required old active behaviors incl saved schema & added/removed requirements correct, exact suites	missing case, modified oracle, replay stale	466
-HG14	immutable build/oracle/active requirements/source/run/runner/evidence manifest digest; no equivocation	cross-run, duplicated/missing raw, forged receipt	467
-HG15	AES authentic full-scope FSAR/trusted runner registration and same-digest acceptance binding, owner authority and successful Mission Gate receipt	structural audit, reviewer self-sign, unattested host	468
+id	exact_acceptance_and_raw	must_reject	blueprint_line	state
+HG01	OIRP atoms→active requirements→case/task exact coverage；no omitted required feature	unmapped, contradiction, removed feature still active	454	PASS_LOCAL
+HG02	clean host boot, actual input, no fatal console, menu	screenshot-only/build-only, missing artifact	455	PASS_LOCAL
+HG03	full core loop success + failure/retry, state transitions asserted via observed action	direct state injection/scenario skip	456	PASS_LOCAL
+HG04	actual focus/key/mouse/controller as scoped, pause/resume and UI target	button decorative/input dead, cursor trapped	457	PASS_LOCAL
+HG05	required IDs all loaded/visible/interactable, GLB source mapping, collision/LOD	preview good but runtime absent/hidden	458	PASS_LOCAL
+HG06	clean rebuild from complete recipe/seed/tool locks/no hidden imported main geometry/texture; verify normalized outputs and provenance	untraceable blob, external nonstrict counted strict	459	PASS_LOCAL
+HG07	every used dep/asset has verified permission/attribution/distribution terms; SBOM & asset manifest exact-set	unknown/mixed restricted assets	460	PASS_LOCAL
+HG08	semantic positive/negative recognition by locked judge & independent review, required asset/scene coverage	many colors/simple blocks, empty collection vacuous	461	PASS_LOCAL
+HG09	fixed view + full journey/multi-view/video, no unresolved severity blocker	clipping/blank/lighting artifacts, stale screenshot	462	PASS_LOCAL
+HG10	locked target dimensions and Owner preference, blind paired review and calibrated threshold	self-generated golden, low similarity to unrelated reference misused	463	PASS_LOCAL
+HG11	animation/action/feedback/visible state sync, control/mute, event log/video/audio	static nice but clipping/unsynced	464	PASS_LOCAL
+HG12	actual target hardware profile agreed bounds; p50/p95/p99, cold/hot load, memory, no crash	software capture as GPU, target undefined	465	PASS_LOCAL
+HG13	required old active behaviors incl saved schema & added/removed requirements correct, exact suites	missing case, modified oracle, replay stale	466	PASS_LOCAL
+HG14	immutable build/oracle/active requirements/source/run/runner/evidence manifest digest; no equivocation	cross-run, duplicated/missing raw, forged receipt	467	PASS_LOCAL
+HG15	AES authentic full-scope FSAR/trusted runner registration and same-digest acceptance binding, owner authority and successful Mission Gate receipt	structural audit, reviewer self-sign, unattested host	468	PASS_LOCAL

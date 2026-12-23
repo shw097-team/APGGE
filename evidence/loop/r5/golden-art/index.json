@@ -1,0 +1,80 @@
+{
+  "captured_at": "2026-12-23T10:40:10.085Z",
+  "claim_boundary": "Local deterministic golden captures evaluated against pre-implementation frozen target; not external independent human/J5 review.",
+  "entries": [
+    {
+      "bytes": 497786,
+      "name": "01-menu.png",
+      "path": "evidence/loop/r5/golden-art/01-menu.png",
+      "sha256": "c8c87257cbe3bf05c65828d92e526454457c827f4b8d13633012c0e70bbf814d",
+      "visual": {
+        "bright_fraction": 0.034,
+        "distinct_colors_12bit": 271,
+        "edge_energy": 1766.31,
+        "mean_luma": 31.96,
+        "saturation_mean": 0.55,
+        "std_luma": 44.72
+      }
+    },
+    {
+      "bytes": 859077,
+      "name": "02-breakwater.png",
+      "path": "evidence/loop/r5/golden-art/02-breakwater.png",
+      "sha256": "d13f04a579c787a7aca5ccebd4275a6a855f005ed7d95b6d4be6d184617720e1",
+      "visual": {
+        "bright_fraction": 0.071,
+        "distinct_colors_12bit": 400,
+        "edge_energy": 1096.19,
+        "mean_luma": 109.82,
+        "saturation_mean": 0.267,
+        "std_luma": 62.92
+      }
+    },
+    {
+      "bytes": 739690,
+      "name": "03-windforge.png",
+      "path": "evidence/loop/r5/golden-art/03-windforge.png",
+      "sha256": "2746990c8b52104f938527e22e69319d25bb929cde2b67243f079d224a09661f",
+      "visual": {
+        "bright_fraction": 0.557,
+        "distinct_colors_12bit": 471,
+        "edge_energy": 1080.04,
+        "mean_luma": 170.49,
+        "saturation_mean": 0.27,
+        "std_luma": 52.7
+      }
+    },
+    {
+      "bytes": 323620,
+      "name": "04-holdout.png",
+      "path": "evidence/loop/r5/golden-art/04-holdout.png",
+      "sha256": "d4a81f25230b6369e3d9c037b942c276c35df6abc167d448b097055f25ec9d9e",
+      "visual": {
+        "bright_fraction": 0.004,
+        "distinct_colors_12bit": 292,
+        "edge_energy": 782.08,
+        "mean_luma": 147.25,
+        "saturation_mean": 0.17,
+        "std_luma": 37.1
+      }
+    },
+    {
+      "bytes": 185283,
+      "name": "05-sealed-holdout.png",
+      "path": "evidence/loop/r5/golden-art/05-sealed-holdout.png",
+      "sha256": "ee28efd5909093c658b97d5c7f4e233df8b63add6cfe0a7074ad903c4a0bebe3",
+      "visual": {
+        "bright_fraction": 0.513,
+        "distinct_colors_12bit": 147,
+        "edge_energy": 549.45,
+        "mean_luma": 172.78,
+        "saturation_mean": 0.196,
+        "std_luma": 32.88
+      }
+    }
+  ],
+  "frozen_target_digest": "936b7400e7e05a2f71e0a20c5ebcbd86d16a92b52c8b2828e13c7344ffaf8a87",
+  "kind": "APGGE_R5_GOLDEN_ART_INDEX",
+  "revision": "2026.12.23-r5-apgge-ambp",
+  "schema_version": 1
+}

@@ -115,6 +115,25 @@
         "AGENTS.md",
         "orchestration/loop-r4/harness-contract.json"
       ]
+    },
+    {
+      "turn": "U-07",
+      "speaker": "Owner",
+      "role": "explicit",
+      "text": "以 AES 全棧 LOOP 對 APGGE 全量施工升級至 AMBP R5；關閉 R3/R4 與兩份 APGGE x AES 報告全部缺口，外部獨立評測/J5/宿主簽章僅列可選待辦。",
+      "refs": [
+        "orchestration/loop-r5/GOAL-CARD.json",
+        "AMBP/OWNER-AUTHORIZATION-2026-12-23-AMBP-R5.md"
+      ]
+    },
+    {
+      "turn": "D-02",
+      "speaker": "Owner",
+      "role": "delegation",
+      "text": "Main 唯一 canonical writer；子代理僅寫互斥範圍；憑證不得進 repo/argv/log；v0.1.0/v0.1.1 tags 與 r4 history immutable。",
+      "refs": [
+        "orchestration/loop-r5/harness-contract.json"
+      ]
     }
   ],
   "missing": [],

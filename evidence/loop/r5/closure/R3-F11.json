@@ -1,0 +1,30 @@
+{
+  "case_id": "AC-R5-F11",
+  "claim_boundary": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY local closure evidence; external independent evaluation/J5/host signature are OPTIONAL_NONBLOCKING; formal_qualification=false; host_authenticity_verified=false; can_accept_mission=false.",
+  "command": "python -B scripts/build_r5_closure.py",
+  "evidence_refs": [
+    "evidence/loop/r5/benchmark-a.json",
+    "evidence/loop/r5/gpu-profile.json"
+  ],
+  "evidence_sha256": {
+    "evidence/loop/r5/benchmark-a.json": "6edd8acbe3837d12c44f292df26e8656ba4a4c399a4bd0ef6d3e37e97231f77f",
+    "evidence/loop/r5/gpu-profile.json": "c814a75daf7f6b3d86f0e74904ecab133a144d07f537b36a48ddee180bb5ff04"
+  },
+  "gate_refs": "HG02,HG03,HG05,HG10",
+  "generated_at": "2026-12-23T11:02:00Z",
+  "input_digest": "801ca3933d2c6da446e26326e730a43b38504ba0c22fa3a835c2b229c55c4bbf",
+  "kind": "APGGE_R5_CLOSURE_RECEIPT",
+  "obligation_id": "R3-F11",
+  "output_digest": "554df3f2192716ee9d41ad0a2ff6f381961e4a1e9bbcfb20050494fa323be4e3",
+  "producer": "Main",
+  "requirement_ids": "REQ-APGGE-002,REQ-APGGE-022,REQ-APGGE-047,REQ-APGGE-054",
+  "revision": "2026.12.23-r5-apgge-ambp",
+  "run_id": "r5-closure-F11",
+  "schema_version": 1,
+  "severity": "HIGH",
+  "source_case": "AC-R3-F11",
+  "status": "CLOSED_LOCAL",
+  "title": "Benchmark A scale and full original journey not proven",
+  "verdict": "PASS_LOCAL",
+  "wp_refs": "WP09,WP10,WP11,WP12,WP17"
+}

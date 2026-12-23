@@ -1,0 +1,30 @@
+{
+  "case_id": "AC-R5-F10",
+  "claim_boundary": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY local closure evidence; external independent evaluation/J5/host signature are OPTIONAL_NONBLOCKING; formal_qualification=false; host_authenticity_verified=false; can_accept_mission=false.",
+  "command": "python -B scripts/build_r5_closure.py",
+  "evidence_refs": [
+    "evidence/loop/r5/procedural-assets.json",
+    "evidence/loop/r5/toolchain-probes.json"
+  ],
+  "evidence_sha256": {
+    "evidence/loop/r5/procedural-assets.json": "526bd55a2584d915c640b395abbb04ece72586e400cfa1c5a786bd105df72b1d",
+    "evidence/loop/r5/toolchain-probes.json": "f96419895d27bb18594f9bdd8cf35f69f8f5ac5a500076691f19e32ea74eb023"
+  },
+  "gate_refs": "HG05,HG06",
+  "generated_at": "2026-12-23T11:02:00Z",
+  "input_digest": "113ad45a9cb32dc63b7020dc91a6b33d811d6c174d6ccc942b41ea432772ac91",
+  "kind": "APGGE_R5_CLOSURE_RECEIPT",
+  "obligation_id": "R3-F10",
+  "output_digest": "02da50beca48555f3f44a17355c6bc8ae2029fd8bd1a20048cf27dea575663ab",
+  "producer": "Main",
+  "requirement_ids": "REQ-APGGE-010,REQ-APGGE-011,REQ-APGGE-013,REQ-APGGE-045,REQ-APGGE-054",
+  "revision": "2026.12.23-r5-apgge-ambp",
+  "run_id": "r5-closure-F10",
+  "schema_version": 1,
+  "severity": "HIGH",
+  "source_case": "AC-R3-F10",
+  "status": "CLOSED_LOCAL",
+  "title": "Scalable procedural asset pipeline is missing",
+  "verdict": "PASS_LOCAL",
+  "wp_refs": "WP05,WP06,WP07,WP10"
+}

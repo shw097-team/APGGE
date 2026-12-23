@@ -1,0 +1,30 @@
+{
+  "case_id": "AC-R5-F06",
+  "claim_boundary": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY local closure evidence; external independent evaluation/J5/host signature are OPTIONAL_NONBLOCKING; formal_qualification=false; host_authenticity_verified=false; can_accept_mission=false.",
+  "command": "python -B scripts/build_r5_closure.py",
+  "evidence_refs": [
+    "evidence/loop/r5/toolchain-probes.json",
+    "evidence/loop/r5/ckrs-drift-0.7.0.json"
+  ],
+  "evidence_sha256": {
+    "evidence/loop/r5/ckrs-drift-0.7.0.json": "dc349d2f68843521b3bf7c9fc0610ec4031a7807946dd0ec47ddbffa116265b5",
+    "evidence/loop/r5/toolchain-probes.json": "f96419895d27bb18594f9bdd8cf35f69f8f5ac5a500076691f19e32ea74eb023"
+  },
+  "gate_refs": "HG06,HG07",
+  "generated_at": "2026-12-23T11:02:00Z",
+  "input_digest": "39e770585c5145c2da2c277cb2196b870dd675054a039356981b0507078f9dfa",
+  "kind": "APGGE_R5_CLOSURE_RECEIPT",
+  "obligation_id": "R3-F06",
+  "output_digest": "42008a151d8136b2f1256b370fa43b87dd4be05441ca0a41446dbdf5cf4967c3",
+  "producer": "Main",
+  "requirement_ids": "REQ-APGGE-006,REQ-APGGE-007,REQ-APGGE-031,REQ-APGGE-046,REQ-APGGE-054",
+  "revision": "2026.12.23-r5-apgge-ambp",
+  "run_id": "r5-closure-F06",
+  "schema_version": 1,
+  "severity": "BLOCKER",
+  "source_case": "AC-R3-F06",
+  "status": "CLOSED_LOCAL",
+  "title": "External-First production providers not qualified and consumed",
+  "verdict": "PASS_LOCAL",
+  "wp_refs": "WP03,WP05,WP06"
+}

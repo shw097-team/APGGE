@@ -1,0 +1,30 @@
+{
+  "case_id": "AC-R5-F13",
+  "claim_boundary": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY local closure evidence; external independent evaluation/J5/host signature are OPTIONAL_NONBLOCKING; formal_qualification=false; host_authenticity_verified=false; can_accept_mission=false.",
+  "command": "python -B scripts/build_r5_closure.py",
+  "evidence_refs": [
+    "evidence/loop/r5/unit.txt",
+    "evidence/loop/r5/benchmark-a.json"
+  ],
+  "evidence_sha256": {
+    "evidence/loop/r5/benchmark-a.json": "6edd8acbe3837d12c44f292df26e8656ba4a4c399a4bd0ef6d3e37e97231f77f",
+    "evidence/loop/r5/unit.txt": "27efc72b0f2eff6df9a9dc418e30b1c4961c9a3b51f1b4d8599ec43b40625dc9"
+  },
+  "gate_refs": "HG03,HG13",
+  "generated_at": "2026-12-23T11:02:00Z",
+  "input_digest": "1376621fb4f340ff5c8ecb9c900b28e8ead712813caa85d18bd148becc2affa6",
+  "kind": "APGGE_R5_CLOSURE_RECEIPT",
+  "obligation_id": "R3-F13",
+  "output_digest": "20654660d99b5da2c121290a8df747c73dd4352da6faf930a218a732878a1b4c",
+  "producer": "Main",
+  "requirement_ids": "REQ-APGGE-020,REQ-APGGE-039,REQ-APGGE-054",
+  "revision": "2026.12.23-r5-apgge-ambp",
+  "run_id": "r5-closure-F13",
+  "schema_version": 1,
+  "severity": "HIGH",
+  "source_case": "AC-R3-F13",
+  "status": "CLOSED_LOCAL",
+  "title": "Save deserialization semantic invariants incomplete",
+  "verdict": "PASS_LOCAL",
+  "wp_refs": "WP09,WP21"
+}

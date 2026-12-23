@@ -1,0 +1,173 @@
+{
+  "all_required_consumed": true,
+  "captured_at": "2026-12-23T10:40:51Z",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "entries": [
+    {
+      "artifact": "assets/generated/blender_hero_tower.glb",
+      "artifact_bytes": 265384,
+      "artifact_sha256": "261a234277aeddd5e1bb859e134d5a0a43c81c90ce720edec014515078aa376e",
+      "consume": {
+        "argv": [
+          "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\.toolchain\\installed\\cn-tl-blender\\5.3.1\\blender-5.3.1-windows-x64\\blender.exe",
+          "--background",
+          "--python",
+          "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\scripts\\blender_generate_r5.py",
+          "--",
+          "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\assets\\generated\\blender_hero_tower.glb"
+        ],
+        "exit_code": 0,
+        "stderr_sha256": "ab9059303c4fc18d02cf3eeeb1b89df18b28913fca739a820af0e333cd24f2b0",
+        "stderr_tail": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\scripts\\blender_generate_r5.py:57: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0\n  mat.use_nodes = True\n",
+        "stdout_sha256": "7ac7ac0df260bb66deb11499d91bc36ef29f028eede82acfe2e1afb7076fbda4",
+        "stdout_tail": "BLENDER_BMESH verts=1968 polys=1850 loops=7536\nINFO Draco is available, use library at C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\.toolchain\\installed\\cn-tl-blender\\5.3.1\\blender-5.3.1-windows-x64\\blender.shared\\bf_intern_draco_bridge.dll\nINFO MeshOptimizer is available, use library at C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\.toolchain\\installed\\cn-tl-blender\\5.3.1\\blender-5.3.1-windows-x64\\blender.shared\\bf_intern_meshopt_bridge.dll\n18:40:50 | INFO: Starting glTF 2.0 export\n18:40:50 | INFO: Extracting primitive: TideglassRelayTower\n18:40:50 | INFO: Primitives created: 1\n18:40:50 | INFO: Finished glTF 2.0 export in 0.018266916275024414 s\nBlender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)\n\nBLENDER_EXPORTED C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\assets\\generated\\blender_hero_tower.glb bytes=265384\n"
+      },
+      "consume_command": "blender --background --python scripts/blender_generate_r5.py -- assets/generated/blender_hero_tower.glb",
+      "consume_exit": 0,
+      "id": "ASSET-BLENDER",
+      "name": "Blender 5.3.1 headless bmesh/GLB baker",
+      "probe": {
+        "argv": [
+          "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\.toolchain\\installed\\cn-tl-blender\\5.3.1\\blender-5.3.1-windows-x64\\blender.exe",
+          "--version"
+        ],
+        "exit_code": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_tail": "",
+        "stdout_sha256": "c8b0dcf2813c8d621dd8a65a03fa769af4207619b533f027cdc19ed5fb3ee05f",
+        "stdout_tail": "d branch: blender-v5.3-release\n\tbuild platform: Windows\n\tbuild type: Release\n\tbuild c flags:  /W3 -Werror=implicit-function-declaration -Werror=return-type -Wno-tautological-compare -Wno-unknown-pragmas -Wno-char-subscripts -Wstrict-prototypes -Wmissing-prototypes -Wunused-parameter -Wundef -Wundef-prefix -Werror=unguarded-availability-new /DWIN32 /D_WINDOWS /MP /nologo /J /Gy /Gd /showFilenames -Wno-unused-command-line-argument -Wno-microsoft-enum-forward-reference /clang:-funsigned-char /clang:-fno-strict-aliasing /clang:-ffp-contract=off -march=x86-64-v2 \n\tbuild c++ flags:  /W3 -Wno-tautological-compare -Wno-unknown-pragmas -Wno-char-subscripts -Wno-overloaded-virtual -Wno-sign-compare -Wno-invalid-offsetof -Wno-suggest-override -Wundef -Wundef-prefix -Wunused-parameter -Wmismatched-tags -Werror=unguarded-availability-new /DWIN32 /D_WINDOWS /EHsc  /Gy /MP /nologo /J /Gd /showFilenames /EHsc -Wno-unused-command-line-argument -Wno-microsoft-enum-forward-reference /clang:-funsigned-char /clang:-fno-strict-aliasing /clang:-ffp-contract=off -march=x86-64-v2 \n\tbuild link flags: /MACHINE:X64  /SUBSYSTEM:CONSOLE /STACK:2097152 /ignore:4049 /ignore:4217 /ignore:4221\n\tbuild system: CMake\n"
+      },
+      "probe_command": "blender --version",
+      "probe_exit": 0,
+      "purpose": "procedural GLB hero asset generation (bevel/extrude/UV/normals)",
+      "rollback": "delete generated GLB and rerun script; source repo unchanged",
+      "status": "CONSUMED_LOCAL",
+      "version": "d branch: blender-v5.3-release"
+    },
+    {
+      "artifact": "benches/windforge-godot",
+      "consume_command": "\"C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\.toolchain\\installed\\cn-tl-godot-editor\\4.8-stable\\Godot_v4.8-stable_win64_console.exe\" --headless --log-file \"C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\benches\\windforge-godot\\tests\\.headless.log\" --path benches/windforge-godot --script res://tests/run_headless.gd",
+      "consume_evidence": "evidence/loop/r5/benchmark-b.json",
+      "consume_evidence_sha256": "a03129da48dcb94bb52e86b27bd95412e0d3622999aba8bc307dd36c87959879",
+      "consume_exit": 0,
+      "id": "BENCH-B-GODOT",
+      "name": "Godot 4.8 legacy profile (Benchmark B)",
+      "probe": {
+        "argv": [
+          "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\.toolchain\\installed\\cn-tl-godot-editor\\4.8-stable\\Godot_v4.8-stable_win64_console.exe",
+          "--version"
+        ],
+        "exit_code": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_tail": "",
+        "stdout_sha256": "999759e84bca51927f291f41814d2c01a131ae1610b28bd777a55fca115696ac",
+        "stdout_tail": "4.8.stable.official.6b1d9928d\n"
+      },
+      "probe_command": "Godot_v4.8-stable_win64_console.exe --version",
+      "probe_exit": 0,
+      "purpose": "authorized Godot legacy Windforge art remake runtime",
+      "rollback": "isolated legacy profile only; main web runtime unaffected",
+      "status": "CONSUMED_LOCAL",
+      "version": "4.8.stable.official.6b1d9928d"
+    },
+    {
+      "artifact": "evidence/loop/r5/gameplay-captures-reel.mp4",
+      "artifact_bytes": 480067,
+      "artifact_sha256": "b0ad6a164734ba13665f7903f2eaac266baac9360c1726f1aecf07715c04dade",
+      "consume": {
+        "argv": [
+          "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\.toolchain\\installed\\cn-tl-ffmpeg\\8.1-full_build\\ffmpeg.exe",
+          "-y",
+          "-f",
+          "concat",
+          "-safe",
+          "0",
+          "-i",
+          "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r5\\capture-reel-list.txt",
+          "-vf",
+          "fps=2,format=yuv420p",
+          "-c:v",
+          "libx264",
+          "-preset",
+          "veryfast",
+          "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r5\\gameplay-captures-reel.mp4"
+        ],
+        "exit_code": 0,
+        "stderr_sha256": "41251000b8f421474c0b08bd9bc30e12e9846288e84ff8539910cd8e83c22496",
+        "stderr_tail": "2.7% L1:97.2% BI: 0.1%\n[libx264 @ 000001fa4603e240] 8x8 transform intra:18.7% inter:10.7%\n[libx264 @ 000001fa4603e240] coded y,uvDC,uvAC intra: 43.5% 49.5% 41.0% inter: 2.2% 3.8% 0.4%\n[libx264 @ 000001fa4603e240] i16 v,h,dc,p: 63% 25%  5%  7%\n[libx264 @ 000001fa4603e240] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 23% 30%  4%  8%  5%  7%  2%  6%\n[libx264 @ 000001fa4603e240] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 25% 16%  5%  7%  5%  7%  4%  7%\n[libx264 @ 000001fa4603e240] i8c dc,h,v,p: 60% 23% 14%  3%\n[libx264 @ 000001fa4603e240] Weighted P-Frames: Y:25.0% UV:25.0%\n[libx264 @ 000001fa4603e240] kb/s:765.49\n",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_tail": ""
+      },
+      "consume_command": "-y -f concat -safe 0 -i C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r5\\capture-reel-list.txt -vf fps=2,format=yuv420p -c:v libx264 -preset veryfast C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r5\\gameplay-captures-reel.mp4",
+      "consume_exit": 0,
+      "id": "MEDIA-FFMPEG",
+      "name": "FFmpeg 8.1 full build",
+      "probe": {
+        "argv": [
+          "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\.toolchain\\installed\\cn-tl-ffmpeg\\8.1-full_build\\ffmpeg.exe",
+          "-version"
+        ],
+        "exit_code": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_tail": "",
+        "stdout_sha256": "838273aec4691a5cc570cf67f7367f1b4f7b6cfe60cabf0bc66b8fd8669434e4",
+        "stdout_tail": "0r --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-liblensfun --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libshaderc --enable-vulkan --enable-libplacebo --enable-opencl --enable-libcdio --enable-openal --enable-libgme --enable-libmodplug --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libshine --enable-libtheora --enable-libtwolame --enable-libvo-amrwbenc --enable-libcodec2 --enable-libilbc --enable-libgsm --enable-liblc3 --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-ladspa --enable-libbs2b --enable-libflite --enable-libmysofa --enable-librubberband --enable-libsoxr --enable-chromaprint --enable-whisper\nlibavutil      60. 26.100 / 60. 26.100\nlibavcodec     62. 28.100 / 62. 28.100\nlibavformat    62. 12.100 / 62. 12.100\nlibavdevice    62.  3.100 / 62.  3.100\nlibavfilter    11. 14.100 / 11. 14.100\nlibswscale      9.  5.100 /  9.  5.100\nlibswresample   6.  3.100 /  6.  3.100\n\nExiting with exit code 0\n"
+      },
+      "probe_command": "ffmpeg -version",
+      "probe_exit": 0,
+      "purpose": "gameplay capture reel encoding / media evidence",
+      "rollback": "captures remain source of truth; video is derived evidence",
+      "status": "CONSUMED_LOCAL",
+      "version": "0r --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-liblensfun --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libshaderc --enable-vulkan --enable-libplacebo --enable-opencl --enable-libcdio --enable-openal --enable-libgme --enable-libmodplug --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libshine --enable-libtheora --enable-libtwolame --enable-libvo-amrwbenc --enable-libcodec2 --enable-libilbc --enable-libgsm --enable-liblc3 --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-ladspa --enable-libbs2b --enable-libflite --enable-libmysofa --enable-librubberband --enable-libsoxr --enable-chromaprint --enable-whisper"
+    },
+    {
+      "consume_status": {
+        "attempted": true,
+        "classification": "OPTIONAL_NONBLOCKING_EXTERNAL_ONLINE_LOOKUP; local SBOM/license audit covers all 95 locked packages",
+        "command": "osv-scanner scan --lockfile package-lock.json --format json",
+        "local_probe_ok": true,
+        "observed": "dial tcp: lookup api.osv.dev: no such host",
+        "result": "EXTERNAL_NETWORK_DNS_UNAVAILABLE"
+      },
+      "id": "SUPPLY-OSV",
+      "name": "OSV-Scanner 2.8.0",
+      "probe": {
+        "argv": [
+          "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\.toolchain\\installed\\cn-tl-osv-scanner\\2.8.0\\osv-scanner.exe",
+          "--version"
+        ],
+        "exit_code": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_tail": "",
+        "stdout_sha256": "9d27acf23e6e0314b5c23cc262d6899c71c75a489d9c507ea71d2651d9596bd4",
+        "stdout_tail": "osv-scanner version: 2.8.0\nosv-scalibr version: 0.5.4\ncommit: 5c1b03db0f3b2748c69987dccbe5b360ed0135f7\nbuilt at: 2026-12-17T01:26:12Z\n"
+      },
+      "probe_command": "osv-scanner --version",
+      "probe_exit": 0,
+      "purpose": "external vulnerability database scan",
+      "status": "OPTIONAL_EXTERNAL_NONBLOCKING",
+      "version": "osv-scanner version: 2.8.0"
+    },
+    {
+      "consume_evidence": "evidence/loop/r5/gpu-profile.json",
+      "id": "QA-CHROME",
+      "name": "Google Chrome (hardware ANGLE D3D11)",
+      "probe_command": "path existence probe",
+      "probe_exit": 0,
+      "purpose": "hardware GPU capture + E2E + visual oracle",
+      "rollback": "local browser only; rerun capture script",
+      "status": "CONSUMED_LOCAL",
+      "version": "installed local Chrome"
+    }
+  ],
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "APGGE_R5_TOOLCHAIN_PROBES",
+  "optional_nonblocking_external": [
+    "OSV online vulnerability lookup (DNS unavailable in local sandbox)",
+    "external independent evaluation",
+    "J5/host signature"
+  ],
+  "revision": "2026.12.23-r5-apgge-ambp",
+  "schema_version": 1
+}

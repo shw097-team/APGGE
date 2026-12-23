@@ -90,3 +90,14 @@ promoted to `MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION` for the construction
 contract only. Historical v0.1.0/v0.1.1 tags and release assets are unchanged.
 See `AMBP/r4/ACCEPTANCE-REPORT.md` and `AMBP/HANDOFF-R4.md`.
 
+
+
+## R5 Full-Scope Local Implementation Closeout (2026-12-23)
+
+APGGE was upgraded from AMBP r4 to `2026.12.23-r5-apgge-ambp` and all core engineering gaps identified in the APGGE RCA and both APGGE x AES reports were implemented and locally evidenced under `evidence/loop/r5/`:
+
+- 60/60 PG capabilities consumed at runtime; deterministic GLB pipeline (12 stdlib GLBs + Blender hero GLB) imported by games.
+- Benchmark A real-keyboard complete journey win/restart (`evidence/loop/r5/benchmark-a.json`); Benchmark B Godot 4.8 legacy remake 10/10 headless checks (`evidence/loop/r5/benchmark-b.json`); Benchmark C sealed-holdout freeze/reveal/test (`evidence/loop/r5/benchmark-c.json`).
+- Frozen pre-implementation visual target, golden library, hardware GPU profile (GTX 1080 ANGLE/D3D11), 48/48 visual-oracle checks (`evidence/loop/r5/visual-oracle.json`, `gpu-profile.json`).
+- Rights/SBOM/CI/claims/secret-scan and R5 verifier/mutations closed; 57 requirements/207 cases PASS_LOCAL; 28 R5 closure obligations CLOSED_LOCAL.
+- All local receipts remain `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; external independent evaluation/J5/host signature/legal opinion are OPTIONAL_NONBLOCKING; tags v0.1.0/v0.1.1 and release assets unchanged.

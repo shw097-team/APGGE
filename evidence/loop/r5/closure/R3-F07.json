@@ -1,0 +1,36 @@
+{
+  "case_id": "AC-R5-F07",
+  "claim_boundary": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY local closure evidence; external independent evaluation/J5/host signature are OPTIONAL_NONBLOCKING; formal_qualification=false; host_authenticity_verified=false; can_accept_mission=false.",
+  "command": "python -B scripts/build_r5_closure.py",
+  "evidence_refs": [
+    "evidence/loop/r5/verify-rights.json",
+    "evidence/loop/r5/rights/rights-register.json",
+    "evidence/loop/r5/rights/sbom.json",
+    "evidence/loop/r5/rights/osv.json",
+    "evidence/loop/r5/rights/reuse.json"
+  ],
+  "evidence_sha256": {
+    "evidence/loop/r5/rights/osv.json": "47be58a0d4ef0906063522f416c2eee5f20ea27a8ac563520365f1b41bec9dcb",
+    "evidence/loop/r5/rights/reuse.json": "586a640b772d40b86f4244c08da559eff9b9d4cf2a969498d4b043a5183d764b",
+    "evidence/loop/r5/rights/rights-register.json": "b0b765de77622c35767b07db69856aa27cf9eab1ec7d21f3311b40690d097670",
+    "evidence/loop/r5/rights/sbom.json": "3362765b9dbe4b77ce5cd537bd4097c9ac7e8e8c321b0ded5c31489f08d4b8e5",
+    "evidence/loop/r5/verify-rights.json": "7e4bbdaffc65690a362943423c53884ab8134b7cf47e182b9e2c759e6f269b20"
+  },
+  "gate_refs": "HG07",
+  "generated_at": "2026-12-23T11:02:00Z",
+  "input_digest": "764f8708c957fd9d4abbdaf2d8f6b8f413aed3cef2b77e7332feec2ebdf43fbb",
+  "kind": "APGGE_R5_CLOSURE_RECEIPT",
+  "obligation_id": "R3-F07",
+  "output_digest": "d2110c2dd9080e15c50b731269e7b283ba25946afc1d1b2b0fc5f654fd56bab4",
+  "producer": "Main",
+  "requirement_ids": "REQ-APGGE-023,REQ-APGGE-052,REQ-APGGE-054",
+  "revision": "2026.12.23-r5-apgge-ambp",
+  "run_id": "r5-closure-F07",
+  "schema_version": 1,
+  "severity": "BLOCKER",
+  "source_case": "AC-R3-F07",
+  "status": "CLOSED_LOCAL",
+  "title": "Owner license, OSV, REUSE and asset/dependency rights unresolved",
+  "verdict": "PASS_LOCAL",
+  "wp_refs": "WP00,WP03,WP21,WP23"
+}

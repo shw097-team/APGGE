@@ -1,0 +1,42 @@
+{
+  "claim_boundary": "Target freeze is local structural evidence; not formal product acceptance, J5 or host attestation. External independent evaluation/J5/host signature are optional nonblocking.",
+  "frozen_at": "2026-12-23T10:21:44Z",
+  "frozen_before_candidate_implementation": true,
+  "golden_art": {
+    "directory": "evidence/loop/r5/golden-art/",
+    "manifest": "evidence/loop/r5/golden-art/index.json",
+    "must_not_mutate_target_digest": true,
+    "status": "SEPARATE_POST_ACCEPTANCE_CAPTURE"
+  },
+  "kind": "APGGE_R5_ORACLE_FREEZE",
+  "reference_art": {
+    "acceptance_report": "59e1d1ef6caf3f6ea16d92adbfed9a9b8d90176c272dd045c614cb10f34c9b99",
+    "art_direction": "01d3199609da5263df358387e860efa7ffd256171fbac5ae6d8d7b44e0b211be",
+    "assessment_report": "319383d7ef4632253853a446b6b8d6209ef1827d4014847d5f6b94956e90d9da",
+    "blueprint": "12b36b20704e65eb7b1e1871e5c1a75c6723cd92fc8fed42c84ef85af4774e00",
+    "target_spec": "30c2f79304ecedb51c04b93eebe6b0c5375f6f77d8233a8b8d7afe53949ca2fc"
+  },
+  "schema_version": 1,
+  "semantic_review": {
+    "external_independent_evaluation": "OPTIONAL_NONBLOCKING",
+    "mode": "LOCAL_DETERMINISTIC_ORACLE_ONLY"
+  },
+  "status": "FROZEN_LOCAL_PRE_IMPLEMENTATION",
+  "target_art": {
+    "digest": "936b7400e7e05a2f71e0a20c5ebcbd86d16a92b52c8b2828e13c7344ffaf8a87",
+    "sha256": "30c2f79304ecedb51c04b93eebe6b0c5375f6f77d8233a8b8d7afe53949ca2fc",
+    "spec_path": "docs/R5-ART-TARGET.md",
+    "thresholds": {
+      "cold_ready_ms_max": 5000,
+      "distinct_colors_12bit_min": 120,
+      "draw_calls_min": 8,
+      "edge_energy_min": 2.2,
+      "glb_assets_loaded_min": 1,
+      "p50_frame_ms_max": 16.7,
+      "p95_frame_ms_max": 33.4,
+      "pg_consumed_min": 60,
+      "std_luma_min": 12,
+      "triangles_min": 5000
+    }
+  }
+}

@@ -62,3 +62,7 @@ evidence and pass its documented exit gate.
 - [ ] Run `verify_ambp.py`; result must be `STRUCTURAL_PASS_ONLY` and `can_accept_mission=false`.
 - [ ] Run extended `test_mutations.py`; every legacy + R4 mutation must be rejected with expected reason.
 - [ ] Rebuild LF-normalized manifest and scan secrets before publication; record exact remote readback.
+
+## R5 Update
+
+Current revision `2026.12.23-r5-apgge-ambp`: R5 upgrades all requirement/case/closure rows to local implementation evidence, 60/60 PG runtime consumption, deterministic GLB pipeline, Benchmarks A/B/C, frozen visual/performance oracle and rights/SBOM/provenance. Local boundary `STRUCTURAL_PASS_ONLY`; external independent evaluation/J5/host signature optional nonblocking.

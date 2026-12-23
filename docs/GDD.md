@@ -54,3 +54,7 @@ This GDD is a reference-slice design record. Frozen Reference/Target/Golden
 art, Owner preference thresholds, independent blind review, Godot legacy
 profile, controller support, pause/resume and full accessibility remain open
 items in `AMBP/r2/RESIDUAL-HOLDS.md`.
+
+## R5 Implementation Update (2026-12-23)
+
+Current revision `2026.12.23-r5-apgge-ambp` implements four playable web games: Breakwater Protocol (Benchmark A, real keyboard-complete journey), Windforge: Ember Line (extra prototype), Signal Vault (extra 2.5D tactics prototype), and Tideglass Foundry (Benchmark C revealed sealed holdout, selectable from the launcher). The launcher now displays 60/60 PG capabilities runtime consumed. The authorized Godot legacy Windforge remake is Benchmark B in `benches/windforge-godot/`. Local hardware-GPU and structural evidence is under `evidence/loop/r5/`; local boundary `STRUCTURAL_PASS_ONLY`, not formal Mission acceptance.

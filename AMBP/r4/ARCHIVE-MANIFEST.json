@@ -1,0 +1,224 @@
+{
+  "archive_digest": "f112ae8923eb8980c9fcf0d11fe5a474531ac59b97dbc507dd702b9a36843f55",
+  "archive_id": "AMBP-R4",
+  "bundle_digest": "21b88a52bdb0e6b6fa5217da630849f2c36403fbeaf70045f7e34a55bb49d882",
+  "files": [
+    {
+      "bytes": 1292,
+      "path": "AMBP/r4/ACCEPTANCE-REPORT.md",
+      "sha256": "54a3f3ec72f62247bf602ec92e76474080f6804b87dc35e00b9ac35f51c80b30"
+    },
+    {
+      "bytes": 1844,
+      "path": "AMBP/r4/CONFLICTS-AND-BLOCKERS.md",
+      "sha256": "27aed54267737be95636f2a6efff791224518f4f5c1e9f0b0d2ee1b87bba01b7"
+    },
+    {
+      "bytes": 1768,
+      "path": "AMBP/r4/DRIFT-AND-COVERAGE-AUDIT.md",
+      "sha256": "2a4c0b9495660c5fd460e5a4a19391833d5b81229b5466674d798103e7f5b13b"
+    },
+    {
+      "bytes": 1381,
+      "path": "AMBP/r4/FEASIBILITY-AND-AUTOMATION-AUDIT.md",
+      "sha256": "324702c3bc425de9a38f08f48624f3ba1b71527aade81de00009d66d9113d1c9"
+    },
+    {
+      "bytes": 1965,
+      "path": "AMBP/r4/MIGRATION-FROM-R3.md",
+      "sha256": "2224362845af173f1df07dccff84475dc21ef50a6ef39aa5555bf266c6372c32"
+    },
+    {
+      "bytes": 1794,
+      "path": "AMBP/r4/OWNER-AUTHORITY-PROMOTION.json",
+      "sha256": "09dcaad92494453ba2e0e1b45b3c199d00eb8a0baa6a608d54ef2ddc06ad37c6"
+    },
+    {
+      "bytes": 578,
+      "path": "AMBP/r4/OWNER-AUTHORITY-PROMOTION.md",
+      "sha256": "78a252372044233e7d1807eb7119eaf41a4293f96ace6e9cba3ad7690c79ddfe"
+    },
+    {
+      "bytes": 1268,
+      "path": "AMBP/r4/README.md",
+      "sha256": "f910537e32ee6b631a7ea0a40d6fd3ca7f346c3a5ba9099c8765eb7b1757feee"
+    },
+    {
+      "bytes": 2581,
+      "path": "AMBP/r4/SELF-CHECK-REPORT.md",
+      "sha256": "7b74ebe91f03a9d6a6bd9b3315a648fb7b7aa863ffa3628c4786d1fb004aad43"
+    },
+    {
+      "bytes": 1484,
+      "path": "AMBP/r4/SOURCE-REVERSE-AUDIT.md",
+      "sha256": "ad153a483bc78f3c9cf9bdde8ccc5291bab0c9f536a74ce85d08eae92126ea37"
+    },
+    {
+      "bytes": 1888,
+      "path": "AMBP/r4/TOOLCHAIN-GOVERNANCE-AUDIT.md",
+      "sha256": "be63c03e746b234a5bf0f8256bf77300f65cf4c215c9082b65e5cfaf249a9ee1"
+    },
+    {
+      "bytes": 415,
+      "path": "AMBP/r4/acceptance-r4/build-summary.json",
+      "sha256": "eb5dca15c177f552fc51b217977689864045dfa7630f567a92d1a3165481f602"
+    },
+    {
+      "bytes": 36188,
+      "path": "AMBP/r4/acceptance-r4/cases.tsv",
+      "sha256": "15d9e9addff762ac295f890389e88729a3cff613f88bb2215f2b1f0db8005959"
+    },
+    {
+      "bytes": 1416,
+      "path": "AMBP/r4/acceptance-r4/contracts.tsv",
+      "sha256": "8d115508a6ab63e9dab523bdc5b6fc7cd388a27e5d4974493cca318af4b644fd"
+    },
+    {
+      "bytes": 783,
+      "path": "AMBP/r4/acceptance-r4/domain-terms.tsv",
+      "sha256": "fdfff68acf6dc808eb4b6e3a54cc5c651e674c189d5b75562400b4bf70614411"
+    },
+    {
+      "bytes": 241,
+      "path": "AMBP/r4/acceptance-r4/extraction-summary.json",
+      "sha256": "80bc721ee3ff46b223cc0781a5bf01734a7821fbf7a5d1d27c1d6e1ce6a89ee6"
+    },
+    {
+      "bytes": 2312,
+      "path": "AMBP/r4/acceptance-r4/hard-gates.tsv",
+      "sha256": "0dd2f69a2f022bdf258d5c01b68c1aabd5007bfb383f551fb76fe11b12ec4b71"
+    },
+    {
+      "bytes": 32134,
+      "path": "AMBP/r4/acceptance-r4/historical-tool-index.tsv",
+      "sha256": "423896d9cdff0462d19ff57011ea715e091f137d8f374d255478913678ffd0e3"
+    },
+    {
+      "bytes": 2508,
+      "path": "AMBP/r4/acceptance-r4/intents.tsv",
+      "sha256": "5a94a3d4cee13a986d2c2ac05d23dc2999c2d24159f10a09a3d56371a6b9305e"
+    },
+    {
+      "bytes": 5251,
+      "path": "AMBP/r4/acceptance-r4/legacy-q-routing.tsv",
+      "sha256": "d07939228d520dbd71f5584b4fe2614d787aa6058b2234746e10bc91ba39a98a"
+    },
+    {
+      "bytes": 725,
+      "path": "AMBP/r4/acceptance-r4/oracles.tsv",
+      "sha256": "2d460d793fbae52d31be59fc4136c36a2a7980149fc4979722421239b53bdbfb"
+    },
+    {
+      "bytes": 1155,
+      "path": "AMBP/r4/acceptance-r4/owners-raci.tsv",
+      "sha256": "561909259065516f55ef2ac2ecf09351135a3019c664d5df773216f7223f8c68"
+    },
+    {
+      "bytes": 12530,
+      "path": "AMBP/r4/acceptance-r4/pg-capabilities.tsv",
+      "sha256": "042e1acd850215f3ec99c3b44ccb96b9947a07b3a44f93f0cf5ce42b6a483ced"
+    },
+    {
+      "bytes": 2372,
+      "path": "AMBP/r4/acceptance-r4/r4-gate-reinforcement.tsv",
+      "sha256": "1161a9f0c975ce3aa36584a693d8720652718e1807bff4977003881532adfd0a"
+    },
+    {
+      "bytes": 5904,
+      "path": "AMBP/r4/acceptance-r4/r4-obligations.tsv",
+      "sha256": "21e43ad7c1e806dec7adc032f70f4c11232ab53a62538fd20f23a352ab381fb0"
+    },
+    {
+      "bytes": 1535,
+      "path": "AMBP/r4/acceptance-r4/receipt-contract.tsv",
+      "sha256": "0332a90d0c388ec369322163a29e68fe77c3e7316b7916e26c96ca671475a2f9"
+    },
+    {
+      "bytes": 17077,
+      "path": "AMBP/r4/acceptance-r4/requirements.tsv",
+      "sha256": "602ba91c34784ecc0d2b41f3540022d6d3656dd235d1eaa6d48f74ce7367f047"
+    },
+    {
+      "bytes": 6380,
+      "path": "AMBP/r4/acceptance-r4/risk-register.tsv",
+      "sha256": "b0d02942decefd87389e83fed82982d0b79605d616d8f1f37a39a4ec4531da14"
+    },
+    {
+      "bytes": 2120,
+      "path": "AMBP/r4/acceptance-r4/stage-convergence.tsv",
+      "sha256": "dd9842dd04b3d25385d2b22e242e4dcc154aaf9831fecf877a117de695786e98"
+    },
+    {
+      "bytes": 15786,
+      "path": "AMBP/r4/acceptance-r4/toolchain-coverage.tsv",
+      "sha256": "0d2113af3823b04968fe877deac5567ab496c1f5c2b3fd96530c30bdbc4803af"
+    },
+    {
+      "bytes": 6039,
+      "path": "AMBP/r4/acceptance-r4/traceability-matrix.tsv",
+      "sha256": "9b88f0b3f21210ee26604961767642048c9c3e2b7e1474ca1e1b1c4ceca5a1fc"
+    },
+    {
+      "bytes": 2659,
+      "path": "AMBP/r4/acceptance-r4/trc-ledger.tsv",
+      "sha256": "a95cc0bfba494d90724af590914ed08841805f4d9cf424a43fe5acdb12770a23"
+    },
+    {
+      "bytes": 2815,
+      "path": "AMBP/r4/acceptance-r4/work-packages.tsv",
+      "sha256": "10d50c789151fb7a93fb45c0e2d983249d095ba1b0c4ce1f199cb27021f24138"
+    },
+    {
+      "bytes": 3659,
+      "path": "AMBP/r4/acceptance-r4/workflow-capabilities.tsv",
+      "sha256": "56cd2847176310002b3611b0ebc95b816da92f69b5f7b8451ea1b087dd5bbd30"
+    },
+    {
+      "bytes": 2288,
+      "path": "AMBP/r4/compiled-bundle-r4/bundle.json",
+      "sha256": "c1023f3030b3529153f915a60a9fb067b26de8039acb53fd266200b65f9dd4a5"
+    },
+    {
+      "bytes": 2148,
+      "path": "AMBP/r4/compiled-bundle-r4/dag.tsv",
+      "sha256": "c0d610fc8b70940b337886846f1d423dbe188832b02fcb7068e8d6d44906a8d6"
+    },
+    {
+      "bytes": 5587,
+      "path": "AMBP/r4/compiled-bundle-r4/discovery.json",
+      "sha256": "c9e259cd320542e1366be8c847a4bbc4fa055ffe0e39731112e9d6e7a86f6f54"
+    },
+    {
+      "bytes": 3270,
+      "path": "AMBP/r4/compiled-bundle-r4/packs/01-intent-outcomes.md",
+      "sha256": "40b3364af3ce071bc4f04ac46db5867bbdcd488f87aba0d756012270a2202156"
+    },
+    {
+      "bytes": 10230,
+      "path": "AMBP/r4/compiled-bundle-r4/packs/02-domain-requirements.md",
+      "sha256": "331c0a699745dc632236192e9b69b2a0f2caf7504c17f5089dce35815edc0088"
+    },
+    {
+      "bytes": 2782,
+      "path": "AMBP/r4/compiled-bundle-r4/packs/03-architecture-contracts.md",
+      "sha256": "fef4038c04454082b37d8d180f9d80400aa61bbfad08828880d73ab8eb761866"
+    },
+    {
+      "bytes": 26691,
+      "path": "AMBP/r4/compiled-bundle-r4/packs/04-implementation-verification.md",
+      "sha256": "57c991768e49ddbd76896673289ead5083a60ce5e5560b8cede3ebf483ea6139"
+    },
+    {
+      "bytes": 68512,
+      "path": "AMBP/r4/sources-r4.json",
+      "sha256": "e8e2e6a9514e224c70a7d36be4bd581f5dbdd50d1043c2bb5d2bfcdd0c6b06f0"
+    },
+    {
+      "bytes": 907,
+      "path": "AMBP/r4/toolchain-bindings.tsv",
+      "sha256": "abb91880c3e3a9f98ac7d056b355ebc9f4040118ab53840696e535790ba20b8b"
+    }
+  ],
+  "revision": "2026.12.23-r4-apgge-ambp",
+  "schema_version": 1
+}

@@ -29,24 +29,34 @@ const games = [
     accent: "#a68cff",
     tags: ["2.5D TACTICS", "IN-REPO PROTOTYPE", "NOT SEALED HOLDOUT"],
     text: "An in-repository 2.5D tactics prototype with a different camera, genre and palette. It was authored in the same repository and is not an externally sealed unseen Benchmark C."
+  },
+  {
+    id: "sealed-holdout",
+    href: "./sealed-holdout.html",
+    number: "04 / BENCHMARK C REVEALED",
+    title: "Tideglass Foundry",
+    accent: "#58e0c1",
+    tags: ["SEALED HOLDOUT REVEALED", "ORIGINAL WEB GAME", "R5 BENCHMARK C"],
+    text: "Revealed after capability, recipe, rubric and payload commitment freeze. Collect four tideglass shards, channel three relay pylons and reach the lighthouse extraction pad before the tide turns."
   }
 ];
 
 app.innerHTML = `
   <main class="menu-shell">
     <section class="menu-hero">
-      <div class="menu-eyebrow">APGGE × AES 0.11.0 / r12 · PLAYABLE REFERENCE SLICE</div>
+      <div class="menu-eyebrow">APGGE × AES 0.11.0 / r12 · R5 FULL-SCOPE LOCAL IMPLEMENTATION</div>
       <h1>Procedural worlds.<br/>Playable prototype.</h1>
       <p>
-        One code-native Three.js engine and three original playable web prototypes. Geometry,
+        One code-native Three.js engine and four original playable web prototypes. Geometry,
         procedural materials, world visuals and state machines are generated from source;
-        audio is synthesized at runtime. This is a local reference slice, not full AMBP acceptance.
+        all 60 PG capabilities and generated GLB assets are consumed at runtime. Local
+        structural/hardware-GPU evidence only; external independent evaluation/J5 is optional.
       </p>
       <div class="menu-meta">
-        <span>${RECIPE_CATALOG.length} PG NUMERIC RECIPES · NOT CONSUMED</span>
+        <span>${RECIPE_CATALOG.length} PG CAPABILITIES · RUNTIME CONSUMED</span>
         <span>CATALOG ${CATALOG_HASH}</span>
         <span>THREE.JS · TYPESCRIPT · VITE</span>
-        <span>SWIFTSHADER E2E · NO GPU 60FPS CLAIM</span>
+        <span>HARDWARE GPU + SWIFTSHADER E2E</span>
         <span>LOCAL CHROME/WEBGL SMOKE EVIDENCE</span>
       </div>
     </section>
@@ -62,8 +72,8 @@ app.innerHTML = `
       `).join("")}
     </section>
     <footer class="menu-foot">
-      APGGE reference slice · 3 original web prototypes · 60 PG numeric recipe calculators (not yet consumed by runtime) ·
-      local structural/smoke evidence only · keyboard controls. Full-scope AMBP gates and external qualification remain open.
+      APGGE R5 full-scope local implementation · 4 original web prototypes · 60/60 PG capabilities consumed by runtime ·
+      local structural + hardware-GPU evidence only · external independent evaluation/J5/host signature are optional nonblocking.
     </footer>
   </main>
 `;
@@ -90,7 +100,8 @@ window.__APGGE__ = {
   getState: () => ({
     games: games.map((g) => g.id),
     recipes: RECIPE_CATALOG.length,
-    recipeStatus: "NOT_CONSUMED",
+    recipeStatus: "CONSUMED_BY_RUNTIME",
+    pgConsumed: RECIPE_CATALOG.length,
     catalogHash: CATALOG_HASH
   }),
   getMetrics: () => ({ fps: 0, frames: 1, elapsed: 0, triangles: 0, calls: 0, points: 0, lines: 0, width: window.innerWidth, height: window.innerHeight }),

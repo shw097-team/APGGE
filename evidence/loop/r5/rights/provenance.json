@@ -1,0 +1,22 @@
+{
+  "asset_manifest_sha256": "5775413fbfa0afcc3e6b3484264248bfbd4114a9c485b00140332730cd44a482",
+  "blender_asset": "assets/generated/blender_hero_tower.glb",
+  "bundle_digest": "cd6e599615315e72ef9937130ca94eea56b590104327ea963db0cd3da4d040fd",
+  "bundle_info_sha256": "13389d7814b7dbf4ac756a5b820d329007484fa36e0050595935940910ae4fde",
+  "evidence_refs": [
+    "ASSET-MANIFEST.json",
+    "sbom.json",
+    "evidence/loop/r5/procedural-assets.json",
+    "evidence/loop/r5/toolchain-probes.json"
+  ],
+  "generated_asset_count": 13,
+  "imported_third_party_assets": [],
+  "kind": "APGGE_R5_RIGHTS_PROVENANCE",
+  "procedural_asset_manifest": "evidence/loop/r5/procedural-assets.json",
+  "revision": "2026.12.23-r5-apgge-ambp",
+  "sbom_sha256": "244c0abb7288d35d3472876f0067f05b5f1a9fdb18c3d616c60b19cff7849075",
+  "schema_version": 1,
+  "source_hashes": "evidence/source/source-inventory.json",
+  "status": "PASS_LOCAL",
+  "unresolved": []
+}

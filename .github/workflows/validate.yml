@@ -1,4 +1,4 @@
-name: APGGE AMBP validation
+name: APGGE AMBP R5 validation
 
 on:
   push:
@@ -10,74 +10,66 @@ permissions:
   contents: read
 
 concurrency:
-  group: apgge-ambp-${{ github.ref }}
+  group: apgge-r5-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
   verify:
-    name: APGGE AMBP structural verification
+    name: APGGE AMBP R5 full-scope local validation
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
       - name: Verify committed delivery manifest before any generated step
         run: python3 -B scripts/build_manifest.py --root . --out DELIVERY-MANIFEST.json --verify
-      - name: Verify AMBP R4 generator rebuild parity
+      - name: Verify R5 generator rebuild parity
         run: python3 -B scripts/check_ambp_parity.py
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: "24.19.0"
           cache: npm
-      - name: Build R2 truthful status projections
-        run: |
-          python3 -B scripts/build_r2_status.py
-          python3 -B scripts/generate_sbom.py
-      - name: Verify claims, rights metadata, and secrets
+      - name: Verify claims and rights registers
         run: |
           python3 -B scripts/verify_claims.py
           python3 -B scripts/verify_rights.py
-          python3 -B scripts/secret_scan.py --root . --out /tmp/secret-scan-ci.json
-      - name: Verify AMBP exact set
-        run: |
-          python3 -B scripts/verify_ambp.py --root . --out /tmp/apgge-verify.json
-      - name: Reject every destructive mutation
-        run: |
-          python3 -B scripts/test_mutations.py --root . --out AMBP/r1/DESTRUCTIVE-GAP-TESTS.json
+          python3 -B scripts/secret_scan.py --root . --out /tmp/secret-scan-r5.json
+      - name: Verify AMBP R5 exact set and evidence
+        run: python3 -B scripts/verify_ambp.py --root . --out /tmp/apgge-r5-verify.json
+      - name: Reject every structural mutation
+        run: python3 -B scripts/test_mutations.py --root . --out /tmp/r5-structural-mutations.json
       - name: Install locked dependencies
         run: npm ci --no-audit --no-fund
       - name: Reject every product-layer mutation
-        run: |
-          python3 -B scripts/test_product_mutations.py --root . --out /tmp/product-mutations-ci.json
+        run: python3 -B scripts/test_product_mutations.py --root . --out /tmp/r5-product-mutations.json
       - name: TypeScript and Vite production build
         run: npm run build
-      - name: Unit tests
+      - name: Unit tests (38 tests incl. 60-PG runtime, sealed holdout)
         run: npm run test:unit
       - name: Chrome WebGL E2E
         run: npm run test:e2e
       - name: Package deliverable and verify manifest generation
         run: |
           python3 -B scripts/package_apgge.py
-          python3 -B scripts/build_manifest.py --root . --out /tmp/delivery-manifest-ci.json
-          python3 -B scripts/build_manifest.py --root . --out /tmp/delivery-manifest-ci.json --verify
-      - name: Upload structural, QA, and visual evidence
+          python3 -B scripts/build_manifest.py --root . --out /tmp/delivery-manifest-r5.json
+          python3 -B scripts/build_manifest.py --root . --out /tmp/delivery-manifest-r5.json --verify
+      - name: Upload R5 structural, rights, mutation and QA evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: apgge-evidence
+          name: apgge-r5-evidence
           path: |
-            /tmp/apgge-verify.json
-            /tmp/secret-scan-ci.json
-            /tmp/delivery-manifest-ci.json
-            /tmp/product-mutations-ci.json
-            AMBP/r1/DESTRUCTIVE-GAP-TESTS.json
+            /tmp/apgge-r5-verify.json
+            /tmp/secret-scan-r5.json
+            /tmp/r5-structural-mutations.json
+            /tmp/r5-product-mutations.json
+            evidence/loop/r5/
             evidence/implementation/
           if-no-files-found: error
           retention-days: 14
-
   aggregate:
-    name: APGGE AMBP gate
+    name: APGGE AMBP R5 gate
     if: ${{ always() }}
     needs: [verify]
     runs-on: ubuntu-latest

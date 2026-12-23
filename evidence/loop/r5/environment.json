@@ -1,0 +1,12 @@
+{
+  "captured_at": "2026-12-23T10:43:17Z",
+  "chrome_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "git": "git version 2.53.0.windows.1",
+  "kind": "APGGE_R5_ENVIRONMENT",
+  "node": "v24.19.0",
+  "npm": "error:[WinError 2] 系統找不到指定的檔案。",
+  "os": "Windows x86_64",
+  "python": "3.11.9",
+  "schema_version": 1
+}

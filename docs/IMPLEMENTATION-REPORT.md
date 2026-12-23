@@ -140,3 +140,7 @@ python -B scripts\secret_scan.py --root . --out evidence\loop\r2\secret-scan.jso
 Local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; no formal J5,
 host attestation, target-GPU performance, blind visual acceptance, rights
 qualification or AES Mission acceptance is claimed.
+
+## R5 Full-Scope Implementation Addendum (2026-12-23)
+
+See `docs/R5-IMPLEMENTATION-REPORT.md` for the complete R5 implementation/evidence report. Current AMBP revision `2026.12.23-r5-apgge-ambp` is locally fully implemented: 60/60 PG runtime consumption, deterministic GLB assets imported at runtime, Benchmark A real-keyboard journey, Benchmark B Godot 4.8 legacy remake, Benchmark C sealed holdout Tideglass Foundry, frozen pre-implementation visual target + golden library, hardware GTX 1080 ANGLE/D3D11 profile, toolchain probes, rights/SBOM/provenance, CI/evidence integrity. Local receipts remain `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; external independent evaluation/J5/host signature are OPTIONAL_NONBLOCKING.

@@ -13,6 +13,8 @@ import {
 } from "../../engine/geometry";
 import { InputController } from "../../engine/input";
 import { createEmissiveMaterial, createMaterial, createSkyDome } from "../../engine/materials";
+import { createAssetState, loadGeneratedGlb } from "../../engine/assets";
+import { attachPgRuntime } from "../../engine/pg-kit";
 import { GameRuntime } from "../../engine/runtime";
 import { Hud } from "../../ui/hud";
 import {
@@ -102,6 +104,10 @@ export function createBreakwaterApp(canvas: HTMLCanvasElement, hudRoot: HTMLElem
 
   // Sky, fog, lights.
   scene.add(createSkyDome("#040b15", "#102b31", "#b06a45"));
+  const assets = createAssetState();
+  void loadGeneratedGlb(scene, "gate_arch", assets, { position: [0, 1.2, -16.5], scale: 1.2 });
+  void loadGeneratedGlb(scene, "blender_hero_tower", assets, { position: [-19, 0, 3], scale: 0.8 });
+  const pgRuntime = attachPgRuntime(scene, seed, [-12, -0.2, -8]);
   const hemi = new THREE.HemisphereLight("#8cc9d8", "#071014", 0.72);
   scene.add(hemi);
   const sun = new THREE.DirectionalLight("#ffd0a0", 2.5);
@@ -478,6 +484,8 @@ export function createBreakwaterApp(canvas: HTMLCanvasElement, hudRoot: HTMLElem
     ready: false,
     getState: () => state,
     getMetrics: () => runtime.metrics(),
+    getAssets: () => ({ requested: assets.requested, loaded: assets.loaded, failed: [...assets.failed], names: [...assets.names], triangles: assets.triangles, bytes: assets.bytes, errors: [...assets.errors] }),
+    getPgRuntime: () => ({ consumed: pgRuntime.consumed, total: pgRuntime.total, version: pgRuntime.version, digest: pgRuntime.digest, groups: { ...pgRuntime.groups } }),
     save: () => serializeBreakwaterSave(),
     load: (payload: string) => applyLoadedBreakwaterSave(payload),
     restart: resetRuntime,

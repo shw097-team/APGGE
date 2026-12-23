@@ -1,0 +1,30 @@
+{
+  "case_id": "AC-R5-F17",
+  "claim_boundary": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY local closure evidence; external independent evaluation/J5/host signature are OPTIONAL_NONBLOCKING; formal_qualification=false; host_authenticity_verified=false; can_accept_mission=false.",
+  "command": "python -B scripts/build_r5_closure.py",
+  "evidence_refs": [
+    "evidence/loop/r5/ci-integrity.json",
+    "evidence/loop/r5/secret-scan.json"
+  ],
+  "evidence_sha256": {
+    "evidence/loop/r5/ci-integrity.json": "fedd662f83d0abf0ef064645d949c39f5c797b41e084085303ba2f48264bf878",
+    "evidence/loop/r5/secret-scan.json": "53c46dd322340dc42b8346e3f78303c6525a0837f56df5792344de98111e69eb"
+  },
+  "gate_refs": "HG14",
+  "generated_at": "2026-12-23T11:02:00Z",
+  "input_digest": "6a5e643a9fcb3b84fae4d3a29b8d05268860543b92a777d4462409c7934c4e2f",
+  "kind": "APGGE_R5_CLOSURE_RECEIPT",
+  "obligation_id": "R3-F17",
+  "output_digest": "cb0f5a75450852e483e6136c1baa7ace199e4ce47967a7e037782b40644b7555",
+  "producer": "Main",
+  "requirement_ids": "REQ-APGGE-025,REQ-APGGE-053,REQ-APGGE-054,REQ-APGGE-057",
+  "revision": "2026.12.23-r5-apgge-ambp",
+  "run_id": "r5-closure-F17",
+  "schema_version": 1,
+  "severity": "HIGH",
+  "source_case": "AC-R3-F17",
+  "status": "CLOSED_LOCAL",
+  "title": "CI ruleset/protection/required checks/release immutability not enforced",
+  "verdict": "PASS_LOCAL",
+  "wp_refs": "WP21,WP22"
+}

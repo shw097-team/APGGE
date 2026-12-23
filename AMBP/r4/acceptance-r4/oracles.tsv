@@ -1,0 +1,7 @@
+id	name	method	work_packages	evidence
+O1	Structural Oracle	glTF/recipe/measure/source/provenance	WP05,WP06,WP15	schema, hash, bounds, topology, rebuild, license
+O2	Functional Oracle	Vitest/Playwright/real game state	WP09-WP12	state transitions, controls, journey, failure/retry
+O3	Semantic Oracle	blind labels + independent reviewer	WP14,WP15	object identity/function/material/construct without name hints
+O4	Visual Oracle	Art Direction blind paired review	WP13-WP15	art direction, severe defects, style consistency
+O5	Temporal Oracle	trace/video/audio/event logs	WP12,WP13	animation, sync, clipping, feedback timing
+O6	Performance Oracle	browser/GPU/profile metrics	WP13a,WP15,WP21	p50/p95/p99, cold/hot load, memory, crash

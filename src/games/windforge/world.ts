@@ -9,6 +9,8 @@ import {
 } from "../../engine/geometry";
 import { InputController } from "../../engine/input";
 import { createEmissiveMaterial, createMaterial, createSkyDome } from "../../engine/materials";
+import { createAssetState, loadGeneratedGlb } from "../../engine/assets";
+import { attachPgRuntime } from "../../engine/pg-kit";
 import { GameRuntime } from "../../engine/runtime";
 import { Hud } from "../../ui/hud";
 import {
@@ -74,6 +76,10 @@ export function createWindforgeApp(canvas: HTMLCanvasElement, hudRoot: HTMLEleme
   });
 
   scene.add(createSkyDome("#121128", "#7e3d2c", "#ff9f5a"));
+  const assets = createAssetState();
+  void loadGeneratedGlb(scene, "wind_turbine", assets, { position: [0, 0.5, -4], scale: 1.4 });
+  void loadGeneratedGlb(scene, "forge_core", assets, { position: [0, 1.5, 0], scale: 1.0 });
+  const pgRuntime = attachPgRuntime(scene, seed, [-12, -0.2, -8]);
   const sunDisc = new THREE.Mesh(
     new THREE.CircleGeometry(9, 32),
     new THREE.MeshBasicMaterial({ color: "#ffc36c", transparent: true, opacity: 0.85 })
@@ -312,6 +318,8 @@ export function createWindforgeApp(canvas: HTMLCanvasElement, hudRoot: HTMLEleme
     ready: false,
     getState: () => state,
     getMetrics: () => runtime.metrics(),
+    getAssets: () => ({ requested: assets.requested, loaded: assets.loaded, failed: [...assets.failed], names: [...assets.names], triangles: assets.triangles, bytes: assets.bytes, errors: [...assets.errors] }),
+    getPgRuntime: () => ({ consumed: pgRuntime.consumed, total: pgRuntime.total, version: pgRuntime.version, digest: pgRuntime.digest, groups: { ...pgRuntime.groups } }),
     save: () => serializeWindforge(state),
     load: (payload: string) => {
       try {

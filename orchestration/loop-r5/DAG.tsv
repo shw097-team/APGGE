@@ -1,0 +1,12 @@
+task_id	depends_on	stage	owner	write_scope	expected
+R5-00		R5-0	Main	orchestration/loop-r5/,evidence/loop/r5/,AMBP/r4/compiled-bundle-r4/	baseline + toolchain readback
+R5-01	R5-00	R5-1	R5A1	src/engine/pg-runtime.ts,tests/unit/pg-runtime.test.ts	60 PG functions deterministic and tested
+R5-02	R5-00	R5-1	R5A2	scripts/build_procedural_assets.py,assets/generated/,evidence/loop/r5/procedural-assets.json	valid GLB files + manifest evidence
+R5-03	R5-00	R5-1	R5A3	benches/windforge-godot/,evidence/loop/r5/benchmark-b.json	Godot 4.8 project runs headless test
+R5-04	R5-00	R5-1	R5A4	workstreams/loop-r5/A4-ambp-r5-design.md	exact r4->r5 design locators
+R5-05	R5-01,R5-02	R5-2	Main	src/,public/assets/generated/,tests/	60/60 runtime consumption evidence + build/unit/E2E green
+R5-06	R5-05	R5-3	Main	benchmarks/,scripts/,evidence/loop/r5/	real captures + golden freeze + GTX1080 GPU metrics + sealed holdout
+R5-07	R5-05	R5-3	Main	LICENSE*,sbom.json,THIRD_PARTY_NOTICES.md,.github/,scripts/	all local lints pass + full provenance
+R5-08	R5-04,R5-05,R5-06,R5-07	R5-4	Main	scripts/build_ambp_artifacts.py,scripts/verify_ambp.py,AMBP/	pa_ases R5 bundle + verify_ambp green + mutations 100% rejected
+R5-09	R5-08	R5-4	Main	README.md,AGENTS.md,HANDOFF.md,CLOSEOUT.md,AMBP/	r5 truth docs + no stale claims
+R5-10	R5-09	R5-5	Main	DELIVERY-MANIFEST.json,evidence/github/r5-remote-readback.json,orchestration/loop-r5/RESULTS.md	clean tree + remote readback + immutable tags

@@ -121,8 +121,10 @@ python -B scriptsuild_source_inventory.py
 python -B scriptsuild_ambp_artifacts.py
 python -B scriptsuild_openspec_spec.py
 python -B scripts\check_ambp_parity.py
-python -B scriptserify_ambp.py --root . --out evidence\loop4erify-raw.json
-python -B scripts	est_mutations.py --root . --out evidence\loop4\destructive-gap-tests.json
+python -B scriptserify_ambp.py --root . --out evidence\loop
+4erify-raw.json
+python -B scripts	est_mutations.py --root . --out evidence\loop
+4\destructive-gap-tests.json
 ```
 
 Compile and validate the R4 bundle with the mounted compiler skill contract and
@@ -137,3 +139,34 @@ python -B -m pa_ases bundle-info --bundle AMBPundle
 R4 structural receipts remain `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
 `can_accept_mission=false`; `host_authenticity_verified=false`.
 
+## R5 Reproduction Addendum (2026-12-23)
+
+Reproduce R5 local evidence:
+
+```powershell
+npm ci
+npm run build
+npm run test:unit
+npm run test:e2e
+node scripts\run_r5_capture.mjs
+python -B scripts\build_visual_oracle.py
+node scripts\run_r5_journey.mjs
+python -B scripts\build_procedural_assets.py
+python -B scripts\run_toolchain_probes.py
+python -B scripts\build_benchmark_c_evidence.py
+python -B scripts\build_asset_manifest_r5.py
+python -B scripts\extract_source_tables.py
+python -B scripts\build_ambp_artifacts.py
+python -B scripts\build_openspec_spec.py
+$env:PYTHONPATH="C:\Projects\Agent_Workspace\AES_Workspace\AES-PA-ASES\src"
+python -B -m pa_ases compile --sources AMBP\sources.json --out AMBP\bundle
+python -B scripts\verify_ambp.py --root . --out evidence\loop\r5\verify-raw.json
+python -B scripts\check_ambp_parity.py
+python -B scripts\test_mutations.py --root . --out evidence\loop\r5\destructive-gap-tests.json
+python -B scripts\test_product_mutations.py --root . --out evidence\loop\r5\product-mutations.json
+python -B scripts\verify_claims.py
+python -B scripts\verify_rights.py
+python -B scripts\secret_scan.py --root . --out evidence\loop\r5\secret-scan.json
+python -B scripts\build_manifest.py --root . --out DELIVERY-MANIFEST.json
+python -B scripts\build_manifest.py --root . --out DELIVERY-MANIFEST.json --verify
+```

@@ -1,0 +1,18 @@
+
+ RUN  v5.1.2 C:/Projects/Agent_Workspace/APGGE_Workspace
+
+ ✓ tests/unit/windforge-state.test.ts (6 tests) 15ms
+ ✓ tests/unit/holdout-state.test.ts (6 tests) 10ms
+ ✓ tests/unit/recipes.test.ts (4 tests) 16ms
+ ✓ tests/unit/breakwater-state.test.ts (6 tests) 10ms
+ ✓ tests/unit/sealed-holdout.test.ts (4 tests) 10ms
+ ✓ tests/unit/core.test.ts (4 tests) 5ms
+ ✓ tests/unit/pg-runtime.test.ts (8 tests) 1751ms
+   ✓ 60-PG runtime consumption (8)
+     ✓ validates additional seed values 853ms
+
+ Test Files  7 passed (7)
+      Tests  38 passed (38)
+   Start at  18:45:39
+   Duration  2.12s (tests 81%, import 11%, transform 5%, worker 3%)
+

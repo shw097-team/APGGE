@@ -1,0 +1,10 @@
+file 'C:/Projects/Agent_Workspace/APGGE_Workspace/evidence/loop/r5/golden-art/01-menu.png'
+duration 1
+file 'C:/Projects/Agent_Workspace/APGGE_Workspace/evidence/loop/r5/golden-art/02-breakwater.png'
+duration 1
+file 'C:/Projects/Agent_Workspace/APGGE_Workspace/evidence/loop/r5/golden-art/03-windforge.png'
+duration 1
+file 'C:/Projects/Agent_Workspace/APGGE_Workspace/evidence/loop/r5/golden-art/04-holdout.png'
+duration 1
+file 'C:/Projects/Agent_Workspace/APGGE_Workspace/evidence/loop/r5/golden-art/05-sealed-holdout.png'
+duration 1

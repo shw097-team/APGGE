@@ -119,3 +119,15 @@ A new AMBP contract revision `2026.12.23-r4-apgge-ambp` is promoted as
 release remains the v0.1.1 reference slice; R4 does not mean full product
 acceptance. Start from `AMBP/HANDOFF-R4.md`. No release tag or asset was moved.
 
+
+
+## R5 Handoff — Current Entry (2026-12-23)
+
+Start with `AMBP/HANDOFF-R5.md`, `AMBP/MASTER-BLUEPRINT.md`, `AMBP/README.md`, `orchestration/loop-r5/RESULTS.md` and `docs/R5-IMPLEMENTATION-REPORT.md`.
+
+- Current AMBP revision: `2026.12.23-r5-apgge-ambp`; promotion `MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION`.
+- Bundle digest: see `AMBP/bundle/bundle.json` and `evidence/loop/r5/bundle-info.txt`.
+- 57 requirements, 207 exact cases (`PASS_LOCAL`), 28 R5 closure obligations (`CLOSED_LOCAL`), 7 stage rows (`PASS_LOCAL`), 63 tool rows, 19 TRC rows, 6 optional external items (`OPTIONAL_NONBLOCKING`).
+- Implementation: 60/60 PG runtime (`src/engine/pg-runtime.ts`), generated GLB assets + runtime loader (`src/engine/assets.ts`), Benchmark A real-keyboard journey, Benchmark B Godot project, Benchmark C sealed holdout, hardware-GPU visual/performance oracle, rights/SBOM/CI/claims/secret-scan closure.
+- No release tag or release asset was moved; v0.1.0/v0.1.1 remain immutable.
+- External independent evaluation, J5/host signature, legal opinion, ruleset administration, store submission are optional nonblocking, not HOLDs.

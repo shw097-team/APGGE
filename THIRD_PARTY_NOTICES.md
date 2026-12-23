@@ -1,8 +1,7 @@
-# Third-Party Notices (Local SBOM Projection)
+# Third-Party Notices (APGGE R5 Local SBOM Projection)
 
-This file is generated from `package-lock.json` by `scripts/generate_sbom.py`.
-It records license metadata only; it is not a legal opinion, OSV scan, or formal rights qualification.
-The APGGE repository license remains pending Owner selection (`LICENSE-PENDING.md`).
+Generated from `package-lock.json` by `scripts/generate_sbom.py`; records license metadata only, not a legal opinion.
+APGGE repository-authored code and generated assets are MIT licensed (`LICENSE`); source reference documents remain Owner-controlled inputs.
 
 | Package | Version | License | Dev |
 |---|---:|---|---|
@@ -103,5 +102,4 @@ The APGGE repository license remains pending Owner selection (`LICENSE-PENDING.m
 | `why-is-node-running` | 3.2.1 | MIT | yes |
 
 Direct runtime dependency: `three@0.188.0` (MIT).
-Direct build/test dependencies are listed in `package.json` and pinned in `package-lock.json`.
-No third-party art, model, texture, audio or asset pack is imported by the APGGE 0.1.1 product.
+No third-party art, model, texture or audio asset pack is imported by APGGE R5.

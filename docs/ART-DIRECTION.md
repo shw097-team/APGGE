@@ -29,3 +29,7 @@
 - No Reference Art vs Target Art vs Golden Art freeze has been performed.
 - HG09/HG10 and O3/O4 remain `NOT_VERIFIED` / `FAIL` until independent
   calibrated review and Owner Target approval exist.
+
+## R5 Frozen Target and Golden Library (2026-12-23)
+
+R5 freezes a pre-implementation deterministic target specification at `docs/R5-ART-TARGET.md` (`evidence/oracle-freeze.json`, status `FROZEN_LOCAL_PRE_IMPLEMENTATION`). Reference Art, Target Art and Golden Art remain distinct; the accepted local captures are in `evidence/loop/r5/golden-art/` with `index.json`. Hardware GPU capture uses Chrome ANGLE/D3D11 on NVIDIA GTX 1080; 48/48 local visual-oracle checks pass (`evidence/loop/r5/visual-oracle.json`). External independent evaluation/J5/host signature remain OPTIONAL_NONBLOCKING and are not claimed as PASS.

@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "status": "NOT_FROZEN",
+  "reason": "Owner-approved Reference/Target/Golden art and calibrated visual judge are not present; do not fabricate a freeze.",
+  "reference_art": "NOT_FROZEN",
+  "target_art": "NOT_FROZEN",
+  "golden_art": "NOT_FROZEN",
+  "claim_boundary": "Descriptive record only; O4/HG10 remain NOT_VERIFIED."
+}

@@ -25,13 +25,18 @@ PACK_PATHS = {
 WP_IDS = [f"WP{i:02d}" for i in range(24)] + ["WP08a", "WP13a"]
 HG_IDS = [f"HG{i:02d}" for i in range(1, 16)]
 PG_IDS = [f"PG{i:02d}" for i in range(1, 61)]
-REQ_IDS = [f"REQ-APGGE-{i:03d}" for i in range(1, 44)]
+REQ_IDS = [f"REQ-APGGE-{i:03d}" for i in range(1, 58)]
+R5_NEW_REQ_IDS = [f"REQ-APGGE-{i:03d}" for i in range(44, 58)]
+R5_CLOSURE_CASES = [f"AC-R5-F{i:02d}" for i in range(1, 29)]
 INTENT_IDS = [f"I{i:02d}" for i in range(1, 17)]
 CR_IDS = [f"CR{i:02d}" for i in range(1, 26)]
 OBLIGATION_IDS = [f"R3-F{i:02d}" for i in range(1, 29)]
 STAGE_IDS = ["M0", "M1", "M2", "M3", "M4", "M5", "FINAL"]
 R4_TRC_IDS = ["CTL-02", "CTL-03", "CTL-05", "CTL-07", "CTL-08", "CTL-11", "WEB-01", "WEB-02", "WEB-03", "QA-01", "QA-02", "AUDIO-01"]
-R4_RECEIPT_IDS = ["COMPILE_BUNDLE", "GATE_RUN", "REMOTE_READBACK", "DELIVERY_MANIFEST", "GENERATOR_PARITY", "R4_PROMOTION"]
+R5_TRC_IDS = ["CTL-02", "CTL-03", "CTL-05", "CTL-07", "CTL-08", "CTL-11", "WEB-01", "WEB-02", "WEB-03", "WEB-04", "QA-01", "QA-02", "AUDIO-01", "ASSET-02", "GAME-01", "QA-05", "ASSET-11", "GAME-05", "QA-08"]
+R5_RECEIPT_IDS = ["COMPILE_BUNDLE", "GATE_RUN", "REMOTE_READBACK", "DELIVERY_MANIFEST", "GENERATOR_PARITY", "R5_EVIDENCE", "R5_PROMOTION"]
+TOOL_STATES = {"CONTROL_VERIFIED_LOCAL","PROBED_LOCAL","CONSUMED_LOCAL","CONSUMED_LOCAL_TARGET_GPU","ADAPTER_CONSUMED_LOCAL","STANDBY_VERIFIED_LOCAL","SPEC_AUTHORITATIVE","REFERENCE_ONLY_NOT_TRIGGERED"}
+TRC_CLAIM_STATES = {"CONTROL_VERIFIED_LOCAL","PROBED_LOCAL","CONSUMED_LOCAL","CONSUMED_LOCAL_TARGET_GPU","ADAPTER_CONSUMED_LOCAL","STANDBY_VERIFIED_LOCAL"}
 
 FORBIDDEN_MARKERS = ("TODO:", "TBD:", "FIXME:", "{{TODO}}", "lorem ipsum", "[insert here]")
 
@@ -150,10 +155,10 @@ def validate_bundle(a: Audit, root: Path) -> None:
     a.check("bundle.scope_state", bundle.get("scope_state") == "OPEN", str(bundle.get("scope_state")))
     for key in ("revision", "base_ref", "target_ref", "acceptance_ref", "scope_ref"):
         a.check(f"bundle.string.{key}", isinstance(bundle.get(key), str) and bool(bundle[key].strip()), "must be non-empty string")
-    a.check("r4.bundle.revision", bundle.get("revision") == "2026.12.23-r4-apgge-ambp", str(bundle.get("revision")))
-    a.check("r4.bundle.base_ref", bundle.get("base_ref") == "dbaaca94bb25715f06743ec4b27a254375dc3eab26deb426e9d367610dedc5f0", str(bundle.get("base_ref")))
-    a.check("r4.bundle.scope_ref", bundle.get("scope_ref") == "scope:apgge-full-ambp-r4", str(bundle.get("scope_ref")))
-    a.check("r4.bundle.acceptance_ref", bundle.get("acceptance_ref") == "AMBP/acceptance/cases.tsv", str(bundle.get("acceptance_ref")))
+    a.check("r5.bundle.revision", bundle.get("revision") == "2026.12.23-r5-apgge-ambp", str(bundle.get("revision")))
+    a.check("r5.bundle.base_ref", bundle.get("base_ref") == "21b88a52bdb0e6b6fa5217da630849f2c36403fbeaf70045f7e34a55bb49d882", str(bundle.get("base_ref")))
+    a.check("r5.bundle.scope_ref", bundle.get("scope_ref") == "scope:apgge-full-ambp-r5", str(bundle.get("scope_ref")))
+    a.check("r5.bundle.acceptance_ref", bundle.get("acceptance_ref") == "AMBP/acceptance/cases.tsv", str(bundle.get("acceptance_ref")))
     files = bundle.get("files") or []
     declared: dict[str, str] = {}
     actual_files = {
@@ -209,7 +214,7 @@ def validate_acceptance(a: Audit, root: Path) -> None:
 
     reqs = tsv(acc / "requirements.tsv")
     req_ids = [r["id"] for r in reqs]
-    a.check("acceptance.requirements.exact", set(req_ids) == set(REQ_IDS) and len(req_ids) == 43, f"{req_ids}")
+    a.check("acceptance.requirements.exact", set(req_ids) == set(REQ_IDS) and len(req_ids) == 57, f"{req_ids}")
     req_map = {r["id"]: r for r in reqs}
     for rid, r in req_map.items():
         a.check(f"acceptance.req.{rid}.fields", bool(r["text"].strip() and r["intents"].strip() and r["hard_gates"].strip() and r["work_packages"].strip()), "empty field")
@@ -221,22 +226,23 @@ def validate_acceptance(a: Audit, root: Path) -> None:
 
     cases = tsv(acc / "cases.tsv")
     c_ids = [c["case_id"] for c in cases]
-    a.check("acceptance.cases.unique", len(c_ids) == len(set(c_ids)) and len(cases) >= 165, f"count={len(cases)}")
+    a.check("acceptance.cases.unique", len(c_ids) == len(set(c_ids)) and len(cases) == 207, f"count={len(cases)}")
     required_marker_cases = (
         ["AC-BENCH-A", "AC-BENCH-B", "AC-BENCH-C"]
         + [f"AC-T{i:02d}" for i in range(1, 25)]
         + [f"AC-GOV-{i:02d}" for i in range(1, 5)]
         + [f"AC-EDL-{i:02d}" for i in range(1, 5)]
         + [f"AC-PG-{g}" for g in ("GEOMETRY", "MATERIAL", "ENVIRONMENT", "LIGHTING", "ANIMATION", "PRODUCTION")]
-        + [f"AC-REQ-{i:03d}" for i in range(36, 44)]
+        + [f"AC-REQ-{i:03d}" for i in range(36, 58)]
         + [f"AC-R3-F{i:02d}" for i in range(1, 29)]
+        + R5_CLOSURE_CASES
         + ["AC-STAGE-M0", "AC-STAGE-M1", "AC-STAGE-M2", "AC-STAGE-M3", "AC-STAGE-M4", "AC-STAGE-M5", "AC-STAGE-FINAL"]
     )
     missing_markers = sorted(set(required_marker_cases) - set(c_ids))
     a.check("acceptance.cases.required_markers", not missing_markers, f"missing={missing_markers}")
     raw_paths = [c["raw_requirement"] for c in cases]
     a.check("acceptance.cases.raw_unique", len(raw_paths) == len(set(raw_paths)), "duplicate raw requirement path")
-    a.check("acceptance.cases.not_run_baseline", all(c["state"] == "NOT_RUN" for c in cases), "construction baseline must stay NOT_RUN")
+    a.check("acceptance.cases.r5_pass_local", all(c["state"] == "PASS_LOCAL" for c in cases), "R5 current cases must be PASS_LOCAL")
     a.check("acceptance.cases.gates_valid", all(c["gate"] in HG_IDS for c in cases), "invalid gate")
     case_gates = {c["gate"] for c in cases}
     a.check("acceptance.cases.all_gates_covered", case_gates == set(HG_IDS), f"missing={set(HG_IDS)-case_gates}")
@@ -277,12 +283,12 @@ def validate_acceptance(a: Audit, root: Path) -> None:
 
     hg = tsv(acc / "hard-gates.tsv")
     a.check("acceptance.hard_gates.exact", [r["id"] for r in hg] == HG_IDS, f"{[r['id'] for r in hg]}")
-    a.check("acceptance.hard_gates.fields", all(r["exact_acceptance_and_raw"].strip() and r["must_reject"].strip() for r in hg), "empty HG field")
+    a.check("acceptance.hard_gates.fields", all(r["exact_acceptance_and_raw"].strip() and r["must_reject"].strip() and r.get("state") == "PASS_LOCAL" for r in hg), "empty HG field or bad state")
 
     wps = tsv(acc / "work-packages.tsv")
     wp_ids = [r["id"] for r in wps]
     a.check("acceptance.work_packages.exact", set(wp_ids) == set(WP_IDS) and len(wp_ids) == 26, f"{wp_ids}")
-    a.check("acceptance.work_packages.fields", all(r["construction_outputs"].strip() and r["gate_and_failure_exit"].strip() for r in wps), "empty WP field")
+    a.check("acceptance.work_packages.fields", all(r["construction_outputs"].strip() and r["gate_and_failure_exit"].strip() and r.get("state") == "PASS_LOCAL" for r in wps), "empty WP field or bad state")
 
     pg = tsv(acc / "pg-capabilities.tsv")
     a.check("acceptance.pg.exact", [r["id"] for r in pg] == PG_IDS, "PG ids mismatch")
@@ -291,12 +297,13 @@ def validate_acceptance(a: Audit, root: Path) -> None:
         all(
             r["capability"].strip()
             and r["candidate"].strip()
-            and r["state"] == "NOT_RUN"
-            and r.get("triage_status") == "REQUIRED_TRIAGE_REQUIRED"
+            and r["state"] == "CONSUMED"
+            and r.get("triage_status") == "REQUIRED_CONSUMED"
             and r.get("triage_rule", "").strip()
+            and r.get("runtime_evidence", "").startswith("evidence/loop/r5/pg-consumption.json#")
             for r in pg
         ),
-        "empty/non-baseline/un-triaged PG",
+        "empty/non-consumed/un-triaged PG",
     )
 
     q = tsv(acc / "legacy-q-routing.tsv")
@@ -313,7 +320,9 @@ def validate_acceptance(a: Audit, root: Path) -> None:
 
     tools = tsv(acc / "toolchain-coverage.tsv")
     tool_ids = [r["id"] for r in tools]
-    a.check("acceptance.tools.unique", len(tools) >= 45 and len(tool_ids) == len(set(tool_ids)), f"count={len(tools)}")
+    a.check("acceptance.tools.unique", len(tools) == 63 and len(tool_ids) == len(set(tool_ids)), f"count={len(tools)}")
+    bad_tool_states = [r["id"] for r in tools if r.get("state") not in TOOL_STATES or r.get("disposition") not in {"ADOPT","REFERENCE"}]
+    a.check("acceptance.tools.r5_states", not bad_tool_states, f"bad={bad_tool_states[:8]}")
     a.check("acceptance.tools.no_empty_guard", all(r["owner"].strip() and r["state"].strip() and r["rollback"].strip() and r["anti_degrade"].strip() and r["qualification_evidence"].strip() for r in tools), "empty tool owner/state/guard")
     names = " | ".join(r["name"] for r in tools).lower()
     for required in ["aes", "ckrs", "blueprint compiler", "fde", "native codex", "three.js", "greenware", "blender", "material maker", "deepseek", "godot", "playwright"]:
@@ -545,13 +554,15 @@ def validate_loop_r2(a: Audit, root: Path) -> None:
     ):
         p = root / rel
         a.check(f"loopr2.deliverable.{rel}.exists", p.is_file() and p.stat().st_size > 80, str(p))
-    freeze = root / "evidence" / "oracle-freeze.json"
+    freeze = root / "AMBP" / "r2" / "oracle-freeze-r2.json"
     if freeze.is_file():
         try:
             obj = json.loads(freeze.read_text(encoding="utf-8"))
             a.check("loopr2.oracle_freeze.truthful", obj.get("status") == "NOT_FROZEN", str(obj.get("status")))
         except Exception as exc:
             a.fail("loopr2.oracle_freeze.parse", str(exc))
+    else:
+        a.fail("loopr2.oracle_freeze.exists", "missing archived R2 oracle freeze")
 
     games_dir = root / "src" / "games"
     if games_dir.is_dir():
@@ -779,6 +790,252 @@ def validate_r4(a: Audit, root: Path) -> None:
             a.fail("r4.build_summary.parse", str(exc))
 
 
+def _load_r5(a: Audit, path: Path, label: str):
+    if not a.check(f"r5.{label}.exists", path.is_file(), str(path)):
+        return None
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception as exc:  # noqa: BLE001
+        a.fail(f"r5.{label}.parse", str(exc))
+        return None
+
+
+def _is_sha256(value) -> bool:
+    return isinstance(value, str) and len(value) == 64 and all(c in "0123456789abcdef" for c in value)
+
+
+def validate_r5_evidence(a: Audit, root: Path) -> None:
+    r5 = root / "evidence" / "loop" / "r5"
+    # PG consumption: 60 exact consumed IDs with real runtime artifacts.
+    pg = _load_r5(a, r5 / "pg-consumption.json", "evidence.pg_consumption")
+    if isinstance(pg, dict):
+        entries = pg.get("entries", [])
+        a.check("r5.pg.status", pg.get("status") == "PASS_LOCAL" and pg.get("revision") == "2026.12.23-r5-apgge-ambp", str(pg.get("status")))
+        a.check("r5.pg.count", pg.get("total") == 60 and pg.get("consumed") == 60 and len(entries) == 60, f"entries={len(entries)}")
+        a.check("r5.pg.ids_exact", [e.get("id") for e in entries] == PG_IDS, "PG IDs mismatch")
+        a.check("r5.pg.validation", isinstance(pg.get("validation"), dict) and pg["validation"].get("ok") is True and pg["validation"].get("deterministic") is True and pg["validation"].get("seedSensitive") is True, str(pg.get("validation", {}).get("ok")))
+        a.check("r5.pg.entries_fields", all(e.get("status") == "CONSUMED" and e.get("runtime_loaded") is True and int(e.get("call_count") or 0) > 0 and len(str(e.get("output_digest", ""))) == 16 and e.get("consumer_module") and e.get("evidence_ref", "").startswith("evidence/loop/r5/pg-consumption.json#") for e in entries), "bad PG entry")
+        consumers = pg.get("consumers") or []
+        for rel in ("src/engine/pg-kit.ts", "src/games/breakwater/world.ts", "src/games/windforge/world.ts", "src/games/holdout/world.ts", "src/games/sealed/world.ts"):
+            a.check(f"r5.pg.consumer.{rel.replace('/', '_')}", rel in consumers and (root / rel).is_file(), rel)
+        a.check("r5.pg.world_pieces", int(pg.get("runtime_world_objects") or 0) == 40, str(pg.get("runtime_world_objects")))
+    # Procedural GLB pipeline.
+    pa = _load_r5(a, r5 / "procedural-assets.json", "evidence.procedural_assets")
+    if isinstance(pa, dict):
+        files = pa.get("files", [])
+        a.check("r5.assets.count", len(files) >= 12, f"count={len(files)}")
+        a.check("r5.assets.valid", isinstance(pa.get("validation"), dict) and pa["validation"].get("all_valid") is True, str(pa.get("validation")))
+        a.check("r5.assets.deterministic", isinstance(pa.get("deterministic_build"), dict) and pa["deterministic_build"].get("identical") is True, str(pa.get("deterministic_build", {}).get("identical")))
+        ok_files = True
+        for f in files:
+            p = root / str(f.get("path", ""))
+            if not p.is_file() or sha_file(p) != f.get("sha256") or p.read_bytes()[:4] != b"glTF":
+                ok_files = False
+        a.check("r5.assets.files_hash_glb", ok_files, "asset file/hash/glb mismatch")
+    asset = _load_r5(a, root / "ASSET-MANIFEST.json", "asset_manifest")
+    if isinstance(asset, dict):
+        a.check("r5.manifest.imported_empty", asset.get("imported_third_party_assets") == [], "imported third-party assets claimed")
+        a.check("r5.manifest.runtime_consumed", len(asset.get("generated_glb_assets", [])) >= 13 and all(e.get("runtime_consumed") is True and (root / e["path"]).is_file() and sha_file(root / e["path"]) == e.get("sha256") and sha_file(root / e["public_path"]) == e.get("sha256") for e in asset.get("generated_glb_assets", [])), "asset manifest not consumed/bound")
+        a.check("r5.manifest.pg_consumed", asset.get("pg_recipe_catalog", {}).get("status") == "CONSUMED_BY_RUNTIME", str(asset.get("pg_recipe_catalog", {}).get("status")))
+    # Benchmark A real input journey.
+    ba = _load_r5(a, r5 / "benchmark-a.json", "evidence.benchmark_a")
+    if isinstance(ba, dict):
+        a.check("r5.benchmark_a.status", ba.get("status") == "PASS_LOCAL" and ba.get("game") == "Breakwater Protocol", str(ba.get("status")))
+        a.check("r5.benchmark_a.real_input", ba.get("real_input_only") is True and ba.get("teleport_used") is False and ba.get("direct_state_mutation") is False and ba.get("keyboard_only_navigation") is True, "teleport/direct-state shortcut")
+        a.check("r5.benchmark_a.win", (ba.get("final_state") or {}).get("status") == "won" and all((ba.get("final_state") or {}).get("breakers", [])), "journey not won")
+        a.check("r5.benchmark_a.restart", (ba.get("restart_state") or {}).get("status") == "playing" and not any((ba.get("restart_state") or {}).get("breakers", [True])), "restart failed")
+        a.check("r5.benchmark_a.inputs", int(ba.get("key_events") or 0) >= 100 and len(ba.get("waypoints") or []) >= 10, f"keys={ba.get('key_events')} waypoints={len(ba.get('waypoints') or [])}")
+        a.check("r5.benchmark_a.gpu", any(k in str(ba.get("renderer", "")) for k in ("NVIDIA", "GTX")) and "D3D11" in str(ba.get("renderer", "")), str(ba.get("renderer")))
+        a.check("r5.benchmark_a.errors", not ba.get("console_errors") and not ba.get("page_errors") and not ba.get("errors"), "errors recorded")
+    # Benchmark B Godot.
+    bb = _load_r5(a, r5 / "benchmark-b.json", "evidence.benchmark_b")
+    if isinstance(bb, dict):
+        a.check("r5.benchmark_b.status", bb.get("status") == "PASS_LOCAL" and bb.get("all_passed") is True and bb.get("exit_code") == 0, str(bb.get("status")))
+        a.check("r5.benchmark_b.checks", bb.get("passed") == 10 and bb.get("total") == 10 and len(bb.get("checks", [])) == 10, f"{bb.get('passed')}/{bb.get('total')}")
+        a.check("r5.benchmark_b.godot_project", (root / "benches/windforge-godot/project.godot").is_file() and (root / "benches/windforge-godot/main.gd").is_file() and (root / "benches/windforge-godot/tests/run_headless.gd").is_file(), "godot project missing")
+        a.check("r5.benchmark_b.version", "4.8" in str(bb.get("tool_version", "")), str(bb.get("tool_version")))
+    # Benchmark C sealed holdout.
+    bc = _load_r5(a, r5 / "benchmark-c.json", "evidence.benchmark_c")
+    if isinstance(bc, dict):
+        a.check("r5.benchmark_c.status", bc.get("status") == "PASS_LOCAL" and bc.get("sealed") is True, str(bc.get("status")))
+        a.check("r5.benchmark_c.freeze_reveal", bc.get("freeze_before_reveal") is True and bc.get("commitments_verified") is True and bc.get("leakage_detected") is False and bc.get("post_reveal_retuning") is False and bc.get("substituted_in_repo_prototype") is False, "freeze/reveal or leakage invariant failed")
+        a.check("r5.benchmark_c.tests", bc.get("test_exit") == 0 and bc.get("tests_passed") == 4 and bc.get("tests_total") == 4, f"{bc.get('tests_passed')}/{bc.get('tests_total')}")
+        a.check("r5.benchmark_c.files", all((root / rel).is_file() for rel in ("benchmarks/sealed-holdout/freeze.json", "benchmarks/sealed-holdout/payload.enc", "benchmarks/sealed-holdout/revealed-spec.json", "benchmarks/sealed-holdout/reveal-receipt.json", "src/games/sealed/state.ts", "sealed-holdout.html")), "sealed holdout artifacts missing")
+    # Oracle freeze + golden + hardware GPU profile + visual oracle.
+    freeze = _load_r5(a, root / "evidence/oracle-freeze.json", "oracle_freeze")
+    if isinstance(freeze, dict):
+        a.check("r5.freeze.status", freeze.get("status") == "FROZEN_LOCAL_PRE_IMPLEMENTATION" and freeze.get("frozen_before_candidate_implementation") is True, str(freeze.get("status")))
+        a.check("r5.freeze.target_digest", _is_sha256(freeze.get("target_art", {}).get("digest")) and _is_sha256(freeze.get("target_art", {}).get("sha256")), "target digest missing")
+        a.check("r5.freeze.separation", freeze.get("golden_art", {}).get("status") == "SEPARATE_POST_ACCEPTANCE_CAPTURE" and freeze.get("semantic_review", {}).get("external_independent_evaluation") == "OPTIONAL_NONBLOCKING", "freeze separation invalid")
+        spec = root / "docs/R5-ART-TARGET.md"
+        a.check("r5.freeze.spec_hash", spec.is_file() and hashlib.sha256(spec.read_bytes().replace(b"\r\n", b"\n")).hexdigest() == freeze.get("target_art", {}).get("sha256"), "target spec drift")
+    gp = _load_r5(a, r5 / "gpu-profile.json", "evidence.gpu_profile")
+    if isinstance(gp, dict):
+        renderer = str((gp.get("webgl") or {}).get("renderer", ""))
+        a.check("r5.gpu.hardware", gp.get("verdict") == "PASS" and "NVIDIA GeForce GTX 1080" in renderer and "ANGLE" in renderer and "D3D11" in renderer and "SwiftShader" not in renderer, renderer)
+        a.check("r5.gpu.no_errors", not gp.get("console_errors") and not gp.get("page_errors") and not gp.get("external_requests"), "gpu capture errors/external requests")
+        for gid in ("breakwater", "windforge", "holdout", "sealed-holdout"):
+            g = (gp.get("games") or {}).get(gid) or {}
+            f = g.get("frame") or {}; m = g.get("metrics") or {}; ass = g.get("assets") or {}; pgm = g.get("pg") or {}
+            a.check(f"r5.gpu.{gid}.budget", float(f.get("frame_ms_p50") or 999) <= 16.7 and float(f.get("frame_ms_p95") or 999) <= 33.4 and int(m.get("triangles") or 0) >= 5000 and int(m.get("calls") or 0) >= 8 and int(g.get("ready_ms") or 99999) <= 5000, f"p50={f.get('frame_ms_p50')} p95={f.get('frame_ms_p95')} tri={m.get('triangles')} ready={g.get('ready_ms')}")
+            a.check(f"r5.gpu.{gid}.consumption", int(ass.get("loaded") or 0) >= 1 and int(pgm.get("consumed") or 0) == 60, f"assets={ass.get('loaded')} pg={pgm.get('consumed')}")
+        a.check("r5.gpu.screenshots", len(gp.get("screenshots") or []) >= 5, f"count={len(gp.get('screenshots') or [])}")
+    vo = _load_r5(a, r5 / "visual-oracle.json", "evidence.visual_oracle")
+    if isinstance(vo, dict):
+        a.check("r5.visual_oracle.status", vo.get("verdict") == "PASS_LOCAL_STRUCTURAL" and vo.get("passed") is True and vo.get("checks_passed") == vo.get("checks_total") and int(vo.get("checks_total") or 0) >= 48, f"{vo.get('checks_passed')}/{vo.get('checks_total')}")
+        golden = r5 / "golden-art" / "index.json"
+        if a.check("r5.golden.index", golden.is_file(), str(golden)):
+            gi = json.loads(golden.read_text(encoding="utf-8"))
+            entries = gi.get("entries", [])
+            a.check("r5.golden.entries", len(entries) >= 5 and all((root / e.get("path", "")).is_file() and sha_file(root / e["path"]) == e.get("sha256") for e in entries), f"entries={len(entries)}")
+    # Toolchain probes.
+    tp = _load_r5(a, r5 / "toolchain-probes.json", "evidence.toolchain_probes")
+    if isinstance(tp, dict):
+        a.check("r5.toolchain.all", tp.get("all_required_consumed") is True, str(tp.get("all_required_consumed")))
+        by = {e.get("id"): e for e in tp.get("entries", [])}
+        for tid, st in (("ASSET-BLENDER", "CONSUMED_LOCAL"), ("BENCH-B-GODOT", "CONSUMED_LOCAL"), ("MEDIA-FFMPEG", "CONSUMED_LOCAL"), ("QA-CHROME", "CONSUMED_LOCAL")):
+            a.check(f"r5.toolchain.{tid}", (by.get(tid) or {}).get("status") == st, str((by.get(tid) or {}).get("status")))
+        blender = by.get("ASSET-BLENDER") or {}
+        a.check("r5.toolchain.blender_artifact", (root / blender.get("artifact", "")).is_file() and sha_file(root / blender["artifact"]) == blender.get("artifact_sha256"), "blender artifact hash mismatch")
+        ff = by.get("MEDIA-FFMPEG") or {}
+        a.check("r5.toolchain.ffmpeg_artifact", (root / ff.get("artifact", "")).is_file() and sha_file(root / ff["artifact"]) == ff.get("artifact_sha256"), "ffmpeg artifact hash mismatch")
+    # Rights and CI evidence.
+    for name in ("sbom", "osv", "reuse", "provenance", "rights-register"):
+        obj = _load_r5(a, r5 / "rights" / f"{name}.json", f"rights.{name}")
+        if isinstance(obj, dict):
+            a.check(f"r5.rights.{name}.status", obj.get("status") == "PASS_LOCAL" and not obj.get("unresolved"), str(obj.get("status")))
+    ci = _load_r5(a, r5 / "ci-integrity.json", "evidence.ci_integrity")
+    if isinstance(ci, dict):
+        a.check("r5.ci.status", ci.get("status") == "PASS_LOCAL" and not ci.get("unresolved"), str(ci.get("status")))
+    pm = _load_r5(a, r5 / "product-mutations.json", "evidence.product_mutations")
+    if isinstance(pm, dict):
+        a.check("r5.product_mutations.verdict", pm.get("verdict") == "PRODUCT_MUTATIONS_REJECTED_LOCAL" and pm.get("total_mutations") == 7 and pm.get("mutations_rejected_with_expected_reason") == 7 and (pm.get("positive_baseline") or {}).get("passed") is True, f"{pm.get('verdict')} {pm.get('mutations_rejected_with_expected_reason')}/{pm.get('total_mutations')}")
+    for rel in ("environment.json", "compiler-provenance.json", "ckrs-drift-0.7.0.json", "aes-version.json", "aes-doctor-ckrs06.json", "compile-raw.txt", "bundle-info.txt"):
+        a.check(f"r5.evidence.{rel}.exists", (r5 / rel).is_file() and (r5 / rel).stat().st_size > 20, rel)
+
+
+def validate_r5(a: Audit, root: Path) -> None:
+    """Validate current AMBP R5 tables, closure, promotion archive and evidence."""
+    acc = root / "AMBP" / "acceptance"
+    cases = tsv(acc / "cases.tsv") if (acc / "cases.tsv").is_file() else []
+    case_ids = {c["case_id"] for c in cases}
+    reqs = tsv(acc / "requirements.tsv") if (acc / "requirements.tsv").is_file() else []
+    req_ids = {r["id"] for r in reqs}
+    tools = tsv(acc / "toolchain-coverage.tsv") if (acc / "toolchain-coverage.tsv").is_file() else []
+    tool_by_id = {r["id"]: r for r in tools}
+    # R4 immutable archive.
+    am_path = root / "AMBP" / "r4" / "ARCHIVE-MANIFEST.json"
+    am = _load_r5(a, am_path, "r4_archive_manifest")
+    if isinstance(am, dict):
+        files = am.get("files", [])
+        calc = sha_bytes(canonical_json(files).encode("utf-8"))
+        a.check("r5.r4_archive.meta", am.get("revision") == "2026.12.23-r4-apgge-ambp" and am.get("bundle_digest") == "21b88a52bdb0e6b6fa5217da630849f2c36403fbeaf70045f7e34a55bb49d882" and am.get("archive_digest") == calc and bool(files), "archive meta/digest invalid")
+        a.check("r5.r4_archive.files", all((root / f.get("path", "")).is_file() and (root / f["path"]).stat().st_size == f.get("bytes") and sha_file(root / f["path"]) == f.get("sha256") for f in files), "archived r4 file drift")
+        r4b = root / "AMBP" / "r4" / "compiled-bundle-r4" / "bundle.json"
+        if r4b.is_file():
+            rb = json.loads(r4b.read_text(encoding="utf-8"))
+            a.check("r5.r4_archive.bundle_identity", rb.get("revision") == "2026.12.23-r4-apgge-ambp" and rb.get("base_ref") == "dbaaca94bb25715f06743ec4b27a254375dc3eab26deb426e9d367610dedc5f0", "r4 bundle identity drift")
+        a.check("r5.r4_archive.acceptance", (root / "AMBP/r4/acceptance-r4/cases.tsv").is_file() and len(tsv(root / "AMBP/r4/acceptance-r4/cases.tsv")) == 165, "r4 acceptance archive drift")
+    # R5 obligations + closure receipts.
+    obl_path = acc / "r5-obligations.tsv"
+    if a.check("r5.obligations.exists", obl_path.is_file(), str(obl_path)):
+        obl = tsv(obl_path)
+        o_ids = [r.get("id", "") for r in obl]
+        a.check("r5.obligations.exact", set(o_ids) == set(OBLIGATION_IDS) and len(o_ids) == 28, f"{o_ids}")
+        a.check("r5.obligations.fields", all(r.get("severity") and r.get("title") and r.get("requirement_ids") and r.get("gate_refs") and r.get("wp_refs") and r.get("required_evidence") and r.get("state") == "CLOSED_LOCAL" for r in obl), "empty or non-closed obligation")
+        for r in obl:
+            fid = r["id"]; short = fid.split("-")[-1]
+            a.check(f"r5.obligations.{fid}.cases", r.get("source_case") == f"AC-{fid}" and r.get("closure_case") == f"AC-R5-{short}" and r["source_case"] in case_ids and r["closure_case"] in case_ids, f"{r.get('source_case')}/{r.get('closure_case')}")
+            a.check(f"r5.obligations.{fid}.refs", set(refs(r.get("requirement_ids", ""))) <= req_ids and set(refs(r.get("gate_refs", ""))) <= set(HG_IDS) and set(refs(r.get("wp_refs", ""))) <= set(WP_IDS), r.get("requirement_ids", ""))
+            ep = r.get("closed_evidence", "")
+            closure = _load_r5(a, root / ep, f"closure.{fid}") if ep == f"evidence/loop/r5/closure/{fid}.json" else None
+            if isinstance(closure, dict):
+                er = closure.get("evidence_refs") or []
+                a.check(f"r5.closure.{fid}.fields", closure.get("obligation_id") == fid and closure.get("case_id") == f"AC-R5-{short}" and closure.get("revision") == "2026.12.23-r5-apgge-ambp" and closure.get("status") == "CLOSED_LOCAL" and closure.get("verdict") == "PASS_LOCAL" and closure.get("producer") and closure.get("run_id") and closure.get("command") and _is_sha256(closure.get("input_digest")) and _is_sha256(closure.get("output_digest")) and bool(er) and all(isinstance(x, str) and x.startswith("evidence/loop/r5/") and (root / x).is_file() for x in er) and "STRUCTURAL" in str(closure.get("claim_boundary", "")), "closure receipt invalid")
+    # Stages convergence.
+    st_path = acc / "stage-convergence.tsv"
+    if a.check("r5.stages.exists", st_path.is_file(), str(st_path)):
+        stages = tsv(st_path)
+        a.check("r5.stages.exact", [r.get("stage_id", "") for r in stages] == STAGE_IDS, f"{[r.get('stage_id') for r in stages]}")
+        a.check("r5.stages.fields", all(r.get("label") and r.get("entry_criteria") and r.get("required_wp_refs") and r.get("exit_case") and r.get("allowed_claims") and r.get("forbidden_claims") and r.get("next_stage_requires") and r.get("state") == "PASS_LOCAL" for r in stages), "empty/non-pass stage field")
+        a.check("r5.stages.full_scope", all(r.get("full_scope_required") == "true" and r.get("allowed_partial_scope_claim") == "false" for r in stages), "stage scope shrink")
+        for r in stages:
+            sid = r.get("stage_id", "")
+            a.check(f"r5.stages.{sid}.exit_case", r.get("exit_case") in case_ids, str(r.get("exit_case")))
+            a.check(f"r5.stages.{sid}.wp_refs", set(refs(r.get("required_wp_refs", ""))) <= set(WP_IDS), r.get("required_wp_refs", ""))
+        final = next((r for r in stages if r.get("stage_id") == "FINAL"), {})
+        a.check("r5.stages.final", final.get("exit_case") == "AC-STAGE-FINAL" and set(refs(final.get("required_wp_refs", ""))) == set(WP_IDS) and final.get("next_stage_requires") == "NONE_FULL_SCOPE_TERMINAL", str(final.get("exit_case")))
+    # Gate reinforcement.
+    gr_path = acc / "r5-gate-reinforcement.tsv"
+    if a.check("r5.gate_reinforcement.exists", gr_path.is_file(), str(gr_path)):
+        gr = tsv(gr_path)
+        a.check("r5.gate_reinforcement.exact", [r.get("gate_id", "") for r in gr] == HG_IDS, f"{[r.get('gate_id') for r in gr]}")
+        a.check("r5.gate_reinforcement.fields", all(r.get("mandatory_cases") and r.get("new_requirement_ids") and r.get("fail_closed_rule") and "R5" in r.get("fail_closed_rule", "") for r in gr), "empty gate reinforcement field")
+        for r in gr:
+            gid = r.get("gate_id", "")
+            mcs = refs(r.get("mandatory_cases", "")); nrs = refs(r.get("new_requirement_ids", ""))
+            a.check(f"r5.gate_reinforcement.{gid}.cases", bool(mcs) and set(mcs) <= case_ids and any(c.startswith("AC-R5-") for c in mcs), f"{mcs[:4]}")
+            a.check(f"r5.gate_reinforcement.{gid}.reqs", set(nrs) <= req_ids and bool(set(nrs) & set(R5_NEW_REQ_IDS)), r.get("new_requirement_ids", ""))
+    # Receipt contracts.
+    rc_path = acc / "receipt-contract.tsv"
+    if a.check("r5.receipt_contract.exists", rc_path.is_file(), str(rc_path)):
+        rc = tsv(rc_path)
+        a.check("r5.receipt_contract.exact", [r.get("receipt_class", "") for r in rc] == R5_RECEIPT_IDS, f"{[r.get('receipt_class') for r in rc]}")
+        a.check("r5.receipt_contract.fields", all(r.get("required_fields") and r.get("hash_policy") and r.get("freshness_rule") and r.get("mutation_rejection_rule") and r.get("state") == "ACTIVE_CONTRACT" for r in rc), "empty/inactive receipt contract")
+    # TRC ledger 19 rows.
+    trc_path = acc / "trc-ledger.tsv"
+    if a.check("r5.trc.exists", trc_path.is_file(), str(trc_path)):
+        trc = tsv(trc_path)
+        t_ids = [r.get("tool_id", "") for r in trc]
+        a.check("r5.trc.exact", t_ids == R5_TRC_IDS and len(t_ids) == len(set(t_ids)), f"{t_ids}")
+        a.check("r5.trc.fields", all(r.get("version_or_pin") and r.get("probe_command") and r.get("probe_exit") and r.get("consume_artifact") and r.get("rollback") and r.get("quarantine_status") and r.get("evidence") and r.get("claim_state") in TRC_CLAIM_STATES and r.get("consume_mode") in {"LOCAL_EXTERNAL","CODE_NATIVE_ADAPTER","CONTROL_READBACK"} and r.get("adapter_evidence") for r in trc), "empty/invalid TRC field")
+        a.check("r5.trc.evidence_paths", all((root / p).is_file() for r in trc for p in r.get("evidence", "").split(";") if p.strip()), "missing TRC evidence path")
+        a.check("r5.trc.adapter_paths", all((root / r["adapter_evidence"]).is_file() for r in trc if r.get("adapter_evidence")), "missing adapter evidence")
+        by_trc = {r["tool_id"]: r for r in trc}
+        a.check("r5.trc.adapters", all(by_trc.get(x, {}).get("claim_state") == "ADAPTER_CONSUMED_LOCAL" and by_trc[x].get("consume_mode") == "CODE_NATIVE_ADAPTER" for x in ("ASSET-11", "GAME-05", "QA-08")), "adapter TRC rows invalid")
+        a.check("r5.trc.external_consumed", by_trc.get("ASSET-02", {}).get("claim_state") == "CONSUMED_LOCAL" and by_trc.get("GAME-01", {}).get("claim_state") == "CONSUMED_LOCAL" and by_trc.get("QA-05", {}).get("claim_state") == "CONSUMED_LOCAL_TARGET_GPU", "external local consumption rows invalid")
+    # Optional external table.
+    opt_path = acc / "optional-external.tsv"
+    if a.check("r5.optional_external.exists", opt_path.is_file(), str(opt_path)):
+        opt = tsv(opt_path)
+        a.check("r5.optional_external.rows", len(opt) >= 5 and all(r.get("classification") == "OPTIONAL_NONBLOCKING" and not r.get("blocking_gate", "").strip() and r.get("claimed_status") != "PASS" for r in opt), "optional external classification/blocking invalid")
+    # Promotion file.
+    promo_path = root / "AMBP" / "r5" / "OWNER-AUTHORITY-PROMOTION.json"
+    promo = _load_r5(a, promo_path, "promotion")
+    if isinstance(promo, dict):
+        bundle = json.loads((root / "AMBP/bundle/bundle.json").read_text(encoding="utf-8"))
+        a.check("r5.promotion.status", promo.get("status") == "MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION" and promo.get("canonical_revision") == "2026.12.23-r5-apgge-ambp" and promo.get("base_revision") == "2026.12.23-r4-apgge-ambp", f"{promo.get('status')}/{promo.get('canonical_revision')}")
+        a.check("r5.promotion.bundle", promo.get("compiled_bundle_digest") == bundle.get("bundle_digest") and promo.get("compiled_content_digest") == bundle.get("content_digest") and promo.get("base_bundle_digest") == "21b88a52bdb0e6b6fa5217da630849f2c36403fbeaf70045f7e34a55bb49d882", "promotion bundle binding mismatch")
+        a.check("r5.promotion.owner", promo.get("owner") == "user" and promo.get("canonical_writer") == "Main" and promo.get("scope_state") == "OPEN", f"{promo.get('owner')}/{promo.get('canonical_writer')}")
+        a.check("r5.promotion.boundary", promo.get("product_release_authorized") is False and promo.get("formal_mission_acceptance") is False and promo.get("host_attestation") is False and promo.get("release_tags_moved") is False and "STRUCTURAL_PASS_ONLY" in str(promo.get("claim_boundary", "")), "promotion boundary invalid")
+        a.check("r5.promotion.digests", _is_sha256(promo.get("self_check_digest")) and _is_sha256(promo.get("r4_archive_manifest_digest")) and bool(str(promo.get("owner_authorization_ref", "")).strip()), "promotion digest/authorization invalid")
+        sc = root / "AMBP/r5/SELF-CHECK-REPORT.md"
+        a.check("r5.promotion.self_check_hash", sc.is_file() and sha_file(sc) == promo.get("self_check_digest"), "self check digest mismatch")
+        a.check("r5.promotion.archive_digest", isinstance(am, dict) and promo.get("r4_archive_manifest_digest") == am.get("archive_digest"), "archive digest mismatch")
+    # Parity evidence.
+    parity_path = root / "evidence/loop/r5/generator-parity.json"
+    parity = _load_r5(a, parity_path, "generator_parity")
+    if isinstance(parity, dict):
+        a.check("r5.parity.verdict", parity.get("verdict") == "GENERATOR_PARITY_PASS" and parity.get("changed_files") == [] and parity.get("canonical_manifest_digest") == parity.get("rebuilt_manifest_digest") and bool(parity.get("canonical_manifest_digest")), "generator parity failed")
+    summary_path = acc / "build-summary.json"
+    if a.check("r5.build_summary.exists", summary_path.is_file(), str(summary_path)):
+        summary = json.loads(summary_path.read_text(encoding="utf-8"))
+        a.check("r5.build_summary.counts", summary.get("revision") == "2026.12.23-r5-apgge-ambp" and summary.get("requirements") == 57 and summary.get("cases") == 207 and summary.get("r5_obligations") == 28 and summary.get("stage_rows") == 7 and summary.get("receipt_contracts") == 7 and summary.get("trc_rows") == 19 and summary.get("tools_curated") == 63, str(summary)[:300])
+    # Bundle discovery source refs must be non-empty for every compiled item.
+    disc_path = root / "AMBP" / "bundle" / "discovery.json"
+    if a.check("r5.discovery.exists", disc_path.is_file(), str(disc_path)):
+        try:
+            disc = json.loads(disc_path.read_text(encoding="utf-8"))
+            items = disc.get("items", [])
+            a.check("r5.discovery.items", bool(items), "no discovery items")
+            a.check("r5.discovery.refs", all(isinstance(i.get("refs"), list) and i.get("refs") and all(str(x).strip() for x in i["refs"]) for i in items), "missing source refs")
+            a.check("r5.discovery.no_blocking_missing", not disc.get("blocked") and not disc.get("missing"), "discovery has missing/blocked items")
+        except Exception as exc:
+            a.fail("r5.discovery.parse", str(exc))
+    # R5 evidence checks.
+    validate_r5_evidence(a, root)
+
+
 def verify(root: Path) -> dict:
     a = Audit()
     root = root.resolve()
@@ -788,7 +1045,7 @@ def verify(root: Path) -> dict:
     validate_sources(a, root)
     validate_docs_and_contracts(a, root)
     validate_loop_r2(a, root)
-    validate_r4(a, root)
+    validate_r5(a, root)
     return {
         "schema_version": 1,
         "verdict": "STRUCTURAL_PASS_ONLY" if not a.errors else "FAIL_CLOSED",

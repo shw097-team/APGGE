@@ -1,0 +1,30 @@
+{
+  "case_id": "AC-R5-F02",
+  "claim_boundary": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY local closure evidence; external independent evaluation/J5/host signature are OPTIONAL_NONBLOCKING; formal_qualification=false; host_authenticity_verified=false; can_accept_mission=false.",
+  "command": "python -B scripts/build_r5_closure.py",
+  "evidence_refs": [
+    "evidence/loop/r5/pg-consumption.json",
+    "evidence/loop/r5/procedural-assets.json"
+  ],
+  "evidence_sha256": {
+    "evidence/loop/r5/pg-consumption.json": "7e284448265d38214f8b3edfe3cce3fee0f5d3c777fec1d937ddce7f9fe3beb7",
+    "evidence/loop/r5/procedural-assets.json": "526bd55a2584d915c640b395abbb04ece72586e400cfa1c5a786bd105df72b1d"
+  },
+  "gate_refs": "HG05,HG08",
+  "generated_at": "2026-12-23T11:02:00Z",
+  "input_digest": "d54194397a3f2d83a4e990aa73d47f27237c35b4acbdea491335e253ec49445f",
+  "kind": "APGGE_R5_CLOSURE_RECEIPT",
+  "obligation_id": "R3-F02",
+  "output_digest": "95c758c3e871812848ef13c87e0f2b67dd810a2fd45feffe2e5222ade0bf05f8",
+  "producer": "Main",
+  "requirement_ids": "REQ-APGGE-012,REQ-APGGE-044,REQ-APGGE-054",
+  "revision": "2026.12.23-r5-apgge-ambp",
+  "run_id": "r5-closure-F02",
+  "schema_version": 1,
+  "severity": "BLOCKER",
+  "source_case": "AC-R3-F02",
+  "status": "CLOSED_LOCAL",
+  "title": "60 PG numeric calculators are unconsumed and required/N/A triage is absent",
+  "verdict": "PASS_LOCAL",
+  "wp_refs": "WP05,WP06,WP07,WP19"
+}

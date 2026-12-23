@@ -1,0 +1,30 @@
+{
+  "case_id": "AC-R5-F20",
+  "claim_boundary": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY local closure evidence; external independent evaluation/J5/host signature are OPTIONAL_NONBLOCKING; formal_qualification=false; host_authenticity_verified=false; can_accept_mission=false.",
+  "command": "python -B scripts/build_r5_closure.py",
+  "evidence_refs": [
+    "evidence/loop/r5/compiler-provenance.json",
+    "evidence/loop/r5/generator-parity.json"
+  ],
+  "evidence_sha256": {
+    "evidence/loop/r5/compiler-provenance.json": "91a7b0610b2a202c2bb87424e2cca93d2fc44ab8669ed266214d7c2f90f0b9ad",
+    "evidence/loop/r5/generator-parity.json": "40a62dc60b4d02f3c00198c51f7525482106cbbe3b991eb9b16cb5eb122ebfd5"
+  },
+  "gate_refs": "HG14",
+  "generated_at": "2026-12-23T11:02:00Z",
+  "input_digest": "bfdb4a60798b466be0d6476d131dec7a94d42ace68df255170ca772d87fc76af",
+  "kind": "APGGE_R5_CLOSURE_RECEIPT",
+  "obligation_id": "R3-F20",
+  "output_digest": "af7cddbb5b98fcd3bdfc9b2cb7290c1fb8ff29fb061f7ee2f9d269a7b5f5085c",
+  "producer": "Main",
+  "requirement_ids": "REQ-APGGE-037,REQ-APGGE-053,REQ-APGGE-054",
+  "revision": "2026.12.23-r5-apgge-ambp",
+  "run_id": "r5-closure-F20",
+  "schema_version": 1,
+  "severity": "HIGH",
+  "source_case": "AC-R3-F20",
+  "status": "CLOSED_LOCAL",
+  "title": "Status projections are hard-coded without provenance",
+  "verdict": "PASS_LOCAL",
+  "wp_refs": "WP02,WP21"
+}

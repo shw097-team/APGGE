@@ -29,13 +29,13 @@ def main() -> int:
         "# APGGE Behavioral Specification",
         "",
         "Mission: `APGGE`  ",
-        "Revision: `2026.12.23-r4-apgge-ambp`  ",
+        "Revision: `2026.12.23-r5-apgge-ambp`  ",
         "Authority: Owner > AES sole control plane > this specification and compiled AMBP  ",
-        "Evidence boundary: all case states are pre-implementation `NOT_RUN`; structural checks are `STRUCTURAL_PASS_ONLY` and cannot accept a game product.",
+        "Evidence boundary: all R5 case states are `PASS_LOCAL` with local executable evidence under `evidence/loop/r5/`; structural checks remain `STRUCTURAL_PASS_ONLY`, `can_accept_mission=false`, and cannot accept a game product or replace external independent J5/host attestation (optional nonblocking).",
         "",
         "## Normative Language",
         "",
-        "`SHALL` requirements below are projected one-to-one from `AMBP/acceptance/requirements.tsv`. Cases are exact-set projections from `AMBP/acceptance/cases.tsv`. A `NOT_RUN`, `MISSING`, `FAIL`, `SKIPPED`, or `STALE` case SHALL NOT count as pass. Weighted quality scores SHALL NOT compensate for any failed Hard Gate.",
+        "`SHALL` requirements below are projected one-to-one from `AMBP/acceptance/requirements.tsv`. Cases are exact-set projections from `AMBP/acceptance/cases.tsv`. A `MISSING`, `FAIL`, `SKIPPED`, `STALE`, or historical R4-only receipt SHALL NOT count as R5 pass. Weighted quality scores SHALL NOT compensate for any failed Hard Gate.",
         "",
         "## Hard Gate Index",
         "",
@@ -63,14 +63,14 @@ def main() -> int:
         if not by_req.get(r["id"]):
             out.append("- No scenario is allowed: missing coverage SHALL fail closed.")
         out.append("")
-    # R4 remediation obligations and full-scope stage convergence.
-    obligations = read("r4-obligations.tsv")
+    # R5 closure obligations and full-scope stage convergence.
+    obligations = read("r5-obligations.tsv")
     stages = read("stage-convergence.tsv")
-    reinforcements = read("r4-gate-reinforcement.tsv")
+    reinforcements = read("r5-gate-reinforcement.tsv")
     receipts = read("receipt-contract.tsv")
     out += [
         "",
-        "## R4 Remediation Obligations",
+        "## R5 Closure Obligations (R3 findings / R4 obligations)",
         "",
         "Every R3 finding is normative and maps to an exact case. A finding may not close from prose or a local structural receipt alone.",
         "",
@@ -79,7 +79,7 @@ def main() -> int:
     ]
     for o in obligations:
         out.append(
-            f"| {o['id']} | {o['severity']} | `{o['requirement_ids']}` | `{o['gate_refs']}` | `{o['wp_refs']}` | `{o['acceptance_case']}` | `{o['state']}` |"
+            f"| {o['id']} | {o['severity']} | `{o['requirement_ids']}` | `{o['gate_refs']}` | `{o['wp_refs']}` | `{o['source_case']}` / `{o['closure_case']}` | `{o['state']}` |"
         )
     out += [
         "",
@@ -96,9 +96,9 @@ def main() -> int:
         )
     out += [
         "",
-        "## R4 Gate Reinforcement",
+        "## R5 Gate Reinforcement",
         "",
-        "| Gate | Mandatory R4 cases | New requirements | Fail-closed rule |",
+        "| Gate | Mandatory R5 cases | New requirements | Fail-closed rule |",
         "|---|---|---|---|",
     ]
     for g in reinforcements:

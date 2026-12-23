@@ -14,7 +14,8 @@ export default defineConfig({
         menu: resolve(import.meta.dirname, "index.html"),
         breakwater: resolve(import.meta.dirname, "breakwater.html"),
         windforge: resolve(import.meta.dirname, "windforge.html"),
-        holdout: resolve(import.meta.dirname, "holdout.html")
+        holdout: resolve(import.meta.dirname, "holdout.html"),
+        sealedHoldout: resolve(import.meta.dirname, "sealed-holdout.html")
       }
     }
   },

@@ -1,0 +1,18 @@
+{
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "freeze_sha256": "d3da68eb51d9dc40013a8fb6ca067f7db34836bead9554d93218ce1adacac7b4",
+  "game_id": "Tideglass Foundry",
+  "kind": "APGGE_R5_BENCHMARK_C_REVEAL_RECEIPT",
+  "payload_sha256": "9a9274151c3b0c315723c8cf7dd5d13e97d9846540f07d190055e01db6f8d23f",
+  "revealed_at": "2026-12-23T10:23:09Z",
+  "schema_version": 1,
+  "seed": 7331,
+  "status": "REVEALED_AFTER_COMMITMENT_VERIFIED",
+  "verified_commitments": [
+    "sealed_payload_sha256",
+    "encrypted_payload_sha256",
+    "key_commitment_sha256",
+    "capability_set_digest",
+    "recipe_catalog_digest"
+  ]
+}

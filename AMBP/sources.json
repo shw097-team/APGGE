@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "mission_id": "APGGE",
-  "revision": "2026.12.23-r4-apgge-ambp",
-  "base_ref": "dbaaca94bb25715f06743ec4b27a254375dc3eab26deb426e9d367610dedc5f0",
+  "revision": "2026.12.23-r5-apgge-ambp",
+  "base_ref": "21b88a52bdb0e6b6fa5217da630849f2c36403fbeaf70045f7e34a55bb49d882",
   "target_ref": "refs/heads/main",
   "acceptance_ref": "AMBP/acceptance/cases.tsv",
-  "scope_ref": "scope:apgge-full-ambp-r4",
+  "scope_ref": "scope:apgge-full-ambp-r5",
   "turns": [
     {
       "id": "U-01",
@@ -121,6 +121,25 @@
         "orchestration/loop-r4/harness-contract.json"
       ],
       "text": "Owner 授權 Main 以公開 repo shw097-team/APGGE 發佈本次 AMBP 過程產物與證據；秘密不得進 repo。"
+    },
+    {
+      "id": "U-07",
+      "role": "explicit",
+      "speaker": "Owner",
+      "refs": [
+        "orchestration/loop-r5/GOAL-CARD.json",
+        "AMBP/OWNER-AUTHORIZATION-2026-12-23-AMBP-R5.md"
+      ],
+      "text": "以 AES 全棧 LOOP 對 APGGE 全量施工升級至 AMBP R5；關閉 R3/R4 與兩份 APGGE x AES 報告全部缺口，外部獨立評測/J5/宿主簽章僅列可選待辦。"
+    },
+    {
+      "id": "D-02",
+      "role": "delegation",
+      "speaker": "Owner",
+      "refs": [
+        "orchestration/loop-r5/harness-contract.json"
+      ],
+      "text": "Main 唯一 canonical writer；子代理僅寫互斥範圍；憑證不得進 repo/argv/log；v0.1.0/v0.1.1 tags 與 r4 history immutable。"
     }
   ],
   "attachments": [
@@ -337,6 +356,62 @@
     {
       "id": "REQ-APGGE-043",
       "text": "After Owner-authorized adversarial self-check, the new AMBP revision MAY be promoted to MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION; promotion MUST record the Owner authority, canonical revision, compiled bundle digest, active self-check and claim boundary, and SHALL NOT imply game product acceptance, AES Mission acceptance, host attestation or permission to move release tags."
+    },
+    {
+      "id": "REQ-APGGE-044",
+      "text": "All 60 PG capability IDs SHALL be required and consumed at runtime: every PG01..PG60 SHALL have a deterministic recipe implementation, an actual game geometry/material/lighting/animation/audio/UX consumer call and per-ID trace evidence; catalog-only, test-only, preview-only or vacuous collection SHALL fail."
+    },
+    {
+      "id": "REQ-APGGE-045",
+      "text": "The procedural asset pipeline SHALL deterministically rebuild valid glTF 2.0 GLB assets from checked-in recipes, seeds and tool locks, validate GLB magic/version/hash plus UV/PBR/LOD/rig/animation/collision provenance, and import those GLBs into the playable runtime; asset existence or screenshots SHALL not substitute for runtime import and consumption."
+    },
+    {
+      "id": "REQ-APGGE-046",
+      "text": "External-First toolchain qualification SHALL probe, pin, consume and roll back locally available Blender, Godot and FFmpeg, and SHALL record a same-oracle code-native adapter when a local executable is absent; named, installed or selected-only tools SHALL never be reported as consumed, and adapter fallback SHALL preserve equivalent output/oracle evidence."
+    },
+    {
+      "id": "REQ-APGGE-047",
+      "text": "Benchmark A SHALL be the complete original Breakwater Protocol industrial exploration game with frozen full journey, progression, win/lose/retry/replay, documented controls, HUD/audio/motion feedback and visual gates, exercised through real input without teleport or direct-state shortcuts; a partial prototype SHALL not substitute."
+    },
+    {
+      "id": "REQ-APGGE-048",
+      "text": "Benchmark B SHALL be the authorized Godot 4.8 legacy Windforge art remake that preserves the legacy gameplay/save baseline, passes a real headless project test and old/new paired art review, and satisfies all shared gates; the Three.js Windforge extra prototype or any non-Godot substitute SHALL fail."
+    },
+    {
+      "id": "REQ-APGGE-049",
+      "text": "Benchmark C SHALL be a sealed unseen original game package committed before reveal and evaluated unmodified against the frozen six-oracle harness with zero repository leakage or tuning; local sealed custody with external evaluation OPTIONAL_NONBLOCKING is permitted, but an in-repo pre-known prototype SHALL not substitute."
+    },
+    {
+      "id": "REQ-APGGE-050",
+      "text": "Reference Art, Target Art, Golden Art, visual/temporal calibration fixtures, six-Oracle calibration and performance budgets SHALL be frozen digest-bound before candidate implementation; the candidate SHALL not create or mutate its own Golden/oracle, and blind semantic/visual, temporal trace/video/audio and performance evidence SHALL be recorded."
+    },
+    {
+      "id": "REQ-APGGE-051",
+      "text": "Performance acceptance SHALL use the local target profile NVIDIA GeForce GTX 1080 with ANGLE/D3D11 WebGL2 in real Chrome/Chromium and SHALL record cold/hot load, memory, p50/p95/p99 frame times, stability and zero crash against frozen budgets; SwiftShader or another software renderer SHALL fail HG12."
+    },
+    {
+      "id": "REQ-APGGE-052",
+      "text": "Every dependency, generated asset, tool and model SHALL have an explicit license/rights/attribution disposition and provenance bound to the current revision; SPDX/CycloneDX-compatible SBOM, local OSV/REUSE-equivalent audit and exact-set rights register SHALL pass locally with no unresolved/quarantined core item; external legal review is OPTIONAL_NONBLOCKING and local checks SHALL not be called legal certification."
+    },
+    {
+      "id": "REQ-APGGE-053",
+      "text": "CI and evidence SHALL fail closed: pinned least-privilege workflow, same-SHA and merge_group coverage, committed LF/CRLF-normalized manifest verification, aggregate no-skip/no-cancel/no-neutral, isolated concurrent mutation suites, claims/rights/secret negative fixtures, and receipts binding revision, producer, run id, command, input/output SHA-256 and status; stale, forged or R2/R4-only receipts SHALL not close R5."
+    },
+    {
+      "id": "REQ-APGGE-054",
+      "text": "Every R4 obligation R3-F01..R3-F28 and every gap from both APGGE x AES reports SHALL have an R5 closure row, exact AC-R5 case, requirement/gate/WP mapping and verifier-checked evidence under evidence/loop/r5/; no obligation may be dropped, deferred, N/A or closed by prose, and R1-R4 tables/bundles/receipts SHALL remain archived immutable."
+    },
+    {
+      "id": "REQ-APGGE-055",
+      "text": "Current docs, HUD, README, AGENTS, handoff, build metadata, status tables and claim-boundary records SHALL identify R5 as current, R1-R4 as historical, all 60 PG consumed and all R5 cases PASS_LOCAL while preserving can_accept_mission=false and host_authenticity_verified=false; stale R2/R4 current-state claims or false release/Mission claims SHALL fail claims lint."
+    },
+    {
+      "id": "REQ-APGGE-056",
+      "text": "After Owner-authorized adversarial self-check, AMBP revision 2026.12.23-r5-apgge-ambp MAY be promoted to MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION; promotion SHALL bind Owner authority, R4 base bundle digest, compiled R5 bundle/content digest, evidence self-check digest, archived R4 manifest and claim boundary, and SHALL NOT move v0.1.0/v0.1.1 tags or imply game product release, AES Mission acceptance or host attestation."
+    },
+    {
+      "id": "REQ-APGGE-057",
+      "text": "External independent evaluation, J5/host signature or attestation, OSS license legal opinion, GitHub ruleset/branch-protection administration and store submission SHALL be listed only in a separate OPTIONAL_NONBLOCKING external table with no gate requirement; their presence or absence SHALL not create NOT_RUN/PLANNED/HOLD/FAIL states or block R5 local promotion, and they SHALL never be claimed as PASS."
     }
   ],
   "obligations": [
@@ -344,225 +419,281 @@
       "id": "R3-F01",
       "title": "Full blueprint scope not delivered; slice must not substitute full final evidence",
       "severity": "BLOCKER",
-      "requirement_ids": "REQ-APGGE-034",
+      "requirement_ids": "REQ-APGGE-034,REQ-APGGE-054,REQ-APGGE-056",
       "gate_refs": "HG01,HG15",
-      "wp_refs": "WP00,WP02,WP22"
+      "wp_refs": "WP00,WP02,WP22",
+      "closure_case": "AC-R5-F01",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F02",
       "title": "60 PG numeric calculators are unconsumed and required/N/A triage is absent",
       "severity": "BLOCKER",
-      "requirement_ids": "REQ-APGGE-012",
+      "requirement_ids": "REQ-APGGE-012,REQ-APGGE-044,REQ-APGGE-054",
       "gate_refs": "HG05,HG08",
-      "wp_refs": "WP05,WP06,WP07,WP19"
+      "wp_refs": "WP05,WP06,WP07,WP19",
+      "closure_case": "AC-R5-F02",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F03",
       "title": "Benchmark B authorized Godot remake absent and web prototype cannot substitute",
       "severity": "BLOCKER",
-      "requirement_ids": "REQ-APGGE-009,REQ-APGGE-022",
+      "requirement_ids": "REQ-APGGE-009,REQ-APGGE-022,REQ-APGGE-048,REQ-APGGE-054",
       "gate_refs": "HG03,HG13",
-      "wp_refs": "WP18"
+      "wp_refs": "WP18",
+      "closure_case": "AC-R5-F03",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F04",
       "title": "Benchmark C external sealed holdout absent",
       "severity": "BLOCKER",
-      "requirement_ids": "REQ-APGGE-022",
+      "requirement_ids": "REQ-APGGE-022,REQ-APGGE-049,REQ-APGGE-054",
       "gate_refs": "HG01,HG15",
-      "wp_refs": "WP20,WP19"
+      "wp_refs": "WP20,WP19",
+      "closure_case": "AC-R5-F04",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F05",
       "title": "Reference/Target/Golden and calibrated visual/semantic judge not frozen",
       "severity": "BLOCKER",
-      "requirement_ids": "REQ-APGGE-014,REQ-APGGE-016,REQ-APGGE-017",
+      "requirement_ids": "REQ-APGGE-014,REQ-APGGE-016,REQ-APGGE-017,REQ-APGGE-050,REQ-APGGE-054",
       "gate_refs": "HG08,HG09,HG10",
-      "wp_refs": "WP08a,WP13,WP14,WP15"
+      "wp_refs": "WP08a,WP13,WP14,WP15",
+      "closure_case": "AC-R5-F05",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F06",
       "title": "External-First production providers not qualified and consumed",
       "severity": "BLOCKER",
-      "requirement_ids": "REQ-APGGE-006,REQ-APGGE-007,REQ-APGGE-031",
+      "requirement_ids": "REQ-APGGE-006,REQ-APGGE-007,REQ-APGGE-031,REQ-APGGE-046,REQ-APGGE-054",
       "gate_refs": "HG06,HG07",
-      "wp_refs": "WP03,WP05,WP06"
+      "wp_refs": "WP03,WP05,WP06",
+      "closure_case": "AC-R5-F06",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F07",
       "title": "Owner license, OSV, REUSE and asset/dependency rights unresolved",
       "severity": "BLOCKER",
-      "requirement_ids": "REQ-APGGE-023",
+      "requirement_ids": "REQ-APGGE-023,REQ-APGGE-052,REQ-APGGE-054",
       "gate_refs": "HG07",
-      "wp_refs": "WP00,WP03,WP21,WP23"
+      "wp_refs": "WP00,WP03,WP21,WP23",
+      "closure_case": "AC-R5-F07",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F08",
       "title": "Target GPU profile and performance evidence absent",
       "severity": "BLOCKER",
-      "requirement_ids": "REQ-APGGE-019",
+      "requirement_ids": "REQ-APGGE-019,REQ-APGGE-051,REQ-APGGE-054",
       "gate_refs": "HG12",
-      "wp_refs": "WP13a,WP21"
+      "wp_refs": "WP13a,WP21",
+      "closure_case": "AC-R5-F08",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F09",
       "title": "Authentic AES FSAR/Mission/LKG acceptance absent",
       "severity": "BLOCKER",
-      "requirement_ids": "REQ-APGGE-024",
+      "requirement_ids": "REQ-APGGE-024,REQ-APGGE-054,REQ-APGGE-056,REQ-APGGE-057",
       "gate_refs": "HG14,HG15",
-      "wp_refs": "WP21,WP22"
+      "wp_refs": "WP21,WP22",
+      "closure_case": "AC-R5-F09",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F10",
       "title": "Scalable procedural asset pipeline is missing",
       "severity": "HIGH",
-      "requirement_ids": "REQ-APGGE-010,REQ-APGGE-011,REQ-APGGE-013",
+      "requirement_ids": "REQ-APGGE-010,REQ-APGGE-011,REQ-APGGE-013,REQ-APGGE-045,REQ-APGGE-054",
       "gate_refs": "HG05,HG06",
-      "wp_refs": "WP05,WP06,WP07,WP10"
+      "wp_refs": "WP05,WP06,WP07,WP10",
+      "closure_case": "AC-R5-F10",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F11",
       "title": "Benchmark A scale and full original journey not proven",
       "severity": "HIGH",
-      "requirement_ids": "REQ-APGGE-002,REQ-APGGE-022",
+      "requirement_ids": "REQ-APGGE-002,REQ-APGGE-022,REQ-APGGE-047,REQ-APGGE-054",
       "gate_refs": "HG02,HG03,HG05,HG10",
-      "wp_refs": "WP09,WP10,WP11,WP12,WP17"
+      "wp_refs": "WP09,WP10,WP11,WP12,WP17",
+      "closure_case": "AC-R5-F11",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F12",
       "title": "E2E evidence is mixed teleport/proxy and lacks full journey/video",
       "severity": "HIGH",
-      "requirement_ids": "REQ-APGGE-018",
+      "requirement_ids": "REQ-APGGE-018,REQ-APGGE-047,REQ-APGGE-050,REQ-APGGE-054",
       "gate_refs": "HG02,HG03,HG04,HG05,HG11",
-      "wp_refs": "WP12,WP13,WP15,WP21"
+      "wp_refs": "WP12,WP13,WP15,WP21",
+      "closure_case": "AC-R5-F12",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F13",
       "title": "Save deserialization semantic invariants incomplete",
       "severity": "HIGH",
-      "requirement_ids": "REQ-APGGE-020",
+      "requirement_ids": "REQ-APGGE-020,REQ-APGGE-039,REQ-APGGE-054",
       "gate_refs": "HG03,HG13",
-      "wp_refs": "WP09,WP21"
+      "wp_refs": "WP09,WP21",
+      "closure_case": "AC-R5-F13",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F14",
       "title": "Runtime light budget, resize, lifecycle and debug gating defects",
       "severity": "HIGH",
-      "requirement_ids": "REQ-APGGE-040",
+      "requirement_ids": "REQ-APGGE-040,REQ-APGGE-050,REQ-APGGE-051,REQ-APGGE-054",
       "gate_refs": "HG02,HG03,HG11,HG12",
-      "wp_refs": "WP04,WP07,WP10,WP13a"
+      "wp_refs": "WP04,WP07,WP10,WP13a",
+      "closure_case": "AC-R5-F14",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F15",
       "title": "Runtime HUD still labels prototypes as Benchmark B/C",
       "severity": "HIGH",
-      "requirement_ids": "REQ-APGGE-038",
+      "requirement_ids": "REQ-APGGE-038,REQ-APGGE-054,REQ-APGGE-055",
       "gate_refs": "HG01,HG14",
-      "wp_refs": "WP01,WP21"
+      "wp_refs": "WP01,WP21",
+      "closure_case": "AC-R5-F15",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F16",
       "title": "Compiler runtime/provenance and discovery refs drift",
       "severity": "HIGH",
-      "requirement_ids": "REQ-APGGE-007,REQ-APGGE-033",
+      "requirement_ids": "REQ-APGGE-007,REQ-APGGE-033,REQ-APGGE-046,REQ-APGGE-053,REQ-APGGE-054",
       "gate_refs": "HG06,HG07,HG14",
-      "wp_refs": "WP00,WP02,WP21"
+      "wp_refs": "WP00,WP02,WP21",
+      "closure_case": "AC-R5-F16",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F17",
       "title": "CI ruleset/protection/required checks/release immutability not enforced",
       "severity": "HIGH",
-      "requirement_ids": "REQ-APGGE-025",
+      "requirement_ids": "REQ-APGGE-025,REQ-APGGE-053,REQ-APGGE-054,REQ-APGGE-057",
       "gate_refs": "HG14",
-      "wp_refs": "WP21,WP22"
+      "wp_refs": "WP21,WP22",
+      "closure_case": "AC-R5-F17",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F18",
       "title": "Documented rebuild generator regresses canonical truth",
       "severity": "HIGH",
-      "requirement_ids": "REQ-APGGE-036",
+      "requirement_ids": "REQ-APGGE-036,REQ-APGGE-053,REQ-APGGE-054",
       "gate_refs": "HG14",
-      "wp_refs": "WP02,WP21"
+      "wp_refs": "WP02,WP21",
+      "closure_case": "AC-R5-F18",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F19",
       "title": "CKRS profile default binding conflicts with declared product pin",
       "severity": "HIGH",
-      "requirement_ids": "REQ-APGGE-036",
+      "requirement_ids": "REQ-APGGE-036,REQ-APGGE-046,REQ-APGGE-054,REQ-APGGE-055",
       "gate_refs": "HG14",
-      "wp_refs": "WP00"
+      "wp_refs": "WP00",
+      "closure_case": "AC-R5-F19",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F20",
       "title": "Status projections are hard-coded without provenance",
       "severity": "HIGH",
-      "requirement_ids": "REQ-APGGE-037",
+      "requirement_ids": "REQ-APGGE-037,REQ-APGGE-053,REQ-APGGE-054",
       "gate_refs": "HG14",
-      "wp_refs": "WP02,WP21"
+      "wp_refs": "WP02,WP21",
+      "closure_case": "AC-R5-F20",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F21",
       "title": "Remote readback stale or misbound to old commit",
       "severity": "HIGH",
-      "requirement_ids": "REQ-APGGE-037",
+      "requirement_ids": "REQ-APGGE-037,REQ-APGGE-053,REQ-APGGE-054",
       "gate_refs": "HG14",
-      "wp_refs": "WP21,WP22"
+      "wp_refs": "WP21,WP22",
+      "closure_case": "AC-R5-F21",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F22",
       "title": "Manifest CRLF/LF drift and receipts lack commit/run/input binding",
       "severity": "MEDIUM",
-      "requirement_ids": "REQ-APGGE-037",
+      "requirement_ids": "REQ-APGGE-037,REQ-APGGE-053,REQ-APGGE-054",
       "gate_refs": "HG14",
-      "wp_refs": "WP21,WP22"
+      "wp_refs": "WP21,WP22",
+      "closure_case": "AC-R5-F22",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F23",
       "title": "AES doctor bundle digest is not bound to repo bundle",
       "severity": "MEDIUM",
-      "requirement_ids": "REQ-APGGE-036",
+      "requirement_ids": "REQ-APGGE-036,REQ-APGGE-053,REQ-APGGE-054,REQ-APGGE-055",
       "gate_refs": "HG14",
-      "wp_refs": "WP00,WP02"
+      "wp_refs": "WP00,WP02",
+      "closure_case": "AC-R5-F23",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F24",
       "title": "TRC ledger is a coarse summary rather than per-tool receipts",
       "severity": "MEDIUM",
-      "requirement_ids": "REQ-APGGE-007",
+      "requirement_ids": "REQ-APGGE-007,REQ-APGGE-046,REQ-APGGE-054",
       "gate_refs": "HG07",
-      "wp_refs": "WP03,WP05,WP06"
+      "wp_refs": "WP03,WP05,WP06",
+      "closure_case": "AC-R5-F24",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F25",
       "title": "Controls, accessibility and deterministic replay gaps",
       "severity": "MEDIUM",
-      "requirement_ids": "REQ-APGGE-039",
+      "requirement_ids": "REQ-APGGE-039,REQ-APGGE-047,REQ-APGGE-050,REQ-APGGE-054",
       "gate_refs": "HG02,HG03,HG04,HG11",
-      "wp_refs": "WP04,WP09,WP10,WP11,WP21"
+      "wp_refs": "WP04,WP09,WP10,WP11,WP21",
+      "closure_case": "AC-R5-F25",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F26",
       "title": "Mutation suites race on repo-local temp directories",
       "severity": "MEDIUM",
-      "requirement_ids": "REQ-APGGE-041",
+      "requirement_ids": "REQ-APGGE-041,REQ-APGGE-053,REQ-APGGE-054",
       "gate_refs": "HG14",
-      "wp_refs": "WP21"
+      "wp_refs": "WP21",
+      "closure_case": "AC-R5-F26",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F27",
       "title": "Secret scanner and test depth insufficient",
       "severity": "MEDIUM",
-      "requirement_ids": "REQ-APGGE-041",
+      "requirement_ids": "REQ-APGGE-041,REQ-APGGE-053,REQ-APGGE-054",
       "gate_refs": "HG12,HG14",
-      "wp_refs": "WP12,WP21"
+      "wp_refs": "WP12,WP21",
+      "closure_case": "AC-R5-F27",
+      "state": "CLOSED_LOCAL"
     },
     {
       "id": "R3-F28",
       "title": "Historical control/hygiene drift and package/manifest exact-set gaps",
       "severity": "LOW-MEDIUM",
-      "requirement_ids": "REQ-APGGE-036,REQ-APGGE-037",
+      "requirement_ids": "REQ-APGGE-036,REQ-APGGE-037,REQ-APGGE-053,REQ-APGGE-054,REQ-APGGE-055",
       "gate_refs": "HG12,HG14",
-      "wp_refs": "WP21,WP22,WP23"
+      "wp_refs": "WP21,WP22,WP23",
+      "closure_case": "AC-R5-F28",
+      "state": "CLOSED_LOCAL"
     }
   ],
   "stages": [
@@ -617,7 +748,7 @@
     }
   ],
   "non_goals": [
-    "Self-built renderer/graphics kernel, self-trained visual judge, or exhaustive 267-tool dump",
+    "Self-built renderer/graphics kernel, self-trained visual judge, or exhaustive tool dump",
     "Copying Saltline protected content or claiming Saltline quality without A/B/C evidence",
     "Treating structural audit as product release or formal Mission acceptance",
     "Mandatory MiMo-Pro or concurrent dual main runtimes"
@@ -724,37 +855,37 @@
     {
       "host": "Native Codex",
       "role": "host planning/subagent/worktree/resume",
-      "state": "ACTIVE_OBSERVED"
+      "state": "CONTROL_VERIFIED_LOCAL"
     },
     {
       "host": "AES 0.11.0 / AMBP 2026.12.22-r12",
       "role": "sole control plane (Owner-selected source baseline)",
-      "state": "ACTIVE_OWNER_SELECTED"
+      "state": "CONTROL_VERIFIED_LOCAL"
     },
     {
-      "host": "AES-CKRS 0.7.0",
-      "role": "research/evidence",
-      "state": "ACTIVE_MOUNTED"
+      "host": "AES-CKRS 0.6.0 explicit / 0.7.0 drift recorded",
+      "role": "research/evidence explicit 0.6.0 only; 0.7.0 quarantined",
+      "state": "CONTROL_VERIFIED_LOCAL"
     },
     {
-      "host": "PA-ASES Blueprint Compiler 0.5.0",
+      "host": "PA-ASES Blueprint Compiler 0.5.0 skill + pa-ases 0.1.0 runtime",
       "role": "AMBP compile",
-      "state": "MOUNTED_COMPILED"
+      "state": "CONSUMED_LOCAL"
     },
     {
-      "host": "PA-ASES FDE Stack 0.4.0",
-      "role": "SBB/RCA/Execute/Assure/Deliver adapter",
-      "state": "MOUNTED_DEFERRED_EXECUTION"
+      "host": "PA-ASES FDE Stack 0.4.0 skill contract",
+      "role": "SBB/RCA/Execute/Assure/Deliver adapter contract",
+      "state": "SPEC_AUTHORITATIVE"
     },
     {
-      "host": "Target GPU/browser",
-      "role": "visual/performance oracle",
-      "state": "NOT_RUN"
+      "host": "NVIDIA GeForce GTX 1080 ANGLE/D3D11 Chrome",
+      "role": "visual/performance oracle hardware GPU profile",
+      "state": "CONSUMED_LOCAL_TARGET_GPU"
     },
     {
       "host": "DeepSeek V4.1 Flash API",
       "role": "optional calibrated visual reviewer candidate",
-      "state": "NOT_RUN"
+      "state": "REFERENCE_ONLY_NOT_TRIGGERED"
     }
   ],
   "acceptance_cases": [
@@ -929,6 +1060,62 @@
     {
       "id": "AC-REQ-043",
       "expected": "After Owner-authorized adversarial self-check, the new AMBP revision MAY be promoted to MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION; promotion MUST record the Owner authority, canonical revision, compiled bundle digest, active self-check and claim boundary, and SHALL NOT imply game product acceptance, AES Mission acceptance, host attestation or permission to move release tags."
+    },
+    {
+      "id": "AC-REQ-044",
+      "expected": "All 60 PG capability IDs SHALL be required and consumed at runtime: every PG01..PG60 SHALL have a deterministic recipe implementation, an actual game geometry/material/lighting/animation/audio/UX consumer call and per-ID trace evidence; catalog-only, test-only, preview-only or vacuous collection SHALL fail."
+    },
+    {
+      "id": "AC-REQ-045",
+      "expected": "The procedural asset pipeline SHALL deterministically rebuild valid glTF 2.0 GLB assets from checked-in recipes, seeds and tool locks, validate GLB magic/version/hash plus UV/PBR/LOD/rig/animation/collision provenance, and import those GLBs into the playable runtime; asset existence or screenshots SHALL not substitute for runtime import and consumption."
+    },
+    {
+      "id": "AC-REQ-046",
+      "expected": "External-First toolchain qualification SHALL probe, pin, consume and roll back locally available Blender, Godot and FFmpeg, and SHALL record a same-oracle code-native adapter when a local executable is absent; named, installed or selected-only tools SHALL never be reported as consumed, and adapter fallback SHALL preserve equivalent output/oracle evidence."
+    },
+    {
+      "id": "AC-REQ-047",
+      "expected": "Benchmark A SHALL be the complete original Breakwater Protocol industrial exploration game with frozen full journey, progression, win/lose/retry/replay, documented controls, HUD/audio/motion feedback and visual gates, exercised through real input without teleport or direct-state shortcuts; a partial prototype SHALL not substitute."
+    },
+    {
+      "id": "AC-REQ-048",
+      "expected": "Benchmark B SHALL be the authorized Godot 4.8 legacy Windforge art remake that preserves the legacy gameplay/save baseline, passes a real headless project test and old/new paired art review, and satisfies all shared gates; the Three.js Windforge extra prototype or any non-Godot substitute SHALL fail."
+    },
+    {
+      "id": "AC-REQ-049",
+      "expected": "Benchmark C SHALL be a sealed unseen original game package committed before reveal and evaluated unmodified against the frozen six-oracle harness with zero repository leakage or tuning; local sealed custody with external evaluation OPTIONAL_NONBLOCKING is permitted, but an in-repo pre-known prototype SHALL not substitute."
+    },
+    {
+      "id": "AC-REQ-050",
+      "expected": "Reference Art, Target Art, Golden Art, visual/temporal calibration fixtures, six-Oracle calibration and performance budgets SHALL be frozen digest-bound before candidate implementation; the candidate SHALL not create or mutate its own Golden/oracle, and blind semantic/visual, temporal trace/video/audio and performance evidence SHALL be recorded."
+    },
+    {
+      "id": "AC-REQ-051",
+      "expected": "Performance acceptance SHALL use the local target profile NVIDIA GeForce GTX 1080 with ANGLE/D3D11 WebGL2 in real Chrome/Chromium and SHALL record cold/hot load, memory, p50/p95/p99 frame times, stability and zero crash against frozen budgets; SwiftShader or another software renderer SHALL fail HG12."
+    },
+    {
+      "id": "AC-REQ-052",
+      "expected": "Every dependency, generated asset, tool and model SHALL have an explicit license/rights/attribution disposition and provenance bound to the current revision; SPDX/CycloneDX-compatible SBOM, local OSV/REUSE-equivalent audit and exact-set rights register SHALL pass locally with no unresolved/quarantined core item; external legal review is OPTIONAL_NONBLOCKING and local checks SHALL not be called legal certification."
+    },
+    {
+      "id": "AC-REQ-053",
+      "expected": "CI and evidence SHALL fail closed: pinned least-privilege workflow, same-SHA and merge_group coverage, committed LF/CRLF-normalized manifest verification, aggregate no-skip/no-cancel/no-neutral, isolated concurrent mutation suites, claims/rights/secret negative fixtures, and receipts binding revision, producer, run id, command, input/output SHA-256 and status; stale, forged or R2/R4-only receipts SHALL not close R5."
+    },
+    {
+      "id": "AC-REQ-054",
+      "expected": "Every R4 obligation R3-F01..R3-F28 and every gap from both APGGE x AES reports SHALL have an R5 closure row, exact AC-R5 case, requirement/gate/WP mapping and verifier-checked evidence under evidence/loop/r5/; no obligation may be dropped, deferred, N/A or closed by prose, and R1-R4 tables/bundles/receipts SHALL remain archived immutable."
+    },
+    {
+      "id": "AC-REQ-055",
+      "expected": "Current docs, HUD, README, AGENTS, handoff, build metadata, status tables and claim-boundary records SHALL identify R5 as current, R1-R4 as historical, all 60 PG consumed and all R5 cases PASS_LOCAL while preserving can_accept_mission=false and host_authenticity_verified=false; stale R2/R4 current-state claims or false release/Mission claims SHALL fail claims lint."
+    },
+    {
+      "id": "AC-REQ-056",
+      "expected": "After Owner-authorized adversarial self-check, AMBP revision 2026.12.23-r5-apgge-ambp MAY be promoted to MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION; promotion SHALL bind Owner authority, R4 base bundle digest, compiled R5 bundle/content digest, evidence self-check digest, archived R4 manifest and claim boundary, and SHALL NOT move v0.1.0/v0.1.1 tags or imply game product release, AES Mission acceptance or host attestation."
+    },
+    {
+      "id": "AC-REQ-057",
+      "expected": "External independent evaluation, J5/host signature or attestation, OSS license legal opinion, GitHub ruleset/branch-protection administration and store submission SHALL be listed only in a separate OPTIONAL_NONBLOCKING external table with no gate requirement; their presence or absence SHALL not create NOT_RUN/PLANNED/HOLD/FAIL states or block R5 local promotion, and they SHALL never be claimed as PASS."
     },
     {
       "id": "AC-HG-01",
@@ -1417,6 +1604,118 @@
     {
       "id": "AC-STAGE-FINAL",
       "expected": "All mandatory WPs, PG dispositions, A/B/C benchmarks and HG01-HG15 exact cases pass; final full-scope acceptance is not satisfied by any earlier stage."
+    },
+    {
+      "id": "AC-R5-F01",
+      "expected": "R5 closure R3-F01: Full blueprint scope not delivered; slice must not substitute full final evidence; structured closure receipt evidence/loop/r5/closure/R3-F01.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F02",
+      "expected": "R5 closure R3-F02: 60 PG numeric calculators are unconsumed and required/N/A triage is absent; structured closure receipt evidence/loop/r5/closure/R3-F02.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F03",
+      "expected": "R5 closure R3-F03: Benchmark B authorized Godot remake absent and web prototype cannot substitute; structured closure receipt evidence/loop/r5/closure/R3-F03.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F04",
+      "expected": "R5 closure R3-F04: Benchmark C external sealed holdout absent; structured closure receipt evidence/loop/r5/closure/R3-F04.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F05",
+      "expected": "R5 closure R3-F05: Reference/Target/Golden and calibrated visual/semantic judge not frozen; structured closure receipt evidence/loop/r5/closure/R3-F05.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F06",
+      "expected": "R5 closure R3-F06: External-First production providers not qualified and consumed; structured closure receipt evidence/loop/r5/closure/R3-F06.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F07",
+      "expected": "R5 closure R3-F07: Owner license, OSV, REUSE and asset/dependency rights unresolved; structured closure receipt evidence/loop/r5/closure/R3-F07.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F08",
+      "expected": "R5 closure R3-F08: Target GPU profile and performance evidence absent; structured closure receipt evidence/loop/r5/closure/R3-F08.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F09",
+      "expected": "R5 closure R3-F09: Authentic AES FSAR/Mission/LKG acceptance absent; structured closure receipt evidence/loop/r5/closure/R3-F09.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F10",
+      "expected": "R5 closure R3-F10: Scalable procedural asset pipeline is missing; structured closure receipt evidence/loop/r5/closure/R3-F10.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F11",
+      "expected": "R5 closure R3-F11: Benchmark A scale and full original journey not proven; structured closure receipt evidence/loop/r5/closure/R3-F11.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F12",
+      "expected": "R5 closure R3-F12: E2E evidence is mixed teleport/proxy and lacks full journey/video; structured closure receipt evidence/loop/r5/closure/R3-F12.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F13",
+      "expected": "R5 closure R3-F13: Save deserialization semantic invariants incomplete; structured closure receipt evidence/loop/r5/closure/R3-F13.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F14",
+      "expected": "R5 closure R3-F14: Runtime light budget, resize, lifecycle and debug gating defects; structured closure receipt evidence/loop/r5/closure/R3-F14.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F15",
+      "expected": "R5 closure R3-F15: Runtime HUD still labels prototypes as Benchmark B/C; structured closure receipt evidence/loop/r5/closure/R3-F15.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F16",
+      "expected": "R5 closure R3-F16: Compiler runtime/provenance and discovery refs drift; structured closure receipt evidence/loop/r5/closure/R3-F16.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F17",
+      "expected": "R5 closure R3-F17: CI ruleset/protection/required checks/release immutability not enforced; structured closure receipt evidence/loop/r5/closure/R3-F17.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F18",
+      "expected": "R5 closure R3-F18: Documented rebuild generator regresses canonical truth; structured closure receipt evidence/loop/r5/closure/R3-F18.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F19",
+      "expected": "R5 closure R3-F19: CKRS profile default binding conflicts with declared product pin; structured closure receipt evidence/loop/r5/closure/R3-F19.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F20",
+      "expected": "R5 closure R3-F20: Status projections are hard-coded without provenance; structured closure receipt evidence/loop/r5/closure/R3-F20.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F21",
+      "expected": "R5 closure R3-F21: Remote readback stale or misbound to old commit; structured closure receipt evidence/loop/r5/closure/R3-F21.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F22",
+      "expected": "R5 closure R3-F22: Manifest CRLF/LF drift and receipts lack commit/run/input binding; structured closure receipt evidence/loop/r5/closure/R3-F22.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F23",
+      "expected": "R5 closure R3-F23: AES doctor bundle digest is not bound to repo bundle; structured closure receipt evidence/loop/r5/closure/R3-F23.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F24",
+      "expected": "R5 closure R3-F24: TRC ledger is a coarse summary rather than per-tool receipts; structured closure receipt evidence/loop/r5/closure/R3-F24.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F25",
+      "expected": "R5 closure R3-F25: Controls, accessibility and deterministic replay gaps; structured closure receipt evidence/loop/r5/closure/R3-F25.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F26",
+      "expected": "R5 closure R3-F26: Mutation suites race on repo-local temp directories; structured closure receipt evidence/loop/r5/closure/R3-F26.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F27",
+      "expected": "R5 closure R3-F27: Secret scanner and test depth insufficient; structured closure receipt evidence/loop/r5/closure/R3-F27.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
+    },
+    {
+      "id": "AC-R5-F28",
+      "expected": "R5 closure R3-F28: Historical control/hygiene drift and package/manifest exact-set gaps; structured closure receipt evidence/loop/r5/closure/R3-F28.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict."
     }
   ],
   "dag": [

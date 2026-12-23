@@ -13,6 +13,8 @@
 - `C-01` [conflict] 歷史討論曾把 MiMo-Pro 或雙 Runtime 並列為必要；本 AMBP 裁決：MiMo-Pro 非必要候選、Godot 僅 B legacy profile，主線只保留一個 Three.js Web profile。
 - `J-01` [rejected] 拒絕自研底層渲染器、自訓視覺模型、全裝 267 工具、以 85.20 PDQS 或 Golden 存在直接通關、複製 Saltline 受保護內容。
 - `D-01` [delegation] Owner 授權 Main 以公開 repo shw097-team/APGGE 發佈本次 AMBP 過程產物與證據；秘密不得進 repo。
+- `U-07` [explicit] 以 AES 全棧 LOOP 對 APGGE 全量施工升級至 AMBP R5；關閉 R3/R4 與兩份 APGGE x AES 報告全部缺口，外部獨立評測/J5/宿主簽章僅列可選待辦。
+- `D-02` [delegation] Main 唯一 canonical writer；子代理僅寫互斥範圍；憑證不得進 repo/argv/log；v0.1.0/v0.1.1 tags 與 r4 history immutable。
 
 ## 已記錄衝突／取代
 
@@ -20,7 +22,7 @@
 
 ## 非目標
 
-- Self-built renderer/graphics kernel, self-trained visual judge, or exhaustive 267-tool dump
+- Self-built renderer/graphics kernel, self-trained visual judge, or exhaustive tool dump
 - Copying Saltline protected content or claiming Saltline quality without A/B/C evidence
 - Treating structural audit as product release or formal Mission acceptance
 - Mandatory MiMo-Pro or concurrent dual main runtimes

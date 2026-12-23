@@ -1,0 +1,21 @@
+{
+  "claim_boundary": "Local deterministic SBOM/rights record; not external legal certification.",
+  "dependency_set_source": "package-lock.json",
+  "evidence_refs": [
+    "sbom.json",
+    "THIRD_PARTY_NOTICES.md",
+    "LICENSE",
+    "docs/RIGHTS.md"
+  ],
+  "kind": "APGGE_R5_RIGHTS_SBOM",
+  "license_file": "LICENSE",
+  "license_sha256": "d8f6f2cf7078c7a30017bdf85a84459dba7f6859410a3bab2ada4bcd71075704",
+  "package_count": 95,
+  "project_license": "MIT",
+  "sbom_path": "sbom.json",
+  "sbom_sha256": "244c0abb7288d35d3472876f0067f05b5f1a9fdb18c3d616c60b19cff7849075",
+  "schema_version": 1,
+  "status": "PASS_LOCAL",
+  "unknown_license_packages": [],
+  "unresolved": []
+}

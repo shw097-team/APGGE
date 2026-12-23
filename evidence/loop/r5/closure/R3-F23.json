@@ -1,0 +1,30 @@
+{
+  "case_id": "AC-R5-F23",
+  "claim_boundary": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY local closure evidence; external independent evaluation/J5/host signature are OPTIONAL_NONBLOCKING; formal_qualification=false; host_authenticity_verified=false; can_accept_mission=false.",
+  "command": "python -B scripts/build_r5_closure.py",
+  "evidence_refs": [
+    "evidence/loop/r5/aes-doctor-ckrs06.json",
+    "evidence/loop/r5/compiler-provenance.json"
+  ],
+  "evidence_sha256": {
+    "evidence/loop/r5/aes-doctor-ckrs06.json": "cd3d03c24fe74aeeda9c9f12a3925f7f7942b28e6e1cb155a2f7a84a4910277e",
+    "evidence/loop/r5/compiler-provenance.json": "91a7b0610b2a202c2bb87424e2cca93d2fc44ab8669ed266214d7c2f90f0b9ad"
+  },
+  "gate_refs": "HG14",
+  "generated_at": "2026-12-23T11:02:00Z",
+  "input_digest": "bbd4b31d48900548354d4ba139af6be7d27591010241bdfd9e7f97619fd172b8",
+  "kind": "APGGE_R5_CLOSURE_RECEIPT",
+  "obligation_id": "R3-F23",
+  "output_digest": "c0c4c5518f607ff596c8bd7c17616cacd0f7203fb485e8dd4041b5abf89cc2cd",
+  "producer": "Main",
+  "requirement_ids": "REQ-APGGE-036,REQ-APGGE-053,REQ-APGGE-054,REQ-APGGE-055",
+  "revision": "2026.12.23-r5-apgge-ambp",
+  "run_id": "r5-closure-F23",
+  "schema_version": 1,
+  "severity": "MEDIUM",
+  "source_case": "AC-R3-F23",
+  "status": "CLOSED_LOCAL",
+  "title": "AES doctor bundle digest is not bound to repo bundle",
+  "verdict": "PASS_LOCAL",
+  "wp_refs": "WP00,WP02"
+}

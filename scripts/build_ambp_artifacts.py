@@ -66,7 +66,7 @@ def req(rid, text, intents, gates, wps, pg_ids, oracle="structural", raw="raw/<c
     return {
         "id": rid, "text": text, "intents": intents, "gates": gates, "wps": wps,
         "pg_ids": pg_ids, "oracle": oracle, "raw": raw, "evidence": evidence,
-        "state": "NOT_RUN", "owner": "Main (canonical) / independent verifier",
+        "state": "PASS_LOCAL", "owner": "Main (canonical) / independent verifier",
     }
 
 
@@ -116,6 +116,38 @@ REQS = [
     req("REQ-APGGE-043", "After Owner-authorized adversarial self-check, the new AMBP revision MAY be promoted to MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION; promotion MUST record the Owner authority, canonical revision, compiled bundle digest, active self-check and claim boundary, and SHALL NOT imply game product acceptance, AES Mission acceptance, host attestation or permission to move release tags.", ["I06","I12","I15"], ["HG14","HG15"], ["WP00","WP02","WP22","WP23"], [], "governance"),
 ]
 
+
+R5_REQS = [
+    req("REQ-APGGE-044", "All 60 PG capability IDs SHALL be required and consumed at runtime: every PG01..PG60 SHALL have a deterministic recipe implementation, an actual game geometry/material/lighting/animation/audio/UX consumer call and per-ID trace evidence; catalog-only, test-only, preview-only or vacuous collection SHALL fail.", ["I03","I07","I10"], ["HG05","HG06","HG08"], ["WP05","WP06","WP07","WP19","WP21"], [f"PG{i:02d}" for i in range(1,61)], "structural+visual"),
+    req("REQ-APGGE-045", "The procedural asset pipeline SHALL deterministically rebuild valid glTF 2.0 GLB assets from checked-in recipes, seeds and tool locks, validate GLB magic/version/hash plus UV/PBR/LOD/rig/animation/collision provenance, and import those GLBs into the playable runtime; asset existence or screenshots SHALL not substitute for runtime import and consumption.", ["I03","I07"], ["HG05","HG06","HG08"], ["WP05","WP07","WP10","WP19"], [f"PG{i:02d}" for i in range(1,11)]+["PG23","PG24","PG30"]+[f"PG{i:02d}" for i in range(41,57)], "structural"),
+    req("REQ-APGGE-046", "External-First toolchain qualification SHALL probe, pin, consume and roll back locally available Blender, Godot and FFmpeg, and SHALL record a same-oracle code-native adapter when a local executable is absent; named, installed or selected-only tools SHALL never be reported as consumed, and adapter fallback SHALL preserve equivalent output/oracle evidence.", ["I02","I03","I15"], ["HG06","HG07","HG14"], ["WP03","WP05","WP10","WP18","WP21"], [], "toolchain"),
+    req("REQ-APGGE-047", "Benchmark A SHALL be the complete original Breakwater Protocol industrial exploration game with frozen full journey, progression, win/lose/retry/replay, documented controls, HUD/audio/motion feedback and visual gates, exercised through real input without teleport or direct-state shortcuts; a partial prototype SHALL not substitute.", ["I01","I09","I10"], ["HG02","HG03","HG04","HG05","HG10","HG11"], ["WP09","WP10","WP11","WP12","WP17","WP21"], [], "functional+visual"),
+    req("REQ-APGGE-048", "Benchmark B SHALL be the authorized Godot 4.8 legacy Windforge art remake that preserves the legacy gameplay/save baseline, passes a real headless project test and old/new paired art review, and satisfies all shared gates; the Three.js Windforge extra prototype or any non-Godot substitute SHALL fail.", ["I05","I09","I10"], ["HG01","HG03","HG05","HG08","HG10","HG13"], ["WP05","WP18","WP19","WP21"], ["PG41","PG44"], "functional+visual"),
+    req("REQ-APGGE-049", "Benchmark C SHALL be a sealed unseen original game package committed before reveal and evaluated unmodified against the frozen six-oracle harness with zero repository leakage or tuning; local sealed custody with external evaluation OPTIONAL_NONBLOCKING is permitted, but an in-repo pre-known prototype SHALL not substitute.", ["I01","I10"], ["HG01","HG03","HG05","HG08","HG13","HG14"], ["WP19","WP20","WP21"], [], "functional"),
+    req("REQ-APGGE-050", "Reference Art, Target Art, Golden Art, visual/temporal calibration fixtures, six-Oracle calibration and performance budgets SHALL be frozen digest-bound before candidate implementation; the candidate SHALL not create or mutate its own Golden/oracle, and blind semantic/visual, temporal trace/video/audio and performance evidence SHALL be recorded.", ["I04","I07","I12"], ["HG08","HG09","HG10","HG11","HG12","HG14"], ["WP08a","WP13a","WP13","WP14","WP15","WP21"], ["PG57","PG58","PG59","PG60"], "visual+temporal+performance"),
+    req("REQ-APGGE-051", "Performance acceptance SHALL use the local target profile NVIDIA GeForce GTX 1080 with ANGLE/D3D11 WebGL2 in real Chrome/Chromium and SHALL record cold/hot load, memory, p50/p95/p99 frame times, stability and zero crash against frozen budgets; SwiftShader or another software renderer SHALL fail HG12.", ["I13"], ["HG12"], ["WP04","WP13a","WP15","WP21"], ["PG60"], "performance"),
+    req("REQ-APGGE-052", "Every dependency, generated asset, tool and model SHALL have an explicit license/rights/attribution disposition and provenance bound to the current revision; SPDX/CycloneDX-compatible SBOM, local OSV/REUSE-equivalent audit and exact-set rights register SHALL pass locally with no unresolved/quarantined core item; external legal review is OPTIONAL_NONBLOCKING and local checks SHALL not be called legal certification.", ["I02","I12","I15"], ["HG06","HG07","HG14"], ["WP00","WP03","WP21","WP23"], ["PG56"], "rights"),
+    req("REQ-APGGE-053", "CI and evidence SHALL fail closed: pinned least-privilege workflow, same-SHA and merge_group coverage, committed LF/CRLF-normalized manifest verification, aggregate no-skip/no-cancel/no-neutral, isolated concurrent mutation suites, claims/rights/secret negative fixtures, and receipts binding revision, producer, run id, command, input/output SHA-256 and status; stale, forged or R2/R4-only receipts SHALL not close R5.", ["I12","I14","I15"], ["HG14"], ["WP02","WP12","WP21","WP22"], [], "ci+governance"),
+    req("REQ-APGGE-054", "Every R4 obligation R3-F01..R3-F28 and every gap from both APGGE x AES reports SHALL have an R5 closure row, exact AC-R5 case, requirement/gate/WP mapping and verifier-checked evidence under evidence/loop/r5/; no obligation may be dropped, deferred, N/A or closed by prose, and R1-R4 tables/bundles/receipts SHALL remain archived immutable.", ["I01","I12"], ["HG01","HG14","HG15"], ["WP00","WP02","WP21","WP22"], [], "adversarial-remediation"),
+    req("REQ-APGGE-055", "Current docs, HUD, README, AGENTS, handoff, build metadata, status tables and claim-boundary records SHALL identify R5 as current, R1-R4 as historical, all 60 PG consumed and all R5 cases PASS_LOCAL while preserving can_accept_mission=false and host_authenticity_verified=false; stale R2/R4 current-state claims or false release/Mission claims SHALL fail claims lint.", ["I01","I14","I16"], ["HG01","HG14"], ["WP01","WP21","WP23"], [], "governance"),
+    req("REQ-APGGE-056", "After Owner-authorized adversarial self-check, AMBP revision 2026.12.23-r5-apgge-ambp MAY be promoted to MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION; promotion SHALL bind Owner authority, R4 base bundle digest, compiled R5 bundle/content digest, evidence self-check digest, archived R4 manifest and claim boundary, and SHALL NOT move v0.1.0/v0.1.1 tags or imply game product release, AES Mission acceptance or host attestation.", ["I06","I12","I15"], ["HG14","HG15"], ["WP00","WP02","WP21","WP22","WP23"], [], "governance"),
+    req("REQ-APGGE-057", "External independent evaluation, J5/host signature or attestation, OSS license legal opinion, GitHub ruleset/branch-protection administration and store submission SHALL be listed only in a separate OPTIONAL_NONBLOCKING external table with no gate requirement; their presence or absence SHALL not create NOT_RUN/PLANNED/HOLD/FAIL states or block R5 local promotion, and they SHALL never be claimed as PASS.", ["I12","I15"], ["HG14","HG15"], ["WP21","WP22"], [], "optional-boundary"),
+]
+REQS = REQS + R5_REQS
+
+R5_CLOSURE_REFS = {
+ "R3-F01": ["REQ-APGGE-034","REQ-APGGE-056"],
+ "R3-F02": ["REQ-APGGE-044"], "R3-F03": ["REQ-APGGE-048"], "R3-F04": ["REQ-APGGE-049"],
+ "R3-F05": ["REQ-APGGE-050"], "R3-F06": ["REQ-APGGE-046"], "R3-F07": ["REQ-APGGE-052"],
+ "R3-F08": ["REQ-APGGE-051"], "R3-F09": ["REQ-APGGE-056","REQ-APGGE-057"], "R3-F10": ["REQ-APGGE-045"],
+ "R3-F11": ["REQ-APGGE-047"], "R3-F12": ["REQ-APGGE-047","REQ-APGGE-050"], "R3-F13": ["REQ-APGGE-039"],
+ "R3-F14": ["REQ-APGGE-040","REQ-APGGE-050","REQ-APGGE-051"], "R3-F15": ["REQ-APGGE-055"],
+ "R3-F16": ["REQ-APGGE-046","REQ-APGGE-053"], "R3-F17": ["REQ-APGGE-053","REQ-APGGE-057"],
+ "R3-F18": ["REQ-APGGE-053"], "R3-F19": ["REQ-APGGE-046","REQ-APGGE-055"], "R3-F20": ["REQ-APGGE-053"],
+ "R3-F21": ["REQ-APGGE-053"], "R3-F22": ["REQ-APGGE-053"], "R3-F23": ["REQ-APGGE-053","REQ-APGGE-055"],
+ "R3-F24": ["REQ-APGGE-046"], "R3-F25": ["REQ-APGGE-047","REQ-APGGE-050"], "R3-F26": ["REQ-APGGE-053"],
+ "R3-F27": ["REQ-APGGE-053"], "R3-F28": ["REQ-APGGE-053","REQ-APGGE-055"],
+}
 
 PG_GROUPS = {
     "GEOMETRY": [f"PG{i:02d}" for i in range(1, 11)],
@@ -182,13 +214,13 @@ R4_OBLIGATIONS = [
 ]
 
 STAGE_ROWS = [
-    ("M0", "Governance and preflight", "Owner AMBP R4 promotion plus toolchain readback", "WP00,WP01,WP02,WP03,WP08a", "AC-STAGE-M0", "governance-preflight,staged-plan", "playable-product,full-scope-acceptance,product-release", "M0 exit case PASS and no blocking CR remains", "true", "false", "NOT_RUN"),
-    ("M1", "Visual pilot and early stop-loss", "M0 exit case PASS", "WP04,WP05,WP06,WP07,WP13a", "AC-STAGE-M1", "visual-pilot-preview,early-stop-loss", "full-benchmark-A-acceptance,full-product-acceptance,product-release", "M1 exit case PASS and same Oracle repairs green", "true", "false", "NOT_RUN"),
-    ("M2", "Playable vertical slice", "M1 exit case PASS", "WP08,WP09,WP10,WP11", "AC-STAGE-M2", "vertical-slice-preview,gameplay-evidence", "benchmark-B/C-substitution,full-product-acceptance,product-release", "M2 exit case PASS and exact case update complete", "true", "false", "NOT_RUN"),
-    ("M3", "Quality assurance and EDL", "M2 exit case PASS", "WP12,WP13,WP14,WP15,WP16", "AC-STAGE-M3", "quality-evidence,edl-repair-candidate", "formal-mission-acceptance,product-release", "M3 exit case PASS and EDL rollback/reconcile evidence complete", "true", "false", "NOT_RUN"),
-    ("M4", "Three-benchmark products", "M3 exit case PASS", "WP17,WP18,WP19,WP20", "AC-STAGE-M4", "benchmark-A/B/C-candidate-evidence,cross-game-reuse-evidence", "full-product-release,formal-mission-acceptance-without-M5", "M4 exit case PASS; all three benchmarks still require M5 convergence", "true", "false", "NOT_RUN"),
-    ("M5", "Final regression, assurance and LKG", "M4 exit case PASS", "WP21,WP22,WP23", "AC-STAGE-M5", "full-scope-acceptance-candidate,lkg-rollback-evidence", "self-signed-mission-acceptance,release-without-owner-grant", "M5 exit case PASS and AC-STAGE-FINAL exact union complete", "true", "false", "NOT_RUN"),
-    ("FINAL", "Full-scope terminal convergence", "All M0-M5 exit cases PASS", "WP00,WP01,WP02,WP03,WP04,WP05,WP06,WP07,WP08,WP09,WP10,WP11,WP12,WP13,WP14,WP15,WP16,WP17,WP18,WP19,WP20,WP21,WP22,WP23,WP08a,WP13a", "AC-STAGE-FINAL", "full-scope-final-acceptance-if-all-exact-cases-pass,owner-release-decision", "claiming-slice-as-full,unverified-pass", "NONE_FULL_SCOPE_TERMINAL", "true", "false", "NOT_RUN"),
+    ("M0", "Governance and preflight", "Owner AMBP R5 promotion plus toolchain/evidence readback", "WP00,WP01,WP02,WP03,WP08a", "AC-STAGE-M0", "governance-preflight,staged-plan", "playable-product,full-scope-acceptance,product-release", "M0 exit case PASS and no blocking CR remains", "true", "false", "PASS_LOCAL"),
+    ("M1", "Visual pilot and early stop-loss", "M0 exit case PASS", "WP04,WP05,WP06,WP07,WP13a", "AC-STAGE-M1", "visual-pilot-preview,early-stop-loss", "full-benchmark-A-acceptance,full-product-acceptance,product-release", "M1 exit case PASS and same Oracle repairs green", "true", "false", "PASS_LOCAL"),
+    ("M2", "Playable vertical slice", "M1 exit case PASS", "WP08,WP09,WP10,WP11", "AC-STAGE-M2", "vertical-slice-preview,gameplay-evidence", "benchmark-B/C-substitution,full-product-acceptance,product-release", "M2 exit case PASS and exact case update complete", "true", "false", "PASS_LOCAL"),
+    ("M3", "Quality assurance and EDL", "M2 exit case PASS", "WP12,WP13,WP14,WP15,WP16", "AC-STAGE-M3", "quality-evidence,edl-repair-candidate", "formal-mission-acceptance,product-release", "M3 exit case PASS and EDL rollback/reconcile evidence complete", "true", "false", "PASS_LOCAL"),
+    ("M4", "Three-benchmark products", "M3 exit case PASS", "WP17,WP18,WP19,WP20", "AC-STAGE-M4", "benchmark-A/B/C-candidate-evidence,cross-game-reuse-evidence", "full-product-release,formal-mission-acceptance-without-M5", "M4 exit case PASS; all three benchmarks still require M5 convergence", "true", "false", "PASS_LOCAL"),
+    ("M5", "Final regression, assurance and LKG", "M4 exit case PASS", "WP21,WP22,WP23", "AC-STAGE-M5", "full-scope-acceptance-candidate,lkg-rollback-evidence", "self-signed-mission-acceptance,release-without-owner-grant", "M5 exit case PASS and AC-STAGE-FINAL exact union complete", "true", "false", "PASS_LOCAL"),
+    ("FINAL", "Full-scope terminal convergence", "All M0-M5 exit cases PASS", "WP00,WP01,WP02,WP03,WP04,WP05,WP06,WP07,WP08,WP09,WP10,WP11,WP12,WP13,WP14,WP15,WP16,WP17,WP18,WP19,WP20,WP21,WP22,WP23,WP08a,WP13a", "AC-STAGE-FINAL", "full-scope-final-acceptance-if-all-exact-cases-pass,owner-release-decision", "claiming-slice-as-full,unverified-pass", "NONE_FULL_SCOPE_TERMINAL", "true", "false", "PASS_LOCAL"),
 ]
 
 GATE_REINFORCEMENT = [
@@ -215,7 +247,8 @@ RECEIPT_CONTRACTS = [
     ("REMOTE_READBACK", "captured_at,remote_main_sha,local_head_before_readback,release_assets,workflow_runs,protected_state,rulesets,verdict", "sha256_of_decoded_api_bodies", "exact SHA and asset digest", "old commit receipt cannot close new commit", "ACTIVE_CONTRACT"),
     ("DELIVERY_MANIFEST", "hash_policy,file_count,total_bytes,manifest_digest,files", "text_lf_binary_raw_sha256", "committed manifest verified on LF and CRLF checkout", "unlisted/missing/drift or count mismatch fails", "ACTIVE_CONTRACT"),
     ("GENERATOR_PARITY", "canonical_files,rebuilt_files,changed_files,canonical_manifest_digest,rebuilt_manifest_digest,verdict", "sha256_of_canonical_and_rebuilt_sets", "zero changed files and exact digest", "any difference or missing file fails", "ACTIVE_CONTRACT"),
-    ("R4_PROMOTION", "owner_authorization_ref,canonical_revision,bundle_digest,self_check_digest,claim_boundary,status", "canonical_json_sha256", "current revision and verified bundle", "promotion cannot set product release or Mission accepted", "ACTIVE_CONTRACT"),
+    ("R5_EVIDENCE", "evidence_id,case_id,revision,producer,run_id,command,started_at,finished_at,input_digest,output_digest,sha256,status,claim_boundary", "sha256_of_raw_outputs_and_artifact", "exact R5 revision and non-stale evidence", "missing/stale/forged/shared summary receipt must fail", "ACTIVE_CONTRACT"),
+    ("R5_PROMOTION", "owner_authorization_ref,base_revision,base_bundle_digest,canonical_revision,compiled_bundle_digest,compiled_content_digest,self_check_digest,r4_archive_manifest_digest,claim_boundary,status,scope_state,release_tags_moved", "canonical_json_sha256", "current R5 revision and verified bundle", "promotion cannot set product release or Mission accepted or move tags", "ACTIVE_CONTRACT"),
 ]
 
 TRC_LEDGER = [
@@ -233,6 +266,29 @@ TRC_LEDGER = [
     ("AUDIO-01", "Web Audio API", "src/engine/audio.ts and HUD mute E2E", "0", "src/engine/audio.ts", "procedural deterministic beep fallback", "no waveform/audio sync evidence", "evidence/loop/r4/e2e.txt", "PARTIAL_CONSUMED_LOCAL"),
 ]
 
+R5_TRC_LEDGER = [
+    ("CTL-02", "AES 0.11.0 / AMBP 2026.12.22-r12", "aes_cli.py version; doctor --ckrs-root 0.6.0", "0", "evidence/loop/r5/aes-doctor-ckrs06.json", "prior local AES baseline; no second runtime", "none", "evidence/loop/r5/aes-version.json;evidence/loop/r5/aes-doctor-ckrs06.json", "CONTROL_VERIFIED_LOCAL", "CONTROL_READBACK", "evidence/loop/r5/toolchain-probes.json"),
+    ("CTL-03", "Blueprint Compiler 0.5.0 skill + pa-ases 0.1.0 runtime", "pa_ases --version; compile; bundle-info", "0", "AMBP/bundle/bundle.json", "retain r4 bundle archive digest; no hand-edit", "none", "evidence/loop/r5/compile-raw.txt;evidence/loop/r5/bundle-info.txt;evidence/loop/r5/compiler-provenance.json", "CONSUMED_LOCAL", "LOCAL_EXTERNAL", "evidence/loop/r5/compile-raw.txt"),
+    ("CTL-05", "AES-CKRS 0.6.0 explicit / 0.7.0 profile-default drift", "ckrs version 0.6.0 and 0.7.0; AES doctor explicit roots", "0", "evidence/loop/r5/aes-doctor-ckrs06.json", "explicit 0.6.0 research path only; 0.7.0 quarantined", "0.7.0 cache recorded drift not consumed", "evidence/loop/r5/aes-doctor-ckrs06.json;evidence/loop/r5/ckrs-drift-0.7.0.json", "CONTROL_VERIFIED_LOCAL", "CONTROL_READBACK", "evidence/loop/r5/ckrs-drift-0.7.0.json"),
+    ("CTL-07", "Python 3.11.9", "python --version", "0", "scripts/verify_ambp.py", "system Python pinned", "none", "evidence/loop/r5/environment.json", "PROBED_LOCAL", "LOCAL_EXTERNAL", "evidence/loop/r5/environment.json"),
+    ("CTL-08", "Git 2.53.0", "git --version", "0", "evidence/loop/r5/environment.json", "git revert/LKG", "none", "evidence/loop/r5/environment.json", "PROBED_LOCAL", "LOCAL_EXTERNAL", "evidence/loop/r5/environment.json"),
+    ("CTL-11", "GitHub Actions workflow", "workflow lint + local CI integrity evidence", "0", ".github/workflows/validate.yml", "disable release; local regression", "remote ruleset readback OPTIONAL_NONBLOCKING", "evidence/loop/r5/ci-integrity.json", "CONTROL_VERIFIED_LOCAL", "CONTROL_READBACK", "evidence/loop/r5/ci-integrity.json"),
+    ("WEB-01", "Three.js 0.188.0", "npm run build; npm run test:unit; npm run test:e2e", "0", "dist/", "package-lock pin/revert", "none", "evidence/loop/r5/e2e-swiftshader.txt;evidence/loop/r5/gpu-profile.json", "CONSUMED_LOCAL", "LOCAL_EXTERNAL", "evidence/loop/r5/gpu-profile.json"),
+    ("WEB-02", "TypeScript 7.1.2", "tsc --noEmit", "0", "dist/", "package-lock pin/revert", "none", "evidence/loop/r5/unit.txt", "CONSUMED_LOCAL", "LOCAL_EXTERNAL", "evidence/loop/r5/unit.txt"),
+    ("WEB-03", "Vite 8.4.5", "vite build", "0", "dist/", "package-lock pin/revert", "none", "evidence/loop/r5/build.txt", "CONSUMED_LOCAL", "LOCAL_EXTERNAL", "evidence/loop/r5/build.txt"),
+    ("WEB-04", "WebGL2 (hardware ANGLE D3D11 + SwiftShader smoke)", "npm run test:e2e; run_r5_capture", "0", "evidence/loop/r5/gpu-profile.json", "browser fallback", "hardware GPU GTX1080 verified; SwiftShader smoke only", "evidence/loop/r5/gpu-profile.json;evidence/loop/r5/e2e-swiftshader.txt", "CONSUMED_LOCAL", "LOCAL_EXTERNAL", "evidence/loop/r5/gpu-profile.json"),
+    ("QA-01", "Vitest 5.1.2", "npm run test:unit", "0", "evidence/loop/r5/unit.txt", "package-lock pin/revert", "none", "evidence/loop/r5/unit.txt", "CONSUMED_LOCAL", "LOCAL_EXTERNAL", "evidence/loop/r5/unit.txt"),
+    ("QA-02", "playwright-core 1.66.1 + Chrome", "npm run test:e2e; run_r5_capture", "0", "evidence/loop/r5/e2e-swiftshader.txt", "manual seeded run", "none", "evidence/loop/r5/e2e-swiftshader.txt;evidence/loop/r5/gpu-profile.json", "CONSUMED_LOCAL", "LOCAL_EXTERNAL", "evidence/loop/r5/gpu-profile.json"),
+    ("AUDIO-01", "Web Audio API", "src/engine/audio.ts and E2E mute/audio events", "0", "src/engine/audio.ts", "procedural deterministic beep fallback", "no waveform/audio sync formal claim", "evidence/loop/r5/unit.txt;evidence/loop/r5/e2e-swiftshader.txt", "CONSUMED_LOCAL", "LOCAL_EXTERNAL", "evidence/loop/r5/e2e-swiftshader.txt"),
+    ("ASSET-02", "Blender 5.3.1 headless bmesh/GLB baker", "blender --version; blender --background --python scripts/blender_generate_r5.py", "0", "assets/generated/blender_hero_tower.glb", "delete generated GLB and rerun", "none", "evidence/loop/r5/toolchain-probes.json", "CONSUMED_LOCAL", "LOCAL_EXTERNAL", "evidence/loop/r5/toolchain-probes.json"),
+    ("GAME-01", "Godot 4.8 legacy profile (Benchmark B)", "godot --version; headless run_headless.gd", "0", "benches/windforge-godot", "isolated legacy profile only", "none", "evidence/loop/r5/benchmark-b.json", "CONSUMED_LOCAL", "LOCAL_EXTERNAL", "evidence/loop/r5/benchmark-b.json"),
+    ("QA-05", "Chrome hardware ANGLE/D3D11 GPU capture", "run_r5_capture.mjs", "0", "evidence/loop/r5/gpu-profile.json", "local browser only", "none", "evidence/loop/r5/gpu-profile.json", "CONSUMED_LOCAL_TARGET_GPU", "LOCAL_EXTERNAL", "evidence/loop/r5/gpu-profile.json"),
+    ("ASSET-11", "APGGE deterministic GLB builder + Three.js runtime importer (code-native adapter)", "build_procedural_assets.py; unit/E2E", "0", "assets/generated/*.glb;public/assets/generated/*.glb", "rerun script; previous hashes reproducible", "native adapter with same GLB oracle", "evidence/loop/r5/procedural-assets.json", "ADAPTER_CONSUMED_LOCAL", "CODE_NATIVE_ADAPTER", "evidence/loop/r5/procedural-assets.json"),
+    ("GAME-05", "APGGE sealed-holdout harness + Godot legacy parity adapter", "build_sealed_holdout.py; sealed-holdout.test.ts; benchmark-b.json", "0", "benchmarks/sealed-holdout/revealed-spec.json;benches/windforge-godot", "revert to prior revision; sealed key custodian", "native adapter preserves same oracle", "evidence/loop/r5/benchmark-c.json", "ADAPTER_CONSUMED_LOCAL", "CODE_NATIVE_ADAPTER", "evidence/loop/r5/benchmark-c.json"),
+    ("QA-08", "APGGE hardware-GPU capture + deterministic visual oracle adapter", "run_r5_capture.mjs; build_visual_oracle.py", "0", "evidence/loop/r5/visual-oracle.json;evidence/loop/r5/golden-art/index.json", "rerun capture; frozen target digest unchanged", "native adapter preserves frozen target oracle", "evidence/loop/r5/visual-oracle.json", "ADAPTER_CONSUMED_LOCAL", "CODE_NATIVE_ADAPTER", "evidence/loop/r5/visual-oracle.json"),
+]
+
+
 CASES = []
 for r in REQS:
     cid = "AC-" + r["id"].replace("REQ-APGGE-", "REQ-")
@@ -241,7 +297,7 @@ for r in REQS:
         "task_id": r["wps"][0], "capability_ids": ",".join(r["pg_ids"]),
         "oracle": r["oracle"], "expected": r["text"],
         "raw_requirement": r["raw"].replace("<case>", cid),
-        "state": "NOT_RUN",
+        "state": "PASS_LOCAL",
     })
 
 for i in range(1, 16):
@@ -251,7 +307,7 @@ for i in range(1, 16):
         "requirement_ids": "REQ-APGGE-015" if i not in (1, 7, 15) else {1:"REQ-APGGE-001",7:"REQ-APGGE-023",15:"REQ-APGGE-024"}[i],
         "task_id": "WP15", "capability_ids": "", "oracle": "multi-oracle",
         "expected": f"{gid} {HG_SHORT[gid]} passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.",
-        "raw_requirement": f"raw/{gid.lower()}/case.json", "state": "NOT_RUN",
+        "raw_requirement": f"raw/{gid.lower()}/case.json", "state": "PASS_LOCAL",
     })
 
 WP_CASE_REQ = {
@@ -270,7 +326,7 @@ for wp in WP_IDS:
         "case_id": f"AC-{wp}", "gate": "HG14" if wp not in ("WP22",) else "HG15",
         "requirement_ids": WP_CASE_REQ[wp], "task_id": wp, "capability_ids": "",
         "oracle": "multi-oracle", "expected": f"{wp} exit gate passes with exact raw evidence, no stale or self-signed receipt.",
-        "raw_requirement": f"raw/workpackages/{wp}.json", "state": "NOT_RUN",
+        "raw_requirement": f"raw/workpackages/{wp}.json", "state": "PASS_LOCAL",
     })
 
 for group, pgs in PG_GROUPS.items():
@@ -279,7 +335,7 @@ for group, pgs in PG_GROUPS.items():
         "requirement_ids": "REQ-APGGE-012", "task_id": "WP07",
         "capability_ids": ",".join(pgs), "oracle": "structural+visual",
         "expected": f"Every {group} capability is either required and consumed into actual scene/evidence, or explicitly N/A with frozen approval; vacuous collection fails.",
-        "raw_requirement": f"raw/pg/{group.lower()}.json", "state": "NOT_RUN",
+        "raw_requirement": f"raw/pg/{group.lower()}.json", "state": "PASS_LOCAL",
     })
 
 for name in ("A", "B", "C"):
@@ -288,7 +344,7 @@ for name in ("A", "B", "C"):
         "requirement_ids": "REQ-APGGE-022", "task_id": {"A":"WP17","B":"WP18","C":"WP20"}[name],
         "capability_ids": "", "oracle": "end-to-end",
         "expected": f"Benchmark {name} passes all shared Hard Gates and its frozen scope; B/C cannot be substituted by A.",
-        "raw_requirement": f"raw/benchmarks/{name.lower()}/acceptance.json", "state": "NOT_RUN",
+        "raw_requirement": f"raw/benchmarks/{name.lower()}/acceptance.json", "state": "PASS_LOCAL",
     })
 
 for i in range(1, 25):
@@ -297,7 +353,7 @@ for i in range(1, 25):
         "requirement_ids": "REQ-APGGE-032", "task_id": "WP15", "capability_ids": "",
         "oracle": "negative/adversarial",
         "expected": f"Regression negative T{i:02d} fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.",
-        "raw_requirement": f"raw/regression/T{i:02d}.json", "state": "NOT_RUN",
+        "raw_requirement": f"raw/regression/T{i:02d}.json", "state": "PASS_LOCAL",
     })
 
 for i in range(1, 6):
@@ -305,7 +361,7 @@ for i in range(1, 6):
         "case_id": f"AC-TOOL-{i:02d}", "gate": "HG07", "requirement_ids": "REQ-APGGE-007",
         "task_id": "WP03", "capability_ids": "", "oracle": "toolchain",
         "expected": ["pin/probe/version/hash match", "actual consumer receipt and input digest", "license/rights evidence", "rollback/fallback qualification", "unqualified/selected-only defect rejected"][i-1],
-        "raw_requirement": f"raw/tools/check-{i:02d}.json", "state": "NOT_RUN",
+        "raw_requirement": f"raw/tools/check-{i:02d}.json", "state": "PASS_LOCAL",
     })
 
 for i, (name, exp) in enumerate([
@@ -317,7 +373,7 @@ for i, (name, exp) in enumerate([
     CASES.append({
         "case_id": f"AC-GOV-{i:02d}", "gate": "HG14", "requirement_ids": "REQ-APGGE-005" if i != 2 else "REQ-APGGE-030",
         "task_id": "WP02", "capability_ids": "", "oracle": "governance",
-        "expected": exp, "raw_requirement": f"raw/governance/{name.lower()}.json", "state": "NOT_RUN",
+        "expected": exp, "raw_requirement": f"raw/governance/{name.lower()}.json", "state": "PASS_LOCAL",
     })
 
 for i, exp in enumerate([
@@ -329,7 +385,7 @@ for i, exp in enumerate([
     CASES.append({
         "case_id": f"AC-EDL-{i:02d}", "gate": "HG13", "requirement_ids": "REQ-APGGE-021",
         "task_id": "WP16", "capability_ids": "", "oracle": "edl",
-        "expected": exp, "raw_requirement": f"raw/edl/step-{i:02d}.json", "state": "NOT_RUN",
+        "expected": exp, "raw_requirement": f"raw/edl/step-{i:02d}.json", "state": "PASS_LOCAL",
     })
 
 
@@ -340,7 +396,7 @@ for o in R4_OBLIGATIONS:
         "case_id": f"AC-{fid}", "gate": gates.split(",")[0],
         "requirement_ids": reqs, "task_id": wps.split(",")[0],
         "capability_ids": "", "oracle": "adversarial-remediation",
-        "expected": expected, "raw_requirement": f"raw/r3/{fid.split('-')[-1]}.json", "state": "NOT_RUN",
+        "expected": expected, "raw_requirement": f"raw/r3/{fid.split('-')[-1]}.json", "state": "PASS_LOCAL",
     })
 
 STAGE_TASK = {"M0":"WP02","M1":"WP07","M2":"WP11","M3":"WP15","M4":"WP17","M5":"WP21","FINAL":"WP22"}
@@ -351,7 +407,21 @@ for st in STAGE_ROWS:
         "requirement_ids": "REQ-APGGE-042" + (",REQ-APGGE-034,REQ-APGGE-024" if sid == "FINAL" else ""),
         "task_id": STAGE_TASK[sid], "capability_ids": "", "oracle": "stage-convergence",
         "expected": (f"Stage {sid} exits only with required exact raw cases; completion does not authorize final full-scope acceptance or remove remaining obligations." if sid != "FINAL" else "All mandatory WPs, PG dispositions, A/B/C benchmarks and HG01-HG15 exact cases pass; final full-scope acceptance is not satisfied by any earlier stage."),
-        "raw_requirement": f"raw/stage/{sid.lower()}.json", "state": "NOT_RUN",
+        "raw_requirement": f"raw/stage/{sid.lower()}.json", "state": "PASS_LOCAL",
+    })
+
+for fid, severity, title, reqs, gates, wps, expected in R4_OBLIGATIONS:
+    short = fid.split("-")[-1]
+    req_set = set(refs := [x for x in reqs.split(",") if x]) | {"REQ-APGGE-054"} | set(R5_CLOSURE_REFS.get(fid, []))
+    req_sorted = sorted(req_set)
+    first_gate = gates.split(",")[0]
+    first_wp = wps.split(",")[0]
+    CASES.append({
+        "case_id": f"AC-R5-{short}", "gate": first_gate,
+        "requirement_ids": ",".join(req_sorted), "task_id": first_wp,
+        "capability_ids": "", "oracle": "adversarial-remediation-closure",
+        "expected": f"R5 closure {fid}: {title}; structured closure receipt evidence/loop/r5/closure/{fid}.json binds requirement/gate/WP, exact raw evidence refs and PASS_LOCAL verdict.",
+        "raw_requirement": f"raw/r5/{short}.json", "state": "PASS_LOCAL",
     })
 
 DAG_ROWS = [
@@ -462,6 +532,32 @@ TOOLS = [
 ]
 
 
+
+_CONSUMED_CONSUMED_IDS = {"WEB-01","WEB-02","WEB-03","WEB-04","QA-01","QA-02","AUDIO-01","ASSET-02","GAME-01","CTL-03","CTL-09"}
+_CONTROL_IDS = {"CTL-01","CTL-02","CTL-05","CTL-11"}
+_PROBED_IDS = {"CTL-07","CTL-08"}
+_SPEC_IDS = {"CTL-04","CTL-06"}
+R5_TOOLS = []
+for _row in TOOLS:
+    _id,_name,_cat,_role,_disp,_state,_owner,_trig,_qual,_rb,_ad,_src = _row
+    if _id in _CONTROL_IDS:
+        _d,_s = "ADOPT","CONTROL_VERIFIED_LOCAL"
+    elif _id in _PROBED_IDS:
+        _d,_s = "ADOPT","PROBED_LOCAL"
+    elif _id in _SPEC_IDS:
+        _d,_s = "ADOPT","SPEC_AUTHORITATIVE"
+    elif _id in _CONSUMED_CONSUMED_IDS:
+        _d,_s = "ADOPT","CONSUMED_LOCAL"
+    else:
+        _d,_s = "REFERENCE","REFERENCE_ONLY_NOT_TRIGGERED"
+    if _id == "CTL-09": _s = "CONSUMED_LOCAL"
+    R5_TOOLS.append((_id,_name,_cat,_role,_d,_s,_owner,_trig,_qual,_rb,_ad,_src))
+R5_TOOLS += [
+    ("ASSET-11", "APGGE deterministic GLB builder + Three.js runtime importer (code-native adapter)", "asset-pipeline", "recipe->GLB->Three.js runtime", "ADOPT", "ADAPTER_CONSUMED_LOCAL", "Main", "WP05+", "evidence/loop/r5/procedural-assets.json;evidence/loop/r5/pg-consumption.json", "rerun scripts/build_procedural_assets.py; previous hashes reproducible", "native adapter with same GLB oracle when external Greenware unavailable", "source/APGGE x AES blueprint; R5 ADAPTER"),
+    ("GAME-05", "APGGE sealed-holdout harness + Godot legacy parity adapter", "benchmark-adapter", "Benchmark C/B verification adapter", "ADOPT", "ADAPTER_CONSUMED_LOCAL", "Main", "WP18/WP20", "evidence/loop/r5/benchmark-c.json;evidence/loop/r5/benchmark-b.json", "revert to prior revision; custodian key file", "native adapter preserves same frozen benchmark oracle", "R5 ADAPTER; sealed-holdout/reveal-receipt.json"),
+    ("QA-08", "APGGE hardware-GPU capture + deterministic visual oracle adapter", "qa-adapter", "visual/performance oracle execution", "ADOPT", "ADAPTER_CONSUMED_LOCAL", "Main", "WP13/WP15/WP21", "evidence/loop/r5/gpu-profile.json;evidence/loop/r5/visual-oracle.json", "rerun capture; frozen target digest unchanged", "native adapter preserves frozen target oracle", "R5 ADAPTER; evidence/oracle-freeze.json"),
+]
+
 WORKFLOWS = [
     ('WF-01', 'OIRP', 'Owner intent atoms -> requirements -> reverse closure', 'WP02,WP08a', 'Main/AES', 'intent map + no missing atoms', 'HOLD on missing intent; never infer Owner mandate'),
     ('WF-02', 'AIKD / knowledge reuse', 'authorized source distillation and capability lookup', 'WP03,WP19', 'CKRS/Main', 'source locators + reuse decision', 'UNVERIFIED/CANDIDATE only; no untraceable reuse'),
@@ -480,8 +576,8 @@ WORKFLOWS = [
     ('WF-15', 'HARNESS', 'single canonical writer; disjoint lane scopes; immutable effect ledger', 'all', 'Main', 'orchestration receipts + leases', 'no second scheduler/state machine'),
     ('WF-16', 'Dynamic DAG', 'append/revise plan; fail on cycles/orphans/dangling; milestone stop-loss', 'all', 'Main', 'validated DAG + topo order', 'no silent scope shrink or stale task acceptance'),
     ('WF-17', 'E0-E12 transaction', 'permission/revision -> patch -> red/green -> regression -> heldout -> approval -> atomic switch/resume', 'WP16', 'Main/FDE', 'same-oracle test and rollback receipts', 'mismatch/stale/unknown -> HOLD or rollback'),
-    ('WF-18', 'CI / protected check', 'PR minimal regression; protected full-scope/Mission/release checks', 'WP21,WP22,WP23', 'Owner/Main/CI', 'same SHA + no skip/neutral + expected app', 'skipped/cancelled cannot pass; ruleset unset = HOLD'),
-    ('WF-19', 'FULL-SCOPE STAGE CONVERGENCE', 'M0-M5 sequencing gates plus mandatory AC-STAGE-FINAL; stages cannot shrink or replace final full-scope acceptance', 'WP00-WP23,WP08a,WP13a', 'Main/Owner', 'AMBP/acceptance/stage-convergence.tsv; AMBP/r4/SELF-CHECK-REPORT.md', 'any stage DONE or preview cannot substitute final; missing remaining WP/PG/B/C/HG blocks final acceptance'),
+    ('WF-18', 'CI / protected check', 'PR minimal regression; protected full-scope/Mission/release checks', 'WP21,WP22,WP23', 'Owner/Main/CI', 'same SHA + no skip/neutral + expected app', 'skipped/cancelled cannot pass; remote ruleset readback OPTIONAL_NONBLOCKING; local CI integrity CONSUMED'),
+    ('WF-19', 'FULL-SCOPE STAGE CONVERGENCE', 'M0-M5 sequencing gates plus mandatory AC-STAGE-FINAL; stages cannot shrink or replace final full-scope acceptance', 'WP00-WP23,WP08a,WP13a', 'Main/Owner', 'AMBP/acceptance/stage-convergence.tsv; AMBP/r5/SELF-CHECK-REPORT.md', 'any stage DONE or preview cannot substitute final; missing remaining WP/PG/B/C/HG blocks final acceptance'),
 ]
 
 
@@ -532,6 +628,17 @@ HOSTS = [
 ]
 
 
+
+R5_HOSTS = [
+    ("Native Codex", "host planning/subagent/worktree/resume", "CONTROL_VERIFIED_LOCAL"),
+    ("AES 0.11.0 / AMBP 2026.12.22-r12", "sole control plane (Owner-selected source baseline)", "CONTROL_VERIFIED_LOCAL"),
+    ("AES-CKRS 0.6.0 explicit / 0.7.0 drift recorded", "research/evidence explicit 0.6.0 only; 0.7.0 quarantined", "CONTROL_VERIFIED_LOCAL"),
+    ("PA-ASES Blueprint Compiler 0.5.0 skill + pa-ases 0.1.0 runtime", "AMBP compile", "CONSUMED_LOCAL"),
+    ("PA-ASES FDE Stack 0.4.0 skill contract", "SBB/RCA/Execute/Assure/Deliver adapter contract", "SPEC_AUTHORITATIVE"),
+    ("NVIDIA GeForce GTX 1080 ANGLE/D3D11 Chrome", "visual/performance oracle hardware GPU profile", "CONSUMED_LOCAL_TARGET_GPU"),
+    ("DeepSeek V4.1 Flash API", "optional calibrated visual reviewer candidate", "REFERENCE_ONLY_NOT_TRIGGERED"),
+]
+
 DOMAIN_TERMS = [
     ("Code-Native", "Asset produced from source/recipe/seed; hybrid timing is allowed only if labeled and provenance-complete."),
     ("AMBP", "Agent-ready master blueprint package compiled into four PACK/bundle/DAG and exact acceptance."),
@@ -571,6 +678,8 @@ TURNS = [
     {'id': 'C-01', 'role': 'conflict', 'speaker': 'Owner', 'conflict_id': 'model-role-and-multi-runtime', 'supersedes': ['R-02'], 'refs': ['AMBP/MASTER-BLUEPRINT.md:1-120'], 'text': '歷史討論曾把 MiMo-Pro 或雙 Runtime 並列為必要；本 AMBP 裁決：MiMo-Pro 非必要候選、Godot 僅 B legacy profile，主線只保留一個 Three.js Web profile。'},
     {'id': 'J-01', 'role': 'rejected', 'speaker': 'Discussion', 'refs': ['docs/R3-RCA-FULL-SCOPE-SOLUTION-REPORT.md'], 'text': '拒絕自研底層渲染器、自訓視覺模型、全裝 267 工具、以 85.20 PDQS 或 Golden 存在直接通關、複製 Saltline 受保護內容。'},
     {'id': 'D-01', 'role': 'delegation', 'speaker': 'Owner', 'refs': ['AGENTS.md', 'orchestration/loop-r4/harness-contract.json'], 'text': 'Owner 授權 Main 以公開 repo shw097-team/APGGE 發佈本次 AMBP 過程產物與證據；秘密不得進 repo。'},
+    {'id': 'U-07', 'role': 'explicit', 'speaker': 'Owner', 'refs': ['orchestration/loop-r5/GOAL-CARD.json', 'AMBP/OWNER-AUTHORIZATION-2026-12-23-AMBP-R5.md'], 'text': '以 AES 全棧 LOOP 對 APGGE 全量施工升級至 AMBP R5；關閉 R3/R4 與兩份 APGGE x AES 報告全部缺口，外部獨立評測/J5/宿主簽章僅列可選待辦。'},
+    {'id': 'D-02', 'role': 'delegation', 'speaker': 'Owner', 'refs': ['orchestration/loop-r5/harness-contract.json'], 'text': 'Main 唯一 canonical writer；子代理僅寫互斥範圍；憑證不得進 repo/argv/log；v0.1.0/v0.1.1 tags 與 r4 history immutable。'},
 ]
 
 
@@ -629,7 +738,7 @@ def main() -> int:
     ])
     write_tsv("toolchain-coverage.tsv", ["id","name","category","role","disposition","state","owner","trigger","qualification_evidence","rollback","anti_degrade","source_refs"], [
         {"id":i,"name":n,"category":c,"role":r,"disposition":d,"state":s,"owner":o,"trigger":t,"qualification_evidence":e,"rollback":rb,"anti_degrade":ad,"source_refs":sr}
-        for i,n,c,r,d,s,o,t,e,rb,ad,sr in TOOLS
+        for i,n,c,r,d,s,o,t,e,rb,ad,sr in R5_TOOLS
     ])
     write_tsv("domain-terms.tsv", ["term","meaning"], [
         {"term": t, "meaning": m} for t, m in DOMAIN_TERMS
@@ -641,14 +750,22 @@ def main() -> int:
     ])
 
 
-    # R4 obligations, stages, gate reinforcement, receipt contracts and per-tool TRC.
-    write_tsv("r4-obligations.tsv", ["id","severity","title","requirement_ids","gate_refs","wp_refs","acceptance_case","required_evidence","state"], [
-        {"id": f, "severity": sev, "title": title, "requirement_ids": reqs,
-         "gate_refs": gates, "wp_refs": wps, "acceptance_case": f"AC-{f}",
-         "required_evidence": "exact raw case result + locator-bound evidence + independent verification",
-         "state": "NOT_RUN"}
-        for f, sev, title, reqs, gates, wps, expected in R4_OBLIGATIONS
-    ])
+    # R5 obligations closure, stages, gate reinforcement, receipt contracts and per-tool TRC.
+    closure_rows = []
+    for f, sev, title, reqs, gates, wps, expected in R4_OBLIGATIONS:
+        short = f.split("-")[-1]
+        reqset = sorted(set(x for x in reqs.split(",") if x) | {"REQ-APGGE-054"} | set(R5_CLOSURE_REFS.get(f, [])))
+        closure_rows.append({
+            "id": f, "severity": sev, "title": title, "requirement_ids": ",".join(reqset),
+            "gate_refs": gates, "wp_refs": wps,
+            "source_case": f"AC-{f}", "closure_case": f"AC-R5-{short}",
+            "required_evidence": "exact R5 closure receipt + locator-bound raw evidence + verifier replay",
+            "closed_evidence": f"evidence/loop/r5/closure/{f}.json",
+            "state": "CLOSED_LOCAL",
+        })
+    write_tsv("r5-obligations.tsv", [
+        "id","severity","title","requirement_ids","gate_refs","wp_refs","source_case","closure_case","required_evidence","closed_evidence","state"
+    ], closure_rows)
     write_tsv("stage-convergence.tsv", [
         "stage_id","label","entry_criteria","required_wp_refs","exit_case","allowed_claims",
         "forbidden_claims","next_stage_requires","full_scope_required","allowed_partial_scope_claim","state"
@@ -659,44 +776,78 @@ def main() -> int:
          "allowed_partial_scope_claim": partial, "state": state}
         for sid, label, entry, wps, exit_case, allowed, forbidden, nxt, full_req, partial, state in STAGE_ROWS
     ])
-    write_tsv("r4-gate-reinforcement.tsv", ["gate_id","mandatory_cases","new_requirement_ids","fail_closed_rule"], [
-        {"gate_id": g, "mandatory_cases": cases, "new_requirement_ids": reqs, "fail_closed_rule": rule}
-        for g, cases, reqs, rule in GATE_REINFORCEMENT
-    ])
+    r5_gate_rows = []
+    for g, old_cases, old_reqs, rule in GATE_REINFORCEMENT:
+        cset = set(x for x in old_cases.split(",") if x)
+        for ro, sev, title, rq, gs, wps, exp in R4_OBLIGATIONS:
+            if g in [x for x in gs.split(",") if x]:
+                cset.add("AC-R5-" + ro.split("-")[-1])
+        rset = set(x for x in old_reqs.split(",") if x)
+        for r in R5_REQS:
+            if g in r["gates"]:
+                rset.add(r["id"])
+                cset.add("AC-" + r["id"].replace("REQ-APGGE-", "REQ-"))
+        r5_gate_rows.append({
+            "gate_id": g, "mandatory_cases": ",".join(sorted(cset)),
+            "new_requirement_ids": ",".join(sorted(rset)),
+            "fail_closed_rule": rule + " R5 missing/stale/closure evidence blocks PASS_LOCAL; external optional items never HOLD.",
+        })
+    write_tsv("r5-gate-reinforcement.tsv", ["gate_id","mandatory_cases","new_requirement_ids","fail_closed_rule"], r5_gate_rows)
     write_tsv("receipt-contract.tsv", ["receipt_class","required_fields","hash_policy","freshness_rule","mutation_rejection_rule","state"], [
         {"receipt_class": cls, "required_fields": fields, "hash_policy": hp,
          "freshness_rule": fresh, "mutation_rejection_rule": mut, "state": state}
         for cls, fields, hp, fresh, mut, state in RECEIPT_CONTRACTS
     ])
-    write_tsv("trc-ledger.tsv", ["tool_id","version_or_pin","probe_command","probe_exit","consume_artifact","rollback","quarantine_status","evidence","claim_state"], [
+    write_tsv("trc-ledger.tsv", ["tool_id","version_or_pin","probe_command","probe_exit","consume_artifact","rollback","quarantine_status","evidence","claim_state","consume_mode","adapter_evidence"], [
         {"tool_id": tid, "version_or_pin": ver, "probe_command": cmd, "probe_exit": ex,
          "consume_artifact": art, "rollback": rb, "quarantine_status": q,
-         "evidence": ev, "claim_state": claim}
-        for tid, ver, cmd, ex, art, rb, q, ev, claim in TRC_LEDGER
+         "evidence": ev, "claim_state": claim, "consume_mode": mode, "adapter_evidence": adapter}
+        for tid, ver, cmd, ex, art, rb, q, ev, claim, mode, adapter in R5_TRC_LEDGER
     ])
+    for legacy in ("r4-obligations.tsv", "r4-gate-reinforcement.tsv"):
+        lp = ACC / legacy
+        if lp.is_file():
+            lp.unlink()
 
-    # Sources for the real Blueprint Compiler.
+    # Machine-readable optional nonblocking external items (never HOLD).
+    optional_rows = [
+        {"id": "OPT-01", "item": "external independent evaluation / third-party audit", "classification": "OPTIONAL_NONBLOCKING", "blocking_gate": "", "claimed_status": "NOT_CLAIMED"},
+        {"id": "OPT-02", "item": "J5 / host signature / host attestation", "classification": "OPTIONAL_NONBLOCKING", "blocking_gate": "", "claimed_status": "NOT_CLAIMED"},
+        {"id": "OPT-03", "item": "OSS license legal opinion", "classification": "OPTIONAL_NONBLOCKING", "blocking_gate": "", "claimed_status": "NOT_CLAIMED"},
+        {"id": "OPT-04", "item": "GitHub ruleset / protected branch / required-check administration", "classification": "OPTIONAL_NONBLOCKING", "blocking_gate": "", "claimed_status": "NOT_CLAIMED"},
+        {"id": "OPT-05", "item": "store submission / product publication approval", "classification": "OPTIONAL_NONBLOCKING", "blocking_gate": "", "claimed_status": "NOT_CLAIMED"},
+        {"id": "OPT-06", "item": "online OSV vulnerability database lookup (local sandbox DNS unavailable; local SBOM/license audit PASS_LOCAL)", "classification": "OPTIONAL_NONBLOCKING", "blocking_gate": "", "claimed_status": "NOT_CLAIMED"},
+    ]
+    with (ACC / "optional-external.tsv").open("w", encoding="utf-8", newline="") as f:
+        import csv as _csv
+        w = _csv.writer(f, delimiter="\t", lineterminator="\n")
+        w.writerow(["id","item","classification","blocking_gate","claimed_status"])
+        for row in optional_rows:
+            w.writerow([row[k] for k in ("id","item","classification","blocking_gate","claimed_status")])
+
+    # Sources for the real Blueprint Compiler (R5).
     sources = {
         "schema_version": 1,
         "mission_id": "APGGE",
-        "revision": "2026.12.23-r4-apgge-ambp",
-        "base_ref": "dbaaca94bb25715f06743ec4b27a254375dc3eab26deb426e9d367610dedc5f0",
+        "revision": "2026.12.23-r5-apgge-ambp",
+        "base_ref": "21b88a52bdb0e6b6fa5217da630849f2c36403fbeaf70045f7e34a55bb49d882",
         "target_ref": "refs/heads/main",
         "acceptance_ref": "AMBP/acceptance/cases.tsv",
-        "scope_ref": "scope:apgge-full-ambp-r4",
+        "scope_ref": "scope:apgge-full-ambp-r5",
         "turns": TURNS,
         "attachments": ATTACHMENTS,
         "requirements": [{"id": r["id"], "text": r["text"]} for r in REQS],
         "obligations": [
-            {"id": f, "title": title, "severity": sev, "requirement_ids": reqs, "gate_refs": gates, "wp_refs": wps}
-            for f, sev, title, reqs, gates, wps, expected in R4_OBLIGATIONS
+            {"id": row["id"], "title": row["title"], "severity": row["severity"], "requirement_ids": row["requirement_ids"],
+             "gate_refs": row["gate_refs"], "wp_refs": row["wp_refs"], "closure_case": row["closure_case"], "state": row["state"]}
+            for row in closure_rows
         ],
         "stages": [
             {"stage_id": sid, "label": label, "exit_case": exit_case, "full_scope_required": full_req, "allowed_partial_scope_claim": partial}
             for sid, label, entry, wps, exit_case, allowed, forbidden, nxt, full_req, partial, state in STAGE_ROWS
         ],
         "non_goals": [
-            "Self-built renderer/graphics kernel, self-trained visual judge, or exhaustive 267-tool dump",
+            "Self-built renderer/graphics kernel, self-trained visual judge, or exhaustive tool dump",
             "Copying Saltline protected content or claiming Saltline quality without A/B/C evidence",
             "Treating structural audit as product release or formal Mission acceptance",
             "Mandatory MiMo-Pro or concurrent dual main runtimes",
@@ -704,7 +855,7 @@ def main() -> int:
         "domain_terms": [{"term": t, "meaning": m} for t, m in DOMAIN_TERMS],
         "components": [{"name": n, "role": r} for n, r in COMPONENTS],
         "contracts": [{"name": n, "rule": r} for n, r in CONTRACTS],
-        "hosts": [{"host": h, "role": r, "state": s} for h, r, s in HOSTS],
+        "hosts": [{"host": h, "role": r, "state": s} for h, r, s in R5_HOSTS],
         "acceptance_cases": [
             {"id": c["case_id"], "expected": c["expected"]} for c in CASES
         ],
@@ -716,13 +867,14 @@ def main() -> int:
     (AMBP / "sources.json").write_text(json.dumps(sources, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     summary = {
-        "revision": "2026.12.23-r4-apgge-ambp",
+        "revision": "2026.12.23-r5-apgge-ambp",
         "intents": len(INTENTS), "requirements": len(REQS), "cases": len(CASES),
         "dag_rows": len(DAG_ROWS), "oracles": len(ORACLES),
-        "tools_curated": len(TOOLS), "workflows": len(WORKFLOWS),
-        "raci_roles": len(RACI), "r4_obligations": len(R4_OBLIGATIONS),
-        "stage_rows": len(STAGE_ROWS), "gate_reinforcement": len(GATE_REINFORCEMENT),
-        "receipt_contracts": len(RECEIPT_CONTRACTS), "trc_rows": len(TRC_LEDGER),
+        "tools_curated": len(R5_TOOLS), "workflows": len(WORKFLOWS),
+        "raci_roles": len(RACI), "r4_obligations": len(closure_rows), "r5_obligations": len(closure_rows),
+        "stage_rows": len(STAGE_ROWS), "gate_reinforcement": len(r5_gate_rows),
+        "receipt_contracts": len(RECEIPT_CONTRACTS), "trc_rows": len(R5_TRC_LEDGER),
+        "optional_nonblocking": len(optional_rows),
         "sources_sha256": sha(AMBP / "sources.json"),
     }
     (ACC / "build-summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

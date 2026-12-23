@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "mission_id": "APGGE-LOOP-R5-FULLSTACK",
+  "mode": "JIT_HARNESS_LOOP_DAG",
+  "capabilities": [
+    {
+      "id": "aes-control-readback",
+      "trigger": "required",
+      "status": "INVOKED",
+      "owner": "Main",
+      "evidence": "evidence/loop/r5/"
+    },
+    {
+      "id": "ckrs-explicit-0.6.0",
+      "trigger": "source/RCA research",
+      "status": "INVOKED",
+      "owner": "Main",
+      "evidence": "evidence/loop/r5/ckrs/"
+    },
+    {
+      "id": "blueprint-compiler-r5",
+      "trigger": "AMBP R5 compile",
+      "status": "INVOKED",
+      "owner": "Main",
+      "evidence": "evidence/loop/r5/compile-rt5.txt"
+    },
+    {
+      "id": "fde-stack-contract",
+      "trigger": "governance/assurance/delivery roles",
+      "status": "INVOKED",
+      "owner": "Main",
+      "evidence": "evidence/loop/r5/"
+    },
+    {
+      "id": "multi-subagent",
+      "trigger": "parallel implementation lanes",
+      "status": "INVOKED",
+      "owner": "R5A1..A4",
+      "evidence": "workstreams/loop-r5/"
+    },
+    {
+      "id": "blender-godot-ffmpeg-local",
+      "trigger": "procedural asset and benchmark B pipeline",
+      "status": "INVOKED",
+      "owner": "Main/R5A2/R5A3",
+      "evidence": "evidence/loop/r5/"
+    },
+    {
+      "id": "hardware-gpu-profile",
+      "trigger": "HG12 target GPU performance",
+      "status": "INVOKED",
+      "owner": "Main",
+      "evidence": "evidence/loop/r5/gpu-profile.json"
+    },
+    {
+      "id": "external-independent-eval-j5-host-signature",
+      "trigger": "optional external only",
+      "status": "NOT_TRIGGERED",
+      "owner": "Owner/optional",
+      "evidence": "OPTIONAL_NONBLOCKING"
+    },
+    {
+      "id": "protected-ci-ruleset-change",
+      "trigger": "optional external governance only",
+      "status": "NOT_TRIGGERED",
+      "owner": "Owner/optional",
+      "evidence": "OPTIONAL_NONBLOCKING"
+    }
+  ]
+}

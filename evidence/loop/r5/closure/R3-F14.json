@@ -1,0 +1,32 @@
+{
+  "case_id": "AC-R5-F14",
+  "claim_boundary": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY local closure evidence; external independent evaluation/J5/host signature are OPTIONAL_NONBLOCKING; formal_qualification=false; host_authenticity_verified=false; can_accept_mission=false.",
+  "command": "python -B scripts/build_r5_closure.py",
+  "evidence_refs": [
+    "evidence/loop/r5/gpu-profile.json",
+    "evidence/loop/r5/visual-oracle.json",
+    "evidence/loop/r5/unit.txt"
+  ],
+  "evidence_sha256": {
+    "evidence/loop/r5/gpu-profile.json": "c814a75daf7f6b3d86f0e74904ecab133a144d07f537b36a48ddee180bb5ff04",
+    "evidence/loop/r5/unit.txt": "27efc72b0f2eff6df9a9dc418e30b1c4961c9a3b51f1b4d8599ec43b40625dc9",
+    "evidence/loop/r5/visual-oracle.json": "5ce78e3ed81bf225f6da03666ede00283139e3e50091a065edc02b00a4e8211c"
+  },
+  "gate_refs": "HG02,HG03,HG11,HG12",
+  "generated_at": "2026-12-23T11:02:00Z",
+  "input_digest": "a781989da4d86e47527a2653852c4da5274f7d34f1978b3a550585b5b55a4c77",
+  "kind": "APGGE_R5_CLOSURE_RECEIPT",
+  "obligation_id": "R3-F14",
+  "output_digest": "971c51163ca373070e1d1e07a49fe7ee7a97786b365497e2faf57d2dd7c2dbc5",
+  "producer": "Main",
+  "requirement_ids": "REQ-APGGE-040,REQ-APGGE-050,REQ-APGGE-051,REQ-APGGE-054",
+  "revision": "2026.12.23-r5-apgge-ambp",
+  "run_id": "r5-closure-F14",
+  "schema_version": 1,
+  "severity": "HIGH",
+  "source_case": "AC-R3-F14",
+  "status": "CLOSED_LOCAL",
+  "title": "Runtime light budget, resize, lifecycle and debug gating defects",
+  "verdict": "PASS_LOCAL",
+  "wp_refs": "WP04,WP07,WP10,WP13a"
+}

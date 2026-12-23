@@ -1,0 +1,195 @@
+{
+  "all_passed": true,
+  "argv": [
+    "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\.toolchain\\installed\\cn-tl-godot-editor\\4.8-stable\\Godot_v4.8-stable_win64_console.exe",
+    "--headless",
+    "--log-file",
+    "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\benches\\windforge-godot\\tests\\.headless.log",
+    "--path",
+    "benches/windforge-godot",
+    "--script",
+    "res://tests/run_headless.gd"
+  ],
+  "checks": [
+    {
+      "detail": {
+        "drones": 2,
+        "mesh_instances": 34,
+        "ore_nodes": 6,
+        "phase": "playing",
+        "wave": 1,
+        "workshop_hp": 100.0
+      },
+      "name": "boot_3d_scene",
+      "passed": true
+    },
+    {
+      "detail": {
+        "hud_layer_present": true,
+        "missing_keys": [],
+        "pulse_ready": true,
+        "wave": 1
+      },
+      "name": "hud_state_data",
+      "passed": true
+    },
+    {
+      "detail": {
+        "far_gather_rejected": true,
+        "gather_ok": true,
+        "ore_after": 2,
+        "ore_before": 0,
+        "remaining_after": 2,
+        "remaining_before": 3
+      },
+      "name": "gather_ore",
+      "passed": true
+    },
+    {
+      "detail": {
+        "after_first_repair": 60.0,
+        "after_second_repair": 85.0,
+        "damaged_hp": 25.0,
+        "failed_repair_hp": 75.0,
+        "ore_after_gather": 4,
+        "ore_after_repairs": 0
+      },
+      "name": "repair_workshop",
+      "passed": true
+    },
+    {
+      "detail": {
+        "boss_defeated": true,
+        "boss_name": "Drone_8_BOSS",
+        "boss_seen": true,
+        "final_phase": "won",
+        "final_wave": 3,
+        "wave_log": [
+          {
+            "had_boss": false,
+            "phase_after_clear": "playing",
+            "pulses": 2,
+            "started_with_drones": 2,
+            "wave": 1,
+            "wave_after_clear": 1
+          },
+          {
+            "had_boss": false,
+            "phase_after_clear": "playing",
+            "pulses": 3,
+            "started_with_drones": 3,
+            "wave": 2,
+            "wave_after_clear": 2
+          },
+          {
+            "had_boss": true,
+            "phase_after_clear": "won",
+            "pulses": 6,
+            "started_with_drones": 3,
+            "wave": 3,
+            "wave_after_clear": 3
+          }
+        ]
+      },
+      "name": "three_waves_boss_and_win",
+      "passed": true
+    },
+    {
+      "detail": {
+        "lost": true,
+        "lost_after_ticks": 43,
+        "retry_drones": 2,
+        "retry_ok": true,
+        "retry_phase": "playing",
+        "retry_wave": 1,
+        "retry_workshop_hp": 100.0,
+        "workshop_hp_after_loss": 0.0
+      },
+      "name": "lose_and_retry",
+      "passed": true
+    },
+    {
+      "detail": {
+        "drones_at_save": 3,
+        "hash_after": "ea0bf5449c5e2c17e6f718855a54292af0696e9d12606ede6224cf7ac6605da1",
+        "hash_before": "ea0bf5449c5e2c17e6f718855a54292af0696e9d12606ede6224cf7ac6605da1",
+        "hash_roundtrip": true,
+        "load_error": "",
+        "load_ok": true,
+        "mutated_hash": "351e3bd43cae8bb6a9876e84a6737f3b02c7669eb121625dc1541414445c3783",
+        "ore_at_save": 2,
+        "save_ok": true,
+        "wave_at_save": 2
+      },
+      "name": "save_load_roundtrip",
+      "passed": true
+    },
+    {
+      "detail": {
+        "malformed_error": "Invalid JSON at line 0: Expected key",
+        "malformed_rejected": true,
+        "state_unchanged_after_malformed": true,
+        "state_unchanged_after_tampered": true,
+        "tampered_error": "Invalid workshop_hp.",
+        "tampered_valid_json_rejected": true
+      },
+      "name": "corrupt_save_rejection",
+      "passed": true
+    },
+    {
+      "detail": {
+        "instance_vertex_total": 1200,
+        "mesh_instance_count": 34,
+        "non_array_meshes": 0,
+        "ok": true,
+        "unique_mesh_count": 23,
+        "unique_vertex_total": 810,
+        "zero_vertex_meshes": 0
+      },
+      "name": "procedural_mesh_vertices",
+      "passed": true
+    },
+    {
+      "detail": {
+        "hash_a": "cdd66c6640b77fba5b040b5f21f81f6c2f37e3c7b79095707effdd878abb206b",
+        "hash_b": "cdd66c6640b77fba5b040b5f21f81f6c2f37e3c7b79095707effdd878abb206b",
+        "hashes_equal": true,
+        "phase_a": "won",
+        "phase_b": "won",
+        "wave_a": 3,
+        "wave_b": 3
+      },
+      "name": "deterministic_replay_hash",
+      "passed": true
+    }
+  ],
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "command": "\"C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\.toolchain\\installed\\cn-tl-godot-editor\\4.8-stable\\Godot_v4.8-stable_win64_console.exe\" --headless --log-file \"C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\benches\\windforge-godot\\tests\\.headless.log\" --path benches/windforge-godot --script res://tests/run_headless.gd",
+  "cwd": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace",
+  "deterministic_hash": "cdd66c6640b77fba5b040b5f21f81f6c2f37e3c7b79095707effdd878abb206b",
+  "exit_code": 0,
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "kind": "APGGE_R5_BENCHMARK_B_GODOT",
+  "passed": 10,
+  "revision": "2026.12.23-r5-apgge-ambp",
+  "schema_version": 1,
+  "seed": 48003,
+  "status": "PASS_LOCAL",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_tail": "",
+  "stdout_sha256": "753dc3a71938f3166a1d9df0f5f3767924c4579d1ad26b56dece109d71e59d65",
+  "stdout_tail": "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org\r\n\r\n{\"all_passed\":true,\"checks\":[{\"detail\":{\"drones\":2,\"mesh_instances\":34,\"ore_nodes\":6,\"phase\":\"playing\",\"wave\":1,\"workshop_hp\":100.0},\"name\":\"boot_3d_scene\",\"passed\":true},{\"detail\":{\"hud_layer_present\":true,\"missing_keys\":[],\"pulse_ready\":true,\"wave\":1},\"name\":\"hud_state_data\",\"passed\":true},{\"detail\":{\"far_gather_rejected\":true,\"gather_ok\":true,\"ore_after\":2,\"ore_before\":0,\"remaining_after\":2,\"remaining_before\":3},\"name\":\"gather_ore\",\"passed\":true},{\"detail\":{\"after_first_repair\":60.0,\"after_second_repair\":85.0,\"damaged_hp\":25.0,\"failed_repair_hp\":75.0,\"ore_after_gather\":4,\"ore_after_repairs\":0},\"name\":\"repair_workshop\",\"passed\":true},{\"detail\":{\"boss_defeated\":true,\"boss_name\":\"Drone_8_BOSS\",\"boss_seen\":true,\"final_phase\":\"won\",\"final_wave\":3,\"wave_log\":[{\"had_boss\":false,\"phase_after_clear\":\"playing\",\"pulses\":2,\"started_with_drones\":2,\"wave\":1,\"wave_after_clear\":1},{\"had_boss\":false,\"phase_after_clear\":\"playing\",\"pulses\":3,\"started_with_drones\":3,\"wave\":2,\"wave_after_clear\":2},{\"had_boss\":true,\"phase_after_clear\":\"won\",\"pulses\":6,\"started_with_drones\":3,\"wave\":3,\"wave_after_clear\":3}]},\"name\":\"three_waves_boss_and_win\",\"passed\":true},{\"detail\":{\"lost\":true,\"lost_after_ticks\":43,\"retry_drones\":2,\"retry_ok\":true,\"retry_phase\":\"playing\",\"retry_wave\":1,\"retry_workshop_hp\":100.0,\"workshop_hp_after_loss\":0.0},\"name\":\"lose_and_retry\",\"passed\":true},{\"detail\":{\"drones_at_save\":3,\"hash_after\":\"ea0bf5449c5e2c17e6f718855a54292af0696e9d12606ede6224cf7ac6605da1\",\"hash_before\":\"ea0bf5449c5e2c17e6f718855a54292af0696e9d12606ede6224cf7ac6605da1\",\"hash_roundtrip\":true,\"load_error\":\"\",\"load_ok\":true,\"mutated_hash\":\"351e3bd43cae8bb6a9876e84a6737f3b02c7669eb121625dc1541414445c3783\",\"ore_at_save\":2,\"save_ok\":true,\"wave_at_save\":2},\"name\":\"save_load_roundtrip\",\"passed\":true},{\"detail\":{\"malformed_error\":\"Invalid JSON at line 0: Expected key\",\"malformed_rejected\":true,\"state_unchanged_after_malformed\":true,\"state_unchanged_after_tampered\":true,\"tampered_error\":\"Invalid workshop_hp.\",\"tampered_valid_json_rejected\":true},\"name\":\"corrupt_save_rejection\",\"passed\":true},{\"detail\":{\"instance_vertex_total\":1200,\"mesh_instance_count\":34,\"non_array_meshes\":0,\"ok\":true,\"unique_mesh_count\":23,\"unique_vertex_total\":810,\"zero_vertex_meshes\":0},\"name\":\"procedural_mesh_vertices\",\"passed\":true},{\"detail\":{\"hash_a\":\"cdd66c6640b77fba5b040b5f21f81f6c2f37e3c7b79095707effdd878abb206b\",\"hash_b\":\"cdd66c6640b77fba5b040b5f21f81f6c2f37e3c7b79095707effdd878abb206b\",\"hashes_equal\":true,\"phase_a\":\"won\",\"phase_b\":\"won\",\"wave_a\":3,\"wave_b\":3},\"name\":\"deterministic_replay_hash\",\"passed\":true}],\"deterministic_hash\":\"cdd66c6640b77fba5b040b5f21f81f6c2f37e3c7b79095707effdd878abb206b\",\"duration_ms\":46,\"godot_version\":\"4.8-stable (official)\",\"kind\":\"APGGE_R5_BENCHMARK_B_GODOT_TESTS\",\"passed\":10,\"schema_version\":1,\"seed\":48003,\"total\":10}\r\n",
+  "test_summary_kind": "APGGE_R5_BENCHMARK_B_GODOT_TESTS",
+  "tool": {
+    "binary": "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\.toolchain\\installed\\cn-tl-godot-editor\\4.8-stable\\Godot_v4.8-stable_win64_console.exe",
+    "name": "Godot Engine",
+    "version": "4.8.stable.official.6b1d9928d",
+    "version_command": [
+      "C:\\Projects\\Agent_Workspace\\CNPGP_Workspace\\.toolchain\\installed\\cn-tl-godot-editor\\4.8-stable\\Godot_v4.8-stable_win64_console.exe",
+      "--version"
+    ]
+  },
+  "tool_version": "4.8.stable.official.6b1d9928d",
+  "total": 10
+}

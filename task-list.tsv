@@ -1,20 +1,12 @@
 task_id	stage	title	depends_on	owner	write_scope	expected	state
-T00	S0	Mount AES 0.11.0/r12, CKRS 0.7.0, Blueprint Compiler 0.5.0 contract and capture identity		Main	evidence/toolchain/	versions/digests recorded; fail-closed on missing	DONE
-T01	S0	Hash and inventory three owner sources		Main	evidence/source/	exact sha256/line count/locators	DONE
-T02	S0	Bind GoalCard, PlanRevision, LaneMatrix, JIT routing, HARNESS contract	T00,T01	Main	orchestration/	single owner; disjoint write scopes; DAG acyclic	DONE
-T03	S1	Extract blueprint axis (intent/architecture/WP/HG/PG/CR)	T02	A1	workstreams/A1*	all 16 intent, 15 HG, 24 WP, 60 PG, 20 CR mapped	DONE
-T04	S1	Synthesize APGGE discussions and historical conflict decisions	T02	A2	workstreams/A2*	adopt/reject/defer with locators	DONE
-T05	S1	Extract PGF/AVD/RCA/60-PG/dual-loop rules	T02	A3	workstreams/A3*	oracle mismatch RCA; five-layer map; AVD role	DONE
-T06	S1	Audit AES r12 control plane and toolchain automation	T02	A4	workstreams/A4*	AES reuse matrix; TRC/JIT/RCC/EDL binding; no 4th runtime	DONE
-T07	S1	Adversarial review, destructive gap tests, rights/CI/governance	T02	A5	workstreams/A5*	>=20 negative mutations; conflict/blocker list	DONE
-T08	S2	Compile canonical full-scope AMBP master blueprint	T03,T04,T05,T06,T07	Main	AMBP/MASTER-BLUEPRINT.md	complete executable spec; no placeholders	DONE
-T09	S2	Write four PACKS and fixed bundle digest	T08	Main	AMBP/blueprint/,AMBP/bundle/	exact 6 files; sha256/digests valid	DONE
-T10	S2	Write OpenSpec proposal/design/tasks/spec	T08	Main	AMBP/openspec/	single behavioral spec projection	DONE
-T11	S2	Create acceptance matrices: intent/HG/WP/PG/Q/tools/cases/owners	T08	Main	AMBP/acceptance/	100% mapped; no duplicates/unmapped	DONE
-T12	S2	Create JSON Schemas/contracts and machine-readable DAG	T08	Main	AMBP/contracts/,orchestration/	schema-valid; DAG cycles/orphans checked	DONE
-T13	S3	Implement structural verifier and mutation test harness	T09,T10,T11,T12	Main	scripts/	positive PASS; all mutations fail-closed	DONE
-T14	S3	Run source reverse check and drift/coverage audit	T13	Main	AMBP/r1/	hashes, locators, missing/conflict/drift disposition	DONE
-T15	S3	Run feasibility, single-owner, unattended automation, governance audit	T13	Main	AMBP/r1/	blockers/links/over-governance resolved or explicit HOLD	DONE
-T16	S3	RCA/fix any failed checks and regression	T14,T15	Main	AMBP/r1/,evidence/loop/	red->green evidence; same oracle regression	DONE
-T17	S4	Build delivery manifest and secret scan	T16	Main	DELIVERY-MANIFEST.json,evidence/	0 secret findings; manifest verified	DONE
-T18	S4	Create/push public GitHub repo and read back SHA/digest	T17	Main	evidence/github/	remote commit/tree/bundle digest match	DONE
+R5-00	R5-0	Mount AES full stack, baseline verification, archive r4 bundle		Main	orchestration/loop-r5/,evidence/loop/r5/,AMBP/r4/compiled-bundle-r4/	baseline + toolchain readback	DONE
+R5-01	R5-1	PG runtime 60-capability library + unit tests	R5-00	R5A1	src/engine/pg-runtime.ts,tests/unit/pg-runtime.test.ts	60 PG functions deterministic and tested	DONE
+R5-02	R5-1	Procedural GLB asset pipeline + generated assets	R5-00	R5A2	scripts/build_procedural_assets.py,assets/generated/,evidence/loop/r5/procedural-assets.json	valid GLB files + manifest evidence	DONE
+R5-03	R5-1	Benchmark B Godot legacy Windforge remake + headless test	R5-00	R5A3	benches/windforge-godot/,evidence/loop/r5/benchmark-b.json	Godot 4.8 project runs headless test	DONE
+R5-04	R5-1	AMBP R5 generator/verifier remediation design audit	R5-00	R5A4	workstreams/loop-r5/A4-ambp-r5-design.md	exact r4->r5 design locators	DONE
+R5-05	R5-2	Integrate 60-PG runtime + GLB consumption into games/materials/geometry/audio	R5-01,R5-02	Main	src/,public/assets/generated/,tests/	60/60 runtime consumption evidence + build/unit/E2E green	DONE
+R5-06	R5-3	Visual/temporal/performance oracle freeze, hardware GPU profile, Benchmark A/C evidence	R5-05	Main	benchmarks/,scripts/,evidence/loop/r5/	real captures + golden freeze + GTX1080 GPU metrics + sealed holdout	DONE
+R5-07	R5-3	Rights, SBOM, claims, CI workflow and secret scan upgrades	R5-05	Main	LICENSE*,sbom.json,THIRD_PARTY_NOTICES.md,.github/,scripts/	all local lints pass + full provenance	DONE
+R5-08	R5-4	Upgrade AMBP generator + verifier + tables + revision R5 + real compile	R5-04,R5-05,R5-06,R5-07	Main	scripts/build_ambp_artifacts.py,scripts/verify_ambp.py,AMBP/	pa_ases R5 bundle + verify_ambp green + mutations 100% rejected	DONE
+R5-09	R5-4	Docs/README/AGENTS/handoff/closeout consistency + r4 history immutable	R5-08	Main	README.md,AGENTS.md,HANDOFF.md,CLOSEOUT.md,AMBP/	r5 truth docs + no stale claims	DONE
+R5-10	R5-5	Full regression, manifest/package/secret scan, commit/push/readback, closeout	R5-09	Main	DELIVERY-MANIFEST.json,evidence/github/r5-remote-readback.json,orchestration/loop-r5/RESULTS.md	clean tree + remote readback + immutable tags	DONE

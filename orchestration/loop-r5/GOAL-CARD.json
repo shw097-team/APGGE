@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "mission_id": "APGGE-LOOP-R5-FULLSTACK",
+  "goal": "Upgrade APGGE AMBP r4 to r5 full-scope implementation: integrate APGGE RCA + APGGE x AES assessment/acceptance reports + blueprint; implement and evidence all report gaps including 60-PG runtime consumption, procedural GLB asset pipeline, visual/performance/temporal oracles, Benchmark A/B/C, toolchain/rights/CI/evidence; no core candidate/PLANNED/unimplemented/HOLD; external independent evaluation, J5/host signature optional nonblocking.",
+  "owner": "user",
+  "canonical_writer": "Main",
+  "authority_stack": [
+    "Explicit Owner R5 AES full-stack LOOP directive",
+    "AES 0.11.0 / AMBP 2026.12.22-r12",
+    "AES-CKRS 0.6.0 explicit; 0.7.0 drift recorded not consumed",
+    "PA-ASES Blueprint Compiler 0.5.0 skill contract + local pa-ases 0.1.0 runtime",
+    "PA-ASES FDE Stack 0.4.0 skill contract",
+    "APGGE R4 AMBP and source reports/blueprint"
+  ],
+  "constraints": [
+    "Single Owner and Main canonical writer; child lanes write disjoint scopes only",
+    "No second scheduler/daemon/task store/mission state machine/fourth runtime",
+    "No core candidate/PLANNED/unimplemented capability/HOLD may remain",
+    "External independent evaluation, J5/host signature are optional nonblocking TODOs only",
+    "Keep v0.1.0/v0.1.1 tags/releases immutable; r4 bundle archived immutable",
+    "Never put credentials in repo/argv/logs/manifests"
+  ],
+  "stop_conditions": [
+    "Toolchain identity or source hash cannot be read back",
+    "Required gate fails after bounded RCA and same-root strategy cap",
+    "Remote non-fast-forward conflict or missing push authority",
+    "Credential unavailable; never guess or print it"
+  ],
+  "verification": [
+    "real pa_ases compile + bundle-info R5",
+    "verify_ambp r5 exact checks + mutations",
+    "npm build/unit/E2E (hardware GPU and SwiftShader)",
+    "PG 60/60 runtime consumption evidence",
+    "GLB asset pipeline + runtime import evidence",
+    "Benchmark B Godot headless and Benchmark C sealed holdout evidence",
+    "rights/claims/secret scan/manifest/release/remote readback"
+  ],
+  "claim_boundary": "Local receipts are TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY; formal AES Mission acceptance, J5 and host authenticity remain false/optional external; no product release tag moved."
+}

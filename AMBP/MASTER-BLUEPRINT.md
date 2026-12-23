@@ -372,3 +372,12 @@ required_evidence。每個 finding 對應 `AC-R3-F01..F28`；任何一列缺失�
 通過上述檢查且僅限此範圍，R4 AMBP 由 Owner 預授權升格為
 **主用 + 可執行施工**。此升格不移動 `v0.1.0`/`v0.1.1` tag、不宣稱既有遊戲
 已完成完整藍圖、也不產生尚未取得的 AES Mission receipt。
+
+## R5 Full-Scope Implementation Addendum (2026.12.23-r5-apgge-ambp)
+
+- Base: R4 bundle `21b88a52bdb0e6b6fa5217da630849f2c36403fbeaf70045f7e34a55bb49d882`; current revision `2026.12.23-r5-apgge-ambp`.
+- R5 requirements added: REQ-APGGE-044 (60/60 PG runtime consumption), REQ-APGGE-045 (deterministic GLB asset pipeline/runtime import), REQ-APGGE-046 (External-First Blender/Godot/FFmpeg probes + code-native adapters), REQ-APGGE-047 (Benchmark A Breakwater real-input journey), REQ-APGGE-048 (Benchmark B Godot legacy Windforge remake), REQ-APGGE-049 (Benchmark C sealed holdout Tideglass Foundry), REQ-APGGE-050 (frozen visual/temporal/performance oracle), REQ-APGGE-051 (GTX1080 ANGLE/D3D11 hardware profile), REQ-APGGE-052 (rights/SBOM/provenance), REQ-APGGE-053 (CI/evidence integrity), REQ-APGGE-054 (R4->R5 closure), REQ-APGGE-055 (docs/HUD truth), REQ-APGGE-056 (R5 promotion), REQ-APGGE-057 (optional external nonblocking).
+- Exact acceptance set: 57 requirements, 207 cases (all `PASS_LOCAL`), 28 closure obligations `R3-F01..R3-F28` (`CLOSED_LOCAL`), 60 PG rows (`CONSUMED`) and 15 Hard Gates (`PASS_LOCAL` local evidence; not formal Mission acceptance).
+- Evidence root: `evidence/loop/r5/` (compile, bundle-info, verify-raw, destructive-gap-tests, pg-consumption, procedural-assets, benchmark-a/b/c, gpu-profile, visual-oracle, toolchain-probes, rights/*, closure/*, ci-integrity, secret-scan).
+- Claim boundary remains `STRUCTURAL_PASS_ONLY`, `host_authenticity_verified=false`, `can_accept_mission=false`; external independent evaluation/J5/host signature/OSS legal opinion/ruleset administration/store submission/online OSV lookup are OPTIONAL_NONBLOCKING only and are never claimed PASS.
+- Historical R1-R4 tables, bundles, reports and tags v0.1.0/v0.1.1 remain archived immutable.

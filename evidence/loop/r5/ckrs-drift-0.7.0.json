@@ -1,0 +1,18 @@
+{
+  "binding": "explicit --ckrs-root 0.6.0 (AES doctor VERIFIED_READBACK)",
+  "consumed": false,
+  "drift_cache_tree_sha256": "5419ce27e6eb5779fcafdb7d91f585e83d0dc8855af962ffb55fb73e483d7e46",
+  "drift_cache_version": "0.7.0",
+  "evidence_refs": [
+    "evidence/loop/r5/aes-doctor-ckrs06.json",
+    "evidence/loop/r5/oracle-freeze.json",
+    "evidence/loop/r5/ckrs-drift-0.7.0.json"
+  ],
+  "kind": "APGGE_R5_CKRS_DRIFT",
+  "quarantined": true,
+  "revision": "2026.12.23-r5-apgge-ambp",
+  "schema_version": 1,
+  "selected": "0.6.0",
+  "selected_tree_sha256": "6ec12a4d597fd94036e0cf58139ed9dc91a576c0213f9258e245f31ca956ded1",
+  "status": "RECORDED_DRIFT_NOT_CONSUMED"
+}

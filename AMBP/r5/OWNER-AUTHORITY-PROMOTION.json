@@ -1,0 +1,22 @@
+{
+  "base_bundle_digest": "21b88a52bdb0e6b6fa5217da630849f2c36403fbeaf70045f7e34a55bb49d882",
+  "base_revision": "2026.12.23-r4-apgge-ambp",
+  "canonical_revision": "2026.12.23-r5-apgge-ambp",
+  "canonical_writer": "Main",
+  "claim_boundary": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY; local AMBP contract and implementation evidence only; formal_qualification=false; host_authenticity_verified=false; can_accept_mission=false; external independent evaluation/J5/host signature/legal opinion/ruleset/store are OPTIONAL_NONBLOCKING and never claimed PASS.",
+  "compiled_bundle_digest": "cd6e599615315e72ef9937130ca94eea56b590104327ea963db0cd3da4d040fd",
+  "compiled_content_digest": "282618b11069466f977c9718417782aabfca189cb642db37a7eafff2ee801018",
+  "formal_mission_acceptance": false,
+  "host_attestation": false,
+  "kind": "APGGE_R5_OWNER_AUTHORITY_PROMOTION",
+  "owner": "user",
+  "owner_authorization_ref": "AMBP/OWNER-AUTHORIZATION-2026-12-23-AMBP-R5.md",
+  "product_release_authorized": false,
+  "promoted_at": "2026-12-23T10:55:00Z",
+  "r4_archive_manifest_digest": "f112ae8923eb8980c9fcf0d11fe5a474531ac59b97dbc507dd702b9a36843f55",
+  "release_tags_moved": false,
+  "schema_version": 1,
+  "scope_state": "OPEN",
+  "self_check_digest": "7a68f396f7e85f00eb87169265828109330fb3ff69f78ea1d0454a23611c2e69",
+  "status": "MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION"
+}

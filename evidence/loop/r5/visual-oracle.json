@@ -1,0 +1,271 @@
+{
+  "checks": [
+    {
+      "name": "freeze-pre-implementation",
+      "observed": "FROZEN_LOCAL_PRE_IMPLEMENTATION",
+      "passed": true
+    },
+    {
+      "name": "target-spec-digest-unchanged",
+      "observed": "docs/R5-ART-TARGET.md",
+      "passed": true
+    },
+    {
+      "name": "hardware-gpu-renderer",
+      "observed": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1080 (0x00001B80) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "passed": true
+    },
+    {
+      "name": "profile-pass",
+      "observed": "PASS",
+      "passed": true
+    },
+    {
+      "name": "zero-external-requests",
+      "observed": 0,
+      "passed": true
+    },
+    {
+      "name": "zero-console-page-errors",
+      "observed": {
+        "console": 0,
+        "page": 0
+      },
+      "passed": true
+    },
+    {
+      "name": "breakwater-triangles",
+      "observed": 63982,
+      "passed": true
+    },
+    {
+      "name": "breakwater-draw-calls",
+      "observed": 823,
+      "passed": true
+    },
+    {
+      "name": "breakwater-ready-ms",
+      "observed": 3473,
+      "passed": true
+    },
+    {
+      "name": "breakwater-frame-p50",
+      "observed": 16.7,
+      "passed": true
+    },
+    {
+      "name": "breakwater-frame-p95",
+      "observed": 16.8,
+      "passed": true
+    },
+    {
+      "name": "breakwater-glb-assets-loaded",
+      "observed": 2,
+      "passed": true
+    },
+    {
+      "name": "breakwater-pg-consumed-60",
+      "observed": 60,
+      "passed": true
+    },
+    {
+      "name": "windforge-triangles",
+      "observed": 35220,
+      "passed": true
+    },
+    {
+      "name": "windforge-draw-calls",
+      "observed": 372,
+      "passed": true
+    },
+    {
+      "name": "windforge-ready-ms",
+      "observed": 3492,
+      "passed": true
+    },
+    {
+      "name": "windforge-frame-p50",
+      "observed": 16.7,
+      "passed": true
+    },
+    {
+      "name": "windforge-frame-p95",
+      "observed": 16.8,
+      "passed": true
+    },
+    {
+      "name": "windforge-glb-assets-loaded",
+      "observed": 2,
+      "passed": true
+    },
+    {
+      "name": "windforge-pg-consumed-60",
+      "observed": 60,
+      "passed": true
+    },
+    {
+      "name": "holdout-triangles",
+      "observed": 48554,
+      "passed": true
+    },
+    {
+      "name": "holdout-draw-calls",
+      "observed": 263,
+      "passed": true
+    },
+    {
+      "name": "holdout-ready-ms",
+      "observed": 2904,
+      "passed": true
+    },
+    {
+      "name": "holdout-frame-p50",
+      "observed": 16.7,
+      "passed": true
+    },
+    {
+      "name": "holdout-frame-p95",
+      "observed": 16.7,
+      "passed": true
+    },
+    {
+      "name": "holdout-glb-assets-loaded",
+      "observed": 2,
+      "passed": true
+    },
+    {
+      "name": "holdout-pg-consumed-60",
+      "observed": 60,
+      "passed": true
+    },
+    {
+      "name": "sealed-holdout-triangles",
+      "observed": 38614,
+      "passed": true
+    },
+    {
+      "name": "sealed-holdout-draw-calls",
+      "observed": 143,
+      "passed": true
+    },
+    {
+      "name": "sealed-holdout-ready-ms",
+      "observed": 2065,
+      "passed": true
+    },
+    {
+      "name": "sealed-holdout-frame-p50",
+      "observed": 16.7,
+      "passed": true
+    },
+    {
+      "name": "sealed-holdout-frame-p95",
+      "observed": 16.7,
+      "passed": true
+    },
+    {
+      "name": "sealed-holdout-glb-assets-loaded",
+      "observed": 2,
+      "passed": true
+    },
+    {
+      "name": "sealed-holdout-pg-consumed-60",
+      "observed": 60,
+      "passed": true
+    },
+    {
+      "name": "01-menu.png-variety",
+      "observed": {
+        "bright_fraction": 0.034,
+        "distinct_colors_12bit": 271,
+        "edge_energy": 1766.31,
+        "mean_luma": 31.96,
+        "saturation_mean": 0.55,
+        "std_luma": 44.72
+      },
+      "passed": true
+    },
+    {
+      "name": "02-breakwater.png-colors",
+      "observed": 400,
+      "passed": true
+    },
+    {
+      "name": "02-breakwater.png-luma",
+      "observed": 62.92,
+      "passed": true
+    },
+    {
+      "name": "02-breakwater.png-edge",
+      "observed": 1096.19,
+      "passed": true
+    },
+    {
+      "name": "03-windforge.png-colors",
+      "observed": 471,
+      "passed": true
+    },
+    {
+      "name": "03-windforge.png-luma",
+      "observed": 52.7,
+      "passed": true
+    },
+    {
+      "name": "03-windforge.png-edge",
+      "observed": 1080.04,
+      "passed": true
+    },
+    {
+      "name": "04-holdout.png-colors",
+      "observed": 292,
+      "passed": true
+    },
+    {
+      "name": "04-holdout.png-luma",
+      "observed": 37.1,
+      "passed": true
+    },
+    {
+      "name": "04-holdout.png-edge",
+      "observed": 782.08,
+      "passed": true
+    },
+    {
+      "name": "05-sealed-holdout.png-colors",
+      "observed": 147,
+      "passed": true
+    },
+    {
+      "name": "05-sealed-holdout.png-luma",
+      "observed": 32.88,
+      "passed": true
+    },
+    {
+      "name": "05-sealed-holdout.png-edge",
+      "observed": 549.45,
+      "passed": true
+    },
+    {
+      "name": "screenshots-captured",
+      "observed": 5,
+      "passed": true
+    }
+  ],
+  "checks_passed": 48,
+  "checks_total": 48,
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_HARDWARE_GPU_STRUCTURAL",
+  "evaluated_at": "2026-12-23T10:40:39Z",
+  "formal_qualification": false,
+  "golden_index": "evidence/loop/r5/golden-art/index.json",
+  "hardware_renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1080 (0x00001B80) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "host_authenticity_verified": false,
+  "kind": "APGGE_R5_VISUAL_ORACLE_RESULT",
+  "optional_external_nonblocking": [
+    "external independent evaluation",
+    "J5/host signature"
+  ],
+  "passed": true,
+  "revision": "2026.12.23-r5-apgge-ambp",
+  "schema_version": 1,
+  "verdict": "PASS_LOCAL_STRUCTURAL"
+}

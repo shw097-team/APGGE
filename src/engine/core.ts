@@ -22,6 +22,8 @@ export interface ApggeDebugApi {
   ready: boolean;
   getState: () => unknown;
   getMetrics: () => RuntimeMetrics;
+  getAssets?: () => { requested: number; loaded: number; failed: string[]; names: string[]; triangles: number; bytes: number; errors: string[] };
+  getPgRuntime?: () => { consumed: number; total: number; version: string; digest: string; groups: Record<string, number> };
   save: () => string;
   load: (payload: string) => boolean;
   restart: () => void;

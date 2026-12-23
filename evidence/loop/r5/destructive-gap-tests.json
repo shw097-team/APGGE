@@ -1,0 +1,1351 @@
+{
+  "schema_version": 1,
+  "verdict": "STRUCTURAL_PASS_ONLY",
+  "can_accept_mission": false,
+  "host_authenticity_verified": false,
+  "evidence_environment": "TEST_ENV_ONLY",
+  "positive_baseline": {
+    "exit": 0,
+    "verdict": "STRUCTURAL_PASS_ONLY",
+    "errors": [],
+    "passed": true
+  },
+  "total_mutations": 85,
+  "mutations_rejected_with_expected_reason": 85,
+  "unexpected_pass": [],
+  "reason_mismatch": [],
+  "mutations": [
+    {
+      "mutation_id": "M01",
+      "name": "delete PACK01",
+      "target": "AMBP/bundle/packs/01-intent-outcomes.md",
+      "before_sha256": "10db1664b8ad96bffc66ad8f434457bafcac720128cb857dea241d3db9c62819",
+      "after_sha256": "MISSING",
+      "expected_reason": "bundle.file.packs/01-intent-outcomes.md.exists",
+      "observed_exit": 1,
+      "observed_errors": [
+        "bundle.file.packs/01-intent-outcomes.md.exists: missing file",
+        "bundle.actual_exact: unexpected=[]"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M02",
+      "name": "tamper PACK01 bytes without manifest update",
+      "target": "AMBP/bundle/packs/01-intent-outcomes.md",
+      "before_sha256": "10db1664b8ad96bffc66ad8f434457bafcac720128cb857dea241d3db9c62819",
+      "after_sha256": "dfc9643ae5f74ed2fc8286afde9e8ccbd6196196550bd902756256fe8aba43d0",
+      "expected_reason": "bundle.file.packs/01-intent-outcomes.md.sha256",
+      "observed_exit": 1,
+      "observed_errors": [
+        "bundle.file.packs/01-intent-outcomes.md.sha256: digest mismatch"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M03",
+      "name": "tamper bundle_digest",
+      "target": "AMBP/bundle/bundle.json",
+      "before_sha256": "d4394196d0cb7a06c9a5a945610f8a08d198b9e8343266caa1f04b1f66947c48",
+      "after_sha256": "9f50d3d6a6f2a64ca5341a8637bf63fc0557d82b41f42d040b2413e90bdb55ff",
+      "expected_reason": "bundle.bundle_digest",
+      "observed_exit": 1,
+      "observed_errors": [
+        "bundle.bundle_digest: digest mismatch",
+        "r5.promotion.bundle: promotion bundle binding mismatch"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M04",
+      "name": "add undeclared bundle file",
+      "target": "AMBP/bundle/extra.txt",
+      "before_sha256": "MISSING",
+      "after_sha256": "dae896f50bdade5c6e55e2d2e192cef020b2cb4703d36f94be25c9e1dafadb86",
+      "expected_reason": "bundle.actual_exact",
+      "observed_exit": 1,
+      "observed_errors": [
+        "bundle.actual_exact: unexpected=['extra.txt']"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M05",
+      "name": "delete declared discovery member",
+      "target": "AMBP/bundle/discovery.json",
+      "before_sha256": "f38209361777e4797202979cd060d0d890f4d4d954c8827738de08f39530cb9c",
+      "after_sha256": "MISSING",
+      "expected_reason": "bundle.file.discovery.json.exists",
+      "observed_exit": 1,
+      "observed_errors": [
+        "bundle.file.discovery.json.exists: missing file",
+        "bundle.actual_exact: unexpected=[]",
+        "r5.discovery.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{5187ceab-d6bc-4251-9e3e-20810b3bb222}\\Temp\\apgge-M05-b7nuqnmj\\repo\\AMBP\\bundle\\discovery.json"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M06",
+      "name": "set bundle scope_state HOLD",
+      "target": "AMBP/bundle/bundle.json",
+      "before_sha256": "d4394196d0cb7a06c9a5a945610f8a08d198b9e8343266caa1f04b1f66947c48",
+      "after_sha256": "8e387e16c3c0450e8f3d3f772636ddbfe18d349df86611c9c87796899871fb73",
+      "expected_reason": "bundle.scope_state",
+      "observed_exit": 1,
+      "observed_errors": [
+        "bundle.scope_state: HOLD",
+        "r5.promotion.bundle: promotion bundle binding mismatch"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M07",
+      "name": "introduce bundle DAG cycle",
+      "target": "AMBP/bundle/dag.tsv",
+      "before_sha256": "c0d610fc8b70940b337886846f1d423dbe188832b02fcb7068e8d6d44906a8d6",
+      "after_sha256": "caba589e4e33314403f9599623b689af2e007073f3bc1830c17bc1f9e5657c3e",
+      "expected_reason": "bundle.dag.acyclic",
+      "observed_exit": 1,
+      "observed_errors": [
+        "bundle.dag.acyclic: WP00->WP23->WP22->WP21->WP17->WP11->WP09->WP08->WP07->WP04->WP03->WP00; WP00->WP23->WP22->WP21->WP17->WP11->WP09->WP08->WP07->WP04->WP03->WP02->WP01->WP00",
+        "bundle.dag.has_root: no root task",
+        "bundle.dag.no_orphans: unreachable=['WP00', 'WP01', 'WP02', 'WP03', 'WP04', 'WP05', 'WP06', 'WP07', 'WP08', 'WP08a', 'WP09', 'WP10', 'WP11', 'WP12', 'WP13', 'WP13a', 'WP14', 'WP15', 'WP16', 'WP17', 'WP18', 'WP19', 'WP20', 'WP21', 'WP22', 'WP23']",
+        "r5.promotion.bundle: promotion bundle binding mismatch"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M08",
+      "name": "introduce dangling bundle DAG dependency",
+      "target": "AMBP/bundle/dag.tsv",
+      "before_sha256": "c0d610fc8b70940b337886846f1d423dbe188832b02fcb7068e8d6d44906a8d6",
+      "after_sha256": "53dbbf027eed4003c3e586e6f86ad33d5ea75f4c838beaa89daa79899a92bb29",
+      "expected_reason": "bundle.dag.WP01.dep_exists",
+      "observed_exit": 1,
+      "observed_errors": [
+        "bundle.dag.WP01.dep_exists: bad dependency WP99",
+        "bundle.dag.no_orphans: unreachable=['WP01', 'WP02', 'WP08a']",
+        "r5.promotion.bundle: promotion bundle binding mismatch"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M09",
+      "name": "drop WP23 from bundle DAG",
+      "target": "AMBP/bundle/dag.tsv",
+      "before_sha256": "c0d610fc8b70940b337886846f1d423dbe188832b02fcb7068e8d6d44906a8d6",
+      "after_sha256": "4cb7f279a53121ad4365f1e593dd6f742c175a18537930f86222cff95911737e",
+      "expected_reason": "bundle.dag.exact_ids",
+      "observed_exit": 1,
+      "observed_errors": [
+        "bundle.dag.exact_ids: missing={'WP23'} extra=set()",
+        "r5.promotion.bundle: promotion bundle binding mismatch"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M10",
+      "name": "duplicate acceptance case id",
+      "target": "AMBP/acceptance/cases.tsv",
+      "before_sha256": "eb60b5913b2af2d40309439335682122ce5b1e887f0d7847df722b106e575485",
+      "after_sha256": "f6e01a1036b192f0f6b6d5eb46d0a315cd90fae4cba896443ee3ff21a6b7bad5",
+      "expected_reason": "acceptance.cases.unique",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.cases.unique: count=208",
+        "acceptance.cases.raw_unique: duplicate raw requirement path"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M11",
+      "name": "drop HG15 hard gate",
+      "target": "AMBP/acceptance/hard-gates.tsv",
+      "before_sha256": "9dc6d8fb597d2dff53e227d3ad89717d4c243e39d638a03a6488698ae2fd9d66",
+      "after_sha256": "ad1a5cce2b7d80489dba1f51241a5d32faf4c362a3130c053c76d77e5bdf24b7",
+      "expected_reason": "acceptance.hard_gates.exact",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.hard_gates.exact: ['HG01', 'HG02', 'HG03', 'HG04', 'HG05', 'HG06', 'HG07', 'HG08', 'HG09', 'HG10', 'HG11', 'HG12', 'HG13', 'HG14']"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M12",
+      "name": "drop PG60 capability",
+      "target": "AMBP/acceptance/pg-capabilities.tsv",
+      "before_sha256": "ebca8d8cded7d24343da86ce0ac244de9f90ca3c59307a540cafd9af4d60dc87",
+      "after_sha256": "d86dd842e0b4ee7835ab9f59465e914836228ffc90d487c91f10ef1ac906fae4",
+      "expected_reason": "acceptance.pg.exact",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.pg.exact: PG ids mismatch"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M13",
+      "name": "remove requirement coverage cases",
+      "target": "AMBP/acceptance/cases.tsv",
+      "before_sha256": "eb60b5913b2af2d40309439335682122ce5b1e887f0d7847df722b106e575485",
+      "after_sha256": "f33d66c828165f314042c3503adbf6f4487d6c2ba1ef140d96657722895c4317",
+      "expected_reason": "acceptance.requirements.covered_by_cases",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.cases.unique: count=203",
+        "acceptance.requirements.covered_by_cases: uncovered={'REQ-APGGE-001'}",
+        "acceptance.workpackages.covered_by_cases: uncovered={'WP08'}",
+        "acceptance.traceability.case_refs: dangling trace reference"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M14",
+      "name": "remove benchmark B case",
+      "target": "AMBP/acceptance/cases.tsv",
+      "before_sha256": "eb60b5913b2af2d40309439335682122ce5b1e887f0d7847df722b106e575485",
+      "after_sha256": "073438ba1caa939846e657a3f62a2c30dee174dc5b215b64f256bea6f79b696d",
+      "expected_reason": "acceptance.cases.required_markers",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.cases.unique: count=206",
+        "acceptance.cases.required_markers: missing=['AC-BENCH-B']",
+        "acceptance.traceability.case_refs: dangling trace reference"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M15",
+      "name": "remove regression T24 case",
+      "target": "AMBP/acceptance/cases.tsv",
+      "before_sha256": "eb60b5913b2af2d40309439335682122ce5b1e887f0d7847df722b106e575485",
+      "after_sha256": "85fc0138e0d0f67c72cadd8db442dc9d14e9587d83dfe7e7d0baf2008b3343c2",
+      "expected_reason": "acceptance.cases.required_markers",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.cases.unique: count=206",
+        "acceptance.cases.required_markers: missing=['AC-T24']",
+        "acceptance.traceability.case_refs: dangling trace reference"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M16",
+      "name": "remove WP23 acceptance coverage",
+      "target": "AMBP/acceptance/cases.tsv",
+      "before_sha256": "eb60b5913b2af2d40309439335682122ce5b1e887f0d7847df722b106e575485",
+      "after_sha256": "7eccb606b99372cd44ac0ae6208da0eccc6c5fd86c40544306efbbd489cde46d",
+      "expected_reason": "acceptance.workpackages.covered_by_cases",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.cases.unique: count=206",
+        "acceptance.workpackages.covered_by_cases: uncovered={'WP23'}",
+        "acceptance.traceability.case_refs: dangling trace reference"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M17",
+      "name": "remove PG animation exact group case",
+      "target": "AMBP/acceptance/cases.tsv",
+      "before_sha256": "eb60b5913b2af2d40309439335682122ce5b1e887f0d7847df722b106e575485",
+      "after_sha256": "79b06add5209f4bcb1c91f2c8984d7e7f4edacd100a1336ad2a95fd897eb2769",
+      "expected_reason": "acceptance.pg.group_cases_exact.AC-PG-ANIMATION",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.cases.unique: count=206",
+        "acceptance.cases.required_markers: missing=['AC-PG-ANIMATION']",
+        "acceptance.pg.group_cases_exact.AC-PG-ANIMATION: actual=[]",
+        "acceptance.traceability.case_refs: dangling trace reference"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M18",
+      "name": "drop historical tool index row",
+      "target": "AMBP/acceptance/historical-tool-index.tsv",
+      "before_sha256": "423896d9cdff0462d19ff57011ea715e091f137d8f374d255478913678ffd0e3",
+      "after_sha256": "97ab1648c0fcf505349af1f3da9bb98291a4cfa8971e72f5733d0d0748de1a65",
+      "expected_reason": "acceptance.historical_tools.coverage",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.historical_tools.coverage: count=304"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M19",
+      "name": "blank tool anti-degradation rule",
+      "target": "AMBP/acceptance/toolchain-coverage.tsv",
+      "before_sha256": "5412bcdae395b844d86677b2232549121b43cd2139af7ed69df9cd7b339ab350",
+      "after_sha256": "c8eb5ff18b92a8352ced745b51f1c81950b79c8ef46f3dfefdc10e8c12e834f9",
+      "expected_reason": "acceptance.tools.no_empty_guard",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.tools.no_empty_guard: empty tool owner/state/guard"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M20",
+      "name": "remove Greenware from named tool coverage",
+      "target": "AMBP/acceptance/toolchain-coverage.tsv",
+      "before_sha256": "5412bcdae395b844d86677b2232549121b43cd2139af7ed69df9cd7b339ab350",
+      "after_sha256": "05077b47156eee039aa795c4272d3e2ade671eb54066192c2ddc3edaf586eb29",
+      "expected_reason": "acceptance.tools.required.greenware",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.tools.required.greenware: missing from curated coverage"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M21",
+      "name": "remove EDL workflow",
+      "target": "AMBP/acceptance/workflow-capabilities.tsv",
+      "before_sha256": "372b7e28e35e63558819c21b7db9c616b0fde7de1a7de92bb1b6b328b85c375d",
+      "after_sha256": "e1bac04d431cfbb121a3bb232045ccb12ef244148793113acf61499a5f2ea744",
+      "expected_reason": "acceptance.workflow.required.edl",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.workflow.required.edl: missing workflow capability"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M22",
+      "name": "drop CR20 risk",
+      "target": "AMBP/acceptance/risk-register.tsv",
+      "before_sha256": "b0d02942decefd87389e83fed82982d0b79605d616d8f1f37a39a4ec4531da14",
+      "after_sha256": "c6c2ceb0127e9b7a4a803e43f2c147fd8e9fe935542dcf2847e3a91b24e89e23",
+      "expected_reason": "acceptance.risk.exact",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.risk.exact: ['CR01', 'CR02', 'CR03', 'CR04', 'CR05', 'CR06', 'CR07', 'CR08', 'CR09', 'CR10', 'CR11', 'CR12', 'CR13', 'CR14', 'CR15', 'CR16', 'CR17', 'CR18', 'CR19', 'CR21', 'CR22', 'CR23', 'CR24', 'CR25']"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M23",
+      "name": "drop performance oracle O6",
+      "target": "AMBP/acceptance/oracles.tsv",
+      "before_sha256": "2d460d793fbae52d31be59fc4136c36a2a7980149fc4979722421239b53bdbfb",
+      "after_sha256": "9ff4760f19cceebe4877af8b99d64d7cebbafee9430c2c919d695c9fa5a44f8d",
+      "expected_reason": "acceptance.oracles.exact",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.oracles.exact: ['O1', 'O2', 'O3', 'O4', 'O5']"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M24",
+      "name": "remove independent reviewer RACI",
+      "target": "AMBP/acceptance/owners-raci.tsv",
+      "before_sha256": "561909259065516f55ef2ac2ecf09351135a3019c664d5df773216f7223f8c68",
+      "after_sha256": "5a3f49617860b49fa72a48034d8433a57b5ba5c6e4b60a59d5d04afeeaa71da2",
+      "expected_reason": "acceptance.raci.Reviewer_FSAR",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.raci.Reviewer_FSAR: missing role"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M25",
+      "name": "tamper source inventory hash",
+      "target": "evidence/source/source-inventory.json",
+      "before_sha256": "7e74881350d9fdc58b28f34831a734b36723b8d275ab756551dc5dee0e086c6c",
+      "after_sha256": "0d87c4801a639078f099cdc09172a508930058d9e7a1aad75326aad7c39024ec",
+      "expected_reason": "source.",
+      "observed_exit": 1,
+      "observed_errors": [
+        "source.APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md.sha256: sha mismatch"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M26",
+      "name": "delete evidence contract schema",
+      "target": "AMBP/contracts/evidence.schema.json",
+      "before_sha256": "5d328ef1f1986273bfa04bbb9b7b2a93aa4ce5b88fe51812054c460aefd0be10",
+      "after_sha256": "MISSING",
+      "expected_reason": "contract.evidence.schema.json.exists",
+      "observed_exit": 1,
+      "observed_errors": [
+        "contract.evidence.schema.json.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{5187ceab-d6bc-4251-9e3e-20810b3bb222}\\Temp\\apgge-M26-spkere2f\\repo\\AMBP\\contracts\\evidence.schema.json"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M27",
+      "name": "corrupt contract JSON",
+      "target": "AMBP/contracts/game-brief.schema.json",
+      "before_sha256": "b885fe9ba8f69ba12dfd1a46fab2e76dae3cb121a31ac6ef00f58c8e35afa354",
+      "after_sha256": "3f93637de12aff9ca6018a80b54a3c23725ffc90283be6e5ec57d6193887dd07",
+      "expected_reason": "contract.game-brief.schema.json.parse",
+      "observed_exit": 1,
+      "observed_errors": [
+        "contract.game-brief.schema.json.parse: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M28",
+      "name": "delete OpenSpec spec",
+      "target": "AMBP/openspec/changes/build-apgge/specs/apgge/spec.md",
+      "before_sha256": "095bd0dd0f407a30ba3791b3b75608eb7ded756f2740c19cfe16574af736ddc7",
+      "after_sha256": "MISSING",
+      "expected_reason": "openspec.specs/apgge/spec.md.exists",
+      "observed_exit": 1,
+      "observed_errors": [
+        "openspec.specs/apgge/spec.md.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{5187ceab-d6bc-4251-9e3e-20810b3bb222}\\Temp\\apgge-M28-ghhtodtd\\repo\\AMBP\\openspec\\changes\\build-apgge\\specs\\apgge\\spec.md"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M29",
+      "name": "assign second canonical writer",
+      "target": "orchestration/goal-card.json",
+      "before_sha256": "4ec3d8dbcd08c450d17eed51fb35b0bbc3806d8786ecd470cb436aa866a5fff1",
+      "after_sha256": "40e41852e16c2b39776e94864a3e0f518f056b86fbdc51d70ff457e96bdaaf74",
+      "expected_reason": "governance.canonical_writer",
+      "observed_exit": 1,
+      "observed_errors": [
+        "governance.canonical_writer: SecondWriter"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M30",
+      "name": "duplicate MAIN writer lane id",
+      "target": "orchestration/lane-matrix.json",
+      "before_sha256": "a247c10665626ba86cf0e9c71431f419ad56c3908a2ce2ddd5df6ffc78cf2ebb",
+      "after_sha256": "9e771c6c772c8206820fa188ce30c1b89f7d0593004bd273f9ccd14ee44eb614",
+      "expected_reason": "governance.single_main",
+      "observed_exit": 1,
+      "observed_errors": [
+        "governance.single_main: main lanes=2",
+        "governance.disjoint_scopes: duplicate lane write_scope",
+        "governance.lane_count: lanes=7"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M31",
+      "name": "insert TODO placeholder in master",
+      "target": "AMBP/MASTER-BLUEPRINT.md",
+      "before_sha256": "91caf5593a00ff6f359742ffbeb2576d71dd6cc579a33feff942b5354b0bf59f",
+      "after_sha256": "b067e2d9b77ecf262e1b0875bded40edeff36358bf88975699248d2458e30ea9",
+      "expected_reason": "no_placeholder.AMBP/MASTER-BLUEPRINT.md.todo:",
+      "observed_exit": 1,
+      "observed_errors": [
+        "no_placeholder.AMBP/MASTER-BLUEPRINT.md.todo:: TODO:"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M32",
+      "name": "upgrade structural claim to formal acceptance",
+      "target": "AMBP/MASTER-BLUEPRINT.md",
+      "before_sha256": "91caf5593a00ff6f359742ffbeb2576d71dd6cc579a33feff942b5354b0bf59f",
+      "after_sha256": "6968025ec4428b4e76ee71eeb4e94bd6c6e19b527431dfbf468c864b8eb88c51",
+      "expected_reason": "master.token.STRUCTURAL_PASS_ONLY",
+      "observed_exit": 1,
+      "observed_errors": [
+        "master.token.STRUCTURAL_PASS_ONLY: missing boundary token",
+        "master.token.host_authenticity_verified=false: missing boundary token"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M33",
+      "name": "delete r1 self-check report",
+      "target": "AMBP/r1/SELF-CHECK-REPORT.md",
+      "before_sha256": "cd98a0b5c38aa42f55bf4fd8f4d5da69a364c715729343eb838e1531c9b70f94",
+      "after_sha256": "MISSING",
+      "expected_reason": "r1.SELF-CHECK-REPORT.md.exists",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r1.SELF-CHECK-REPORT.md.exists: SELF-CHECK-REPORT.md"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M34",
+      "name": "delete CI workflow",
+      "target": ".github/workflows/validate.yml",
+      "before_sha256": "6410d97675b2aa6e127202c88cb89f8f3dbcc9b1e8eab4f9994c17ed68a2586d",
+      "after_sha256": "MISSING",
+      "expected_reason": "ci.workflow.exists",
+      "observed_exit": 1,
+      "observed_errors": [
+        "ci.workflow.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{5187ceab-d6bc-4251-9e3e-20810b3bb222}\\Temp\\apgge-M34-9u14g9q7\\repo\\.github\\workflows\\validate.yml"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M35",
+      "name": "duplicate requirement id",
+      "target": "AMBP/acceptance/requirements.tsv",
+      "before_sha256": "a10b9b2d99e1162ed0859e2b9b98142b1d3ffff9de5d3ea535463d58da831bce",
+      "after_sha256": "35f8398dbd200c0fb6824677ebda76f15619a2a9962316b2bb0fba8d60016978",
+      "expected_reason": "acceptance.requirements.exact",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.requirements.exact: ['REQ-APGGE-001', 'REQ-APGGE-002', 'REQ-APGGE-003', 'REQ-APGGE-004', 'REQ-APGGE-005', 'REQ-APGGE-006', 'REQ-APGGE-007', 'REQ-APGGE-008', 'REQ-APGGE-009', 'REQ-APGGE-010', 'REQ-APGGE-011', 'REQ-APGGE-012', 'REQ-APGGE-013', 'REQ-APGGE-014', 'REQ-APGGE-015', 'REQ-APGGE-016', 'REQ-APGGE-017', 'REQ-APGGE-018', 'REQ-APGGE-019', 'REQ-APGGE-020', 'REQ-APGGE-021', 'REQ-APGGE-022', 'REQ-APGGE-023', 'REQ-APGGE-024', 'REQ-APGGE-025', 'REQ-APGGE-026', 'REQ-APGGE-027', 'REQ-APGGE-028', 'REQ-APGGE-029', 'REQ-APGGE-030', 'REQ-APGGE-031', 'REQ-APGGE-032', 'REQ-APGGE-033', 'REQ-APGGE-034', 'REQ-APGGE-035', 'REQ-APGGE-036', 'REQ-APGGE-037', 'REQ-APGGE-038', 'REQ-APGGE-039', 'REQ-APGGE-040', 'REQ-APGGE-041', 'REQ-APGGE-042', 'REQ-APGGE-043', 'REQ-APGGE-044', 'REQ-APGGE-045', 'REQ-APGGE-046', 'REQ-APGGE-047', 'REQ-APGGE-048', 'REQ-APGGE-049', 'REQ-APGGE-050', 'REQ-APGGE-051', 'REQ-APGGE-052', 'REQ-APGGE-053', 'REQ-APGGE-054', 'REQ-APGGE-055', 'REQ-APGGE-056', 'REQ-APGGE-057', 'REQ-APGGE-001']"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M36",
+      "name": "dangling requirement intent reference",
+      "target": "AMBP/acceptance/requirements.tsv",
+      "before_sha256": "a10b9b2d99e1162ed0859e2b9b98142b1d3ffff9de5d3ea535463d58da831bce",
+      "after_sha256": "61ec880965ab51938a357f491a476759a1e92c6b04b802de0fbab2164966ab3f",
+      "expected_reason": "acceptance.req.REQ-APGGE-001.intent_refs",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.req.REQ-APGGE-001.intent_refs: I01,I14,I99",
+        "acceptance.intents.referenced: not all intents referenced"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M37",
+      "name": "dangling traceability case reference",
+      "target": "AMBP/acceptance/traceability-matrix.tsv",
+      "before_sha256": "feb29eca5e47319cfc2d790f2447584c46f7c6197f2450238fbcae587182f498",
+      "after_sha256": "fbb70841bb915f354de2b535e84fc2ff1382577daaf62a5ef102d944670c803a",
+      "expected_reason": "acceptance.traceability.case_refs",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.traceability.case_refs: dangling trace reference"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M38",
+      "name": "self dependency in task DAG",
+      "target": "DAG.tsv",
+      "before_sha256": "bb9c88b11fe00ba32c886704eae42b2a9382274af354246d6473576605d111a6",
+      "after_sha256": "b78cf59e9ef4ad69f915e1f4ea8d498f784b854720eba5567bd5cdb0b3bb09d8",
+      "expected_reason": "taskdag.R5-01.dep_exists",
+      "observed_exit": 1,
+      "observed_errors": [
+        "taskdag.R5-01.dep_exists: bad dependency R5-01",
+        "taskdag.acyclic: R5-01->R5-01",
+        "taskdag.no_orphans: unreachable=['R5-01']"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M39",
+      "name": "treat SELECTED as QUALIFIED",
+      "target": "AMBP/acceptance/toolchain-coverage.tsv",
+      "before_sha256": "5412bcdae395b844d86677b2232549121b43cd2139af7ed69df9cd7b339ab350",
+      "after_sha256": "a29bc8b8e270c4449f33ec7cb53e6a3f77c53a9a817de9bd6194a93aad9e67c8",
+      "expected_reason": "acceptance.tools.no_selected_as_qualified",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.tools.r5_states: bad=['CTL-01']",
+        "acceptance.tools.no_selected_as_qualified: selected treated as qualified/installed"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M40",
+      "name": "remove REQ-APGGE-034 from master",
+      "target": "AMBP/MASTER-BLUEPRINT.md",
+      "before_sha256": "91caf5593a00ff6f359742ffbeb2576d71dd6cc579a33feff942b5354b0bf59f",
+      "after_sha256": "245bea5c5abdbffc7e64fd3be43a39ca311e63d7c0f97cc4036e3238aac9da85",
+      "expected_reason": "master.req.REQ-APGGE-034",
+      "observed_exit": 1,
+      "observed_errors": [
+        "master.req.REQ-APGGE-034: missing requirement in master"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M42",
+      "name": "duplicate curated tool id",
+      "target": "AMBP/acceptance/toolchain-coverage.tsv",
+      "before_sha256": "5412bcdae395b844d86677b2232549121b43cd2139af7ed69df9cd7b339ab350",
+      "after_sha256": "5a7eba4e966b87407191a684b91b2381b50ad9f354d8e8e196c873ad1ea3150c",
+      "expected_reason": "acceptance.tools.unique",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.tools.unique: count=64"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M43",
+      "name": "blank requirement text",
+      "target": "AMBP/acceptance/requirements.tsv",
+      "before_sha256": "a10b9b2d99e1162ed0859e2b9b98142b1d3ffff9de5d3ea535463d58da831bce",
+      "after_sha256": "a321f73d296c08e8198e74511695e0b220a81ba096931938ce9179bbda3b187a",
+      "expected_reason": "acceptance.req.REQ-APGGE-001.fields",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.req.REQ-APGGE-001.fields: empty field"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M44",
+      "name": "delete R2 acceptance reconciliation",
+      "target": "AMBP/r2/ACCEPTANCE-RECONCILIATION.md",
+      "before_sha256": "d1a2f1fa4ba041e67cf1629deab5ca198016b46316bebeb91ce5e9653b1a9589",
+      "after_sha256": "MISSING",
+      "expected_reason": "loopr2.r2.ACCEPTANCE-RECONCILIATION.md.exists",
+      "observed_exit": 1,
+      "observed_errors": [
+        "loopr2.r2.ACCEPTANCE-RECONCILIATION.md.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{5187ceab-d6bc-4251-9e3e-20810b3bb222}\\Temp\\apgge-M44-2mu1ufs8\\repo\\AMBP\\r2\\ACCEPTANCE-RECONCILIATION.md"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M45",
+      "name": "introduce loop-r2 DAG cycle",
+      "target": "orchestration/loop-r2/DAG.tsv",
+      "before_sha256": "2cb566e17372c29b0683ffd66bf545289a2a33dbb5ceb4e6bf393ca7fe040cda",
+      "after_sha256": "5a18acedb4e8cd20269b17598c00d80eda17c4f3b1178905277e643228b55b73",
+      "expected_reason": "loopr2.dag.acyclic",
+      "observed_exit": 1,
+      "observed_errors": [
+        "loopr2.dag.acyclic: R2-00->R2-08->R2-07->R2-06->R2-05->R2-04->R2-01->R2-00; R2-00->R2-08->R2-07->R2-06->R2-05->R2-04->R2-02->R2-00; R2-00->R2-08->R2-07->R2-06->R2-05->R2-04->R2-03->R2-00",
+        "loopr2.dag.has_root: no root task",
+        "loopr2.dag.no_orphans: unreachable=['R2-00', 'R2-01', 'R2-02', 'R2-03', 'R2-04', 'R2-05', 'R2-06', 'R2-07', 'R2-08']"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M46",
+      "name": "duplicate loop-r2 lane write scope",
+      "target": "orchestration/loop-r2/harness-contract.json",
+      "before_sha256": "4083c6e197e6b84cf8d663ff616f55a1c76c8adf42829c91fdb573db68d8707d",
+      "after_sha256": "bcef1d3aa9fbf1adf8f123e828b872c8a4cb0e89c525d5773025262b07f7076b",
+      "expected_reason": "loopr2.harness.disjoint",
+      "observed_exit": 1,
+      "observed_errors": [
+        "loopr2.harness.disjoint: duplicate/empty lane write scope"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M47",
+      "name": "claim PG consumption without evidence",
+      "target": "AMBP/r2/pg-status.tsv",
+      "before_sha256": "bbed72048c17826a8207766caa4675dcd1d00637b2a5971d15df254a7ec04a76",
+      "after_sha256": "c67a553690ad74bd99c6110b87dbaedcb64e0600845b160bbeb8f5550f270f10",
+      "expected_reason": "loopr2.pg-status.tsv.unconsumed",
+      "observed_exit": 1,
+      "observed_errors": [
+        "loopr2.pg-status.tsv.unconsumed: statuses=['CONSUMED', 'NOT_CONSUMED_NUMERIC_CALCULATOR_ONLY']"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M48",
+      "name": "delete SBOM artifact",
+      "target": "sbom.json",
+      "before_sha256": "244c0abb7288d35d3472876f0067f05b5f1a9fdb18c3d616c60b19cff7849075",
+      "after_sha256": "MISSING",
+      "expected_reason": "loopr2.deliverable.sbom.json.exists",
+      "observed_exit": 1,
+      "observed_errors": [
+        "loopr2.deliverable.sbom.json.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{5187ceab-d6bc-4251-9e3e-20810b3bb222}\\Temp\\apgge-M48-ndur9o0f\\repo\\sbom.json"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M49",
+      "name": "inject Math.random into deterministic game world",
+      "target": "src/games/breakwater/world.ts",
+      "before_sha256": "bea24865ae234de6c0d20ba7cc2367bfeb6e9f5aabd2bc488868738125c16e6b",
+      "after_sha256": "9277b6b37c7e8fa5f1c68e66ce769b7abaf31c576c0eb1e786707fdc9b1eb3ed",
+      "expected_reason": "loopr2.determinism.src/games/breakwater/world.ts",
+      "observed_exit": 1,
+      "observed_errors": [
+        "loopr2.determinism.src/games/breakwater/world.ts: Math.random found in game-world source"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M50",
+      "name": "delete product mutation evidence",
+      "target": "evidence/loop/r2/product-mutations.json",
+      "before_sha256": "97f4bff8f36ebf40140f5c7bfec27bee8c7c9adb162b2213af469523f6d81b54",
+      "after_sha256": "MISSING",
+      "expected_reason": "loopr2.product_mutations.exists",
+      "observed_exit": 1,
+      "observed_errors": [
+        "loopr2.product_mutations.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{5187ceab-d6bc-4251-9e3e-20810b3bb222}\\Temp\\apgge-M50-r0ns0ya8\\repo\\evidence\\loop\\r2\\product-mutations.json"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M51",
+      "name": "delete final R5 closure obligation",
+      "target": "AMBP/acceptance/r5-obligations.tsv",
+      "before_sha256": "380f049369a7307050effa41955e9a18402a63efe4bdd98b4d4430cf779f7142",
+      "after_sha256": "5af07a7ad30ac734eef89f9a6b1b0a4291d64d0ce00ad05232f89498fb950724",
+      "expected_reason": "r5.obligations.exact",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.obligations.exact: ['R3-F01', 'R3-F02', 'R3-F03', 'R3-F04', 'R3-F05', 'R3-F06', 'R3-F07', 'R3-F08', 'R3-F09', 'R3-F10', 'R3-F11', 'R3-F12', 'R3-F13', 'R3-F14', 'R3-F15', 'R3-F16', 'R3-F17', 'R3-F18', 'R3-F19', 'R3-F20', 'R3-F21', 'R3-F22', 'R3-F23', 'R3-F24', 'R3-F25', 'R3-F26', 'R3-F27']"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M52",
+      "name": "delete final R3 finding acceptance case",
+      "target": "AMBP/acceptance/cases.tsv",
+      "before_sha256": "eb60b5913b2af2d40309439335682122ce5b1e887f0d7847df722b106e575485",
+      "after_sha256": "35fd24fb1304ec79c152d77000c831095720d5b7418528ce68f6ec6b38f03eeb",
+      "expected_reason": "acceptance.cases.required_markers",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.cases.unique: count=206",
+        "acceptance.cases.required_markers: missing=['AC-R3-F28']",
+        "acceptance.traceability.case_refs: dangling trace reference",
+        "r5.obligations.R3-F28.cases: AC-R3-F28/AC-R5-F28",
+        "r5.gate_reinforcement.HG12.cases: ['AC-R3-F08', 'AC-R3-F14', 'AC-R3-F27', 'AC-R3-F28']",
+        "r5.gate_reinforcement.HG14.cases: ['AC-R3-F15', 'AC-R3-F16', 'AC-R3-F17', 'AC-R3-F18']"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M53",
+      "name": "delete final full-scope case",
+      "target": "AMBP/acceptance/cases.tsv",
+      "before_sha256": "eb60b5913b2af2d40309439335682122ce5b1e887f0d7847df722b106e575485",
+      "after_sha256": "54369c5db1cdbe932778663c981d526d5ba9daa9824f5f1ec99e8d6e478adadc",
+      "expected_reason": "acceptance.cases.required_markers",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.cases.unique: count=206",
+        "acceptance.cases.required_markers: missing=['AC-STAGE-FINAL']",
+        "acceptance.traceability.case_refs: dangling trace reference",
+        "r5.stages.FINAL.exit_case: AC-STAGE-FINAL",
+        "r5.gate_reinforcement.HG15.cases: ['AC-R3-F01', 'AC-R3-F04', 'AC-R3-F09', 'AC-R5-F01']"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M54",
+      "name": "weaken stage full_scope_required",
+      "target": "AMBP/acceptance/stage-convergence.tsv",
+      "before_sha256": "79330be0fd42d9038765912230df02e7ae4579a545822e2bd1b02173e8b6226a",
+      "after_sha256": "63e936bc7975103293dc7ac2aae9d1e3d34171afb8eba1f23e9677fe0875fe44",
+      "expected_reason": "r5.stages.full_scope",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.stages.full_scope: stage scope shrink"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M55",
+      "name": "allow partial scope in final stage",
+      "target": "AMBP/acceptance/stage-convergence.tsv",
+      "before_sha256": "79330be0fd42d9038765912230df02e7ae4579a545822e2bd1b02173e8b6226a",
+      "after_sha256": "f8739d0fcfa3a57218fff5c5e269bc21cb04c306665be85f0b2987da6ef84e85",
+      "expected_reason": "r5.stages.full_scope",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.stages.full_scope: stage scope shrink"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M56",
+      "name": "drop middle stage M2",
+      "target": "AMBP/acceptance/stage-convergence.tsv",
+      "before_sha256": "79330be0fd42d9038765912230df02e7ae4579a545822e2bd1b02173e8b6226a",
+      "after_sha256": "a869be2f33315e7e510b25435adc3f1115cd3d376de8d56cc13aedc8ee717052",
+      "expected_reason": "r5.stages.exact",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.stages.exact: ['M0', 'M1', 'M3', 'M4', 'M5', 'FINAL']"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M57",
+      "name": "blank R5 closure obligation evidence",
+      "target": "AMBP/acceptance/r5-obligations.tsv",
+      "before_sha256": "380f049369a7307050effa41955e9a18402a63efe4bdd98b4d4430cf779f7142",
+      "after_sha256": "2e5ebedd988dcf32c4afd697bc022bb8adad2be5f7cc1d8ca19a135a8cfafa4d",
+      "expected_reason": "r5.obligations.fields",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.obligations.fields: empty or non-closed obligation"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M58",
+      "name": "inject forbidden tool state",
+      "target": "AMBP/acceptance/toolchain-coverage.tsv",
+      "before_sha256": "5412bcdae395b844d86677b2232549121b43cd2139af7ed69df9cd7b339ab350",
+      "after_sha256": "aedb85be8f3988054ee10c542bdced5c0c8a804a681ab0a7eee38e95b4e7f013",
+      "expected_reason": "acceptance.tools.r5_states",
+      "observed_exit": 1,
+      "observed_errors": [
+        "acceptance.tools.r5_states: bad=['CTL-05']"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M59",
+      "name": "delete per-tool TRC row",
+      "target": "AMBP/acceptance/trc-ledger.tsv",
+      "before_sha256": "16ed721b70e74fbb01d34eb017531b25ee161163b72a38983737b4d14711542b",
+      "after_sha256": "de07210bbe14ecfb3a9f285844cf8143cb0477e4800df69d8e68cdafd25047ee",
+      "expected_reason": "r5.trc.exact",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.trc.exact: ['CTL-02', 'CTL-03', 'CTL-05', 'CTL-07', 'CTL-08', 'CTL-11', 'WEB-01', 'WEB-02', 'WEB-03', 'WEB-04', 'QA-01', 'AUDIO-01', 'ASSET-02', 'GAME-01', 'QA-05', 'ASSET-11', 'GAME-05', 'QA-08']"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M60",
+      "name": "blank TRC rollback",
+      "target": "AMBP/acceptance/trc-ledger.tsv",
+      "before_sha256": "16ed721b70e74fbb01d34eb017531b25ee161163b72a38983737b4d14711542b",
+      "after_sha256": "29cc3b770008f6039d67dcce072713297cda903c232eceaaa9f572e763d303ce",
+      "expected_reason": "r5.trc.fields",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.trc.fields: empty/invalid TRC field"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M61",
+      "name": "drop HG15 reinforcement",
+      "target": "AMBP/acceptance/r5-gate-reinforcement.tsv",
+      "before_sha256": "8008ab1bfdb0ebe353cd5d770ef4ff4e9c20ad6ad25eebd5ed0d91b2cf294ba3",
+      "after_sha256": "1d8b758437a918247cac64ff68ea2cec72e99e9aea683d83825fa30ab4720f0c",
+      "expected_reason": "r5.gate_reinforcement.exact",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.gate_reinforcement.exact: ['HG01', 'HG02', 'HG03', 'HG04', 'HG05', 'HG06', 'HG07', 'HG08', 'HG09', 'HG10', 'HG11', 'HG12', 'HG13', 'HG14']"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M62",
+      "name": "blank receipt required fields",
+      "target": "AMBP/acceptance/receipt-contract.tsv",
+      "before_sha256": "32cd2bd4841e211fedd56de022efed7b5178705b225b25f0d48c0672c64c1175",
+      "after_sha256": "fbbafacc2e47247d0eaae01ce79d8342d120c0b366d9e1ff02c3d1ffdd3631e7",
+      "expected_reason": "r5.receipt_contract.fields",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.receipt_contract.fields: empty/inactive receipt contract"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M63",
+      "name": "empty discovery source refs",
+      "target": "AMBP/bundle/discovery.json",
+      "before_sha256": "f38209361777e4797202979cd060d0d890f4d4d954c8827738de08f39530cb9c",
+      "after_sha256": "7da0ed234ff50334a75b403bbcd8d73752f11dab851fc8b7348940ecbfbe6a34",
+      "expected_reason": "r5.discovery.refs",
+      "observed_exit": 1,
+      "observed_errors": [
+        "bundle.file.discovery.json.sha256: digest mismatch",
+        "r5.discovery.refs: missing source refs"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M64",
+      "name": "revert bundle revision to r1",
+      "target": "AMBP/bundle/bundle.json",
+      "before_sha256": "d4394196d0cb7a06c9a5a945610f8a08d198b9e8343266caa1f04b1f66947c48",
+      "after_sha256": "94f033885b1d6e361576d094b622a92bdf47be2215c1e74bdeed9967900610c9",
+      "expected_reason": "r5.bundle.revision",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.bundle.revision: 2026.12.23-r1-apgge-ambp",
+        "bundle.bundle_digest: digest mismatch",
+        "bundle.content_digest: content digest mismatch"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M65",
+      "name": "change bundle base_ref",
+      "target": "AMBP/bundle/bundle.json",
+      "before_sha256": "d4394196d0cb7a06c9a5a945610f8a08d198b9e8343266caa1f04b1f66947c48",
+      "after_sha256": "eaaecd588c65693b025c342468d72a3c96c5d127f1f5e9a9f05326dcaa347972",
+      "expected_reason": "r5.bundle.base_ref",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.bundle.base_ref: none",
+        "bundle.bundle_digest: digest mismatch",
+        "bundle.content_digest: content digest mismatch"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M66",
+      "name": "delete R5 promotion authorization",
+      "target": "AMBP/r5/OWNER-AUTHORITY-PROMOTION.json",
+      "before_sha256": "4d9c342acfc547f96b771154b51d91d15092d79427b512013c853e60c8a6cc69",
+      "after_sha256": "MISSING",
+      "expected_reason": "r5.promotion.exists",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.promotion.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{5187ceab-d6bc-4251-9e3e-20810b3bb222}\\Temp\\apgge-M66-jh4sh4kh\\repo\\AMBP\\r5\\OWNER-AUTHORITY-PROMOTION.json"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M67",
+      "name": "promote without product release boundary",
+      "target": "AMBP/r5/OWNER-AUTHORITY-PROMOTION.json",
+      "before_sha256": "4d9c342acfc547f96b771154b51d91d15092d79427b512013c853e60c8a6cc69",
+      "after_sha256": "af69280ea0039bf57be8f97ba057dc5bbe6f96841bee930770a8a6c32c325e6b",
+      "expected_reason": "r5.promotion.boundary",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.promotion.boundary: promotion boundary invalid"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M68",
+      "name": "delete generator parity evidence",
+      "target": "evidence/loop/r5/generator-parity.json",
+      "before_sha256": "40a62dc60b4d02f3c00198c51f7525482106cbbe3b991eb9b16cb5eb122ebfd5",
+      "after_sha256": "MISSING",
+      "expected_reason": "r5.generator_parity.exists",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.closure.R3-F16.fields: closure receipt invalid",
+        "r5.closure.R3-F18.fields: closure receipt invalid",
+        "r5.closure.R3-F20.fields: closure receipt invalid",
+        "r5.closure.R3-F22.fields: closure receipt invalid",
+        "r5.closure.R3-F26.fields: closure receipt invalid",
+        "r5.closure.R3-F28.fields: closure receipt invalid",
+        "r5.generator_parity.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{5187ceab-d6bc-4251-9e3e-20810b3bb222}\\Temp\\apgge-M68-43imhejx\\repo\\evidence\\loop\\r5\\generator-parity.json"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M69",
+      "name": "set generator parity verdict fail",
+      "target": "evidence/loop/r5/generator-parity.json",
+      "before_sha256": "40a62dc60b4d02f3c00198c51f7525482106cbbe3b991eb9b16cb5eb122ebfd5",
+      "after_sha256": "9c668285e73efa563f936dce23b913c492c6c7ef1fdc85a0a5c74cd2a7437e86",
+      "expected_reason": "r5.parity.verdict",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.parity.verdict: generator parity failed"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M70",
+      "name": "remove REQ-APGGE-043 from master",
+      "target": "AMBP/MASTER-BLUEPRINT.md",
+      "before_sha256": "91caf5593a00ff6f359742ffbeb2576d71dd6cc579a33feff942b5354b0bf59f",
+      "after_sha256": "35a3bbdeabb7e8ba9e0cb25c2214eb96c6fc2c1300c9081e4c2bf8630dda33c3",
+      "expected_reason": "master.req.REQ-APGGE-043",
+      "observed_exit": 1,
+      "observed_errors": [
+        "master.req.REQ-APGGE-043: missing requirement in master"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M71",
+      "name": "blank HG reinforcement fail-closed rule",
+      "target": "AMBP/acceptance/r5-gate-reinforcement.tsv",
+      "before_sha256": "8008ab1bfdb0ebe353cd5d770ef4ff4e9c20ad6ad25eebd5ed0d91b2cf294ba3",
+      "after_sha256": "01629e2f5ea5055f179f245cd485b2f67a7095829025ea3562b543372353d17a",
+      "expected_reason": "r5.gate_reinforcement.fields",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.gate_reinforcement.fields: empty gate reinforcement field"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M72",
+      "name": "delete PG consumption evidence",
+      "target": "evidence/loop/r5/pg-consumption.json",
+      "before_sha256": "7e284448265d38214f8b3edfe3cce3fee0f5d3c777fec1d937ddce7f9fe3beb7",
+      "after_sha256": "MISSING",
+      "expected_reason": "r5.evidence.pg_consumption.exists",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.closure.R3-F02.fields: closure receipt invalid",
+        "r5.evidence.pg_consumption.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{5187ceab-d6bc-4251-9e3e-20810b3bb222}\\Temp\\apgge-M72-aprt9q9j\\repo\\evidence\\loop\\r5\\pg-consumption.json"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M73",
+      "name": "mark consumed PG entry as NOT_RUN",
+      "target": "evidence/loop/r5/pg-consumption.json",
+      "before_sha256": "7e284448265d38214f8b3edfe3cce3fee0f5d3c777fec1d937ddce7f9fe3beb7",
+      "after_sha256": "b2b6820e4e5f9f431eb522b0ce79a844f515286c4eacda505ba2a220c4472f2e",
+      "expected_reason": "r5.pg.entries_fields",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.pg.entries_fields: bad PG entry"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M74",
+      "name": "claim teleport used in benchmark A",
+      "target": "evidence/loop/r5/benchmark-a.json",
+      "before_sha256": "6edd8acbe3837d12c44f292df26e8656ba4a4c399a4bd0ef6d3e37e97231f77f",
+      "after_sha256": "b44cec568d3c5ede61e9e759f817c4ccda5995dffb2230d5399905c2bd90f005",
+      "expected_reason": "r5.benchmark_a.real_input",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.benchmark_a.real_input: teleport/direct-state shortcut"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M75",
+      "name": "mark benchmark C unsealed",
+      "target": "evidence/loop/r5/benchmark-c.json",
+      "before_sha256": "b5f4165093ee58b2e6793e57a71d09c2885c271cec04bd355338179eef84c47c",
+      "after_sha256": "0a3f4ef38f2593b0fae1c489b599256d23f4236b7ddbf8b9c2617b8ef6d4b0ab",
+      "expected_reason": "r5.benchmark_c.status",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.benchmark_c.status: PASS_LOCAL"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M76",
+      "name": "forge GPU renderer as SwiftShader",
+      "target": "evidence/loop/r5/gpu-profile.json",
+      "before_sha256": "c814a75daf7f6b3d86f0e74904ecab133a144d07f537b36a48ddee180bb5ff04",
+      "after_sha256": "f6b4bdc2392fed8c3a7b31cc19b231600e2873b1548e1f0a6875ca336c6953b3",
+      "expected_reason": "r5.gpu.hardware",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.gpu.hardware: ANGLE SwiftShader"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M77",
+      "name": "mark visual oracle failed",
+      "target": "evidence/loop/r5/visual-oracle.json",
+      "before_sha256": "5ce78e3ed81bf225f6da03666ede00283139e3e50091a065edc02b00a4e8211c",
+      "after_sha256": "e5f091871251806b643f3a3f1d8a8a37af1dd4a591512a21b65a7976be64c02d",
+      "expected_reason": "r5.visual_oracle.status",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.visual_oracle.status: 48/48"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M78",
+      "name": "revert R5 oracle freeze status",
+      "target": "evidence/oracle-freeze.json",
+      "before_sha256": "e88affb309bb66210e4ad78a6113e81ea59168d944dadb0dc92cc8f0ab37d526",
+      "after_sha256": "3e5b048acb7b7b4b835b0d1bdf30eb133079fc4ca9f112b851d65fe8cc379a5c",
+      "expected_reason": "r5.freeze.status",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.freeze.status: NOT_FROZEN"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M79",
+      "name": "claim imported third-party asset",
+      "target": "ASSET-MANIFEST.json",
+      "before_sha256": "5775413fbfa0afcc3e6b3484264248bfbd4114a9c485b00140332730cd44a482",
+      "after_sha256": "492860ab38348ff5736d0d5469daad7a96bfa2f7163b4ed9eaee8446f8df413c",
+      "expected_reason": "r5.manifest.imported_empty",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.manifest.imported_empty: imported third-party assets claimed"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M80",
+      "name": "reopen R5 closure obligation",
+      "target": "AMBP/acceptance/r5-obligations.tsv",
+      "before_sha256": "380f049369a7307050effa41955e9a18402a63efe4bdd98b4d4430cf779f7142",
+      "after_sha256": "23f35a4176a4bbb85dc2c3b08c15a645c09e1096d7ee1e011d0845f0c99c0664",
+      "expected_reason": "r5.obligations.fields",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.obligations.fields: empty or non-closed obligation"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M81",
+      "name": "classify optional external as HOLD",
+      "target": "AMBP/acceptance/optional-external.tsv",
+      "before_sha256": "1e1d9a31ca16a9af9b8031b3eb785c00d00211b83071e07e4b45b8b5453ac1a5",
+      "after_sha256": "c24455e9cf8ae3d268522eda450e7229489eccb2c98c42645f9159ad890d936a",
+      "expected_reason": "r5.optional_external.rows",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.optional_external.rows: optional external classification/blocking invalid"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M82",
+      "name": "mark R5 closure receipt failed",
+      "target": "evidence/loop/r5/closure/R3-F01.json",
+      "before_sha256": "1e3000597eb8428752e90588cb55c33517bd589564765219ff052180e8b4926f",
+      "after_sha256": "6bb1f64b61609be83a7afbd9af06e9c572d6765bf415c3b7859b4fa0c2c23de1",
+      "expected_reason": "r5.closure.R3-F01.fields",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.closure.R3-F01.fields: closure receipt invalid"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M83",
+      "name": "claim host attestation in R5 promotion",
+      "target": "AMBP/r5/OWNER-AUTHORITY-PROMOTION.json",
+      "before_sha256": "4d9c342acfc547f96b771154b51d91d15092d79427b512013c853e60c8a6cc69",
+      "after_sha256": "16cd0e3469e8189bdf5948ab14be02b38f907dcc691092f12a6c6747a091f9b7",
+      "expected_reason": "r5.promotion.boundary",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.promotion.boundary: promotion boundary invalid"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M84",
+      "name": "fail Blender toolchain probe",
+      "target": "evidence/loop/r5/toolchain-probes.json",
+      "before_sha256": "f96419895d27bb18594f9bdd8cf35f69f8f5ac5a500076691f19e32ea74eb023",
+      "after_sha256": "5ecae82a96459c9defc4656e53a8a7ab3443905b39e9e9596871a488d8d6541b",
+      "expected_reason": "r5.toolchain.ASSET-BLENDER",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.toolchain.ASSET-BLENDER: FAILED"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M85",
+      "name": "delete Benchmark B evidence",
+      "target": "evidence/loop/r5/benchmark-b.json",
+      "before_sha256": "d1eb5f17023a39066f64e2d96883fade6d5aba9e41291e0a82af3fc0f7d3f377",
+      "after_sha256": "MISSING",
+      "expected_reason": "r5.evidence.benchmark_b.exists",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.closure.R3-F03.fields: closure receipt invalid",
+        "r5.trc.evidence_paths: missing TRC evidence path",
+        "r5.trc.adapter_paths: missing adapter evidence",
+        "r5.evidence.benchmark_b.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{5187ceab-d6bc-4251-9e3e-20810b3bb222}\\Temp\\apgge-M85-_6fumtge\\repo\\evidence\\loop\\r5\\benchmark-b.json"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    },
+    {
+      "mutation_id": "M86",
+      "name": "lose Benchmark A journey win",
+      "target": "evidence/loop/r5/benchmark-a.json",
+      "before_sha256": "6edd8acbe3837d12c44f292df26e8656ba4a4c399a4bd0ef6d3e37e97231f77f",
+      "after_sha256": "1fc542ef9b5391ce3e6b043f25a15aca4466f3c62bdb3e4de686400fc1eeebb3",
+      "expected_reason": "r5.benchmark_a.win",
+      "observed_exit": 1,
+      "observed_errors": [
+        "r5.benchmark_a.win: journey not won"
+      ],
+      "observed_reason_match": true,
+      "rejected": true,
+      "passed_reason": true
+    }
+  ]
+}

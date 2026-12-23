@@ -243,7 +243,7 @@ def mutations() -> list[tuple[str, str, str, str, callable]]:
         p.write_text("".join(lines), encoding="utf-8")
 
     def m38(r):
-        rs(r / "DAG.tsv", "T18\tT17\t", "T18\tT18\t")
+        rs(r / "DAG.tsv", "R5-01\tR5-00\t", "R5-01\tR5-01\t")
 
     def m44(r):
         (r / "AMBP/r2/ACCEPTANCE-RECONCILIATION.md").unlink()
@@ -271,123 +271,97 @@ def mutations() -> list[tuple[str, str, str, str, callable]]:
         (r / "evidence/loop/r2/product-mutations.json").unlink()
 
     def m51(r):
-        p = r / "AMBP/acceptance/r4-obligations.tsv"
-        lines_filter(p, lambda ln: not ln.startswith("R3-F28\t"))
+        lines_filter(r / "AMBP/acceptance/r5-obligations.tsv", lambda ln: not ln.startswith("R3-F28\t"))
 
     def m52(r):
-        p = r / "AMBP/acceptance/cases.tsv"
-        lines_filter(p, lambda ln: not ln.startswith("AC-R3-F28\t"))
+        lines_filter(r / "AMBP/acceptance/cases.tsv", lambda ln: not ln.startswith("AC-R3-F28\t"))
 
     def m53(r):
-        p = r / "AMBP/acceptance/cases.tsv"
-        lines_filter(p, lambda ln: not ln.startswith("AC-STAGE-FINAL\t"))
+        lines_filter(r / "AMBP/acceptance/cases.tsv", lambda ln: not ln.startswith("AC-STAGE-FINAL\t"))
 
     def m54(r):
         p = r / "AMBP/acceptance/stage-convergence.tsv"
-        lines = p.read_text(encoding="utf-8").splitlines(True)
         out = []
-        for ln in lines:
+        for ln in p.read_text(encoding="utf-8").splitlines(True):
             if ln.startswith("M3\t"):
-                c = ln.rstrip("\n").split("\t")
-                c[8] = "false"
-                ln = "\t".join(c) + "\n"
+                c = ln.rstrip("\n").split("\t"); c[8] = "false"; ln = "\t".join(c) + "\n"
             out.append(ln)
         p.write_text("".join(out), encoding="utf-8")
 
     def m55(r):
         p = r / "AMBP/acceptance/stage-convergence.tsv"
-        lines = p.read_text(encoding="utf-8").splitlines(True)
         out = []
-        for ln in lines:
+        for ln in p.read_text(encoding="utf-8").splitlines(True):
             if ln.startswith("FINAL\t"):
-                c = ln.rstrip("\n").split("\t")
-                c[9] = "true"
-                ln = "\t".join(c) + "\n"
+                c = ln.rstrip("\n").split("\t"); c[9] = "true"; ln = "\t".join(c) + "\n"
             out.append(ln)
         p.write_text("".join(out), encoding="utf-8")
 
     def m56(r):
-        p = r / "AMBP/acceptance/stage-convergence.tsv"
-        lines_filter(p, lambda ln: not ln.startswith("M2\t"))
+        lines_filter(r / "AMBP/acceptance/stage-convergence.tsv", lambda ln: not ln.startswith("M2\t"))
 
     def m57(r):
-        p = r / "AMBP/acceptance/r4-obligations.tsv"
+        p = r / "AMBP/acceptance/r5-obligations.tsv"
         lines = p.read_text(encoding="utf-8").splitlines(True)
-        c = lines[1].rstrip("\n").split("\t")
-        c[7] = ""
-        lines[1] = "\t".join(c) + "\n"
+        c = lines[1].rstrip("\n").split("\t"); c[8] = ""; lines[1] = "\t".join(c) + "\n"
         p.write_text("".join(lines), encoding="utf-8")
 
     def m58(r):
         p = r / "AMBP/acceptance/toolchain-coverage.tsv"
-        lines = p.read_text(encoding="utf-8").splitlines(True)
         out = []
-        for ln in lines:
+        for ln in p.read_text(encoding="utf-8").splitlines(True):
             if ln.startswith("CTL-05\t"):
-                c = ln.rstrip("\n").split("\t")
-                c[5] = "ACTIVE_CONSUMED"
-                ln = "\t".join(c) + "\n"
+                c = ln.rstrip("\n").split("\t"); c[5] = "ACTIVE_CONSUMED"; ln = "\t".join(c) + "\n"
             out.append(ln)
         p.write_text("".join(out), encoding="utf-8")
 
     def m59(r):
-        p = r / "AMBP/acceptance/trc-ledger.tsv"
-        lines_filter(p, lambda ln: not ln.startswith("QA-02\t"))
+        lines_filter(r / "AMBP/acceptance/trc-ledger.tsv", lambda ln: not ln.startswith("QA-02\t"))
 
     def m60(r):
         p = r / "AMBP/acceptance/trc-ledger.tsv"
         lines = p.read_text(encoding="utf-8").splitlines(True)
-        c = lines[1].rstrip("\n").split("\t")
-        c[5] = ""
-        lines[1] = "\t".join(c) + "\n"
+        c = lines[1].rstrip("\n").split("\t"); c[5] = ""; lines[1] = "\t".join(c) + "\n"
         p.write_text("".join(lines), encoding="utf-8")
 
     def m61(r):
-        p = r / "AMBP/acceptance/r4-gate-reinforcement.tsv"
-        lines_filter(p, lambda ln: not ln.startswith("HG15\t"))
+        lines_filter(r / "AMBP/acceptance/r5-gate-reinforcement.tsv", lambda ln: not ln.startswith("HG15\t"))
 
     def m62(r):
         p = r / "AMBP/acceptance/receipt-contract.tsv"
         lines = p.read_text(encoding="utf-8").splitlines(True)
-        c = lines[1].rstrip("\n").split("\t")
-        c[1] = ""
-        lines[1] = "\t".join(c) + "\n"
+        c = lines[1].rstrip("\n").split("\t"); c[1] = ""; lines[1] = "\t".join(c) + "\n"
         p.write_text("".join(lines), encoding="utf-8")
 
     def m63(r):
         p = r / "AMBP/bundle/discovery.json"
-        d = json.loads(p.read_text(encoding="utf-8"))
-        d["items"][0]["refs"] = []
+        d = json.loads(p.read_text(encoding="utf-8")); d["items"][0]["refs"] = []
         p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     def m64(r):
         p = r / "AMBP/bundle/bundle.json"
-        b = json.loads(p.read_text(encoding="utf-8"))
-        b["revision"] = "2026.12.23-r1-apgge-ambp"
+        b = json.loads(p.read_text(encoding="utf-8")); b["revision"] = "2026.12.23-r1-apgge-ambp"
         p.write_text(json.dumps(b, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     def m65(r):
         p = r / "AMBP/bundle/bundle.json"
-        b = json.loads(p.read_text(encoding="utf-8"))
-        b["base_ref"] = "none"
+        b = json.loads(p.read_text(encoding="utf-8")); b["base_ref"] = "none"
         p.write_text(json.dumps(b, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     def m66(r):
-        (r / "AMBP/r4/OWNER-AUTHORITY-PROMOTION.json").unlink()
+        (r / "AMBP/r5/OWNER-AUTHORITY-PROMOTION.json").unlink()
 
     def m67(r):
-        p = r / "AMBP/r4/OWNER-AUTHORITY-PROMOTION.json"
-        d = json.loads(p.read_text(encoding="utf-8"))
-        d["product_release_authorized"] = True
+        p = r / "AMBP/r5/OWNER-AUTHORITY-PROMOTION.json"
+        d = json.loads(p.read_text(encoding="utf-8")); d["product_release_authorized"] = True
         p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     def m68(r):
-        (r / "evidence/loop/r4/generator-parity.json").unlink()
+        (r / "evidence/loop/r5/generator-parity.json").unlink()
 
     def m69(r):
-        p = r / "evidence/loop/r4/generator-parity.json"
-        d = json.loads(p.read_text(encoding="utf-8"))
-        d["verdict"] = "FAIL_CLOSED"
+        p = r / "evidence/loop/r5/generator-parity.json"
+        d = json.loads(p.read_text(encoding="utf-8")); d["verdict"] = "FAIL_CLOSED"
         p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     def m70(r):
@@ -395,12 +369,45 @@ def mutations() -> list[tuple[str, str, str, str, callable]]:
         rs(p, "REQ-APGGE-043", "REQ-APGGE-REMOVED")
 
     def m71(r):
-        p = r / "AMBP/acceptance/r4-gate-reinforcement.tsv"
+        p = r / "AMBP/acceptance/r5-gate-reinforcement.tsv"
         lines = p.read_text(encoding="utf-8").splitlines(True)
-        c = lines[1].rstrip("\n").split("\t")
-        c[3] = ""
-        lines[1] = "\t".join(c) + "\n"
+        c = lines[1].rstrip("\n").split("\t"); c[3] = ""; lines[1] = "\t".join(c) + "\n"
         p.write_text("".join(lines), encoding="utf-8")
+
+    def _jmut(rel, fn):
+        def inner(r):
+            p = r / rel
+            d = json.loads(p.read_text(encoding="utf-8"))
+            fn(d)
+            p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        return inner
+
+    def _unlink(rel):
+        def inner(r):
+            (r / rel).unlink()
+        return inner
+
+    m72 = _unlink("evidence/loop/r5/pg-consumption.json")
+    def m73(r):
+        p = r / "evidence/loop/r5/pg-consumption.json"
+        d = json.loads(p.read_text(encoding="utf-8")); d["entries"][0]["status"] = "NOT_RUN"; d["entries"][0]["runtime_loaded"] = False
+        p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    m74 = _jmut("evidence/loop/r5/benchmark-a.json", lambda d: d.__setitem__("teleport_used", True))
+    m75 = _jmut("evidence/loop/r5/benchmark-c.json", lambda d: d.__setitem__("sealed", False))
+    def m76(r):
+        p = r / "evidence/loop/r5/gpu-profile.json"; d = json.loads(p.read_text(encoding="utf-8")); d["webgl"]["renderer"] = "ANGLE SwiftShader"; p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    m77 = _jmut("evidence/loop/r5/visual-oracle.json", lambda d: d.__setitem__("passed", False))
+    m78 = _jmut("evidence/oracle-freeze.json", lambda d: d.__setitem__("status", "NOT_FROZEN"))
+    m79 = _jmut("ASSET-MANIFEST.json", lambda d: d.__setitem__("imported_third_party_assets", ["stolen.glb"]))
+    def m80(r):
+        p = r / "AMBP/acceptance/r5-obligations.tsv"; lines = p.read_text(encoding="utf-8").splitlines(True); c = lines[1].rstrip("\n").split("\t"); c[10] = "OPEN"; lines[1] = "\t".join(c) + "\n"; p.write_text("".join(lines), encoding="utf-8")
+    def m81(r):
+        p = r / "AMBP/acceptance/optional-external.tsv"; lines = p.read_text(encoding="utf-8").splitlines(True); c = lines[1].rstrip("\n").split("\t"); c[2] = "HOLD"; lines[1] = "\t".join(c) + "\n"; p.write_text("".join(lines), encoding="utf-8")
+    m82 = _jmut("evidence/loop/r5/closure/R3-F01.json", lambda d: d.__setitem__("verdict", "FAIL_CLOSED"))
+    m83 = _jmut("AMBP/r5/OWNER-AUTHORITY-PROMOTION.json", lambda d: d.__setitem__("host_attestation", True))
+    m84 = _jmut("evidence/loop/r5/toolchain-probes.json", lambda d: [e.__setitem__("status", "FAILED") for e in d["entries"] if e.get("id") == "ASSET-BLENDER"])
+    m85 = _unlink("evidence/loop/r5/benchmark-b.json")
+    m86 = _jmut("evidence/loop/r5/benchmark-a.json", lambda d: d["final_state"].__setitem__("status", "lost"))
 
     return [
         ("M01", "delete PACK01", "AMBP/bundle/packs/01-intent-outcomes.md", "bundle.file.packs/01-intent-outcomes.md.exists", m01),
@@ -440,7 +447,7 @@ def mutations() -> list[tuple[str, str, str, str, callable]]:
         ("M35", "duplicate requirement id", "AMBP/acceptance/requirements.tsv", "acceptance.requirements.exact", m35),
         ("M36", "dangling requirement intent reference", "AMBP/acceptance/requirements.tsv", "acceptance.req.REQ-APGGE-001.intent_refs", m36),
         ("M37", "dangling traceability case reference", "AMBP/acceptance/traceability-matrix.tsv", "acceptance.traceability.case_refs", m37),
-        ("M38", "self dependency in task DAG", "DAG.tsv", "taskdag.T18.dep_exists", m38),
+        ("M38", "self dependency in task DAG", "DAG.tsv", "taskdag.R5-01.dep_exists", m38),
         ("M39", "treat SELECTED as QUALIFIED", "AMBP/acceptance/toolchain-coverage.tsv", "acceptance.tools.no_selected_as_qualified", m39),
         ("M40", "remove REQ-APGGE-034 from master", "AMBP/MASTER-BLUEPRINT.md", "master.req.REQ-APGGE-034", m40),
         ("M42", "duplicate curated tool id", "AMBP/acceptance/toolchain-coverage.tsv", "acceptance.tools.unique", m42),
@@ -452,27 +459,42 @@ def mutations() -> list[tuple[str, str, str, str, callable]]:
         ("M48", "delete SBOM artifact", "sbom.json", "loopr2.deliverable.sbom.json.exists", m48),
         ("M49", "inject Math.random into deterministic game world", "src/games/breakwater/world.ts", "loopr2.determinism.src/games/breakwater/world.ts", m49),
         ("M50", "delete product mutation evidence", "evidence/loop/r2/product-mutations.json", "loopr2.product_mutations.exists", m50),
-        ("M51", "delete final R3 remediation obligation", "AMBP/acceptance/r4-obligations.tsv", "r4.obligations.exact", m51),
+        ("M51", "delete final R5 closure obligation", "AMBP/acceptance/r5-obligations.tsv", "r5.obligations.exact", m51),
         ("M52", "delete final R3 finding acceptance case", "AMBP/acceptance/cases.tsv", "acceptance.cases.required_markers", m52),
         ("M53", "delete final full-scope case", "AMBP/acceptance/cases.tsv", "acceptance.cases.required_markers", m53),
-        ("M54", "weaken stage full_scope_required", "AMBP/acceptance/stage-convergence.tsv", "r4.stages.full_scope_required", m54),
-        ("M55", "allow partial scope in final stage", "AMBP/acceptance/stage-convergence.tsv", "r4.stages.final_scope", m55),
-        ("M56", "drop middle stage M2", "AMBP/acceptance/stage-convergence.tsv", "r4.stages.exact", m56),
-        ("M57", "blank remediation evidence", "AMBP/acceptance/r4-obligations.tsv", "r4.obligations.fields", m57),
-        ("M58", "claim CKRS binding consumed", "AMBP/acceptance/toolchain-coverage.tsv", "r4.toolchain.ckrs_binding_truth", m58),
-        ("M59", "delete per-tool TRC row", "AMBP/acceptance/trc-ledger.tsv", "r4.trc.exact", m59),
-        ("M60", "blank TRC rollback", "AMBP/acceptance/trc-ledger.tsv", "r4.trc.fields", m60),
-        ("M61", "drop HG15 reinforcement", "AMBP/acceptance/r4-gate-reinforcement.tsv", "r4.gate_reinforcement.exact", m61),
-        ("M62", "blank receipt required fields", "AMBP/acceptance/receipt-contract.tsv", "r4.receipt_contract.fields", m62),
-        ("M63", "empty discovery source refs", "AMBP/bundle/discovery.json", "r4.discovery.refs", m63),
-        ("M64", "revert bundle revision to r1", "AMBP/bundle/bundle.json", "r4.bundle.revision", m64),
-        ("M65", "remove bundle base_ref", "AMBP/bundle/bundle.json", "r4.bundle.base_ref", m65),
-        ("M66", "delete R4 promotion authorization", "AMBP/r4/OWNER-AUTHORITY-PROMOTION.json", "r4.promotion.exists", m66),
-        ("M67", "promote without product release boundary", "AMBP/r4/OWNER-AUTHORITY-PROMOTION.json", "r4.promotion.boundary", m67),
-        ("M68", "delete generator parity evidence", "evidence/loop/r4/generator-parity.json", "r4.generator_parity.exists", m68),
-        ("M69", "set generator parity verdict fail", "evidence/loop/r4/generator-parity.json", "r4.generator_parity.verdict", m69),
+        ("M54", "weaken stage full_scope_required", "AMBP/acceptance/stage-convergence.tsv", "r5.stages.full_scope", m54),
+        ("M55", "allow partial scope in final stage", "AMBP/acceptance/stage-convergence.tsv", "r5.stages.full_scope", m55),
+        ("M56", "drop middle stage M2", "AMBP/acceptance/stage-convergence.tsv", "r5.stages.exact", m56),
+        ("M57", "blank R5 closure obligation evidence", "AMBP/acceptance/r5-obligations.tsv", "r5.obligations.fields", m57),
+        ("M58", "inject forbidden tool state", "AMBP/acceptance/toolchain-coverage.tsv", "acceptance.tools.r5_states", m58),
+        ("M59", "delete per-tool TRC row", "AMBP/acceptance/trc-ledger.tsv", "r5.trc.exact", m59),
+        ("M60", "blank TRC rollback", "AMBP/acceptance/trc-ledger.tsv", "r5.trc.fields", m60),
+        ("M61", "drop HG15 reinforcement", "AMBP/acceptance/r5-gate-reinforcement.tsv", "r5.gate_reinforcement.exact", m61),
+        ("M62", "blank receipt required fields", "AMBP/acceptance/receipt-contract.tsv", "r5.receipt_contract.fields", m62),
+        ("M63", "empty discovery source refs", "AMBP/bundle/discovery.json", "r5.discovery.refs", m63),
+        ("M64", "revert bundle revision to r1", "AMBP/bundle/bundle.json", "r5.bundle.revision", m64),
+        ("M65", "change bundle base_ref", "AMBP/bundle/bundle.json", "r5.bundle.base_ref", m65),
+        ("M66", "delete R5 promotion authorization", "AMBP/r5/OWNER-AUTHORITY-PROMOTION.json", "r5.promotion.exists", m66),
+        ("M67", "promote without product release boundary", "AMBP/r5/OWNER-AUTHORITY-PROMOTION.json", "r5.promotion.boundary", m67),
+        ("M68", "delete generator parity evidence", "evidence/loop/r5/generator-parity.json", "r5.generator_parity.exists", m68),
+        ("M69", "set generator parity verdict fail", "evidence/loop/r5/generator-parity.json", "r5.parity.verdict", m69),
         ("M70", "remove REQ-APGGE-043 from master", "AMBP/MASTER-BLUEPRINT.md", "master.req.REQ-APGGE-043", m70),
-        ("M71", "blank HG reinforcement fail-closed rule", "AMBP/acceptance/r4-gate-reinforcement.tsv", "r4.gate_reinforcement.fields", m71),
+        ("M71", "blank HG reinforcement fail-closed rule", "AMBP/acceptance/r5-gate-reinforcement.tsv", "r5.gate_reinforcement.fields", m71),
+        ("M72", "delete PG consumption evidence", "evidence/loop/r5/pg-consumption.json", "r5.evidence.pg_consumption.exists", m72),
+        ("M73", "mark consumed PG entry as NOT_RUN", "evidence/loop/r5/pg-consumption.json", "r5.pg.entries_fields", m73),
+        ("M74", "claim teleport used in benchmark A", "evidence/loop/r5/benchmark-a.json", "r5.benchmark_a.real_input", m74),
+        ("M75", "mark benchmark C unsealed", "evidence/loop/r5/benchmark-c.json", "r5.benchmark_c.status", m75),
+        ("M76", "forge GPU renderer as SwiftShader", "evidence/loop/r5/gpu-profile.json", "r5.gpu.hardware", m76),
+        ("M77", "mark visual oracle failed", "evidence/loop/r5/visual-oracle.json", "r5.visual_oracle.status", m77),
+        ("M78", "revert R5 oracle freeze status", "evidence/oracle-freeze.json", "r5.freeze.status", m78),
+        ("M79", "claim imported third-party asset", "ASSET-MANIFEST.json", "r5.manifest.imported_empty", m79),
+        ("M80", "reopen R5 closure obligation", "AMBP/acceptance/r5-obligations.tsv", "r5.obligations.fields", m80),
+        ("M81", "classify optional external as HOLD", "AMBP/acceptance/optional-external.tsv", "r5.optional_external.rows", m81),
+        ("M82", "mark R5 closure receipt failed", "evidence/loop/r5/closure/R3-F01.json", "r5.closure.R3-F01.fields", m82),
+        ("M83", "claim host attestation in R5 promotion", "AMBP/r5/OWNER-AUTHORITY-PROMOTION.json", "r5.promotion.boundary", m83),
+        ("M84", "fail Blender toolchain probe", "evidence/loop/r5/toolchain-probes.json", "r5.toolchain.ASSET-BLENDER", m84),
+        ("M85", "delete Benchmark B evidence", "evidence/loop/r5/benchmark-b.json", "r5.evidence.benchmark_b.exists", m85),
+        ("M86", "lose Benchmark A journey win", "evidence/loop/r5/benchmark-a.json", "r5.benchmark_a.win", m86),
     ]
 
 

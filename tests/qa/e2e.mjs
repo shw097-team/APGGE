@@ -158,9 +158,9 @@ async function run() {
     await page.goto("http://127.0.0.1:4173/index.html", { waitUntil: "networkidle" });
     await waitReady(page);
     const menu = await getState(page);
-    assert(menu.games.length === 3, "menu exposes three games");
-    assert(menu.recipes === 60 && menu.recipeStatus === "NOT_CONSUMED", "menu exposes 60 PG recipe calculators with unconsumed status");
-    assert((await page.locator(".menu-card").count()) === 3, "menu renders three cards");
+    assert(menu.games.length === 4, "menu exposes four games including revealed sealed holdout");
+    assert(menu.recipes === 60 && menu.recipeStatus === "CONSUMED_BY_RUNTIME", "menu exposes 60 PG capabilities as runtime consumed");
+    assert((await page.locator(".menu-card").count()) === 4, "menu renders four cards");
     await screenshot(page, "01-menu.png");
 
     // ---------- Breakwater Protocol ----------

@@ -55,3 +55,7 @@ CI. It is a product release decision by the Owner for the web reference slice,
 not full-scope AMBP acceptance, external J5/host attestation, target physical
 GPU 60 FPS, blind visual acceptance, rights qualification or AES Mission Gate.
 Open holds remain in `AMBP/r2/RESIDUAL-HOLDS.md`.
+
+## R5 Post-Release Amendment (2026-12-23)
+
+This release note describes the immutable v0.1.1 reference-slice release. Post-release main advanced to AMBP `2026.12.23-r5-apgge-ambp` with 60/60 PG runtime consumption, generated GLB assets, Benchmarks A/B/C, frozen visual/performance oracle, and R5 evidence under `evidence/loop/r5/`. The `v0.1.1` tag and assets are unchanged; local R5 results are `STRUCTURAL_PASS_ONLY` and external independent evaluation/J5/host signature are OPTIONAL_NONBLOCKING.

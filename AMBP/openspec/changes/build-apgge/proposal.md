@@ -47,3 +47,7 @@ rights, budget or external-effect grants.
 - R4 integrates R3-F01..F28 into `AMBP/acceptance/r4-obligations.tsv` with exact cases `AC-R3-F01..F28`.
 - Adds REQ-APGGE-036..043 and M0-M5/FINAL convergence; no stage may substitute final full-scope acceptance.
 - Compiles a new digest-bound bundle with `base_ref` equal to the R1 bundle digest; old tags remain untouched.
+
+## R5 Update
+
+Current revision `2026.12.23-r5-apgge-ambp`: R5 upgrades all requirement/case/closure rows to local implementation evidence, 60/60 PG runtime consumption, deterministic GLB pipeline, Benchmarks A/B/C, frozen visual/performance oracle and rights/SBOM/provenance. Local boundary `STRUCTURAL_PASS_ONLY`; external independent evaluation/J5/host signature optional nonblocking.

@@ -25,6 +25,9 @@ def copy_project(dst: Path) -> None:
         shutil.copytree(ROOT / folder, dst / folder)
     for name in ("package.json", "vitest.config.ts", "tsconfig.json"):
         shutil.copy2(ROOT / name, dst / name)
+    # The PG runtime test reads the canonical 60-row capability table.
+    (dst / "AMBP" / "acceptance").mkdir(parents=True, exist_ok=True)
+    shutil.copy2(ROOT / "AMBP" / "acceptance" / "pg-capabilities.tsv", dst / "AMBP" / "acceptance" / "pg-capabilities.tsv")
 
 
 def run_unit(dst: Path) -> tuple[int, str]:
@@ -84,13 +87,29 @@ def mutations() -> list[tuple[str, str, str, str, str, str]]:
             "  if (false) return state;\n",
             "rejects non-adjacent move and allows adjacent move",
         ),
+        (
+            "P06",
+            "duplicate PG60 instead of PG59 in runtime library",
+            "src/engine/pg-runtime.ts",
+            '  "PG59",\n  "PG60"\n',
+            '  "PG60",\n  "PG60"\n',
+            "PG01..PG60",
+        ),
+        (
+            "P07",
+            "remove sealed holdout non-adjacent move guard",
+            "src/games/sealed/state.ts",
+            "    if (Math.abs(action.dx) + Math.abs(action.dy) !== 1) return state;\n",
+            "    if (false) return state;\n",
+            "rejects illegal move",
+        ),
     ]
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--root", type=Path, default=Path("."))
-    ap.add_argument("--out", type=Path, default=Path("evidence/loop/r2/product-mutations.json"))
+    ap.add_argument("--out", type=Path, default=Path("evidence/loop/r5/product-mutations.json"))
     args = ap.parse_args()
     root = args.root.resolve()
 

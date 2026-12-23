@@ -1,13 +1,16 @@
 {
   "schema_version": 1,
-  "format": "APGGE-LOCAL-SBOM-NOT-CERTIFIED",
+  "format": "APGGE-LOCAL-SBOM-R5",
+  "revision": "2026.12.23-r5-apgge-ambp",
   "project": {
-    "name": "apgge",
+    "name": "APGGE",
+    "package": "apgge",
     "version": "0.1.1",
-    "license": "OWNER_LICENSE_PENDING"
+    "license": "MIT",
+    "license_basis": "Owner-authorized R5 local implementation; source/ referenced documents excluded from relicensing; local engineering record not legal certification"
   },
   "generated_from": "package-lock.json",
-  "tool": "scripts/generate_sbom.py (local deterministic generator; not Syft/CycloneDX certified)",
+  "tool": "scripts/generate_sbom.py (local deterministic generator; CycloneDX/SPDX-compatible fields; not external legal certification)",
   "packages": [
     {
       "name": "@dimforge/rapier3d-compat",
@@ -770,8 +773,11 @@
       "integrity": "sha512-Tb2FUhB4vUsGQlfSquQLYkApkuPAFQXGFzxWKHHumVz2dK+X1RUm/HnID4+TfIGYJ1kTcwOaCk/buYCEJr6YjQ=="
     }
   ],
+  "package_count": 95,
+  "unknown_license_packages": [],
+  "asset_provenance": "ASSET-MANIFEST.json; assets/generated/*.glb via scripts/build_procedural_assets.py + scripts/blender_generate_r5.py",
   "limitations": [
-    "No OSV vulnerability scan or REUSE compliance run",
-    "No external legal review; Owner license remains pending"
+    "Local deterministic SBOM/rights register only; external legal review and online vulnerability lookup are OPTIONAL_NONBLOCKING",
+    "No third-party art/model/texture/audio pack is imported"
   ]
 }

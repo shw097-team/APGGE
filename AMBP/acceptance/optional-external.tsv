@@ -1,0 +1,7 @@
+id	item	classification	blocking_gate	claimed_status
+OPT-01	external independent evaluation / third-party audit	OPTIONAL_NONBLOCKING		NOT_CLAIMED
+OPT-02	J5 / host signature / host attestation	OPTIONAL_NONBLOCKING		NOT_CLAIMED
+OPT-03	OSS license legal opinion	OPTIONAL_NONBLOCKING		NOT_CLAIMED
+OPT-04	GitHub ruleset / protected branch / required-check administration	OPTIONAL_NONBLOCKING		NOT_CLAIMED
+OPT-05	store submission / product publication approval	OPTIONAL_NONBLOCKING		NOT_CLAIMED
+OPT-06	online OSV vulnerability database lookup (local sandbox DNS unavailable; local SBOM/license audit PASS_LOCAL)	OPTIONAL_NONBLOCKING		NOT_CLAIMED

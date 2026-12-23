@@ -24,10 +24,10 @@
 
 ## 宿主角色
 
-- Native Codex：host planning/subagent/worktree/resume（ACTIVE_OBSERVED）
-- AES 0.11.0 / AMBP 2026.12.22-r12：sole control plane (Owner-selected source baseline)（ACTIVE_OWNER_SELECTED）
-- AES-CKRS 0.7.0：research/evidence（ACTIVE_MOUNTED）
-- PA-ASES Blueprint Compiler 0.5.0：AMBP compile（MOUNTED_COMPILED）
-- PA-ASES FDE Stack 0.4.0：SBB/RCA/Execute/Assure/Deliver adapter（MOUNTED_DEFERRED_EXECUTION）
-- Target GPU/browser：visual/performance oracle（NOT_RUN）
-- DeepSeek V4.1 Flash API：optional calibrated visual reviewer candidate（NOT_RUN）
+- Native Codex：host planning/subagent/worktree/resume（CONTROL_VERIFIED_LOCAL）
+- AES 0.11.0 / AMBP 2026.12.22-r12：sole control plane (Owner-selected source baseline)（CONTROL_VERIFIED_LOCAL）
+- AES-CKRS 0.6.0 explicit / 0.7.0 drift recorded：research/evidence explicit 0.6.0 only; 0.7.0 quarantined（CONTROL_VERIFIED_LOCAL）
+- PA-ASES Blueprint Compiler 0.5.0 skill + pa-ases 0.1.0 runtime：AMBP compile（CONSUMED_LOCAL）
+- PA-ASES FDE Stack 0.4.0 skill contract：SBB/RCA/Execute/Assure/Deliver adapter contract（SPEC_AUTHORITATIVE）
+- NVIDIA GeForce GTX 1080 ANGLE/D3D11 Chrome：visual/performance oracle hardware GPU profile（CONSUMED_LOCAL_TARGET_GPU）
+- DeepSeek V4.1 Flash API：optional calibrated visual reviewer candidate（REFERENCE_ONLY_NOT_TRIGGERED）

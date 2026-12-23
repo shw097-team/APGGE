@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "kind": "APGGE_R5_PROCEDURAL_ASSETS",
+  "tool": "python stdlib deterministic glb builder v1",
+  "deterministic_build": {
+    "first_hashes": {
+      "hull_container": "2d19350f9a422f72c4315f77ede73f20e53270af902fc6dc16713485b808d750",
+      "energy_cell": "c28c66022aede42ee7c4645783d572e9487dd9a2660fce4e2fcfa34be7f62989",
+      "breaker_console": "5c38aa86bdeb115999b31476ef70b5bebe1b63555260785dad3b33ee44560f24",
+      "wind_turbine": "5035d5faf681706d4d0694c3bcc2c66862cf76592099242b23c0adc4211c7535",
+      "gate_arch": "837075e39a1984ffb1c6ed57fc9d08898f8936b4bc0ea77452851d647871dfed",
+      "relay_beacon": "df68eb556307c800b0748a78ed1aa41f3f766fd75c89aad89aed5272d1ae31c8",
+      "ore_crystal": "70e5d50d98e0e5b0dca10ae50ababd3f2b5a54eb7e8f2689ead67e73e6e17aaf",
+      "drone": "e62e349549ed9dc5e99c461af371e8a2931639e658ad7a4c65982c4a718cc6d7",
+      "mech": "492f802b46a4d3bd1e2620f7477883862a095d05ae70bc9d3df03981a18afbb8",
+      "terrain_tile": "0c66bf788873765b858ca0869687ee139d63681709bdcd5b033988e92cc74eaf",
+      "bridge_segment": "30d1b1fc5dfa4d5cbf9b26f177a59be22e89fa1d9c043ed19758ad6c1419d895",
+      "forge_core": "f6756961c9899c949e378c25156f0f62d3970121e5264996d00375b3dddd52a7"
+    },
+    "rebuild_hashes": {
+      "hull_container": "2d19350f9a422f72c4315f77ede73f20e53270af902fc6dc16713485b808d750",
+      "energy_cell": "c28c66022aede42ee7c4645783d572e9487dd9a2660fce4e2fcfa34be7f62989",
+      "breaker_console": "5c38aa86bdeb115999b31476ef70b5bebe1b63555260785dad3b33ee44560f24",
+      "wind_turbine": "5035d5faf681706d4d0694c3bcc2c66862cf76592099242b23c0adc4211c7535",
+      "gate_arch": "837075e39a1984ffb1c6ed57fc9d08898f8936b4bc0ea77452851d647871dfed",
+      "relay_beacon": "df68eb556307c800b0748a78ed1aa41f3f766fd75c89aad89aed5272d1ae31c8",
+      "ore_crystal": "70e5d50d98e0e5b0dca10ae50ababd3f2b5a54eb7e8f2689ead67e73e6e17aaf",
+      "drone": "e62e349549ed9dc5e99c461af371e8a2931639e658ad7a4c65982c4a718cc6d7",
+      "mech": "492f802b46a4d3bd1e2620f7477883862a095d05ae70bc9d3df03981a18afbb8",
+      "terrain_tile": "0c66bf788873765b858ca0869687ee139d63681709bdcd5b033988e92cc74eaf",
+      "bridge_segment": "30d1b1fc5dfa4d5cbf9b26f177a59be22e89fa1d9c043ed19758ad6c1419d895",
+      "forge_core": "f6756961c9899c949e378c25156f0f62d3970121e5264996d00375b3dddd52a7"
+    },
+    "identical": true
+  },
+  "validation": {
+    "glb_count": 12,
+    "total_triangles": 13868,
+    "all_valid": true
+  },
+  "files": [
+    {
+      "name": "hull_container",
+      "path": "assets/generated/hull_container.glb",
+      "bytes": 57640,
+      "sha256": "2d19350f9a422f72c4315f77ede73f20e53270af902fc6dc16713485b808d750",
+      "triangles": 704,
+      "vertices": 1496,
+      "material": "hull_container_painted_steel"
+    },
+    {
+      "name": "energy_cell",
+      "path": "assets/generated/energy_cell.glb",
+      "bytes": 79868,
+      "sha256": "c28c66022aede42ee7c4645783d572e9487dd9a2660fce4e2fcfa34be7f62989",
+      "triangles": 904,
+      "vertices": 2116,
+      "material": "energy_cell_ceramic_composite"
+    },
+    {
+      "name": "breaker_console",
+      "path": "assets/generated/breaker_console.glb",
+      "bytes": 111216,
+      "sha256": "5c38aa86bdeb115999b31476ef70b5bebe1b63555260785dad3b33ee44560f24",
+      "triangles": 1232,
+      "vertices": 2972,
+      "material": "breaker_console_bakelite_steel"
+    },
+    {
+      "name": "wind_turbine",
+      "path": "assets/generated/wind_turbine.glb",
+      "bytes": 57600,
+      "sha256": "5035d5faf681706d4d0694c3bcc2c66862cf76592099242b23c0adc4211c7535",
+      "triangles": 664,
+      "vertices": 1510,
+      "material": "wind_turbine_galvanized_steel"
+    },
+    {
+      "name": "gate_arch",
+      "path": "assets/generated/gate_arch.glb",
+      "bytes": 49240,
+      "sha256": "837075e39a1984ffb1c6ed57fc9d08898f8936b4bc0ea77452851d647871dfed",
+      "triangles": 560,
+      "vertices": 1288,
+      "material": "gate_arch_reinforced_concrete"
+    },
+    {
+      "name": "relay_beacon",
+      "path": "assets/generated/relay_beacon.glb",
+      "bytes": 89292,
+      "sha256": "df68eb556307c800b0748a78ed1aa41f3f766fd75c89aad89aed5272d1ae31c8",
+      "triangles": 1028,
+      "vertices": 2364,
+      "material": "relay_beacon_signal_alloy"
+    },
+    {
+      "name": "ore_crystal",
+      "path": "assets/generated/ore_crystal.glb",
+      "bytes": 54416,
+      "sha256": "70e5d50d98e0e5b0dca10ae50ababd3f2b5a54eb7e8f2689ead67e73e6e17aaf",
+      "triangles": 662,
+      "vertices": 1408,
+      "material": "ore_crystal_luminous_mineral"
+    },
+    {
+      "name": "drone",
+      "path": "assets/generated/drone.glb",
+      "bytes": 185596,
+      "sha256": "e62e349549ed9dc5e99c461af371e8a2931639e658ad7a4c65982c4a718cc6d7",
+      "triangles": 2120,
+      "vertices": 4964,
+      "material": "drone_carbon_composite"
+    },
+    {
+      "name": "mech",
+      "path": "assets/generated/mech.glb",
+      "bytes": 180280,
+      "sha256": "492f802b46a4d3bd1e2620f7477883862a095d05ae70bc9d3df03981a18afbb8",
+      "triangles": 2084,
+      "vertices": 4812,
+      "material": "mech_armored_titanium"
+    },
+    {
+      "name": "terrain_tile",
+      "path": "assets/generated/terrain_tile.glb",
+      "bytes": 26596,
+      "sha256": "0c66bf788873765b858ca0869687ee139d63681709bdcd5b033988e92cc74eaf",
+      "triangles": 642,
+      "vertices": 549,
+      "material": "terrain_tile_ground"
+    },
+    {
+      "name": "bridge_segment",
+      "path": "assets/generated/bridge_segment.glb",
+      "bytes": 97492,
+      "sha256": "30d1b1fc5dfa4d5cbf9b26f177a59be22e89fa1d9c043ed19758ad6c1419d895",
+      "triangles": 1188,
+      "vertices": 2560,
+      "material": "bridge_segment_weathered_steel"
+    },
+    {
+      "name": "forge_core",
+      "path": "assets/generated/forge_core.glb",
+      "bytes": 178584,
+      "sha256": "f6756961c9899c949e378c25156f0f62d3970121e5264996d00375b3dddd52a7",
+      "triangles": 2080,
+      "vertices": 4760,
+      "material": "forge_core_cast_iron"
+    }
+  ]
+}

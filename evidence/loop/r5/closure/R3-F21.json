@@ -1,0 +1,30 @@
+{
+  "case_id": "AC-R5-F21",
+  "claim_boundary": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY local closure evidence; external independent evaluation/J5/host signature are OPTIONAL_NONBLOCKING; formal_qualification=false; host_authenticity_verified=false; can_accept_mission=false.",
+  "command": "python -B scripts/build_r5_closure.py",
+  "evidence_refs": [
+    "evidence/loop/r5/ci-integrity.json",
+    "evidence/loop/r5/benchmark-a.json"
+  ],
+  "evidence_sha256": {
+    "evidence/loop/r5/benchmark-a.json": "6edd8acbe3837d12c44f292df26e8656ba4a4c399a4bd0ef6d3e37e97231f77f",
+    "evidence/loop/r5/ci-integrity.json": "fedd662f83d0abf0ef064645d949c39f5c797b41e084085303ba2f48264bf878"
+  },
+  "gate_refs": "HG14",
+  "generated_at": "2026-12-23T11:02:00Z",
+  "input_digest": "35fea8e37477077f759510493704310ee9a545cb101c5d6685f61ab703e7ce08",
+  "kind": "APGGE_R5_CLOSURE_RECEIPT",
+  "obligation_id": "R3-F21",
+  "output_digest": "a0c2faacd4dad3848b3b6c6db5e43b040c2f6972d9064431c0532b197c42bfec",
+  "producer": "Main",
+  "requirement_ids": "REQ-APGGE-037,REQ-APGGE-053,REQ-APGGE-054",
+  "revision": "2026.12.23-r5-apgge-ambp",
+  "run_id": "r5-closure-F21",
+  "schema_version": 1,
+  "severity": "HIGH",
+  "source_case": "AC-R3-F21",
+  "status": "CLOSED_LOCAL",
+  "title": "Remote readback stale or misbound to old commit",
+  "verdict": "PASS_LOCAL",
+  "wp_refs": "WP21,WP22"
+}

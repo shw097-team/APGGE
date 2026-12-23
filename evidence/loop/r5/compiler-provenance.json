@@ -1,0 +1,19 @@
+{
+  "base_ref": "21b88a52bdb0e6b6fa5217da630849f2c36403fbeaf70045f7e34a55bb49d882",
+  "bundle_digest": "cd6e599615315e72ef9937130ca94eea56b590104327ea963db0cd3da4d040fd",
+  "bundle_info": "evidence/loop/r5/bundle-info.txt",
+  "bundle_info_sha256": "13389d7814b7dbf4ac756a5b820d329007484fa36e0050595935940910ae4fde",
+  "bundle_revision": "2026.12.23-r5-apgge-ambp",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "compile_exit": 0,
+  "compile_raw": "evidence/loop/r5/compile-raw.txt",
+  "compile_raw_sha256": "137954c55a8120364e1521e78dd65ca5fd4a9a477cc6b646de67f95c4408b6f3",
+  "compiler_runtime": "local pa-ases 0.1.0",
+  "compiler_skill_contract": "PA-ASES Blueprint Compiler 0.5.0",
+  "kind": "APGGE_R5_COMPILER_PROVENANCE",
+  "revision": "2026.12.23-r5-apgge-ambp",
+  "runtime_path": "AES_Workspace/AES-PA-ASES/src",
+  "schema_version": 1,
+  "source_refs_non_empty": true,
+  "superpowers_or_external_attestation_claimed": false
+}

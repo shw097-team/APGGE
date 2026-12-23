@@ -1,0 +1,27 @@
+{
+  "claim_boundary": "Local license/provenance audit; not external REUSE certification.",
+  "evidence_refs": [
+    "docs/RIGHTS.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "sbom.json"
+  ],
+  "kind": "APGGE_R5_RIGHTS_REUSE",
+  "local_license_header_audit": {
+    "conflicts": 0,
+    "generated_assets_license": "MIT",
+    "project_files_classified": true,
+    "repository_code_license": "MIT",
+    "source_reference_documents": "Owner-controlled inputs excluded from MIT relicensing",
+    "third_party_npm_licenses_recorded": true
+  },
+  "reuse_cli_probe": {
+    "blocking": false,
+    "classification": "OPTIONAL_NONBLOCKING_TOOLING",
+    "observed": "Windows reuse.exe wrapper failed to import reuse module",
+    "status": "OPTIONAL_TOOL_WRAPPER_UNAVAILABLE_LOCAL"
+  },
+  "schema_version": 1,
+  "status": "PASS_LOCAL",
+  "unresolved": []
+}

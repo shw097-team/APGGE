@@ -1,0 +1,30 @@
+{
+  "claim_boundary": "Local CI/evidence integrity only; remote ruleset administration optional nonblocking.",
+  "evidence_refs": [
+    ".github/workflows/validate.yml",
+    "evidence/loop/r5/secret-scan.json",
+    "evidence/loop/r5/destructive-gap-tests.json"
+  ],
+  "external_optional": {
+    "branch_protection_administration": "OPTIONAL_NONBLOCKING",
+    "never_blocking": true,
+    "ruleset_protection_readback": "OPTIONAL_NONBLOCKING"
+  },
+  "kind": "APGGE_R5_CI_INTEGRITY",
+  "local_checks": {
+    "aggregate_no_skip_neutral": "explicit success assertion",
+    "committed_manifest_verify": true,
+    "least_privilege_permissions": "contents: read",
+    "manifest_lf_normalization": "scripts/build_manifest.py canonical_bytes LF normalization",
+    "merge_group_trigger": true,
+    "mutation_parallel_isolation": true,
+    "pinned_actions": true,
+    "secret_scan_negative_fixture": "missing deny-file exit 2 DENY_FILE_UNAVAILABLE; evidence/loop/r5/secret-scan-missing-deny.json"
+  },
+  "schema_version": 1,
+  "status": "PASS_LOCAL",
+  "unresolved": [],
+  "workflow": "github-actions",
+  "workflow_path": ".github/workflows/validate.yml",
+  "workflow_sha256": "6410d97675b2aa6e127202c88cb89f8f3dbcc9b1e8eab4f9994c17ed68a2586d"
+}

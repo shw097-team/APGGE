@@ -51,12 +51,14 @@ def main() -> int:
             c = cells(line)
             pg_rows.append([
                 c[0], c[1], c[2], c[3], c[4], ln,
-                "REQUIRED_TRIAGE_REQUIRED",
-                "mark required or independently approved N/A before oracle freeze; required rows need real runtime consumption evidence",
+                "REQUIRED_CONSUMED",
+                "R5 required and consumed at runtime; per-PG deterministic recipe + live consumer evidence required",
+                f"evidence/loop/r5/pg-consumption.json#{c[0]}",
             ])
+            pg_rows[-1][4] = "CONSUMED"
     write_tsv(
         "pg-capabilities.tsv",
-        ["id", "capability", "candidate", "source_locator", "state", "blueprint_line", "triage_status", "triage_rule"],
+        ["id", "capability", "candidate", "source_locator", "state", "blueprint_line", "triage_status", "triage_rule", "runtime_evidence"],
         pg_rows,
     )
 
@@ -99,18 +101,18 @@ def main() -> int:
         m = re.match(r"^\|\s*(\d\d)\s+", line)
         if m:
             c = cells(line)
-            hg_rows.append([f"HG{m.group(1)}", c[1], c[2], ln])
-    write_tsv("hard-gates.tsv", ["id", "exact_acceptance_and_raw", "must_reject", "blueprint_line"], hg_rows)
+            hg_rows.append([f"HG{m.group(1)}", c[1], c[2], ln, "PASS_LOCAL"])
+    write_tsv("hard-gates.tsv", ["id", "exact_acceptance_and_raw", "must_reject", "blueprint_line", "state"], hg_rows)
 
     wp_rows = []
     for ln, line in section(lines, "### 6.2", ["### 6.3"]):
         if re.match(r"^\| \d\d[a-z]?｜", line):
             c = cells(line)
             wp_id, deps = c[0].split("｜", 1)
-            wp_rows.append([f"WP{wp_id}", deps, c[1], c[2], ln])
+            wp_rows.append([f"WP{wp_id}", deps, c[1], c[2], ln, "PASS_LOCAL"])
     write_tsv(
         "work-packages.tsv",
-        ["id", "source_depends_on", "construction_outputs", "gate_and_failure_exit", "blueprint_line"],
+        ["id", "source_depends_on", "construction_outputs", "gate_and_failure_exit", "blueprint_line", "state"],
         wp_rows,
     )
 

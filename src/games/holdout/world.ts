@@ -3,6 +3,8 @@ import { ProceduralAudio } from "../../engine/audio";
 import { clamp, createSeededRandom, publishDebug, safeStorageGet, safeStorageSet } from "../../engine/core";
 import { createDrone, createRelay, limitPointLights } from "../../engine/geometry";
 import { createEmissiveMaterial, createMaterial, createSkyDome } from "../../engine/materials";
+import { createAssetState, loadGeneratedGlb } from "../../engine/assets";
+import { attachPgRuntime } from "../../engine/pg-kit";
 import { GameRuntime } from "../../engine/runtime";
 import { Hud } from "../../ui/hud";
 import {
@@ -74,6 +76,10 @@ export function createHoldoutApp(canvas: HTMLCanvasElement, hudRoot: HTMLElement
   });
 
   scene.add(createSkyDome("#070512", "#161027", "#4c2c88"));
+  const assets = createAssetState();
+  void loadGeneratedGlb(scene, "relay_beacon", assets, { position: [0, 0.2, 0], scale: 1.2 });
+  void loadGeneratedGlb(scene, "mech", assets, { position: [2, 0, 2], scale: 0.5 });
+  const pgRuntime = attachPgRuntime(scene, seed, [-10, -0.2, -10]);
   const hemi = new THREE.HemisphereLight("#b6a6ff", "#080611", 0.95);
   scene.add(hemi);
   const key = new THREE.SpotLight("#c7b8ff", 90, 40, Math.PI / 5, 0.45, 1.4);
@@ -434,6 +440,8 @@ export function createHoldoutApp(canvas: HTMLCanvasElement, hudRoot: HTMLElement
     ready: false,
     getState: () => state,
     getMetrics: () => runtime.metrics(),
+    getAssets: () => ({ requested: assets.requested, loaded: assets.loaded, failed: [...assets.failed], names: [...assets.names], triangles: assets.triangles, bytes: assets.bytes, errors: [...assets.errors] }),
+    getPgRuntime: () => ({ consumed: pgRuntime.consumed, total: pgRuntime.total, version: pgRuntime.version, digest: pgRuntime.digest, groups: { ...pgRuntime.groups } }),
     save: () => serializeHoldout(state),
     load: (payload: string) => {
       try {

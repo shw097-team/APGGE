@@ -1,66 +1,35 @@
 #!/usr/bin/env python3
-"""Generate a local SBOM and third-party notices from package-lock.json."""
-
+"""Generate APGGE R5 local SBOM and third-party notices from package-lock.json."""
 from __future__ import annotations
-
 import json
 from pathlib import Path
-
 ROOT = Path(__file__).resolve().parents[1]
-
-
 def main() -> int:
     pkg = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
     version = pkg.get("version", "0.0.0")
     lock = json.loads((ROOT / "package-lock.json").read_text(encoding="utf-8"))
-    packages = []
+    packages = []; unknown = []
     for key, meta in sorted(lock.get("packages", {}).items()):
-        if not key:
-            continue
+        if not key: continue
         name = key.removeprefix("node_modules/")
-        packages.append({
-            "name": name,
-            "version": meta.get("version", "UNKNOWN"),
-            "license": meta.get("license", "UNKNOWN"),
-            "dev": bool(meta.get("dev", False)),
-            "resolved": meta.get("resolved", ""),
-            "integrity": meta.get("integrity", ""),
-        })
-    sbom = {
-        "schema_version": 1,
-        "format": "APGGE-LOCAL-SBOM-NOT-CERTIFIED",
-        "project": {"name": "apgge", "version": version, "license": "OWNER_LICENSE_PENDING"},
-        "generated_from": "package-lock.json",
-        "tool": "scripts/generate_sbom.py (local deterministic generator; not Syft/CycloneDX certified)",
-        "packages": packages,
-        "limitations": [
-            "No OSV vulnerability scan or REUSE compliance run",
-            "No external legal review; Owner license remains pending",
-        ],
-    }
+        lic = meta.get("license", "UNKNOWN")
+        if not lic or lic == "UNKNOWN": unknown.append(name); lic = "UNKNOWN"
+        packages.append({"name": name, "version": meta.get("version", "UNKNOWN"), "license": lic,
+                         "dev": bool(meta.get("dev", False)), "resolved": meta.get("resolved", ""), "integrity": meta.get("integrity", "")})
+    sbom = {"schema_version": 1, "format": "APGGE-LOCAL-SBOM-R5", "revision": "2026.12.23-r5-apgge-ambp",
+            "project": {"name": "APGGE", "package": "apgge", "version": version, "license": "MIT", "license_basis": "Owner-authorized R5 local implementation; source/ referenced documents excluded from relicensing; local engineering record not legal certification"},
+            "generated_from": "package-lock.json", "tool": "scripts/generate_sbom.py (local deterministic generator; CycloneDX/SPDX-compatible fields; not external legal certification)",
+            "packages": packages, "package_count": len(packages), "unknown_license_packages": unknown,
+            "asset_provenance": "ASSET-MANIFEST.json; assets/generated/*.glb via scripts/build_procedural_assets.py + scripts/blender_generate_r5.py",
+            "limitations": ["Local deterministic SBOM/rights register only; external legal review and online vulnerability lookup are OPTIONAL_NONBLOCKING", "No third-party art/model/texture/audio pack is imported"]}
     (ROOT / "sbom.json").write_text(json.dumps(sbom, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    lines = [
-        "# Third-Party Notices (Local SBOM Projection)",
-        "",
-        "This file is generated from `package-lock.json` by `scripts/generate_sbom.py`.",
-        "It records license metadata only; it is not a legal opinion, OSV scan, or formal rights qualification.",
-        "The APGGE repository license remains pending Owner selection (`LICENSE-PENDING.md`).",
-        "",
-        "| Package | Version | License | Dev |",
-        "|---|---:|---|---|",
-    ]
-    for p in packages:
-        lines.append(f"| `{p['name']}` | {p['version']} | {p['license']} | {'yes' if p['dev'] else 'no'} |")
-    lines += [
-        "",
-        "Direct runtime dependency: `three@0.188.0` (MIT).",
-        "Direct build/test dependencies are listed in `package.json` and pinned in `package-lock.json`.",
-        f"No third-party art, model, texture, audio or asset pack is imported by the APGGE {version} product.",
-    ]
+    lines = ["# Third-Party Notices (APGGE R5 Local SBOM Projection)", "",
+             "Generated from `package-lock.json` by `scripts/generate_sbom.py`; records license metadata only, not a legal opinion.",
+             "APGGE repository-authored code and generated assets are MIT licensed (`LICENSE`); source reference documents remain Owner-controlled inputs.", "",
+             "| Package | Version | License | Dev |", "|---|---:|---|---|"]
+    for p in packages: lines.append(f"| `{p['name']}` | {p['version']} | {p['license']} | {'yes' if p['dev'] else 'no'} |")
+    lines += ["", "Direct runtime dependency: `three@0.188.0` (MIT).", "No third-party art, model, texture or audio asset pack is imported by APGGE R5."]
     (ROOT / "THIRD_PARTY_NOTICES.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(json.dumps({"ok": True, "packages": len(packages), "sbom": "sbom.json", "notices": "THIRD_PARTY_NOTICES.md"}))
-    return 0
-
-
-if __name__ == "__main__":
-    raise SystemExit(main())
+    print(json.dumps({"ok": not unknown, "packages": len(packages), "unknown": unknown}, ensure_ascii=False))
+    return 0 if not unknown else 1
+if __name__ == "__main__": raise SystemExit(main())

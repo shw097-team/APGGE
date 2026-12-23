@@ -12,7 +12,7 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "evidence" / "loop" / "r4" / "generator-parity.json"
+OUT = ROOT / "evidence" / "loop" / "r5" / "generator-parity.json"
 GENERATED_DIRS = ["AMBP/acceptance"]
 GENERATED_FILES = [
     "AMBP/sources.json",
@@ -54,7 +54,7 @@ def main() -> int:
         ".git", "node_modules", "dist", "deliverables", "evidence",
         "workstreams", "screenshots", "__pycache__", ".pytest_cache", ".vite",
     )
-    with tempfile.TemporaryDirectory(prefix="apgge-r4-parity-") as td:
+    with tempfile.TemporaryDirectory(prefix="apgge-r5-parity-") as td:
         temp = Path(td) / "repo"
         shutil.copytree(ROOT, temp, ignore=ignore)
         # evidence/source exists in canonical but was ignored for the copy; the

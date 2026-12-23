@@ -1,0 +1,17 @@
+{
+  "capability_set_digest": "042e1acd850215f3ec99c3b44ccb96b9947a07b3a44f93f0cf5ce42b6a483ced",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "custodian_mode": "LOCAL_SIMULATED_CUSTODIAN__EXTERNAL_INDEPENDENT_OPTIONAL_NONBLOCKING",
+  "encrypted_payload_sha256": "28114821af86bba3324caf9ca58ff2a6cb98fcd8cee0d1fc56c0221c25071736",
+  "frozen_at": "2026-12-23T10:23:09Z",
+  "frozen_before_candidate_game_implementation": true,
+  "frozen_before_reveal": true,
+  "key_commitment_sha256": "bec754c24f77a318cf3aa95dd6e215c211fd2b2b6841efbe2c5ea700fff0434d",
+  "kind": "APGGE_R5_BENCHMARK_C_FREEZE",
+  "oracle_freeze_digest": "7e55951c2b58fe6ab2f6537ac548af57fbaf62579a2c04aca6b89a67ac84b57b",
+  "recipe_catalog_digest": "bc7467acf5f157ac478ff74c868fe260c378023b2773fcd57ef87b37a8316f34",
+  "revealed": false,
+  "rubric_thresholds_digest": "9f85c3324d5a07dc6d481e6daddf4f168a1b26bb1fb019db0f38285aa0e32869",
+  "schema_version": 1,
+  "sealed_payload_sha256": "9a9274151c3b0c315723c8cf7dd5d13e97d9846540f07d190055e01db6f8d23f"
+}

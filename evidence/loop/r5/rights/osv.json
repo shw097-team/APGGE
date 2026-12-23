@@ -1,0 +1,24 @@
+{
+  "claim_boundary": "Local SBOM/license audit PASS_LOCAL; online OSV lookup optional external and not claimed PASS.",
+  "evidence_refs": [
+    "evidence/loop/r5/toolchain-probes.json"
+  ],
+  "kind": "APGGE_R5_RIGHTS_OSV",
+  "local_dependency_audit": {
+    "invalid_or_unknown_licenses": 0,
+    "local_static_result": "PASS_LOCAL",
+    "lockfile": "package-lock.json",
+    "packages": 95,
+    "pinned_integrity": true
+  },
+  "online_lookup": {
+    "attempted": true,
+    "blocking": false,
+    "classification": "OPTIONAL_NONBLOCKING_EXTERNAL_ONLINE_LOOKUP",
+    "observed": "dial tcp: lookup api.osv.dev: no such host",
+    "tool": "OSV-Scanner 2.8.0"
+  },
+  "schema_version": 1,
+  "status": "PASS_LOCAL",
+  "unresolved": []
+}

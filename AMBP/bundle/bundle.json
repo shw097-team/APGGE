@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "mission_id": "APGGE",
-  "revision": "2026.12.23-r4-apgge-ambp",
-  "base_ref": "dbaaca94bb25715f06743ec4b27a254375dc3eab26deb426e9d367610dedc5f0",
+  "revision": "2026.12.23-r5-apgge-ambp",
+  "base_ref": "21b88a52bdb0e6b6fa5217da630849f2c36403fbeaf70045f7e34a55bb49d882",
   "target_ref": "refs/heads/main",
   "acceptance_ref": "AMBP/acceptance/cases.tsv",
-  "scope_ref": "scope:apgge-full-ambp-r4",
+  "scope_ref": "scope:apgge-full-ambp-r5",
   "source_refs": [
     {
       "turn": "U-01",
@@ -54,6 +54,14 @@
     {
       "turn": "D-01",
       "role": "delegation"
+    },
+    {
+      "turn": "U-07",
+      "role": "explicit"
+    },
+    {
+      "turn": "D-02",
+      "role": "delegation"
     }
   ],
   "scope_state": "OPEN",
@@ -61,22 +69,22 @@
     {
       "path": "packs/01-intent-outcomes.md",
       "role": "pack01",
-      "sha256": "40b3364af3ce071bc4f04ac46db5867bbdcd488f87aba0d756012270a2202156"
+      "sha256": "10db1664b8ad96bffc66ad8f434457bafcac720128cb857dea241d3db9c62819"
     },
     {
       "path": "packs/02-domain-requirements.md",
       "role": "pack02",
-      "sha256": "331c0a699745dc632236192e9b69b2a0f2caf7504c17f5089dce35815edc0088"
+      "sha256": "e1e53351a45488e24939f4d7eae11c1797f45b753153bed865b1ebc921d5ac5c"
     },
     {
       "path": "packs/03-architecture-contracts.md",
       "role": "pack03",
-      "sha256": "fef4038c04454082b37d8d180f9d80400aa61bbfad08828880d73ab8eb761866"
+      "sha256": "6adba6b2cc07dc99858dd24a865aae3ab573bb3b99dcd5b51e9c1c435848ad25"
     },
     {
       "path": "packs/04-implementation-verification.md",
       "role": "pack04",
-      "sha256": "57c991768e49ddbd76896673289ead5083a60ce5e5560b8cede3ebf483ea6139"
+      "sha256": "39fd57059281da994ff39560963adf8bcbd8f3ce157b4aef65e70891115816c1"
     },
     {
       "path": "dag.tsv",
@@ -86,10 +94,10 @@
     {
       "path": "discovery.json",
       "role": "discovery",
-      "sha256": "c9e259cd320542e1366be8c847a4bbc4fa055ffe0e39731112e9d6e7a86f6f54"
+      "sha256": "f38209361777e4797202979cd060d0d890f4d4d954c8827738de08f39530cb9c"
     }
   ],
-  "created_at": "2026-12-23T15:04:35+0800",
-  "content_digest": "d044bcb6d59f285ef8b65c2af25097970217b7370b8eaec9d924e97447f43d32",
-  "bundle_digest": "21b88a52bdb0e6b6fa5217da630849f2c36403fbeaf70045f7e34a55bb49d882"
+  "created_at": "2026-12-23T18:35:32+0800",
+  "content_digest": "282618b11069466f977c9718417782aabfca189cb642db37a7eafff2ee801018",
+  "bundle_digest": "cd6e599615315e72ef9937130ca94eea56b590104327ea963db0cd3da4d040fd"
 }
