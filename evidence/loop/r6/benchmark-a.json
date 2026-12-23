@@ -1,0 +1,584 @@
+{
+  "schema_version": 1,
+  "kind": "APGGE_R6_BENCHMARK_A_BREAKWATER",
+  "loop_revision": "APGGE-LOOP-R6-FULLSTACK-AUDIT-REMEDIATION",
+  "base_commit_audited": "5f90fddd561b590337a98416b5b993147fcf0fb6",
+  "game": "Breakwater Protocol",
+  "benchmark": "A",
+  "status": "PASS_LOCAL",
+  "verifier": "scripts/run_r6_journey.mjs",
+  "real_input_only": true,
+  "teleport_used": false,
+  "direct_state_mutation": false,
+  "keyboard_only_navigation": true,
+  "started_at": "2026-12-23T13:08:40.572Z",
+  "waypoints": [
+    {
+      "label": "cell-center",
+      "target": [
+        0,
+        10
+      ],
+      "reached": [
+        0,
+        10.85
+      ],
+      "tolerance": 0.9,
+      "taps": 6,
+      "seconds": 0.49,
+      "status": "playing",
+      "breakers": 0,
+      "cells": 0
+    },
+    {
+      "label": "console-center-approach",
+      "target": [
+        0,
+        -10.6
+      ],
+      "reached": [
+        0,
+        -10.37
+      ],
+      "tolerance": 0.5,
+      "taps": 51,
+      "seconds": 4.02,
+      "status": "playing",
+      "breakers": 0,
+      "cells": 1
+    },
+    {
+      "label": "center-lane-z6",
+      "target": [
+        0,
+        6
+      ],
+      "reached": [
+        0,
+        5.74
+      ],
+      "tolerance": 0.5,
+      "taps": 39,
+      "seconds": 3.13,
+      "status": "playing",
+      "breakers": 1,
+      "cells": 0
+    },
+    {
+      "label": "cell-left",
+      "target": [
+        -12,
+        6
+      ],
+      "reached": [
+        -11.49,
+        6
+      ],
+      "tolerance": 0.85,
+      "taps": 28,
+      "seconds": 2.72,
+      "status": "playing",
+      "breakers": 1,
+      "cells": 0
+    },
+    {
+      "label": "console-left-lane",
+      "target": [
+        -8,
+        6
+      ],
+      "reached": [
+        -8.2,
+        6
+      ],
+      "tolerance": 0.5,
+      "taps": 8,
+      "seconds": 0.65,
+      "status": "playing",
+      "breakers": 1,
+      "cells": 1
+    },
+    {
+      "label": "console-left-approach",
+      "target": [
+        -8,
+        -3.55
+      ],
+      "reached": [
+        -8.2,
+        -3.18
+      ],
+      "tolerance": 0.5,
+      "taps": 23,
+      "seconds": 1.82,
+      "status": "playing",
+      "breakers": 1,
+      "cells": 1
+    },
+    {
+      "label": "left-lane-z0",
+      "target": [
+        -8,
+        0
+      ],
+      "reached": [
+        -8.2,
+        -0.39
+      ],
+      "tolerance": 0.5,
+      "taps": 7,
+      "seconds": 0.53,
+      "status": "playing",
+      "breakers": 2,
+      "cells": 0
+    },
+    {
+      "label": "right-lane-z0",
+      "target": [
+        12,
+        0
+      ],
+      "reached": [
+        11.87,
+        -0.39
+      ],
+      "tolerance": 0.5,
+      "taps": 48,
+      "seconds": 3.8,
+      "status": "playing",
+      "breakers": 2,
+      "cells": 0
+    },
+    {
+      "label": "cell-right",
+      "target": [
+        12,
+        5
+      ],
+      "reached": [
+        11.87,
+        4.47
+      ],
+      "tolerance": 0.85,
+      "taps": 12,
+      "seconds": 0.94,
+      "status": "playing",
+      "breakers": 2,
+      "cells": 0
+    },
+    {
+      "label": "console-right-lane",
+      "target": [
+        8,
+        5
+      ],
+      "reached": [
+        8.1,
+        4.92
+      ],
+      "tolerance": 0.5,
+      "taps": 10,
+      "seconds": 0.8,
+      "status": "playing",
+      "breakers": 2,
+      "cells": 1
+    },
+    {
+      "label": "console-right-approach",
+      "target": [
+        8,
+        -4.55
+      ],
+      "reached": [
+        8.1,
+        -4.17
+      ],
+      "tolerance": 0.5,
+      "taps": 22,
+      "seconds": 1.72,
+      "status": "playing",
+      "breakers": 2,
+      "cells": 1
+    },
+    {
+      "label": "gate-lane-east",
+      "target": [
+        2.2,
+        -4.6
+      ],
+      "reached": [
+        2.61,
+        -4.62
+      ],
+      "tolerance": 0.5,
+      "taps": 14,
+      "seconds": 1.13,
+      "status": "playing",
+      "breakers": 3,
+      "cells": 0
+    },
+    {
+      "label": "gate-lane-south",
+      "target": [
+        2.2,
+        -13.4
+      ],
+      "reached": [
+        2.61,
+        -13.17
+      ],
+      "tolerance": 0.5,
+      "taps": 21,
+      "seconds": 1.63,
+      "status": "playing",
+      "breakers": 3,
+      "cells": 0
+    },
+    {
+      "label": "gate-lane-center",
+      "target": [
+        0,
+        -13.4
+      ],
+      "reached": [
+        0.2,
+        -13.43
+      ],
+      "tolerance": 0.5,
+      "taps": 6,
+      "seconds": 0.47,
+      "status": "playing",
+      "breakers": 3,
+      "cells": 0
+    },
+    {
+      "label": "gate-approach-extraction",
+      "target": [
+        0,
+        -18
+      ],
+      "reached": [
+        0.2,
+        -15.05
+      ],
+      "tolerance": 3,
+      "taps": 4,
+      "status": "won",
+      "breakers": 3,
+      "cells": 0
+    }
+  ],
+  "events": [
+    {
+      "label": "collect-cell-center",
+      "action": "KeyE",
+      "before": {
+        "status": "playing",
+        "cells": 0,
+        "breakers": [
+          false,
+          false,
+          false
+        ]
+      },
+      "after": {
+        "status": "playing",
+        "cells": 1,
+        "breakers": [
+          false,
+          false,
+          false
+        ],
+        "gateOpen": false
+      },
+      "at": {
+        "x": 0,
+        "z": 10.848100000000004,
+        "yaw": 0
+      }
+    },
+    {
+      "label": "repair-breaker-center",
+      "action": "KeyE",
+      "before": {
+        "status": "playing",
+        "cells": 1,
+        "breakers": [
+          false,
+          false,
+          false
+        ]
+      },
+      "after": {
+        "status": "playing",
+        "cells": 0,
+        "breakers": [
+          false,
+          false,
+          true
+        ],
+        "gateOpen": false
+      },
+      "at": {
+        "x": 0,
+        "z": -10.367420000004026,
+        "yaw": 0
+      }
+    },
+    {
+      "label": "collect-cell-left",
+      "action": "KeyE",
+      "before": {
+        "status": "playing",
+        "cells": 0,
+        "breakers": [
+          false,
+          false,
+          true
+        ]
+      },
+      "after": {
+        "status": "playing",
+        "cells": 1,
+        "breakers": [
+          false,
+          false,
+          true
+        ],
+        "gateOpen": false
+      },
+      "at": {
+        "x": -11.487765720420787,
+        "z": 5.9987057204388945,
+        "yaw": 0
+      }
+    },
+    {
+      "label": "repair-breaker-left",
+      "action": "KeyE",
+      "before": {
+        "status": "playing",
+        "cells": 1,
+        "breakers": [
+          false,
+          false,
+          true
+        ]
+      },
+      "after": {
+        "status": "playing",
+        "cells": 0,
+        "breakers": [
+          true,
+          false,
+          true
+        ],
+        "gateOpen": false
+      },
+      "at": {
+        "x": -8.198085720424816,
+        "z": -3.1818342795792147,
+        "yaw": 0
+      }
+    },
+    {
+      "label": "collect-cell-right",
+      "action": "KeyE",
+      "before": {
+        "status": "playing",
+        "cells": 0,
+        "breakers": [
+          true,
+          false,
+          true
+        ]
+      },
+      "after": {
+        "status": "playing",
+        "cells": 1,
+        "breakers": [
+          true,
+          false,
+          true
+        ],
+        "gateOpen": false
+      },
+      "at": {
+        "x": 11.873714279565135,
+        "z": 4.46942572041274,
+        "yaw": 0
+      }
+    },
+    {
+      "label": "repair-breaker-right",
+      "action": "KeyE",
+      "before": {
+        "status": "playing",
+        "cells": 1,
+        "breakers": [
+          true,
+          false,
+          true
+        ]
+      },
+      "after": {
+        "status": "playing",
+        "cells": 0,
+        "breakers": [
+          true,
+          true,
+          true
+        ],
+        "gateOpen": true
+      },
+      "at": {
+        "x": 8.103434279559107,
+        "z": -4.170034279579214,
+        "yaw": 0
+      }
+    }
+  ],
+  "errors": [],
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_HARDWARE_GPU",
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1080 (0x00001B80) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "initial_state": {
+    "status": "playing",
+    "stability": 100,
+    "timeRemaining": 300,
+    "cells": 0,
+    "breakers": [
+      false,
+      false,
+      false
+    ],
+    "gateOpen": false,
+    "score": 0,
+    "steps": 0,
+    "seed": 20261223,
+    "events": []
+  },
+  "after_breakers": {
+    "status": "playing",
+    "stability": 100,
+    "timeRemaining": 278,
+    "cells": 0,
+    "breakers": [
+      true,
+      true,
+      true
+    ],
+    "gateOpen": true,
+    "score": 330,
+    "steps": 28,
+    "seed": 20261223,
+    "events": [
+      "ticked:1",
+      "cell-collected",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "breaker-repaired:2",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "cell-collected",
+      "ticked:1",
+      "ticked:1",
+      "breaker-repaired:0",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "cell-collected",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "breaker-repaired:1",
+      "gate-opened"
+    ]
+  },
+  "final_state": {
+    "status": "won",
+    "stability": 100,
+    "timeRemaining": 275,
+    "cells": 0,
+    "breakers": [
+      true,
+      true,
+      true
+    ],
+    "gateOpen": true,
+    "score": 830,
+    "steps": 32,
+    "seed": 20261223,
+    "events": [
+      "ticked:1",
+      "cell-collected",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "breaker-repaired:2",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "cell-collected",
+      "ticked:1",
+      "ticked:1",
+      "breaker-repaired:0",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "cell-collected",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "breaker-repaired:1",
+      "gate-opened",
+      "ticked:1",
+      "ticked:1",
+      "ticked:1",
+      "extraction-reached"
+    ]
+  },
+  "journey_seconds": 31.85,
+  "key_events": 307,
+  "mutation_audit": {
+    "teleport": 0,
+    "interact": 0,
+    "move": 0,
+    "act": 0,
+    "collect": 0,
+    "pulse": 0,
+    "repair": 0,
+    "load": 0,
+    "restart": 0
+  },
+  "restart_state": {
+    "status": "playing",
+    "cells": 0,
+    "breakers": [
+      false,
+      false,
+      false
+    ],
+    "timeRemaining": 300
+  },
+  "console_errors": [],
+  "page_errors": [],
+  "finished_at": "2026-12-23T13:09:19.317Z"
+}

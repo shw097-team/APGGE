@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "kind": "APGGE_R6_TARGET_ORACLE_FREEZE",
+  "loop_revision": "APGGE-LOOP-R6-FULLSTACK-AUDIT-REMEDIATION",
+  "status": "FROZEN_LOCAL_BEFORE_R6_CAPTURE",
+  "frozen_at": "2026-12-23T12:50:00Z",
+  "audited_base_commit": "5f90fddd561b590337a98416b5b993147fcf0fb6",
+  "frozen_before_r6_capture": true,
+  "provenance_limit": "This R6 freeze is committed before the R6 capture/remediation evidence; the audited base commit 5f90fddd already contained the R5 candidate. This R6 freeze does not retroactively prove the R5 claim that its oracle was frozen before R5 implementation.",
+  "target_art": {
+    "spec_path": "docs/R5-ART-TARGET.md",
+    "sha256": "30c2f79304ecedb51c04b93eebe6b0c5375f6f77d8233a8b8d7afe53949ca2fc",
+    "thresholds": {
+      "cold_ready_ms_max": 5000,
+      "distinct_colors_12bit_min": 120,
+      "draw_calls_min": 8,
+      "edge_energy_min": 2.2,
+      "glb_assets_loaded_min": 1,
+      "p50_frame_ms_max": 16.7,
+      "p95_frame_ms_max": 33.4,
+      "pg_consumed_min": 60,
+      "pg_runtime_world_objects_min": 60,
+      "std_luma_min": 12,
+      "triangles_min": 5000
+    }
+  },
+  "reference_art": {
+    "r5_oracle_freeze_sha256": "7e55951c2b58fe6ab2f6537ac548af57fbaf62579a2c04aca6b89a67ac84b57b",
+    "assessment_report_sha256": "319383d7ef4632253853a446b6b8d6209ef1827d4014847d5f6b94956e90d9da",
+    "acceptance_report_sha256": "59e1d1ef6caf3f6ea16d92adbfed9a9b8d90176c272dd045c614cb10f34c9b99"
+  },
+  "golden_policy": {
+    "candidate_can_create_independent_acceptance_golden": false,
+    "r6_candidate_capture_directory": "evidence/loop/r6/captures/",
+    "r6_golden_directory_role": "SEPARATE_POST_FIX_REFERENCE_CAPTURE_NOT_INDEPENDENT_ACCEPTANCE",
+    "r5_golden_directory_role": "R5_CANDIDATE_CAPTURE_HISTORICAL_NOT_INDEPENDENT_ACCEPTANCE"
+  },
+  "independent_visual_evaluation": "EXTERNAL_GATE_OPEN_NOT_CLAIMED",
+  "claim_scope": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY"
+}

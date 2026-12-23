@@ -5,7 +5,9 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
+import subprocess
 from pathlib import Path
 
 EXCLUDE_DIRS = {".git", "__pycache__", ".pytest_cache", "node_modules", ".vite"}
@@ -50,11 +52,15 @@ def main() -> int:
     ap.add_argument("--root", type=Path, default=Path("."))
     ap.add_argument("--out", type=Path, default=None)
     ap.add_argument("--deny-file", type=Path, default=None, help="optional credential file; its content is never printed")
+    ap.add_argument("--history", action="store_true", help="also scan git history patches for token patterns (never prints matches)")
     args = ap.parse_args()
     root = args.root.resolve()
+    deny_file = args.deny_file
+    if deny_file is None and os.environ.get("APGGE_DENY_FILE"):
+        deny_file = Path(os.environ["APGGE_DENY_FILE"])
     deny = ""
-    if args.deny_file:
-        if not args.deny_file.is_file():
+    if deny_file:
+        if not deny_file.is_file():
             report = {
                 "schema_version": 1,
                 "verdict": "DENY_FILE_UNAVAILABLE",
@@ -70,7 +76,7 @@ def main() -> int:
             print(json.dumps(report, ensure_ascii=False))
             return 2
         try:
-            deny = args.deny_file.read_text(encoding="utf-8", errors="ignore").strip()
+            deny = deny_file.read_text(encoding="utf-8", errors="ignore").strip()
         except OSError:
             deny = ""
         if len(deny) < 20:
@@ -113,20 +119,58 @@ def main() -> int:
                 findings.append({"path": rel.as_posix(), "rule": rule})
         if deny and len(deny) >= 20 and deny in text:
             findings.append({"path": rel.as_posix(), "rule": "exact_local_credential_match"})
+    history_commits = 0
+    history_performed = False
+    if args.history:
+        history_performed = True
+        try:
+            proc = subprocess.run(
+                ["git", "-C", str(root), "log", "--all", "--pretty=format:__APGGE_COMMIT__%H", "-p", "--no-color", "--no-ext-diff"],
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                errors="ignore",
+                timeout=180,
+            )
+            if proc.returncode != 0:
+                findings.append({"path": "<git-history>", "rule": "history_scan_failed"})
+            else:
+                current = "unknown"
+                seen_findings: set[tuple[str, str]] = set()
+                for line in proc.stdout.splitlines():
+                    if line.startswith("__APGGE_COMMIT__"):
+                        current = line.removeprefix("__APGGE_COMMIT__").strip()
+                        history_commits += 1
+                        continue
+                    for rule, pattern in TOKEN_PATTERNS.items():
+                        if pattern.search(line):
+                            key = (current, rule)
+                            if key not in seen_findings:
+                                seen_findings.add(key)
+                                findings.append({"commit": current, "path": "<git-history>", "rule": rule})
+                    if deny and len(deny) >= 20 and deny in line:
+                        key = (current, "exact_local_credential_match_history")
+                        if key not in seen_findings:
+                            seen_findings.add(key)
+                            findings.append({"commit": current, "path": "<git-history>", "rule": "exact_local_credential_match_history"})
+        except Exception:
+            findings.append({"path": "<git-history>", "rule": "history_scan_failed"})
+
     report = {
         "schema_version": 1,
         "verdict": "CLEAN" if not findings else "HOLD_SECRET_FINDING",
         "scanned_text_files": scanned,
         "findings": findings,
         "coverage": {
-            "deny_file_requested": bool(args.deny_file),
+            "deny_file_requested": bool(deny_file),
             "deny_file_used": bool(deny),
             "scanned": scanned,
             "skipped_too_large": skipped_too_large,
             "skipped_unreadable": skipped_unreadable,
             "token_rules": sorted(TOKEN_PATTERNS),
             "suffixes": sorted(TEXT_SUFFIXES),
-            "history_scan_performed": False,
+            "history_scan_performed": history_performed,
+            "history_commits_scanned": history_commits,
         },
     }
     text = json.dumps(report, ensure_ascii=False, indent=2) + "\n"

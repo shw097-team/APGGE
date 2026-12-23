@@ -1,0 +1,23 @@
+
+> apgge@0.2.0 test:unit
+> vitest run
+
+
+ RUN  v5.1.2 C:/Projects/Agent_Workspace/APGGE_Workspace
+
+ ✓ tests/unit/recipes.test.ts (4 tests) 19ms
+ ✓ tests/unit/determinism.test.ts (2 tests) 26ms
+ ✓ tests/unit/windforge-state.test.ts (6 tests) 18ms
+ ✓ tests/unit/holdout-state.test.ts (6 tests) 13ms
+ ✓ tests/unit/sealed-holdout.test.ts (4 tests) 15ms
+ ✓ tests/unit/core.test.ts (4 tests) 7ms
+ ✓ tests/unit/breakwater-state.test.ts (6 tests) 11ms
+ ✓ tests/unit/pg-runtime.test.ts (8 tests) 2008ms
+   ✓ 60-PG runtime consumption (8)
+     ✓ validates additional seed values 880ms
+
+ Test Files  8 passed (8)
+      Tests  40 passed (40)
+   Start at  20:45:48
+   Duration  2.76s (tests 64%, transform 22%, import 11%, worker 3%)
+

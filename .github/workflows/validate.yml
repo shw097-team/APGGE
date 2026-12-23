@@ -1,4 +1,4 @@
-name: APGGE AMBP R5 validation
+name: APGGE AMBP R5 / R6 hardening validation
 
 on:
   push:
@@ -10,18 +10,19 @@ permissions:
   contents: read
 
 concurrency:
-  group: apgge-r5-${{ github.ref }}
+  group: apgge-r6-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
   verify:
-    name: APGGE AMBP R5 full-scope local validation
+    name: APGGE local structural validation (R6 hardening)
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+          fetch-depth: 0
       - name: Verify committed delivery manifest before any generated step
         run: python3 -B scripts/build_manifest.py --root . --out DELIVERY-MANIFEST.json --verify
       - name: Verify R5 generator rebuild parity
@@ -34,9 +35,11 @@ jobs:
         run: |
           python3 -B scripts/verify_claims.py
           python3 -B scripts/verify_rights.py
-          python3 -B scripts/secret_scan.py --root . --out /tmp/secret-scan-r5.json
+          python3 -B scripts/secret_scan.py --root . --history --out /tmp/secret-scan-r6.json
       - name: Verify AMBP R5 exact set and evidence
         run: python3 -B scripts/verify_ambp.py --root . --out /tmp/apgge-r5-verify.json
+      - name: Verify R6 audit/remediation evidence
+        run: python3 -B scripts/verify_r6.py --root . --out /tmp/apgge-r6-verify.json
       - name: Reject every structural mutation
         run: python3 -B scripts/test_mutations.py --root . --out /tmp/r5-structural-mutations.json
       - name: Install locked dependencies
@@ -45,7 +48,7 @@ jobs:
         run: python3 -B scripts/test_product_mutations.py --root . --out /tmp/r5-product-mutations.json
       - name: TypeScript and Vite production build
         run: npm run build
-      - name: Unit tests (38 tests incl. 60-PG runtime, sealed holdout)
+      - name: Unit tests (43 tests incl. 60-PG runtime, determinism, sealed holdout)
         run: npm run test:unit
       - name: Chrome WebGL E2E
         run: npm run test:e2e
@@ -54,22 +57,27 @@ jobs:
           python3 -B scripts/package_apgge.py
           python3 -B scripts/build_manifest.py --root . --out /tmp/delivery-manifest-r5.json
           python3 -B scripts/build_manifest.py --root . --out /tmp/delivery-manifest-r5.json --verify
+      - name: Fail on generated tracked-file drift
+        run: |
+          git diff --exit-code -- deliverables evidence/loop/r5/generator-parity.json
       - name: Upload R5 structural, rights, mutation and QA evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: apgge-r5-evidence
+          name: apgge-r6-evidence
           path: |
             /tmp/apgge-r5-verify.json
-            /tmp/secret-scan-r5.json
+            /tmp/secret-scan-r6.json
+            /tmp/apgge-r6-verify.json
             /tmp/r5-structural-mutations.json
             /tmp/r5-product-mutations.json
             evidence/loop/r5/
+            evidence/loop/r6/
             evidence/implementation/
           if-no-files-found: error
           retention-days: 14
   aggregate:
-    name: APGGE AMBP R5 gate
+    name: APGGE local structural gate
     if: ${{ always() }}
     needs: [verify]
     runs-on: ubuntu-latest

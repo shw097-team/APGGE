@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "verdict": "R6_MUTATIONS_REJECTED_LOCAL",
+  "positive_baseline": {
+    "exit": 0,
+    "passed": true
+  },
+  "total_mutations": 7,
+  "mutations_rejected_with_expected_reason": 7,
+  "mutations": [
+    {
+      "mutation_id": "R6M01",
+      "name": "claim independent visual acceptance",
+      "target": "evidence/loop/r6/visual-oracle.json",
+      "expected_reason": "r6.visual.no_independent_claim",
+      "observed_exit": 1,
+      "rejected": true,
+      "passed_reason": true,
+      "errors_excerpt": [
+        "r6.visual.no_independent_claim: EXTERNAL_GATE_OPEN_NOT_CLAIMED"
+      ]
+    },
+    {
+      "mutation_id": "R6M02",
+      "name": "downgrade PG world to 40 objects",
+      "target": "evidence/loop/r6/pg-consumption.json",
+      "expected_reason": "r6.pg.counts",
+      "observed_exit": 1,
+      "rejected": true,
+      "passed_reason": true,
+      "errors_excerpt": [
+        "r6.pg.counts: total=60 consumed=60 world=40 entries=60"
+      ]
+    },
+    {
+      "mutation_id": "R6M03",
+      "name": "change candidate capture bytes without rehash",
+      "target": "evidence/loop/r6/candidate-captures/01-menu.png",
+      "expected_reason": "r6.visual.candidate_entries",
+      "observed_exit": 1,
+      "rejected": true,
+      "passed_reason": true,
+      "errors_excerpt": [
+        "r6.visual.candidate_entries: candidate capture hash mismatch"
+      ]
+    },
+    {
+      "mutation_id": "R6M04",
+      "name": "reintroduce benchmark-C custodian key in tree",
+      "target": "benchmarks/sealed-holdout/custodian/key.txt",
+      "expected_reason": "r6.benchmark_c.key_absent",
+      "observed_exit": 1,
+      "rejected": true,
+      "passed_reason": true,
+      "errors_excerpt": [
+        "r6.benchmark_c.key_absent: custodian key still present"
+      ]
+    },
+    {
+      "mutation_id": "R6M05",
+      "name": "claim Benchmark C sealed=true",
+      "target": "evidence/loop/r6/benchmark-c-audit.json",
+      "expected_reason": "r6.benchmark_c.honest",
+      "observed_exit": 1,
+      "rejected": true,
+      "passed_reason": true,
+      "errors_excerpt": [
+        "r6.benchmark_c.honest: LOCAL_SIMULATION_ONLY_NOT_SEALED_ACCEPTANCE"
+      ]
+    },
+    {
+      "mutation_id": "R6M06",
+      "name": "reduce product mutations to 7",
+      "target": "evidence/loop/r6/product-mutations.json",
+      "expected_reason": "r6.mutations.product",
+      "observed_exit": 1,
+      "rejected": true,
+      "passed_reason": true,
+      "errors_excerpt": [
+        "r6.mutations.product: 8/7"
+      ]
+    },
+    {
+      "mutation_id": "R6M07",
+      "name": "forge screenshot hash in GPU profile",
+      "target": "evidence/loop/r6/gpu-profile.json",
+      "expected_reason": "r6.gpu.shots_hash",
+      "observed_exit": 1,
+      "rejected": true,
+      "passed_reason": true,
+      "errors_excerpt": [
+        "r6.gpu.shots_hash: shots=5"
+      ]
+    }
+  ],
+  "claim_scope": "TEST_ENV_ONLY"
+}

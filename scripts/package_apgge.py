@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Package the APGGE 0.2.0 built web deliverable, source and R5 evidence archives."""
+"""Package the APGGE v0.2.1 R6-hardened web, source and evidence archives."""
 
 from __future__ import annotations
 
@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "deliverables"
-RELEASE_EVIDENCE = ROOT / "evidence" / "release" / "v0.2.0"
+FIXED_ZIP_TIME = (2026, 12, 23, 0, 0, 0)
 
 
 def sha(path: Path) -> str:
@@ -26,7 +26,10 @@ def add_file(zf: zipfile.ZipFile, path: Path, arc: str, seen: set[str]) -> int:
         return 0
     if arc in seen:
         return 0
-    zf.write(path, arc)
+    info = zipfile.ZipInfo(arc, date_time=FIXED_ZIP_TIME)
+    info.compress_type = zipfile.ZIP_DEFLATED
+    info.external_attr = 0o644 << 16
+    zf.writestr(info, path.read_bytes(), compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)
     seen.add(arc)
     return 1
 
@@ -50,10 +53,9 @@ def main() -> int:
     if not dist.is_dir() or not (dist / "index.html").is_file():
         raise SystemExit("dist is missing; run npm run build first")
     version = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))["version"]
-    if version != "0.2.0":
-        raise SystemExit(f"expected release version 0.2.0, got {version}")
+    release_evidence = ROOT / "evidence" / "release" / f"v{version}"
     OUT.mkdir(parents=True, exist_ok=True)
-    RELEASE_EVIDENCE.mkdir(parents=True, exist_ok=True)
+    release_evidence.mkdir(parents=True, exist_ok=True)
 
     web_zip = OUT / f"apgge-{version}-web.zip"
     with zipfile.ZipFile(web_zip, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
@@ -64,21 +66,23 @@ def main() -> int:
     with zipfile.ZipFile(source_zip, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
         seen = set()
         source_files = 0
-        for name in (
+        source_names = [
             "package.json", "package-lock.json", "tsconfig.json", "vite.config.ts",
             "vitest.config.ts", "index.html", "breakwater.html", "windforge.html",
             "holdout.html", "sealed-holdout.html", "README.md", "AGENTS.md",
             "GOAL.md", "PLAN.md", "task-list.tsv", "DAG.tsv", "LICENSE",
             "THIRD_PARTY_NOTICES.md", "sbom.json", "ASSET-MANIFEST.json",
             "DELIVERY-MANIFEST.json", "CLOSEOUT.md", "HANDOFF.md",
-            "RELEASE-v0.1.0.md", "RELEASE-v0.1.1.md", "RELEASE-v0.2.0.md",
-        ):
+            "RELEASE-v0.1.0.md", "RELEASE-v0.1.1.md", "RELEASE-v0.2.0.md", "RELEASE-v0.2.1.md",
+        ]
+        for name in source_names:
             p = ROOT / name
             if p.is_file():
                 source_files += add_file(zf, p, name, seen)
         for folder in (
             "src", "public", "tests", "scripts", "docs", "assets", "benches",
-            "benchmarks", "AMBP", "orchestration/loop-r5", "workstreams/loop-r5",
+            "benchmarks", "AMBP", "orchestration/loop-r5", "orchestration/loop-r6",
+            "workstreams/loop-r5", "workstreams/loop-r6",
         ):
             source_files += add_tree(zf, ROOT / folder, seen)
 
@@ -86,18 +90,20 @@ def main() -> int:
     with zipfile.ZipFile(evidence_zip, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
         seen = set()
         evidence_files = 0
-        for name in (
+        evidence_names = [
             "README.md", "AGENTS.md", "CLOSEOUT.md", "HANDOFF.md",
-            "RELEASE-v0.1.0.md", "RELEASE-v0.1.1.md", "RELEASE-v0.2.0.md",
+            "RELEASE-v0.1.0.md", "RELEASE-v0.1.1.md", "RELEASE-v0.2.0.md", "RELEASE-v0.2.1.md",
             "DELIVERY-MANIFEST.json", "LICENSE", "docs/RIGHTS.md",
-        ):
+        ]
+        for name in evidence_names:
             p = ROOT / name
             if p.is_file():
                 evidence_files += add_file(zf, p, name, seen)
         for folder in (
-            "evidence/loop/r5", "evidence/loop/legacy", "evidence/implementation",
-            "evidence/release/v0.2.0", "orchestration/loop-r5", "docs", "AMBP/r5",
-            "AMBP/r4",
+            "evidence/loop/r5", "evidence/loop/r6", "evidence/loop/legacy", "evidence/implementation",
+            "evidence/release/v0.2.0", "evidence/release",
+            "orchestration/loop-r5", "orchestration/loop-r6", "workstreams/loop-r6",
+            "docs", "AMBP/r5", "AMBP/r6", "AMBP/r4",
         ):
             evidence_files += add_tree(zf, ROOT / folder, seen)
         for name in ("evidence/oracle-freeze.json",):
@@ -137,12 +143,12 @@ def main() -> int:
         "release_tag": f"v{version}",
         "ambp_revision": "2026.12.23-r5-apgge-ambp",
         "packages": packages,
-        "notes": "Web package serves directly; source package includes R5 AMBP, tests, scripts, assets and benchmarks; evidence package includes R5 raw/generated evidence and closeout. Previous v0.1.0/v0.1.1 deliverables are preserved unchanged.",
+        "notes": "Web package serves directly; source package includes R5 AMBP plus R6 audit/remediation code, tests, scripts, assets and benchmarks; evidence package includes R5/R6 local evidence and closeout. Previous v0.1.0/v0.1.1/v0.2.0 deliverables are preserved unchanged. Local structural claims only.",
         "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
         "formal_qualification": False,
         "host_authenticity_verified": False,
     }
-    (RELEASE_EVIDENCE / "package-receipt.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (release_evidence / "package-receipt.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report, ensure_ascii=False))
     return 0
 

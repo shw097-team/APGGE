@@ -1,0 +1,82 @@
+{
+  "candidate_generated_acceptance_golden": false,
+  "captured_at": "2026-12-23T13:09:41.931Z",
+  "claim_boundary": "Candidate/reference captures evaluated against R6 pre-capture structural thresholds; NOT independent visual/semantic/human acceptance.",
+  "entries": [
+    {
+      "bytes": 497786,
+      "name": "01-menu.png",
+      "path": "evidence/loop/r6/candidate-captures/01-menu.png",
+      "sha256": "c8c87257cbe3bf05c65828d92e526454457c827f4b8d13633012c0e70bbf814d",
+      "visual": {
+        "bright_fraction": 0.034,
+        "distinct_colors_12bit": 271,
+        "edge_energy": 1766.31,
+        "mean_luma": 31.96,
+        "saturation_mean": 0.55,
+        "std_luma": 44.72
+      }
+    },
+    {
+      "bytes": 868725,
+      "name": "02-breakwater.png",
+      "path": "evidence/loop/r6/candidate-captures/02-breakwater.png",
+      "sha256": "79f061f7d6ed3a06197a6a08db38486d963cf1dbc965f40eb3b6a66c829f3f1b",
+      "visual": {
+        "bright_fraction": 0.148,
+        "distinct_colors_12bit": 439,
+        "edge_energy": 1187,
+        "mean_luma": 114.98,
+        "saturation_mean": 0.259,
+        "std_luma": 63.12
+      }
+    },
+    {
+      "bytes": 649712,
+      "name": "03-windforge.png",
+      "path": "evidence/loop/r6/candidate-captures/03-windforge.png",
+      "sha256": "2428a49d7e2a42a7eea5dd891458ab91dd8d8f3495b4c1cbc8e9f93667c00f7d",
+      "visual": {
+        "bright_fraction": 0.577,
+        "distinct_colors_12bit": 461,
+        "edge_energy": 1016.11,
+        "mean_luma": 171.12,
+        "saturation_mean": 0.272,
+        "std_luma": 52.06
+      }
+    },
+    {
+      "bytes": 310992,
+      "name": "04-holdout.png",
+      "path": "evidence/loop/r6/candidate-captures/04-holdout.png",
+      "sha256": "66944643d665e086eb00edd6d3e808a5ded55a98c12fdc16bfb8ea242350c0dc",
+      "visual": {
+        "bright_fraction": 0.004,
+        "distinct_colors_12bit": 276,
+        "edge_energy": 725.7,
+        "mean_luma": 147.69,
+        "saturation_mean": 0.182,
+        "std_luma": 36.2
+      }
+    },
+    {
+      "bytes": 180272,
+      "name": "05-sealed-holdout.png",
+      "path": "evidence/loop/r6/candidate-captures/05-sealed-holdout.png",
+      "sha256": "3089f230179a24055eea28a379f4b78ce4a53fc98b6a045948364277d38f89c4",
+      "visual": {
+        "bright_fraction": 0.414,
+        "distinct_colors_12bit": 151,
+        "edge_energy": 575.19,
+        "mean_luma": 173.12,
+        "saturation_mean": 0.191,
+        "std_luma": 33.07
+      }
+    }
+  ],
+  "kind": "APGGE_R6_CANDIDATE_CAPTURE_INDEX",
+  "loop_revision": "APGGE-LOOP-R6-FULLSTACK-AUDIT-REMEDIATION",
+  "purpose": "SEPARATE_REFERENCE_CAPTURE_NOT_INDEPENDENT_ACCEPTANCE",
+  "schema_version": 1,
+  "target_freeze_sha256": "de75aade3418bcddd6bad7d96e9a76c460f8a787bb0c183bb79d32e260aa1048"
+}

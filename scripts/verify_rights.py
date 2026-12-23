@@ -17,6 +17,8 @@ def main() -> int:
     for dep in list(pkg.get("dependencies", {})) + list(pkg.get("devDependencies", {})):
         if dep not in names: errors.append(f"DEP_NOT_IN_SBOM:{dep}")
     if sbom.get("project", {}).get("license") != "MIT": errors.append("SBOM_PROJECT_LICENSE_NOT_MIT")
+    if sbom.get("project", {}).get("version") != pkg.get("version"): errors.append("SBOM_PROJECT_VERSION_STALE")
+    if str(pkg.get("version")) not in str(asset.get("project", "")): errors.append("ASSET_MANIFEST_PROJECT_VERSION_STALE")
     if sbom.get("unknown_license_packages"): errors.append("SBOM_UNKNOWN_LICENSES")
     if asset.get("imported_third_party_assets") != []: errors.append("UNEXPECTED_IMPORTED_ASSET_CLAIM")
     if asset.get("license_status") != "OWNER_AUTHORIZED_MIT_LOCAL_NOT_LEGAL_CERT": errors.append("ASSET_LICENSE_STATUS_INVALID")

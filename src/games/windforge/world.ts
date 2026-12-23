@@ -66,6 +66,7 @@ export function createWindforgeApp(canvas: HTMLCanvasElement, hudRoot: HTMLEleme
   const scene = new THREE.Scene();
   scene.fog = new THREE.FogExp2(0x321f1b, 0.0135);
   const camera = new THREE.PerspectiveCamera(52, window.innerWidth / window.innerHeight, 0.1, 360);
+  runtime.trackCamera(camera);
   const input = new InputController(canvas);
   const audio = new ProceduralAudio();
   const hud = new Hud(hudRoot, {
@@ -319,7 +320,7 @@ export function createWindforgeApp(canvas: HTMLCanvasElement, hudRoot: HTMLEleme
     getState: () => state,
     getMetrics: () => runtime.metrics(),
     getAssets: () => ({ requested: assets.requested, loaded: assets.loaded, failed: [...assets.failed], names: [...assets.names], triangles: assets.triangles, bytes: assets.bytes, errors: [...assets.errors] }),
-    getPgRuntime: () => ({ consumed: pgRuntime.consumed, total: pgRuntime.total, version: pgRuntime.version, digest: pgRuntime.digest, groups: { ...pgRuntime.groups } }),
+    getPgRuntime: () => ({ consumed: pgRuntime.consumed, total: pgRuntime.total, version: pgRuntime.version, digest: pgRuntime.digest, groups: { ...pgRuntime.groups }, worldObjects: pgRuntime.worldObjects }),
     save: () => serializeWindforge(state),
     load: (payload: string) => {
       try {

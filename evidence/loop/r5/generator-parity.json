@@ -29,7 +29,7 @@
     {
       "command": "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe -B scripts/build_openspec_spec.py",
       "exit": 0,
-      "stdout": "wrote C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{8c29466a-3341-4013-bbae-72620b895b07}\\Temp\\apgge-r5-parity-v9eckf42\\repo\\AMBP\\openspec\\changes\\build-apgge\\specs\\apgge\\spec.md (57 requirements, 207 cases)\n",
+      "stdout": "wrote C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{3af7b0c0-a356-4808-8b95-f1d4766cec3b}\\Temp\\apgge-r5-parity-re1val64\\repo\\AMBP\\openspec\\changes\\build-apgge\\specs\\apgge\\spec.md (57 requirements, 207 cases)\n",
       "stderr": ""
     }
   ],

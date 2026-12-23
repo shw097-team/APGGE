@@ -1,0 +1,27 @@
+{
+  "status": "PASS_LOCAL",
+  "journey_seconds": 31.85,
+  "key_events": 307,
+  "waypoints": 15,
+  "final": {
+    "status": "won",
+    "breakers": [
+      true,
+      true,
+      true
+    ],
+    "cells": 0
+  },
+  "restart": {
+    "status": "playing",
+    "cells": 0,
+    "breakers": [
+      false,
+      false,
+      false
+    ],
+    "timeRemaining": 300
+  }
+}
+
+EXIT_CODE=0

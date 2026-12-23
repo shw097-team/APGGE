@@ -1,0 +1,603 @@
+{
+  "candidate_capture_index": "evidence/loop/r6/candidate-captures/index.json",
+  "checks": [
+    {
+      "detail": "",
+      "name": "target-freeze-status",
+      "observed": "FROZEN_LOCAL_BEFORE_R6_CAPTURE",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "target-freeze-provenance",
+      "observed": "5f90fddd561b590337a98416b5b993147fcf0fb6",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "target-spec-digest-unchanged",
+      "observed": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\docs\\R5-ART-TARGET.md",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "candidate-cannot-create-acceptance-golden",
+      "observed": {
+        "candidate_can_create_independent_acceptance_golden": false,
+        "r5_golden_directory_role": "R5_CANDIDATE_CAPTURE_HISTORICAL_NOT_INDEPENDENT_ACCEPTANCE",
+        "r6_candidate_capture_directory": "evidence/loop/r6/captures/",
+        "r6_golden_directory_role": "SEPARATE_POST_FIX_REFERENCE_CAPTURE_NOT_INDEPENDENT_ACCEPTANCE"
+      },
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "independent-visual-gate-not-claimed",
+      "observed": "EXTERNAL_GATE_OPEN_NOT_CLAIMED",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "hardware-gpu-renderer",
+      "observed": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1080 (0x00001B80) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "profile-pass",
+      "observed": "PASS",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "zero-external-requests",
+      "observed": 0,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "zero-console-page-errors",
+      "observed": {
+        "console": 0,
+        "page": 0
+      },
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "breakwater-triangles",
+      "observed": 74166,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "breakwater-draw-calls",
+      "observed": 881,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "breakwater-ready-ms",
+      "observed": 4733,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "breakwater-frame-p50",
+      "observed": 16.7,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "breakwater-frame-p95",
+      "observed": 16.8,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "breakwater-glb-assets-loaded",
+      "observed": 2,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "breakwater-pg-consumed-60",
+      "observed": 60,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "breakwater-pg-world-objects-60",
+      "observed": 60,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "breakwater-pg-all-six-groups-10",
+      "observed": {
+        "Animation": 10,
+        "Environment": 10,
+        "Geometry": 10,
+        "Lighting": 10,
+        "Material": 10,
+        "Production": 10
+      },
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "windforge-triangles",
+      "observed": 37058,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "windforge-draw-calls",
+      "observed": 417,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "windforge-ready-ms",
+      "observed": 4465,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "windforge-frame-p50",
+      "observed": 16.7,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "windforge-frame-p95",
+      "observed": 16.8,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "windforge-glb-assets-loaded",
+      "observed": 2,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "windforge-pg-consumed-60",
+      "observed": 60,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "windforge-pg-world-objects-60",
+      "observed": 60,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "windforge-pg-all-six-groups-10",
+      "observed": {
+        "Animation": 10,
+        "Environment": 10,
+        "Geometry": 10,
+        "Lighting": 10,
+        "Material": 10,
+        "Production": 10
+      },
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "holdout-triangles",
+      "observed": 52792,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "holdout-draw-calls",
+      "observed": 327,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "holdout-ready-ms",
+      "observed": 3910,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "holdout-frame-p50",
+      "observed": 16.7,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "holdout-frame-p95",
+      "observed": 16.8,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "holdout-glb-assets-loaded",
+      "observed": 2,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "holdout-pg-consumed-60",
+      "observed": 60,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "holdout-pg-world-objects-60",
+      "observed": 60,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "holdout-pg-all-six-groups-10",
+      "observed": {
+        "Animation": 10,
+        "Environment": 10,
+        "Geometry": 10,
+        "Lighting": 10,
+        "Material": 10,
+        "Production": 10
+      },
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "sealed-holdout-triangles",
+      "observed": 40828,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "sealed-holdout-draw-calls",
+      "observed": 180,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "sealed-holdout-ready-ms",
+      "observed": 2481,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "sealed-holdout-frame-p50",
+      "observed": 16.7,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "sealed-holdout-frame-p95",
+      "observed": 16.7,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "sealed-holdout-glb-assets-loaded",
+      "observed": 2,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "sealed-holdout-pg-consumed-60",
+      "observed": 60,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "sealed-holdout-pg-world-objects-60",
+      "observed": 60,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "sealed-holdout-pg-all-six-groups-10",
+      "observed": {
+        "Animation": 10,
+        "Environment": 10,
+        "Geometry": 10,
+        "Lighting": 10,
+        "Material": 10,
+        "Production": 10
+      },
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "01-menu.png-hash-bound",
+      "observed": "c8c87257cbe3bf05c65828d92e526454457c827f4b8d13633012c0e70bbf814d",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "01-menu.png-png-decode",
+      "observed": "1440x900",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "01-menu.png-json-metrics-match-raw",
+      "observed": {
+        "recomputed": {
+          "bright_fraction": 0.034,
+          "distinct_colors_12bit": 165,
+          "edge_energy": 1649.8,
+          "height": 900,
+          "mean_luma": 31.79,
+          "saturation_mean": 0.545,
+          "std_luma": 44.11,
+          "width": 1440
+        },
+        "reported": {
+          "bright_fraction": 0.034,
+          "distinct_colors_12bit": 271,
+          "edge_energy": 1766.31,
+          "mean_luma": 31.96,
+          "saturation_mean": 0.55,
+          "std_luma": 44.72
+        }
+      },
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "01-menu.png-variety",
+      "observed": {
+        "bright_fraction": 0.034,
+        "distinct_colors_12bit": 165,
+        "edge_energy": 1649.8,
+        "height": 900,
+        "mean_luma": 31.79,
+        "saturation_mean": 0.545,
+        "std_luma": 44.11,
+        "width": 1440
+      },
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "02-breakwater.png-hash-bound",
+      "observed": "79f061f7d6ed3a06197a6a08db38486d963cf1dbc965f40eb3b6a66c829f3f1b",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "02-breakwater.png-png-decode",
+      "observed": "1440x900",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "02-breakwater.png-json-metrics-match-raw",
+      "observed": {
+        "recomputed": {
+          "bright_fraction": 0.147,
+          "distinct_colors_12bit": 443,
+          "edge_energy": 1159.73,
+          "height": 900,
+          "mean_luma": 114.89,
+          "saturation_mean": 0.258,
+          "std_luma": 63.03,
+          "width": 1440
+        },
+        "reported": {
+          "bright_fraction": 0.148,
+          "distinct_colors_12bit": 439,
+          "edge_energy": 1187,
+          "mean_luma": 114.98,
+          "saturation_mean": 0.259,
+          "std_luma": 63.12
+        }
+      },
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "02-breakwater.png-colors",
+      "observed": 443,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "02-breakwater.png-luma",
+      "observed": 63.03,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "02-breakwater.png-edge",
+      "observed": 1159.73,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "03-windforge.png-hash-bound",
+      "observed": "2428a49d7e2a42a7eea5dd891458ab91dd8d8f3495b4c1cbc8e9f93667c00f7d",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "03-windforge.png-png-decode",
+      "observed": "1440x900",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "03-windforge.png-json-metrics-match-raw",
+      "observed": {
+        "recomputed": {
+          "bright_fraction": 0.575,
+          "distinct_colors_12bit": 453,
+          "edge_energy": 990.88,
+          "height": 900,
+          "mean_luma": 170.98,
+          "saturation_mean": 0.271,
+          "std_luma": 52.01,
+          "width": 1440
+        },
+        "reported": {
+          "bright_fraction": 0.577,
+          "distinct_colors_12bit": 461,
+          "edge_energy": 1016.11,
+          "mean_luma": 171.12,
+          "saturation_mean": 0.272,
+          "std_luma": 52.06
+        }
+      },
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "03-windforge.png-colors",
+      "observed": 453,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "03-windforge.png-luma",
+      "observed": 52.01,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "03-windforge.png-edge",
+      "observed": 990.88,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "04-holdout.png-hash-bound",
+      "observed": "66944643d665e086eb00edd6d3e808a5ded55a98c12fdc16bfb8ea242350c0dc",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "04-holdout.png-png-decode",
+      "observed": "1440x900",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "04-holdout.png-json-metrics-match-raw",
+      "observed": {
+        "recomputed": {
+          "bright_fraction": 0.004,
+          "distinct_colors_12bit": 279,
+          "edge_energy": 724.25,
+          "height": 900,
+          "mean_luma": 147.64,
+          "saturation_mean": 0.182,
+          "std_luma": 36.18,
+          "width": 1440
+        },
+        "reported": {
+          "bright_fraction": 0.004,
+          "distinct_colors_12bit": 276,
+          "edge_energy": 725.7,
+          "mean_luma": 147.69,
+          "saturation_mean": 0.182,
+          "std_luma": 36.2
+        }
+      },
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "04-holdout.png-colors",
+      "observed": 279,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "04-holdout.png-luma",
+      "observed": 36.18,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "04-holdout.png-edge",
+      "observed": 724.25,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "05-sealed-holdout.png-hash-bound",
+      "observed": "3089f230179a24055eea28a379f4b78ce4a53fc98b6a045948364277d38f89c4",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "05-sealed-holdout.png-png-decode",
+      "observed": "1440x900",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "05-sealed-holdout.png-json-metrics-match-raw",
+      "observed": {
+        "recomputed": {
+          "bright_fraction": 0.415,
+          "distinct_colors_12bit": 149,
+          "edge_energy": 566.58,
+          "height": 900,
+          "mean_luma": 173.01,
+          "saturation_mean": 0.191,
+          "std_luma": 33.17,
+          "width": 1440
+        },
+        "reported": {
+          "bright_fraction": 0.414,
+          "distinct_colors_12bit": 151,
+          "edge_energy": 575.19,
+          "mean_luma": 173.12,
+          "saturation_mean": 0.191,
+          "std_luma": 33.07
+        }
+      },
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "05-sealed-holdout.png-colors",
+      "observed": 149,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "05-sealed-holdout.png-luma",
+      "observed": 33.17,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "05-sealed-holdout.png-edge",
+      "observed": 566.58,
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "screenshots-captured",
+      "observed": 5,
+      "passed": true
+    }
+  ],
+  "checks_passed": 74,
+  "checks_total": 74,
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_HARDWARE_GPU_STRUCTURAL_SELF_CHECK",
+  "evaluated_at": "2026-12-23T13:10:24Z",
+  "formal_qualification": false,
+  "hardware_renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1080 (0x00001B80) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "host_authenticity_verified": false,
+  "independent_visual_acceptance": false,
+  "independent_visual_acceptance_status": "EXTERNAL_GATE_OPEN_NOT_CLAIMED",
+  "kind": "APGGE_R6_VISUAL_ORACLE_RESULT",
+  "loop_revision": "APGGE-LOOP-R6-FULLSTACK-AUDIT-REMEDIATION",
+  "passed": true,
+  "schema_version": 1,
+  "verdict": "PASS_LOCAL_STRUCTURAL_ONLY"
+}

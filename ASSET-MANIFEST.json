@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "kind": "APGGE_R5_ASSET_MANIFEST",
-  "revision": "2026.12.23-r5-apgge-ambp",
-  "project": "APGGE 0.1.1 R5",
+  "kind": "APGGE_R6_ASSET_MANIFEST",
+  "revision": "2026.12.23-r5-apgge-ambp/r6-hardening",
+  "project": "APGGE 0.2.1 R6 hardening over AMBP R5",
   "license_status": "OWNER_AUTHORIZED_MIT_LOCAL_NOT_LEGAL_CERT",
   "license_ref": "LICENSE",
   "imported_third_party_assets": [],
@@ -42,7 +42,7 @@
     "count": 60,
     "status": "CONSUMED_BY_RUNTIME",
     "runtime_consumers": 4,
-    "evidence": "evidence/loop/r5/pg-consumption.json"
+    "evidence": "evidence/loop/r6/pg-consumption.json"
   },
   "generated_glb_assets": [
     {
@@ -194,6 +194,6 @@
   "limitations": [
     "Local generation/rights register only; not external legal certification.",
     "Source reference documents under source/ are Owner-controlled inputs excluded from MIT relicensing.",
-    "External independent evaluation/J5/host signature are optional nonblocking."
+    "R6 records external independent visual/AES Mission/custodial gates as open and not claimed."
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "format": "APGGE-LOCAL-SBOM-R5",
-  "revision": "2026.12.23-r5-apgge-ambp",
+  "format": "APGGE-LOCAL-SBOM-R6",
+  "revision": "2026.12.23-r5-apgge-ambp/r6-hardening",
   "project": {
     "name": "APGGE",
     "package": "apgge",
-    "version": "0.1.1",
+    "version": "0.2.1",
     "license": "MIT",
-    "license_basis": "Owner-authorized R5 local implementation; source/ referenced documents excluded from relicensing; local engineering record not legal certification"
+    "license_basis": "Owner-authorized local implementation hardening; source/ referenced documents excluded from relicensing; local engineering record not legal certification"
   },
   "generated_from": "package-lock.json",
   "tool": "scripts/generate_sbom.py (local deterministic generator; CycloneDX/SPDX-compatible fields; not external legal certification)",
@@ -777,7 +777,7 @@
   "unknown_license_packages": [],
   "asset_provenance": "ASSET-MANIFEST.json; assets/generated/*.glb via scripts/build_procedural_assets.py + scripts/blender_generate_r5.py",
   "limitations": [
-    "Local deterministic SBOM/rights register only; external legal review and online vulnerability lookup are OPTIONAL_NONBLOCKING",
+    "Local deterministic SBOM/rights register only; R6 records online OSV/REUSE and external legal review as open gates, not claimed",
     "No third-party art/model/texture/audio pack is imported"
   ]
 }

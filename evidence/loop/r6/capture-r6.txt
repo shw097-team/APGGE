@@ -1,0 +1,176 @@
+{
+  "verdict": "PASS",
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1080 (0x00001B80) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "games": {
+    "breakwater": {
+      "frame": {
+        "frames": 180,
+        "frame_ms_mean": 16.596,
+        "frame_ms_p50": 16.7,
+        "frame_ms_p95": 16.8,
+        "frame_ms_p99": 16.8,
+        "fps_p50": 59.88,
+        "fps_from_mean": 60.26
+      },
+      "metrics": {
+        "triangles": 74166,
+        "calls": 881
+      },
+      "assets": {
+        "requested": 2,
+        "loaded": 2,
+        "failed": [],
+        "names": [
+          "gate_arch",
+          "blender_hero_tower"
+        ],
+        "triangles": 4396,
+        "bytes": 314624,
+        "errors": []
+      },
+      "pg": {
+        "consumed": 60,
+        "total": 60,
+        "version": "1.0.0",
+        "digest": "071a4de90de8944e",
+        "groups": {
+          "Geometry": 10,
+          "Material": 10,
+          "Environment": 10,
+          "Lighting": 10,
+          "Animation": 10,
+          "Production": 10
+        },
+        "worldObjects": 60
+      }
+    },
+    "windforge": {
+      "frame": {
+        "frames": 180,
+        "frame_ms_mean": 35.684,
+        "frame_ms_p50": 16.7,
+        "frame_ms_p95": 16.8,
+        "frame_ms_p99": 16.8,
+        "fps_p50": 59.88,
+        "fps_from_mean": 28.02
+      },
+      "metrics": {
+        "triangles": 37058,
+        "calls": 417
+      },
+      "assets": {
+        "requested": 2,
+        "loaded": 2,
+        "failed": [],
+        "names": [
+          "wind_turbine",
+          "forge_core"
+        ],
+        "triangles": 2744,
+        "bytes": 236184,
+        "errors": []
+      },
+      "pg": {
+        "consumed": 60,
+        "total": 60,
+        "version": "1.0.0",
+        "digest": "226b9c1724510f2e",
+        "groups": {
+          "Geometry": 10,
+          "Material": 10,
+          "Environment": 10,
+          "Lighting": 10,
+          "Animation": 10,
+          "Production": 10
+        },
+        "worldObjects": 60
+      }
+    },
+    "holdout": {
+      "frame": {
+        "frames": 180,
+        "frame_ms_mean": 16.619,
+        "frame_ms_p50": 16.7,
+        "frame_ms_p95": 16.8,
+        "frame_ms_p99": 16.8,
+        "fps_p50": 59.88,
+        "fps_from_mean": 60.17
+      },
+      "metrics": {
+        "triangles": 52792,
+        "calls": 327
+      },
+      "assets": {
+        "requested": 2,
+        "loaded": 2,
+        "failed": [],
+        "names": [
+          "relay_beacon",
+          "mech"
+        ],
+        "triangles": 3112,
+        "bytes": 269572,
+        "errors": []
+      },
+      "pg": {
+        "consumed": 60,
+        "total": 60,
+        "version": "1.0.0",
+        "digest": "0add20bdc9bd5a6f",
+        "groups": {
+          "Geometry": 10,
+          "Material": 10,
+          "Environment": 10,
+          "Lighting": 10,
+          "Animation": 10,
+          "Production": 10
+        },
+        "worldObjects": 60
+      }
+    },
+    "sealed-holdout": {
+      "frame": {
+        "frames": 180,
+        "frame_ms_mean": 16.619,
+        "frame_ms_p50": 16.7,
+        "frame_ms_p95": 16.7,
+        "frame_ms_p99": 16.8,
+        "fps_p50": 59.88,
+        "fps_from_mean": 60.17
+      },
+      "metrics": {
+        "triangles": 40828,
+        "calls": 180
+      },
+      "assets": {
+        "requested": 2,
+        "loaded": 2,
+        "failed": [],
+        "names": [
+          "blender_hero_tower",
+          "relay_beacon"
+        ],
+        "triangles": 4864,
+        "bytes": 354676,
+        "errors": []
+      },
+      "pg": {
+        "consumed": 60,
+        "total": 60,
+        "version": "1.0.0",
+        "digest": "24b058f25164ddd2",
+        "groups": {
+          "Geometry": 10,
+          "Material": 10,
+          "Environment": 10,
+          "Lighting": 10,
+          "Animation": 10,
+          "Production": 10
+        },
+        "worldObjects": 60
+      }
+    }
+  }
+}
+
+EXIT_CODE=0

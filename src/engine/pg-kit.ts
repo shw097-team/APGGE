@@ -2,9 +2,9 @@
  * Runtime binding for the 60-PG capability library.
  *
  * Every game calls `attachPgRuntime(scene, seed)` at boot: all 60 capabilities
- * are executed (data/material/lighting/animation/production specs) and the
- * geometry/environment/lighting/animation artifacts are attached to the live
- * Three.js scene. The returned summary is exposed through
+ * are executed and live-consumed as Three.js objects, including PBR/material
+ * sample meshes (PG11-PG20) and instancing/LOD/culling/texture/cache/review/
+ * capture/regression/profile objects (PG51-PG60). The returned summary is exposed through
  * `window.__APGGE__.getPgRuntime()` for evidence capture.
  */
 import type * as THREE from "three";
@@ -23,6 +23,7 @@ export interface PgRuntimeBinding {
   digest: string;
   groups: Record<PgGroup, number>;
   ids: string[];
+  worldObjects: number;
 }
 
 export function attachPgRuntime(scene: THREE.Scene, seed: number, offset = [0, 0, 0] as [number, number, number]): PgRuntimeBinding {
@@ -52,5 +53,6 @@ export function attachPgRuntime(scene: THREE.Scene, seed: number, offset = [0, 0
     digest: hashString(results.map((r) => `${r.id}:${r.digest}`).join("|")),
     groups,
     ids: results.map((r) => r.id),
+    worldObjects: pieces.length,
   };
 }

@@ -65,6 +65,7 @@ export function createHoldoutApp(canvas: HTMLCanvasElement, hudRoot: HTMLElement
   const scene = new THREE.Scene();
   scene.fog = new THREE.FogExp2(0x090716, 0.026);
   const camera = new THREE.PerspectiveCamera(46, window.innerWidth / window.innerHeight, 0.1, 180);
+  runtime.trackCamera(camera);
   camera.position.set(8.4, 10.8, 10.8);
   camera.lookAt(0, 0.7, 0.2);
   const audio = new ProceduralAudio();
@@ -441,7 +442,7 @@ export function createHoldoutApp(canvas: HTMLCanvasElement, hudRoot: HTMLElement
     getState: () => state,
     getMetrics: () => runtime.metrics(),
     getAssets: () => ({ requested: assets.requested, loaded: assets.loaded, failed: [...assets.failed], names: [...assets.names], triangles: assets.triangles, bytes: assets.bytes, errors: [...assets.errors] }),
-    getPgRuntime: () => ({ consumed: pgRuntime.consumed, total: pgRuntime.total, version: pgRuntime.version, digest: pgRuntime.digest, groups: { ...pgRuntime.groups } }),
+    getPgRuntime: () => ({ consumed: pgRuntime.consumed, total: pgRuntime.total, version: pgRuntime.version, digest: pgRuntime.digest, groups: { ...pgRuntime.groups }, worldObjects: pgRuntime.worldObjects }),
     save: () => serializeHoldout(state),
     load: (payload: string) => {
       try {

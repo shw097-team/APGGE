@@ -79,4 +79,48 @@ describe("Signal Vault tactical state machine", () => {
     expect(reset.health).toBe(100);
     expect(reset.status).toBe("playing");
   });
+
+  it("rejects semantically invalid save payloads fail-closed", () => {
+    const s = createHoldoutState(5);
+    const valid = JSON.parse(serializeHoldout(s));
+    const invalidPayloads: Array<Record<string, unknown>> = [
+      { ...valid, health: 999 },
+      { ...valid, health: -1 },
+      { ...valid, actionPoints: 99 },
+      { ...valid, maxTurns: 9999 },
+      { ...valid, turn: 99 },
+      { ...valid, score: -5 },
+      { ...valid, score: 500 },
+      { ...valid, status: "won" },
+      { ...valid, status: "lost" },
+      { ...valid, relays: [valid.relays[0], valid.relays[0], valid.relays[2]] },
+      {
+        ...valid,
+        enemies: [
+          { ...valid.enemies[0], active: false, hp: 2 },
+          valid.enemies[1],
+          valid.enemies[2]
+        ]
+      },
+      {
+        ...valid,
+        enemies: [
+          { ...valid.enemies[0], active: true, hp: 0 },
+          valid.enemies[1],
+          valid.enemies[2]
+        ]
+      },
+      {
+        ...valid,
+        enemies: [
+          { ...valid.enemies[0], x: 0, y: 0 },
+          { ...valid.enemies[1], x: 0, y: 0 },
+          valid.enemies[2]
+        ]
+      }
+    ];
+    for (const payload of invalidPayloads) {
+      expect(() => deserializeHoldout(JSON.stringify(payload))).toThrow();
+    }
+  });
 });

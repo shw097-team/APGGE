@@ -103,6 +103,14 @@ def mutations() -> list[tuple[str, str, str, str, str, str]]:
             "    if (false) return state;\n",
             "rejects illegal move",
         ),
+        (
+            "P08",
+            "inject nondeterministic Math.random into engine audio",
+            "src/engine/audio.ts",
+            "export type AmbientMode = \"harbor\" | \"desert\" | \"vault\";\n",
+            "export type AmbientMode = \"harbor\" | \"desert\" | \"vault\";\nconst _nondeterministic = Math.random();\n",
+            "runtime code must be seeded/deterministic",
+        ),
     ]
 
 

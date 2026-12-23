@@ -1,0 +1,12 @@
+task_id	depends_on	write_scope	expected
+R6-00		evidence/loop/r6/baseline/,orchestration/loop-r6/	baseline receipts + AES readback
+R6-01	R6-00	workstreams/loop-r6/	4 evidence-backed audit lane reports
+R6-02	R6-01	AMBP/r6/,workstreams/loop-r6/	consolidated findings/RCA/disposition
+R6-03	R6-02	src/engine/audio.ts,scripts/verify_claims.py,tests/unit/,scripts/test_product_mutations.py	determinism and scanner hardening green
+R6-04	R6-02	src/engine/pg-runtime.ts,src/engine/pg-kit.ts,tests/unit/pg-runtime.test.ts,scripts/verify_ambp.py,evidence/loop/r6/	60 real runtime PG objects
+R6-05	R6-02	evidence/oracle-freeze.json,scripts/build_visual_oracle.py,scripts/verify_ambp.py,evidence/loop/r6/	oracle provenance and raw-recompute hardening
+R6-06	R6-02	scripts/,benches/windforge-godot/,benchmarks/sealed-holdout/,AMBP/r6/	Benchmark A/B/C truth and coverage remediation
+R6-07	R6-05,R6-06	scripts/,docs/,README.md,AGENTS.md,AMBP/r6/	governance/claims/CI/rights corrections
+R6-08	R6-07	AMBP/r6/,docs/,README.md,AGENTS.md,HANDOFF.md,CLOSEOUT.md	R6 reports and docs
+R6-09	R6-08	package.json,package-lock.json,dist/,deliverables/,DELIVERY-MANIFEST.json,evidence/loop/r6/	regression/package/manifest/commit
+R6-10	R6-09	evidence/loop/r6/,evidence/github/,HANDOFF.md	remote readback

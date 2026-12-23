@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "mission_id": "APGGE-LOOP-R6-FULLSTACK-AUDIT-REMEDIATION",
+  "single_owner": "user",
+  "canonical_writer": "Main",
+  "child_write_scopes": {
+    "A1": ["workstreams/loop-r6/A1-product-runtime-audit.md"],
+    "A2": ["workstreams/loop-r6/A2-toolchain-governance-audit.md"],
+    "A3": ["workstreams/loop-r6/A3-acceptance-oracle-audit.md"],
+    "A4": ["workstreams/loop-r6/A4-source-drift-audit.md"]
+  },
+  "loop_rules": {
+    "red_before_green": true,
+    "same_oracle_regression": true,
+    "max_strategies_per_root_cause": 2,
+    "no_unreconciled_unknown_effect_retry": true,
+    "reopen_on_late_finding": true,
+    "no_silent_scope_reduction": true
+  },
+  "external_nonlocal_gates": [
+    "external independent blind visual/semantic evaluation",
+    "formal AES FSAR/Mission acceptance and J5/host attestation",
+    "external legal certification",
+    "external independent Benchmark C custody"
+  ],
+  "claim_scope": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY"
+}

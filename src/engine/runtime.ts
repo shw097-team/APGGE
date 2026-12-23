@@ -14,6 +14,7 @@ export class GameRuntime {
   private fps = 0;
   private updateFn: ((dt: number, elapsed: number) => void) | null = null;
   private renderFn: (() => void) | null = null;
+  private cameras: THREE.PerspectiveCamera[] = [];
 
   constructor(readonly canvas: HTMLCanvasElement) {
     this.renderer = new THREE.WebGLRenderer({
@@ -40,7 +41,15 @@ export class GameRuntime {
   private resize = (): void => {
     this.renderer.setPixelRatio(this.softwareRenderer ? 0.5 : Math.min(window.devicePixelRatio || 1, 2));
     this.renderer.setSize(window.innerWidth, window.innerHeight, false);
+    for (const camera of this.cameras) {
+      updateCameraAspect(camera, window.innerWidth, window.innerHeight);
+    }
   };
+
+  trackCamera(camera: THREE.PerspectiveCamera): void {
+    if (!this.cameras.includes(camera)) this.cameras.push(camera);
+    updateCameraAspect(camera, window.innerWidth, window.innerHeight);
+  }
 
   start(update: (dt: number, elapsed: number) => void, render: () => void): void {
     this.updateFn = update;
@@ -91,6 +100,17 @@ export class GameRuntime {
   dispose(): void {
     this.stop();
     window.removeEventListener("resize", this.resize);
+    this.cameras = [];
     this.renderer.dispose();
   }
+}
+
+export function updateCameraAspect(
+  camera: THREE.PerspectiveCamera,
+  width: number,
+  height: number
+): void {
+  if (!Number.isFinite(width) || !Number.isFinite(height) || width <= 0 || height <= 0) return;
+  camera.aspect = width / height;
+  camera.updateProjectionMatrix();
 }

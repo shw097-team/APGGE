@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "mission_id": "APGGE-LOOP-R6-FULLSTACK-AUDIT-REMEDIATION",
+  "mode": "JIT_HARNESS_LOOP_DAG",
+  "capabilities": [
+    {"id": "aes-control-readback", "trigger": "required", "status": "INVOKED", "owner": "Main", "evidence": "evidence/loop/r6/baseline/"},
+    {"id": "ckrs-explicit-0.6.0", "trigger": "source/RCA research", "status": "INVOKED", "owner": "Main", "evidence": "workstreams/loop-r6/A4-source-drift-audit.md"},
+    {"id": "blueprint-compiler-contract", "trigger": "AMBP/evidence validation", "status": "INVOKED", "owner": "Main", "evidence": "evidence/loop/r6/"},
+    {"id": "fde-stack-contract", "trigger": "goal/assure/deliver governance", "status": "INVOKED", "owner": "Main", "evidence": "orchestration/loop-r6/"},
+    {"id": "multi-subagent", "trigger": "parallel adversarial audit lanes", "status": "INVOKED", "owner": "A1-A4", "evidence": "workstreams/loop-r6/"},
+    {"id": "blender-godot-ffmpeg-chrome", "trigger": "Benchmark/asset/performance verification", "status": "INVOKED", "owner": "Main", "evidence": "evidence/loop/r6/"},
+    {"id": "github-push-readback", "trigger": "Owner-authorized publication", "status": "PENDING", "owner": "Main", "evidence": "evidence/loop/r6/remote-readback.json"},
+    {"id": "external-independent-visual-legal-host-acceptance", "trigger": "formal external gates", "status": "BLOCKED_EXTERNAL_NOT_CLAIMED", "owner": "Owner/external", "evidence": "AMBP/r6/EXTERNAL-GATES.md"}
+  ]
+}

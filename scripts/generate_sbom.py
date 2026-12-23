@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate APGGE R5 local SBOM and third-party notices from package-lock.json."""
+"""Generate APGGE R6 local SBOM and third-party notices from package-lock.json."""
 from __future__ import annotations
 import json
 from pathlib import Path
@@ -16,14 +16,14 @@ def main() -> int:
         if not lic or lic == "UNKNOWN": unknown.append(name); lic = "UNKNOWN"
         packages.append({"name": name, "version": meta.get("version", "UNKNOWN"), "license": lic,
                          "dev": bool(meta.get("dev", False)), "resolved": meta.get("resolved", ""), "integrity": meta.get("integrity", "")})
-    sbom = {"schema_version": 1, "format": "APGGE-LOCAL-SBOM-R5", "revision": "2026.12.23-r5-apgge-ambp",
-            "project": {"name": "APGGE", "package": "apgge", "version": version, "license": "MIT", "license_basis": "Owner-authorized R5 local implementation; source/ referenced documents excluded from relicensing; local engineering record not legal certification"},
+    sbom = {"schema_version": 1, "format": "APGGE-LOCAL-SBOM-R6", "revision": "2026.12.23-r5-apgge-ambp/r6-hardening",
+            "project": {"name": "APGGE", "package": "apgge", "version": version, "license": "MIT", "license_basis": "Owner-authorized local implementation hardening; source/ referenced documents excluded from relicensing; local engineering record not legal certification"},
             "generated_from": "package-lock.json", "tool": "scripts/generate_sbom.py (local deterministic generator; CycloneDX/SPDX-compatible fields; not external legal certification)",
             "packages": packages, "package_count": len(packages), "unknown_license_packages": unknown,
             "asset_provenance": "ASSET-MANIFEST.json; assets/generated/*.glb via scripts/build_procedural_assets.py + scripts/blender_generate_r5.py",
-            "limitations": ["Local deterministic SBOM/rights register only; external legal review and online vulnerability lookup are OPTIONAL_NONBLOCKING", "No third-party art/model/texture/audio pack is imported"]}
+            "limitations": ["Local deterministic SBOM/rights register only; R6 records online OSV/REUSE and external legal review as open gates, not claimed", "No third-party art/model/texture/audio pack is imported"]}
     (ROOT / "sbom.json").write_text(json.dumps(sbom, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    lines = ["# Third-Party Notices (APGGE R5 Local SBOM Projection)", "",
+    lines = ["# Third-Party Notices (APGGE R6 Local SBOM Projection)", "",
              "Generated from `package-lock.json` by `scripts/generate_sbom.py`; records license metadata only, not a legal opinion.",
              "APGGE repository-authored code and generated assets are MIT licensed (`LICENSE`); source reference documents remain Owner-controlled inputs.", "",
              "| Package | Version | License | Dev |", "|---|---:|---|---|"]

@@ -4719,6 +4719,120 @@ function attachEnvironmentObject(group: THREE.Group, result: PgConsumptionResult
         group.add(navMesh);
       }
     }
+  } else if (result.id === "PG22") {
+    const tiles = asArray(spec.tiles).map((v) => Math.max(0, Math.round(asNumber(v, 0))));
+    const biomes = asArray(spec.biomes).map((v) => asString(v, "grassland"));
+    const palette = asRecord(spec.palette);
+    const width = Math.max(2, Math.round(asNumber(spec.width, 12)));
+    const height = Math.max(2, Math.round(asNumber(spec.height, 12)));
+    const bytes = new Uint8Array(width * height * 4);
+    for (let i = 0; i < width * height; i++) {
+      const biome = biomes[tiles[i] ?? 2] ?? "grassland";
+      const rgb = hexRgbBytes(palette[biome], "#6a8f66");
+      bytes[i * 4] = rgb[0];
+      bytes[i * 4 + 1] = rgb[1];
+      bytes[i * 4 + 2] = rgb[2];
+      bytes[i * 4 + 3] = 255;
+    }
+    const biomeTexture = makeRgbaTexture(bytes, width, height, true);
+    biomeTexture.magFilter = THREE.NearestFilter;
+    const biomeMesh = new THREE.Mesh(
+      new THREE.PlaneGeometry(0.7, 0.7),
+      new THREE.MeshStandardMaterial({ map: biomeTexture, roughness: 0.92, metalness: 0, side: THREE.DoubleSide })
+    );
+    biomeMesh.rotation.x = -Math.PI / 2;
+    biomeMesh.position.y = 0.02;
+    biomeMesh.name = "pg22-biome-map-mesh";
+    group.add(biomeMesh);
+    group.userData.biome = { dominant: asString(spec.dominantBiome, "grassland"), transitions: asNumber(spec.transitions, 0) };
+  } else if (result.id === "PG23") {
+    const modules = new Map<string, Record<string, unknown>>();
+    for (const raw of asArray(spec.modules)) {
+      const module = asRecord(raw);
+      modules.set(asString(module.id, ""), module);
+    }
+    const layout = asArray(spec.suggestedLayout).slice(0, 6);
+    layout.forEach((raw, index) => {
+      const placement = asRecord(raw);
+      const module = modules.get(asString(placement.module, "")) ?? {};
+      const position = vec3From(placement.position, [0, 0, 0]);
+      const width = clamp(asNumber(module.width, 1.5) * 0.15, 0.08, 0.5);
+      const height = clamp(asNumber(module.height, 1.5) * 0.15, 0.08, 0.55);
+      const depth = clamp(asNumber(module.depth, 1.5) * 0.15, 0.08, 0.5);
+      const mesh = new THREE.Mesh(
+        new THREE.BoxGeometry(width, height, depth),
+        new THREE.MeshStandardMaterial({ color: colorFromSpec(module.color, "#8a949c"), roughness: 0.72, metalness: 0.12 })
+      );
+      mesh.position.set(position[0] * 0.18, position[1] * 0.18 + height / 2, position[2] * 0.18);
+      mesh.rotation.y = asNumber(placement.rotationY, 0);
+      mesh.name = `pg23-module-${index}`;
+      group.add(mesh);
+    });
+    group.userData.modularKit = { modules: modules.size, placements: layout.length };
+  } else if (result.id === "PG24") {
+    const families = asArray(spec.families).slice(0, 4);
+    families.forEach((rawFamily, index) => {
+      const family = asRecord(rawFamily);
+      const variant = asRecord(asArray(family.variants)[0]);
+      const width = clamp(asNumber(variant.width, 2) * 0.05, 0.08, 0.4);
+      const height = clamp(asNumber(variant.height, 2) * 0.05, 0.08, 0.45);
+      const depth = clamp(asNumber(variant.depth, 2) * 0.05, 0.08, 0.4);
+      const mesh = new THREE.Mesh(
+        index % 2 === 0 ? new THREE.BoxGeometry(width, height, depth) : new THREE.CylinderGeometry(width / 2, width / 2, height, 10),
+        new THREE.MeshStandardMaterial({ color: colorFromSpec(variant.color, "#7e8b94"), roughness: 0.68, metalness: 0.2 })
+      );
+      mesh.position.set((index - (families.length - 1) / 2) * 0.16, height / 2, 0);
+      mesh.name = `pg24-industrial-${index}`;
+      group.add(mesh);
+    });
+    group.userData.industrialFamilies = { families: families.length, totalVariants: asNumber(spec.totalVariants, 0) };
+  } else if (result.id === "PG28") {
+    const rooms = asArray(spec.rooms).slice(0, 7);
+    const colors: Record<string, string> = {
+      spawn: "#62c9a2", exit: "#f0a35e", hub: "#7fa8d8", combat: "#d27777", puzzle: "#b391dd", resource: "#d6c067", corridor: "#7f8b93"
+    };
+    rooms.forEach((raw, index) => {
+      const room = asRecord(raw);
+      const width = clamp(asNumber(room.width, 10) * 0.035, 0.12, 0.45);
+      const depth = clamp(asNumber(room.depth, 10) * 0.035, 0.12, 0.45);
+      const mesh = new THREE.Mesh(
+        new THREE.BoxGeometry(width, 0.08, depth),
+        new THREE.MeshStandardMaterial({
+          color: colors[asString(room.kind, "corridor")] ?? "#7f8b93",
+          roughness: 0.82,
+          metalness: 0.05,
+          transparent: true,
+          opacity: 0.86
+        })
+      );
+      mesh.position.set(asNumber(room.x, index * 10) * 0.035, 0.05, asNumber(room.z, 0) * 0.035);
+      mesh.name = `pg28-room-${index}`;
+      group.add(mesh);
+    });
+    group.userData.levelLayout = { rooms: rooms.length, roomsTotal: asNumber(spec.roomCount, rooms.length), generator: asString(spec.generator, "room-graph") };
+  } else if (result.id === "PG29") {
+    const props = asArray(spec.props).slice(0, 8);
+    const hint = asRecord(spec.lightingHint);
+    props.forEach((raw, index) => {
+      const prop = asRecord(raw);
+      const position = vec3From(prop.position, [0, 0, 0]);
+      const scale = clamp(asNumber(prop.scale, 1) * 0.11, 0.05, 0.22);
+      const mesh = new THREE.Mesh(
+        index % 3 === 0 ? new THREE.ConeGeometry(scale, scale * 2.4, 7) : new THREE.SphereGeometry(scale, 8, 6),
+        new THREE.MeshStandardMaterial({
+          color: colorFromSpec(hint.color, "#b18d7a"),
+          emissive: colorFromSpec(hint.color, "#3b2a22"),
+          emissiveIntensity: clamp(asNumber(hint.emission, 0.6) * 0.12, 0.02, 0.3),
+          roughness: 0.78,
+          metalness: 0.06
+        })
+      );
+      mesh.position.set(position[0] * 0.07, position[1] * 0.07 + scale, position[2] * 0.07);
+      mesh.rotation.y = asNumber(prop.rotationY, 0);
+      mesh.name = `pg29-prop-${index}`;
+      group.add(mesh);
+    });
+    group.userData.storyTelling = { props: props.length, beats: asArray(spec.storyBeats).length, mood: asString(spec.mood, "eerie") };
   }
 }
 
@@ -4859,6 +4973,76 @@ function attachLightingObject(group: THREE.Group, result: PgConsumptionResult, s
     camera.rotation.z += asNumber(spec.rollRad, 0);
     camera.name = "pg40-perspective-camera";
     group.add(camera);
+  } else if (result.id === "PG34") {
+    const levels = makeScalarDataTexture(spec.aoLevels, 4);
+    const aoPlane = new THREE.Mesh(
+      new THREE.PlaneGeometry(0.6, 0.6),
+      new THREE.MeshStandardMaterial({ map: levels, color: "#7d858d", roughness: 0.94, metalness: 0 })
+    );
+    aoPlane.rotation.x = -Math.PI / 2;
+    aoPlane.position.y = 0.02;
+    aoPlane.name = "pg34-ao-plane";
+    group.add(aoPlane);
+    group.userData.ambientOcclusion = { algorithm: asString(spec.algorithm, "GTAO"), samples: asNumber(spec.samples, 8), strength: asNumber(spec.aoStrength, 0.6) };
+  } else if (result.id === "PG36") {
+    const fogColor = colorFromSpec(spec.color, "#9aaab0");
+    const shafts = asArray(spec.shafts).slice(0, 6);
+    shafts.forEach((raw, index) => {
+      const shaft = asRecord(raw);
+      const length = clamp(asNumber(shaft.length, 8) * 0.055, 0.2, 1.2);
+      const width = clamp(asNumber(shaft.width, 1) * 0.05, 0.04, 0.25);
+      const cone = new THREE.Mesh(
+        new THREE.ConeGeometry(width, length, 8, 1, true),
+        new THREE.MeshBasicMaterial({
+          color: colorFromSpec(asRecord(spec.lightShafts).color, fogColor),
+          transparent: true,
+          opacity: clamp(asNumber(shaft.opacity, 0.25) * 0.35, 0.04, 0.35),
+          depthWrite: false,
+          blending: THREE.AdditiveBlending,
+          side: THREE.DoubleSide
+        })
+      );
+      cone.position.set((index - (shafts.length - 1) / 2) * 0.12, length * 0.35, 0);
+      cone.rotation.z = ((asNumber(shaft.angleDeg, 0) % 45) * Math.PI) / 180;
+      cone.name = `pg36-light-shaft-${index}`;
+      group.add(cone);
+    });
+    group.userData.fogVolumetric = { density: asNumber(spec.density, 0.02), steps: asNumber(spec.steps, 16), shafts: shafts.length };
+  } else if (result.id === "PG38") {
+    const lift = asArray(spec.lift);
+    const gain = asArray(spec.gain);
+    const bytes = new Uint8Array(8 * 4);
+    for (let i = 0; i < 8; i++) {
+      const t = i / 7;
+      bytes[i * 4] = Math.round(clamp(t * asNumber(gain[0], 1) + asNumber(lift[0], 0), 0, 1) * 255);
+      bytes[i * 4 + 1] = Math.round(clamp(t * asNumber(gain[1], 1) + asNumber(lift[1], 0), 0, 1) * 255);
+      bytes[i * 4 + 2] = Math.round(clamp(t * asNumber(gain[2], 1) + asNumber(lift[2], 0), 0, 1) * 255);
+      bytes[i * 4 + 3] = 255;
+    }
+    const grade = new THREE.Mesh(
+      new THREE.PlaneGeometry(0.5, 0.12),
+      new THREE.MeshBasicMaterial({ map: makeRgbaTexture(bytes, 8, 1, true), side: THREE.DoubleSide })
+    );
+    grade.position.set(0, 0.2, 0);
+    grade.name = "pg38-grade-strip";
+    group.add(grade);
+    group.userData.toneMap = { mapping: asString(spec.toneMapping, "ACESFilmic"), exposure: asNumber(spec.exposure, 1), lutSize: asNumber(spec.lutSize, 16) };
+  } else if (result.id === "PG39") {
+    const bloom = asRecord(spec.bloom);
+    const strength = clamp(asNumber(bloom.strength, 0.5), 0.05, 1.35);
+    const glow = new THREE.Mesh(
+      new THREE.SphereGeometry(0.12 + strength * 0.06, 10, 8),
+      new THREE.MeshBasicMaterial({
+        color: "#ffe2a8",
+        transparent: true,
+        opacity: clamp(strength * 0.45, 0.12, 0.7),
+        depthWrite: false,
+        blending: THREE.AdditiveBlending
+      })
+    );
+    glow.name = "pg39-bloom-marker";
+    group.add(glow);
+    group.userData.postprocess = { chain: asArray(spec.chain), bloomStrength: strength, resolution: asNumber(spec.resolution, 1080) };
   }
   group.userData.lightingSeed = seedNumber(seed);
 }
@@ -4907,6 +5091,13 @@ function attachAnimationObject(group: THREE.Group, result: PgConsumptionResult):
     group.userData.boneCount = bones.length;
   } else if (result.id === "PG46") {
     const chains = asArray(spec.chains);
+    const ikBase = new THREE.Mesh(
+      new THREE.SphereGeometry(0.08, 8, 6),
+      new THREE.MeshStandardMaterial({ color: "#8ec5c0", roughness: 0.6, metalness: 0.18 })
+    );
+    ikBase.position.y = 0.2;
+    ikBase.name = "pg46-ik-base";
+    group.add(ikBase);
     chains.forEach((rawChain, index) => {
       const chain = asRecord(rawChain);
       const target = new THREE.Object3D();
@@ -4915,18 +5106,820 @@ function attachAnimationObject(group: THREE.Group, result: PgConsumptionResult):
       target.name = `pg46-ik-target-${asString(chain.name, String(index))}`;
       target.userData.chain = chain;
       group.add(target);
+      const link = new THREE.Line(
+        new THREE.BufferGeometry().setAttribute(
+          "position",
+          new THREE.Float32BufferAttribute([0, 0.2, 0, position[0], position[1], position[2]], 3)
+        ),
+        new THREE.LineBasicMaterial({ color: "#8ec5c0" })
+      );
+      link.name = `pg46-ik-link-${index}`;
+      group.add(link);
     });
+  } else if (result.id === "PG43") {
+    const boneA = new THREE.Bone();
+    boneA.name = "pg43-root";
+    const boneB = new THREE.Bone();
+    boneB.name = "pg43-spine";
+    boneB.position.y = 0.18;
+    boneA.add(boneB);
+    const geometry = new THREE.BoxGeometry(0.32, 0.42, 0.28, 2, 2, 2);
+    const count = geometry.getAttribute("position").count;
+    const skinIndices: number[] = [];
+    const skinWeights: number[] = [];
+    for (let i = 0; i < count; i++) {
+      skinIndices.push(0, 1, 0, 0);
+      skinWeights.push(0.72, 0.28, 0, 0);
+    }
+    geometry.setAttribute("skinIndex", new THREE.Uint16BufferAttribute(skinIndices, 4));
+    geometry.setAttribute("skinWeight", new THREE.Float32BufferAttribute(skinWeights, 4));
+    const skinned = new THREE.SkinnedMesh(
+      geometry,
+      new THREE.MeshStandardMaterial({ color: "#c7a98e", roughness: 0.72, metalness: 0.06 })
+    );
+    skinned.name = "pg43-skinned-mesh";
+    group.add(boneA);
+    group.add(skinned);
+    skinned.bind(new THREE.Skeleton([boneA, boneB]));
+    skinned.updateMatrixWorld(true);
+    group.userData.skinning = {
+      bones: 2,
+      skinVertices: count,
+      influences: Math.round(asNumber(spec.influencesPerVertex, 2)),
+      bindMode: asString(spec.bindMode, "linear-blend-skinning")
+    };
+  } else if (result.id === "PG44" || result.id === "PG45") {
+    const target = new THREE.Mesh(
+      new THREE.BoxGeometry(0.22, 0.28, 0.22),
+      new THREE.MeshStandardMaterial({ color: result.id === "PG44" ? "#98b6c8" : "#c9a77d", roughness: 0.7, metalness: 0.1 })
+    );
+    target.name = `pg${result.id === "PG44" ? "44" : "45"}-animation-target`;
+    group.add(target);
+    const mixer = new THREE.AnimationMixer(target);
+    const clips = result.id === "PG44" ? asArray(spec.clips).slice(0, 4) : [];
+    if (clips.length > 0) {
+      const names: string[] = [];
+      clips.forEach((raw, index) => {
+        const clipSpec = asRecord(raw);
+        const name = asString(clipSpec.name, `clip-${index}`);
+        const duration = Math.max(0.1, asNumber(clipSpec.duration, 1));
+        const track = new THREE.VectorKeyframeTrack(
+          ".position",
+          [0, duration * 0.5, duration],
+          [0, 0, 0, 0, 0.05 + index * 0.01, 0, 0, 0, 0]
+        );
+        const clip = new THREE.AnimationClip(name, duration, [track]);
+        const action = mixer.clipAction(clip);
+        if (index === 0) action.play();
+        names.push(name);
+      });
+      group.userData.animationClips = { count: names.length, names, defaultClip: names[0], mixerRoot: target.name };
+    } else {
+      const layers = asArray(spec.layers).slice(0, 4);
+      layers.forEach((rawLayer, index) => {
+        const layer = asRecord(rawLayer);
+        const duration = 0.6 + index * 0.1;
+        const track = new THREE.VectorKeyframeTrack(
+          ".position",
+          [0, duration * 0.5, duration],
+          [0, 0, 0, (index % 2 === 0 ? 0.02 : -0.02), 0.03, 0, 0, 0, 0]
+        );
+        const clip = new THREE.AnimationClip(`layer-${index}`, duration, [track]);
+        const action = mixer.clipAction(clip);
+        action.setEffectiveWeight(clamp(asNumber(layer.weight, 0.5), 0.05, 1));
+        action.play();
+      });
+      group.userData.animationBlend = {
+        layerCount: layers.length,
+        crossfadeSec: asNumber(spec.crossfadeSec, 0.2),
+        activeState: asString(spec.activeState, "idle"),
+        targetState: asString(spec.targetState, "walk")
+      };
+    }
+    mixer.update(0);
+  } else if (result.id === "PG47") {
+    const curves = asArray(spec.curves).slice(0, 5);
+    curves.forEach((rawCurve, curveIndex) => {
+      const curve = asRecord(rawCurve);
+      const samples = asArray(curve.samples);
+      const positions: number[] = [];
+      samples.forEach((rawSample) => {
+        const sample = asRecord(rawSample);
+        const t = asNumber(sample.t, 0);
+        const value = asNumber(sample.value, 0);
+        positions.push((curveIndex - (curves.length - 1) / 2) * 0.12, 0.2 + value * 2.2, t * 0.6 - 0.3);
+      });
+      if (positions.length === 0) positions.push(0, 0.2, 0);
+      const line = new THREE.Line(
+        new THREE.BufferGeometry().setAttribute("position", new THREE.Float32BufferAttribute(positions, 3)),
+        new THREE.LineBasicMaterial({ color: curveIndex % 2 === 0 ? "#e6c777" : "#7ed6c4" })
+      );
+      line.name = `pg47-motion-curve-${curveIndex}`;
+      group.add(line);
+    });
+    group.userData.proceduralMotion = { curves: curves.length, gaitCycle: asNumber(spec.gaitCycle, 1), timeScale: asNumber(spec.timeScale, 1) };
+  } else if (result.id === "PG48") {
+    const emitters = asArray(spec.emitters).slice(0, 4);
+    emitters.forEach((rawEmitter, emitterIndex) => {
+      const emitter = asRecord(rawEmitter);
+      const vectors = asArray(emitter.sampleVectors);
+      const positions: number[] = [];
+      vectors.forEach((rawVector) => {
+        const vector = asRecord(rawVector);
+        const position = vec3From(vector.position, [0, 0, 0]);
+        positions.push(position[0] + emitterIndex * 0.16, position[1] + 0.2, position[2]);
+      });
+      if (positions.length === 0) positions.push(emitterIndex * 0.16, 0.2, 0);
+      const points = new THREE.Points(
+        new THREE.BufferGeometry().setAttribute("position", new THREE.Float32BufferAttribute(positions, 3)),
+        new THREE.PointsMaterial({ color: colorFromSpec(emitter.colorStart, "#ffb35c"), size: 0.055 })
+      );
+      points.name = `pg48-particles-${emitterIndex}`;
+      group.add(points);
+    });
+    group.userData.particleEffects = { emitters: emitters.length, maxParticles: asNumber(spec.maxTotalParticles, 0), solver: asString(spec.solver, "cpu-pooled") };
+  } else if (result.id === "PG49") {
+    const current = asRecord(spec.current);
+    const precipitation = clamp(asNumber(current.precipitation, 0.4), 0, 1);
+    const positions: number[] = [];
+    for (let i = 0; i < 64; i++) {
+      const h = hash2(i, 7, 4901 + Math.round(precipitation * 100));
+      const k = hash2(i, 19, 4902);
+      positions.push((h - 0.5) * 0.55, 0.22 + k * 0.32, (hash2(i, 31, 4903) - 0.5) * 0.55);
+    }
+    const weatherPoints = new THREE.Points(
+      new THREE.BufferGeometry().setAttribute("position", new THREE.Float32BufferAttribute(positions, 3)),
+      new THREE.PointsMaterial({
+        color: asString(current.type, "rain") === "snow" ? "#e8f4ff" : "#9dd6e8",
+        size: 0.035,
+        transparent: true,
+        opacity: 0.55 + precipitation * 0.35
+      })
+    );
+    weatherPoints.name = "pg49-weather-particles";
+    group.add(weatherPoints);
+    group.userData.weather = {
+      type: asString(current.type, "clear"),
+      precipitation,
+      windSpeed: asNumber(current.windSpeed, 0),
+      stateCount: asNumber(spec.stateCount, 1),
+      timelineSteps: asArray(spec.timeline).length
+    };
+  } else if (result.id === "PG50") {
+    const events = asArray(spec.events).slice(0, 1);
+    const event = asRecord(events[0]);
+    const ring = asRecord(event.ring);
+    const ringMesh = new THREE.Mesh(
+      new THREE.TorusGeometry(clamp(asNumber(ring.radius, 0.4) * 0.13, 0.1, 0.45), 0.025, 6, 18),
+      new THREE.MeshBasicMaterial({
+        color: colorFromSpec(event.color, "#ffd166"),
+        transparent: true,
+        opacity: 0.82,
+        blending: THREE.AdditiveBlending,
+        depthWrite: false
+      })
+    );
+    ringMesh.rotation.x = Math.PI / 2;
+    ringMesh.name = "pg50-feedback-ring";
+    group.add(ringMesh);
+    group.userData.interactionVfx = {
+      events: asArray(spec.events).length,
+      defaultEvent: asString(spec.defaultEvent, "hit"),
+      poolSize: asNumber(spec.vfxPoolSize, 16),
+      hitStopScale: asNumber(spec.hitStopScale, 0.1)
+    };
+  }
+}
+
+/* -------------------------------------------------------------------------- */
+/* Material PG11..PG20 live consumers                                         */
+/* -------------------------------------------------------------------------- */
+
+function hexRgbBytes(value: unknown, fallback = "#9ab0c0"): [number, number, number] {
+  const hex = colorFromSpec(value, fallback).slice(1);
+  return [
+    Number.parseInt(hex.slice(0, 2), 16),
+    Number.parseInt(hex.slice(2, 4), 16),
+    Number.parseInt(hex.slice(4, 6), 16)
+  ];
+}
+
+function makeRgbaTexture(data: Uint8Array, width: number, height: number, srgb = true): THREE.DataTexture {
+  const texture = new THREE.DataTexture(data, width, height, THREE.RGBAFormat);
+  texture.wrapS = THREE.RepeatWrapping;
+  texture.wrapT = THREE.RepeatWrapping;
+  texture.minFilter = THREE.LinearFilter;
+  texture.magFilter = THREE.LinearFilter;
+  texture.generateMipmaps = true;
+  texture.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace;
+  texture.needsUpdate = true;
+  return texture;
+}
+
+function makeScalarDataTexture(values: unknown, size: number): THREE.DataTexture {
+  const source = asArray(values).map((v) => clamp(asNumber(v, 0), 0, 1));
+  const grid = Math.max(1, Math.round(size));
+  const bytes = new Uint8Array(grid * grid * 4);
+  for (let i = 0; i < grid * grid; i++) {
+    const value = Math.round((source[i % Math.max(1, source.length)] ?? 0) * 255);
+    bytes[i * 4] = value;
+    bytes[i * 4 + 1] = value;
+    bytes[i * 4 + 2] = value;
+    bytes[i * 4 + 3] = 255;
+  }
+  return makeRgbaTexture(bytes, grid, grid, false);
+}
+
+function makePaletteTexture(colors: unknown[]): THREE.DataTexture {
+  const width = Math.max(1, Math.min(8, colors.length));
+  const bytes = new Uint8Array(width * 4);
+  for (let i = 0; i < width; i++) {
+    const [r, g, b] = hexRgbBytes(colors[i]);
+    bytes[i * 4] = r;
+    bytes[i * 4 + 1] = g;
+    bytes[i * 4 + 2] = b;
+    bytes[i * 4 + 3] = 255;
+  }
+  return makeRgbaTexture(bytes, width, 1, true);
+}
+
+function makeOrmTexture(packed: unknown, grid: number): THREE.DataTexture {
+  const values = asArray(packed).map((v) => clamp(asNumber(v, 0), 0, 1));
+  const size = Math.max(1, Math.round(grid));
+  const bytes = new Uint8Array(size * size * 4);
+  for (let i = 0; i < size * size; i++) {
+    const base = i * 3;
+    bytes[i * 4] = Math.round((values[base] ?? 0) * 255);
+    bytes[i * 4 + 1] = Math.round((values[base + 1] ?? 0) * 255);
+    bytes[i * 4 + 2] = Math.round((values[base + 2] ?? 0) * 255);
+    bytes[i * 4 + 3] = 255;
+  }
+  return makeRgbaTexture(bytes, size, size, false);
+}
+
+function makeDecalTexture(spec: Record<string, unknown>): THREE.DataTexture {
+  const width = 16;
+  const height = Math.max(6, Math.min(12, Math.round(16 * (asNumber(spec.height, 128) / Math.max(1, asNumber(spec.width, 256))))));
+  const bytes = new Uint8Array(width * height * 4);
+  const bg = hexRgbBytes(spec.background, "#272b36");
+  for (let i = 0; i < width * height; i++) {
+    bytes[i * 4] = bg[0];
+    bytes[i * 4 + 1] = bg[1];
+    bytes[i * 4 + 2] = bg[2];
+    bytes[i * 4 + 3] = 235;
+  }
+  const sourceW = Math.max(1, asNumber(spec.width, 256));
+  const sourceH = Math.max(1, asNumber(spec.height, 128));
+  for (const raw of asArray(spec.primitives).slice(0, 24)) {
+    const primitive = asRecord(raw);
+    const px = Math.round(clamp(asNumber(primitive.x, 0) / sourceW, 0, 0.98) * width);
+    const py = Math.round(clamp(asNumber(primitive.y, 0) / sourceH, 0, 0.98) * height);
+    const pw = Math.max(1, Math.round((asNumber(primitive.w, 16) / sourceW) * width));
+    const ph = Math.max(1, Math.round((asNumber(primitive.h, 8) / sourceH) * height));
+    const rgb = hexRgbBytes(primitive.color, "#e6e0d0");
+    const opacity = clamp(asNumber(primitive.opacity, 1), 0, 1);
+    for (let y = py; y < Math.min(height, py + ph); y++) {
+      for (let x = px; x < Math.min(width, px + pw); x++) {
+        const offset = (y * width + x) * 4;
+        bytes[offset] = Math.round(bytes[offset] * (1 - opacity) + rgb[0] * opacity);
+        bytes[offset + 1] = Math.round(bytes[offset + 1] * (1 - opacity) + rgb[1] * opacity);
+        bytes[offset + 2] = Math.round(bytes[offset + 2] * (1 - opacity) + rgb[2] * opacity);
+      }
+    }
+  }
+  return makeRgbaTexture(bytes, width, height, true);
+}
+
+function makeAtlasTexture(spec: Record<string, unknown>): THREE.DataTexture {
+  const size = 8;
+  const bytes = new Uint8Array(size * size * 4);
+  const entries = asArray(spec.entries);
+  const colors = ["#8fb7c7", "#b8865c", "#6f8d68", "#c8b06a", "#7d6fa6", "#b15f55", "#739e9e", "#c5c5c5"];
+  for (let i = 0; i < size * size; i++) {
+    const [r, g, b] = hexRgbBytes(colors[i % Math.max(1, entries.length)], "#808890");
+    bytes[i * 4] = r;
+    bytes[i * 4 + 1] = g;
+    bytes[i * 4 + 2] = b;
+    bytes[i * 4 + 3] = 255;
+  }
+  const texture = makeRgbaTexture(bytes, size, size, true);
+  const tiling = asRecord(spec.tiling);
+  const repeat = asArray(tiling.repeat);
+  texture.repeat.set(
+    clamp(asNumber(repeat[0], 1), 0.25, 4),
+    clamp(asNumber(repeat[1], 1), 0.25, 4)
+  );
+  return texture;
+}
+
+function attachMaterialObject(group: THREE.Group, result: PgConsumptionResult): void {
+  const spec = asRecord(result.artifact);
+  let material: THREE.Material;
+  let geometry: THREE.BufferGeometry = new THREE.SphereGeometry(0.42, 14, 10);
+  switch (result.id) {
+    case "PG11": {
+      material = new THREE.MeshStandardMaterial({
+        color: colorFromSpec(spec.baseColor, "#8d9aa4"),
+        metalness: clamp(asNumber(spec.metallic, 0.2), 0, 1),
+        roughness: clamp(asNumber(spec.roughness, 0.6), 0.02, 1),
+        emissive: colorFromSpec(spec.emissive, "#000000"),
+        emissiveIntensity: clamp(asNumber(spec.emissiveIntensity, 0), 0, 4),
+        transparent: asString(spec.alphaMode, "OPAQUE") !== "OPAQUE",
+        opacity: clamp(asNumber(spec.opacity, 1), 0.05, 1)
+      });
+      material.userData.physicalSpec = {
+        ior: clamp(asNumber(spec.ior, 1.45), 1, 2.33),
+        specularIntensity: clamp(asNumber(spec.specularIntensity, 0.5), 0, 1),
+        clearcoat: clamp(asNumber(spec.clearcoat, 0), 0, 1),
+        clearcoatRoughness: clamp(asNumber(spec.clearcoatRoughness, 0.2), 0.02, 1),
+        sheen: clamp(asNumber(spec.sheen, 0), 0, 1),
+        transmission: clamp(asNumber(spec.transmission, 0), 0, 1),
+        f0: spec.f0
+      };
+      break;
+    }
+    case "PG12": {
+      const probes = asArray(spec.probes).map((v) => asNumber(v, 0));
+      const ridged = asArray(spec.ridgedProbes).map((v) => asNumber(v, 0));
+      const noise = makeScalarDataTexture([...probes, ...ridged], 4);
+      material = new THREE.MeshStandardMaterial({
+        color: "#d8d2c5",
+        roughness: 0.82,
+        metalness: 0.02,
+        map: noise
+      });
+      material.userData.bumpScale = 0.18;
+      material.userData.noiseParams = {
+        octaves: asNumber(spec.octaves, 3),
+        lacunarity: asNumber(spec.lacunarity, 2),
+        gain: asNumber(spec.gain, 0.5)
+      };
+      break;
+    }
+    case "PG13": {
+      const stops = asArray(spec.paletteStops).map((raw) => asRecord(raw).color);
+      const palette = stops.length ? stops : [spec.baseColor, spec.secondaryColor, spec.accentColor];
+      const albedo = makePaletteTexture(palette);
+      material = new THREE.MeshStandardMaterial({
+        color: "#ffffff",
+        map: albedo,
+        roughness: 0.7,
+        metalness: 0.04,
+        emissive: colorFromSpec(spec.accentColor, "#000000"),
+        emissiveIntensity: 0.08
+      });
+      break;
+    }
+    case "PG14": {
+      const heightMap = makeScalarDataTexture(spec.heightfield, Math.max(2, Math.round(asNumber(spec.gridSize, 8))));
+      material = new THREE.MeshStandardMaterial({
+        color: "#958d84",
+        roughness: 0.86,
+        metalness: 0.04,
+        map: heightMap
+      });
+      material.userData.normalMapScale = clamp(asNumber(spec.normalMapScale, 1), 0.2, 2);
+      break;
+    }
+    case "PG15": {
+      const grid = Math.max(2, Math.round(asNumber(spec.gridSize, 8)));
+      const orm = makeOrmTexture(spec.packedOrm, grid);
+      const averages = asRecord(spec.averages);
+      material = new THREE.MeshStandardMaterial({
+        color: "#ffffff",
+        roughness: clamp(asNumber(averages.roughness, 0.55), 0.02, 1),
+        metalness: clamp(asNumber(averages.metalness, 0.1), 0, 1),
+        map: orm
+      });
+      material.userData.ormSlots = ["roughnessMap", "metalnessMap", "aoMap"];
+      material.userData.aoMapIntensity = clamp(asNumber(spec.aoStrength, 0.8), 0, 1.5);
+      break;
+    }
+    case "PG16": {
+      const wear = makeScalarDataTexture(spec.mask, Math.max(2, Math.round(asNumber(spec.maskSize, 8))));
+      material = new THREE.MeshStandardMaterial({
+        color: "#ffffff",
+        roughness: clamp(0.35 + asNumber(spec.roughnessBoost, 0.2), 0.05, 1),
+        metalness: 0.12,
+        map: wear
+      });
+      material.userData.bumpScale = 0.12;
+      break;
+    }
+    case "PG17": {
+      const grid = Math.max(2, Math.round(asNumber(spec.gridSize, 6)));
+      const rust = asRecord(spec.rust);
+      const dirt = asRecord(spec.dirt);
+      const wet = asRecord(spec.wetness);
+      const rustMask = asArray(rust.mask).map((v) => asNumber(v, 0));
+      const dirtMask = asArray(dirt.mask).map((v) => asNumber(v, 0));
+      const wetMask = asArray(wet.mask).map((v) => asNumber(v, 0));
+      const rustRgb = hexRgbBytes(rust.color, "#8a4b2a");
+      const dirtRgb = hexRgbBytes(dirt.color, "#40362d");
+      const wetRgb = hexRgbBytes(wet.color, "#426675");
+      const bytes = new Uint8Array(grid * grid * 4);
+      for (let i = 0; i < grid * grid; i++) {
+        const rAmt = clamp((rustMask[i] ?? 0) * asNumber(rust.amount, 0.3), 0, 1);
+        const dAmt = clamp((dirtMask[i] ?? 0) * asNumber(dirt.amount, 0.3), 0, 1);
+        const wAmt = clamp((wetMask[i] ?? 0) * asNumber(wet.amount, 0.3), 0, 1);
+        const base: [number, number, number] = [122, 108, 94];
+        const blend = (target: [number, number, number], amount: number) => {
+          for (let c = 0; c < 3; c++) base[c] = Math.round(base[c] * (1 - amount) + target[c] * amount);
+        };
+        blend(dirtRgb, dAmt);
+        blend(rustRgb, rAmt);
+        blend(wetRgb, wAmt);
+        bytes[i * 4] = base[0];
+        bytes[i * 4 + 1] = base[1];
+        bytes[i * 4 + 2] = base[2];
+        bytes[i * 4 + 3] = 255;
+      }
+      const layerMap = makeRgbaTexture(bytes, grid, grid, true);
+      material = new THREE.MeshStandardMaterial({
+        color: "#ffffff",
+        map: layerMap,
+        roughness: clamp(asNumber(wet.roughness, 0.25), 0.04, 1),
+        metalness: clamp(asNumber(rust.metalness, 0.1), 0, 1)
+      });
+      material.userData.clearcoat = clamp(asNumber(wet.clearcoat, 0.4), 0, 1);
+      break;
+    }
+    case "PG18": {
+      const decal = makeDecalTexture(spec);
+      geometry = new THREE.PlaneGeometry(0.9, 0.45);
+      material = new THREE.MeshBasicMaterial({
+        map: decal,
+        transparent: true,
+        opacity: clamp(asNumber(spec.opacity, 1), 0.1, 1),
+        side: THREE.DoubleSide
+      });
+      break;
+    }
+    case "PG19": {
+      const atlas = makeAtlasTexture(spec);
+      geometry = new THREE.PlaneGeometry(0.85, 0.85);
+      material = new THREE.MeshStandardMaterial({
+        color: "#ffffff",
+        map: atlas,
+        roughness: 0.72,
+        metalness: 0.04
+      });
+      break;
+    }
+    default: {
+      const palette = asArray(spec.palette).map((c) => colorFromSpec(c, "#8b8b8b"));
+      const ramp = makePaletteTexture(palette.length ? palette : ["#535b66", "#a39170", "#ddc9a3"]);
+      geometry = new THREE.SphereGeometry(0.44, 12, 8);
+      material = new THREE.MeshStandardMaterial({
+        color: palette[0] ?? "#8a8f98",
+        roughness: 0.78,
+        metalness: 0.04,
+        map: ramp,
+      });
+      material.userData.painterly = {
+        style: asString(spec.style, "gouache"),
+        shadingSteps: asNumber(spec.shadingSteps, 3),
+        outlineWidth: asNumber(spec.outlineWidth, 0.004),
+        strokeCount: asArray(spec.strokes).length
+      };
+      break;
+    }
+  }
+  material.name = `${result.id.toLowerCase()}-material`;
+  material.userData.pgId = result.id;
+  material.userData.specKind = asString(spec.kind, "material-spec");
+  const mesh = new THREE.Mesh(geometry, material);
+  mesh.name = `material-${result.id.toLowerCase()}`;
+  mesh.castShadow = false;
+  mesh.receiveShadow = true;
+  group.add(mesh);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Production PG51..PG60 live consumers                                       */
+/* -------------------------------------------------------------------------- */
+
+function attachProductionObject(
+  group: THREE.Group,
+  result: PgConsumptionResult,
+  seed: number
+): void {
+  const spec = asRecord(result.artifact);
+  switch (result.id) {
+    case "PG51": {
+      const rawMatrices = asArray(spec.instanceMatrices).slice(0, 32);
+      const count = Math.max(1, rawMatrices.length);
+      const material = new THREE.MeshStandardMaterial({
+        color: "#7fb7b2",
+        roughness: 0.62,
+        metalness: 0.16
+      });
+      const instanced = new THREE.InstancedMesh(
+        new THREE.BoxGeometry(0.16, 0.16, 0.16),
+        material,
+        count
+      );
+      const colors = asArray(spec.instanceColors);
+      for (let i = 0; i < count; i++) {
+        const matrix = new THREE.Matrix4();
+        const raw = asArray(rawMatrices[i]).map((v) => asNumber(v, 0));
+        if (raw.length === 16) matrix.fromArray(raw);
+        else matrix.makeTranslation((i % 4) * 0.24, Math.floor(i / 4) * 0.12, (i % 3) * 0.2);
+        instanced.setMatrixAt(i, matrix);
+        instanced.setColorAt(i, new THREE.Color(colorFromSpec(colors[i], "#7fb7b2")));
+      }
+      instanced.instanceMatrix.needsUpdate = true;
+      if (instanced.instanceColor) instanced.instanceColor.needsUpdate = true;
+      instanced.name = "pg51-instanced-batch";
+      instanced.userData.pgId = result.id;
+      instanced.userData.instanceCount = count;
+      group.add(instanced);
+      break;
+    }
+    case "PG52": {
+      const lod = new THREE.LOD();
+      const levels = asArray(spec.levels).slice(0, 5);
+      const safeLevels = levels.length
+        ? levels
+        : [{ level: 0, distanceStart: 0 }, { level: 1, distanceStart: 12 }];
+      safeLevels.forEach((raw, index) => {
+        const level = asRecord(raw);
+        const segments = Math.max(1, 3 - index);
+        const mesh = new THREE.Mesh(
+          new THREE.BoxGeometry(0.36, 0.36, 0.36, segments, segments, segments),
+          new THREE.MeshStandardMaterial({
+            color: index === 0 ? "#d1a36b" : index === 1 ? "#9a8a74" : "#6d6660",
+            roughness: 0.65 + index * 0.1,
+            metalness: 0.08,
+            wireframe: index > 1
+          })
+        );
+        mesh.name = `pg52-lod-${index}`;
+        lod.addLevel(mesh, index === 0 ? 0 : asNumber(level.distanceStart, index * 8));
+      });
+      lod.name = "pg52-lod-set";
+      lod.userData.pgId = result.id;
+      lod.userData.levelCount = safeLevels.length;
+      group.add(lod);
+      break;
+    }
+    case "PG53": {
+      const frustumSpec = asRecord(spec.frustum);
+      const center = vec3From(frustumSpec.center, [0, 2, 0]);
+      const half = vec3From(frustumSpec.halfExtents, [8, 4, 8]);
+      const camera = new THREE.OrthographicCamera(
+        -half[0], half[0], half[1], -half[1], 0.1, Math.max(10, half[2] * 4)
+      );
+      camera.position.set(center[0], center[1] + 12, center[2] + half[2] * 2);
+      camera.lookAt(center[0], center[1], center[2]);
+      camera.name = "pg53-culling-camera";
+      camera.updateMatrixWorld(true);
+      camera.updateProjectionMatrix();
+      const frustum = new THREE.Frustum().setFromProjectionMatrix(
+        new THREE.Matrix4().multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse)
+      );
+      const boxes = asArray(spec.boxes);
+      let visible = 0;
+      boxes.forEach((raw) => {
+        const box = asRecord(raw);
+        const min = vec3From(box.min, [0, 0, 0]);
+        const max = vec3From(box.max, [1, 1, 1]);
+        const sphere = new THREE.Sphere(
+          new THREE.Vector3((min[0] + max[0]) / 2, (min[1] + max[1]) / 2, (min[2] + max[2]) / 2),
+          Math.max(0.1, Math.hypot(max[0] - min[0], max[1] - min[1], max[2] - min[2]) / 2)
+        );
+        if (frustum.intersectsSphere(sphere)) visible += 1;
+      });
+      const firstBox = asRecord(boxes[0]);
+      const min = vec3From(firstBox.min, [-0.5, 0, -0.5]);
+      const max = vec3From(firstBox.max, [0.5, 0.5, 0.5]);
+      const marker = new THREE.LineSegments(
+        new THREE.EdgesGeometry(
+          new THREE.BoxGeometry(
+            Math.max(0.1, max[0] - min[0]),
+            Math.max(0.1, max[1] - min[1]),
+            Math.max(0.1, max[2] - min[2])
+          )
+        ),
+        new THREE.LineBasicMaterial({ color: visible > 0 ? "#57d6a4" : "#e06f6f" })
+      );
+      marker.position.set((min[0] + max[0]) / 2, (min[1] + max[1]) / 2, (min[2] + max[2]) / 2);
+      marker.name = "pg53-frustum-marker";
+      group.add(marker);
+      group.add(camera);
+      group.userData.culling = {
+        frustumVisible: visible,
+        boxes: boxes.length,
+        matchesSpec: visible === asNumber(frustumSpec.visibleIds, visible)
+      };
+      break;
+    }
+    case "PG54": {
+      const size = 16;
+      const bytes = new Uint8Array(size * size * 4);
+      for (let i = 0; i < size * size; i++) {
+        const h = hash2(i % size, Math.floor(i / size), seed + 54);
+        bytes[i * 4] = Math.round((h * 0.5 + 0.25) * 255);
+        bytes[i * 4 + 1] = Math.round((h * 0.8 + 0.1) * 255);
+        bytes[i * 4 + 2] = Math.round((1 - h) * 0.8 * 255);
+        bytes[i * 4 + 3] = 255;
+      }
+      const texture = makeRgbaTexture(
+        bytes,
+        size,
+        size,
+        asString(spec.colorSpace, "SRGB") === "SRGB"
+      );
+      texture.minFilter = THREE.LinearMipmapLinearFilter;
+      texture.name = `pg54-${asString(spec.format, "RGBA8")}`;
+      const mesh = new THREE.Mesh(
+        new THREE.PlaneGeometry(0.56, 0.56),
+        new THREE.MeshStandardMaterial({ map: texture, roughness: 0.55, metalness: 0.08 })
+      );
+      mesh.name = "pg54-transcoded-texture";
+      mesh.position.set(0.2, 0.2, 0.2);
+      group.add(mesh);
+      group.userData.textureCompression = {
+        container: asString(spec.container, "KTX2"),
+        format: asString(spec.format, "RGBA8"),
+        mipCount: asNumber(spec.mipCount, 1),
+        transcodeTarget: asString(spec.transcodeTarget, "RGBA8")
+      };
+      break;
+    }
+    case "PG55": {
+      const cache = new Map<string, THREE.Mesh>();
+      const key = asString(spec.cacheKey, `cache-${seed}`);
+      const create = () => new THREE.Mesh(
+        new THREE.SphereGeometry(0.28, 10, 8),
+        new THREE.MeshStandardMaterial({ color: "#b1a36f", roughness: 0.7, metalness: 0.1 })
+      );
+      let cached = cache.get(key);
+      if (!cached) {
+        cached = create();
+        cache.set(key, cached);
+      }
+      const second = cache.get(key);
+      if (second && second !== cached) cached = second;
+      cached.name = "pg55-cached-asset";
+      group.add(cached);
+      group.userData.assetCache = {
+        key,
+        normalizedKey: asString(spec.normalizedKey, key),
+        hits: second === cached ? 1 : 0,
+        entries: cache.size,
+        storageTier: asString(spec.storageTier, "memory")
+      };
+      break;
+    }
+    case "PG56": {
+      const streams = asArray(spec.streams);
+      const positions: number[] = [];
+      streams.forEach((raw, streamIndex) => {
+        const stream = asRecord(raw);
+        const samples = asArray(stream.samples);
+        samples.forEach((sample, sampleIndex) => {
+          positions.push(
+            (streamIndex - streams.length / 2) * 0.14,
+            asNumber(sample, 0.5) * 0.28,
+            (sampleIndex - samples.length / 2) * 0.05
+          );
+        });
+      });
+      if (!positions.length) positions.push(0, 0.1, 0);
+      const points = new THREE.Points(
+        new THREE.BufferGeometry().setAttribute("position", new THREE.Float32BufferAttribute(positions, 3)),
+        new THREE.PointsMaterial({ color: "#e6d68d", size: 0.07 })
+      );
+      points.name = "pg56-deterministic-streams";
+      group.add(points);
+      group.userData.deterministicLock = {
+        lockHash: asString(spec.lockHash, ""),
+        streams: streams.length,
+        drift: asNumber(spec.drift, 0),
+        repeatability: asNumber(spec.repeatability, 1),
+        verified: spec.verified === true
+      };
+      break;
+    }
+    case "PG57": {
+      const mesh = new THREE.Mesh(
+        new THREE.BoxGeometry(0.32, 0.42, 0.32),
+        new THREE.MeshStandardMaterial({ color: "#99b7bd", roughness: 0.5, metalness: 0.2 })
+      );
+      mesh.name = "pg57-review-subject";
+      group.add(mesh);
+      const views = asArray(spec.views).slice(0, 6);
+      views.forEach((raw, index) => {
+        const view = asRecord(raw);
+        const camera = new THREE.PerspectiveCamera(asNumber(view.fov, 40), 1, 0.1, 100);
+        const pos = vec3From(view.position, [3, 2, 3]);
+        const target = vec3From(view.target, [0, 1, 0]);
+        camera.position.set(pos[0], pos[1], pos[2]);
+        camera.lookAt(target[0], target[1], target[2]);
+        camera.name = `pg57-review-camera-${index}`;
+        camera.userData.reviewView = view;
+        group.add(camera);
+      });
+      group.userData.multiViewReview = {
+        viewCount: asNumber(spec.viewCount, views.length),
+        compositeScore: asNumber(spec.compositeScore, 0),
+        passed: spec.passed === true
+      };
+      break;
+    }
+    case "PG58": {
+      const width = Math.max(16, Math.min(128, Math.round(asNumber(asRecord(spec.viewport).width, 64) / 8)));
+      const height = Math.max(9, Math.min(128, Math.round(asNumber(asRecord(spec.viewport).height, 36) / 8)));
+      const target = new THREE.WebGLRenderTarget(width, height);
+      const mesh = new THREE.Mesh(
+        new THREE.PlaneGeometry(0.5, 0.28),
+        new THREE.MeshBasicMaterial({ color: "#6f95b0", side: THREE.DoubleSide })
+      );
+      mesh.name = "pg58-capture-viewport";
+      mesh.userData.capturePlan = spec;
+      group.add(mesh);
+      group.userData.capturePlan = {
+        target,
+        frameCount: asNumber(spec.frameCount, 1),
+        format: asString(spec.format, "png"),
+        hashAlgorithm: asString(spec.hashAlgorithm, "sha256")
+      };
+      break;
+    }
+    case "PG59": {
+      const width = 8;
+      const height = 8;
+      let diff = 0;
+      const threshold = Math.max(0.02, asNumber(spec.threshold, 0.03));
+      const bytes = new Uint8Array(width * height * 4);
+      for (let y = 0; y < height; y++) {
+        for (let x = 0; x < width; x++) {
+          const a = hash2(x, y, seed + 59);
+          const jitter = (hash2(x, y, seed + 5901) - 0.5) * threshold * 0.8;
+          const b = clamp(a + jitter, 0, 1);
+          const delta = Math.abs(a - b);
+          diff += delta;
+          const offset = (y * width + x) * 4;
+          bytes[offset] = Math.round(delta * 255);
+          bytes[offset + 1] = Math.round((1 - delta) * 120 + 60);
+          bytes[offset + 2] = 80;
+          bytes[offset + 3] = 255;
+        }
+      }
+      const meanAbsDelta = diff / (width * height);
+      const passed = meanAbsDelta <= threshold;
+      const texture = makeRgbaTexture(bytes, width, height, false);
+      const mesh = new THREE.Mesh(
+        new THREE.PlaneGeometry(0.46, 0.46),
+        new THREE.MeshBasicMaterial({ color: passed ? "#5bd49a" : "#e06b6b", map: texture })
+      );
+      mesh.name = "pg59-regression-diff";
+      group.add(mesh);
+      group.userData.visualRegression = {
+        meanAbsDelta,
+        threshold,
+        passed,
+        baselineId: asString(spec.baselineId, "")
+      };
+      break;
+    }
+    default: {
+      const timeline = asArray(spec.probeTimeline).map((v) => asNumber(v, 16.7));
+      const points = timeline.length
+        ? timeline
+        : [16.7];
+      const positions: number[] = [];
+      points.forEach((value, index) => {
+        positions.push(
+          (index / Math.max(1, points.length - 1) - 0.5) * 0.6,
+          clamp(value / 40, 0, 1) * 0.35,
+          0
+        );
+      });
+      const line = new THREE.Line(
+        new THREE.BufferGeometry().setAttribute("position", new THREE.Float32BufferAttribute(positions, 3)),
+        new THREE.LineBasicMaterial({ color: "#f0c56b" })
+      );
+      line.name = "pg60-frame-time-curve";
+      group.add(line);
+      const budget = asRecord(spec.budget);
+      group.userData.gpuProfile = {
+        frameTimeMs: asNumber(spec.frameTimeMs, 0),
+        p95FrameTimeMs: asNumber(spec.p95FrameTimeMs, 0),
+        bottleneck: asString(spec.bottleneck, "Balanced"),
+        targetFps: asNumber(budget.targetFps, 60),
+        withinBudget: budget.withinBudget === true
+      };
+      break;
+    }
   }
 }
 
 export function createPgRuntimeWorld(seed = 42): THREE.Object3D[] {
   const normalizedSeed = seedNumber(seed);
-  const worldIds = PG_IDS.filter((id) => {
-    const group = PG_GROUP_BY_ID[id];
-    return group === "Geometry" || group === "Environment" || group === "Lighting" || group === "Animation";
-  });
   const pieces: THREE.Object3D[] = [];
-  worldIds.forEach((id, index) => {
+  PG_IDS.forEach((id, index) => {
     const result = consumePg(id, normalizedSeed);
     const group = new THREE.Group();
     group.name = `pg-runtime-${id.toLowerCase()}`;
@@ -4940,12 +5933,16 @@ export function createPgRuntimeWorld(seed = 42): THREE.Object3D[] {
     };
     if (result.group === "Geometry") {
       attachGeometryObject(group, result);
+    } else if (result.group === "Material") {
+      attachMaterialObject(group, result);
     } else if (result.group === "Environment") {
       attachEnvironmentObject(group, result);
     } else if (result.group === "Lighting") {
       attachLightingObject(group, result, normalizedSeed);
-    } else {
+    } else if (result.group === "Animation") {
       attachAnimationObject(group, result);
+    } else {
+      attachProductionObject(group, result, normalizedSeed);
     }
     if (group.children.length === 0) {
       const anchor = new THREE.Object3D();

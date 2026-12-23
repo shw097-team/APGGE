@@ -1,0 +1,1 @@
+{"verdict": "GENERATOR_PARITY_PASS", "canonical_files": 27, "rebuilt_files": 27, "changed_files": [], "canonical_manifest_digest": "dcfec98acbaf7768aa9f5109e0319a88a242979d4a2079d92ae8b2577a6a7561", "rebuilt_manifest_digest": "dcfec98acbaf7768aa9f5109e0319a88a242979d4a2079d92ae8b2577a6a7561"}

@@ -54,7 +54,7 @@ export const WINDFORGE_COLLECT_RANGE = 1.8;
 export const WINDFORGE_PULSE_RANGE = 9;
 export const WINDFORGE_MAX_WAVES = 3;
 
-const ORE_COUNT = 12;
+export const WINDFORGE_ORE_COUNT = 12;
 const CORE_X = 0;
 const CORE_Z = 0;
 const CORE_MAX_INTEGRITY = 100;
@@ -96,10 +96,10 @@ function appendEvents(existing: string[], additions: string[]): string[] {
 function makeOre(seed: number): WindforgeOre[] {
   const rng = mulberry32(seed ^ 0xa511e9b3);
   const ore: WindforgeOre[] = [];
-  for (let i = 0; i < ORE_COUNT; i++) {
+  for (let i = 0; i < WINDFORGE_ORE_COUNT; i++) {
     // Stratified angles keep the field distributed while leaving the exact
     // layout seed-dependent and reproducible.
-    const angle = (i / ORE_COUNT) * Math.PI * 2 + rng() * 0.34;
+    const angle = (i / WINDFORGE_ORE_COUNT) * Math.PI * 2 + rng() * 0.34;
     // Keep the ore ring inside pulse-support distance of the core. This makes
     // every defensible position reachable by the player without abandoning
     // the core, and keeps the 9-unit pulse mechanic meaningful.
@@ -413,14 +413,14 @@ export function deserializeWindforge(serialized: string): WindforgeState {
     !Number.isInteger(candidate.seed) ||
     !Number.isInteger(candidate.energy) ||
     (candidate.energy as number) < 0 ||
+    (candidate.energy as number) > WINDFORGE_ORE_COUNT ||
     !finite(candidate.coreIntegrity) ||
     candidate.coreIntegrity < 0 ||
     candidate.coreIntegrity > 100 ||
     !Number.isInteger(candidate.wave) ||
     !Number.isInteger(candidate.wavesCleared) ||
     !Number.isInteger(candidate.maxWaves) ||
-    (candidate.maxWaves as number) < 1 ||
-    (candidate.maxWaves as number) > 10 ||
+    candidate.maxWaves !== WINDFORGE_MAX_WAVES ||
     (candidate.wave as number) < 1 ||
     (candidate.wave as number) > (candidate.maxWaves as number) ||
     (candidate.wavesCleared as number) < 0 ||
@@ -436,8 +436,7 @@ export function deserializeWindforge(serialized: string): WindforgeState {
     !inArena(candidate.player.x) ||
     !inArena(candidate.player.z) ||
     !Array.isArray(candidate.ore) ||
-    candidate.ore.length < 1 ||
-    candidate.ore.length > 64 ||
+    candidate.ore.length !== WINDFORGE_ORE_COUNT ||
     !Array.isArray(candidate.enemies) ||
     candidate.enemies.length > 64 ||
     !Array.isArray(candidate.events)
@@ -458,6 +457,9 @@ export function deserializeWindforge(serialized: string): WindforgeState {
     }
     return { id: entry.id, x: entry.x, z: entry.z, collected: entry.collected };
   });
+  if (new Set(ore.map((entry) => entry.id)).size !== ore.length) {
+    throw new Error("Invalid Windforge save: duplicate ore ids");
+  }
   const enemies: WindforgeEnemy[] = candidate.enemies.map((entry, index) => {
     if (
       !record(entry) ||
@@ -473,6 +475,9 @@ export function deserializeWindforge(serialized: string): WindforgeState {
     }
     return { id: entry.id, x: entry.x, z: entry.z, hp: entry.hp, active: entry.active };
   });
+  if (new Set(enemies.map((entry) => entry.id)).size !== enemies.length) {
+    throw new Error("Invalid Windforge save: duplicate enemy ids");
+  }
   const events = candidate.events.map((event, index) => {
     if (typeof event !== "string") {
       throw new Error(`Invalid Windforge save: malformed events[${index}]`);
@@ -486,7 +491,7 @@ export function deserializeWindforge(serialized: string): WindforgeState {
   const maxWaves = candidate.maxWaves as number;
   if (
     (status === "won" && wavesCleared < maxWaves) ||
-    (status === "playing" && coreIntegrity <= 0) ||
+    (status === "playing" && (coreIntegrity <= 0 || wavesCleared >= maxWaves)) ||
     (status === "lost" && coreIntegrity > 0)
   ) {
     throw new Error("Invalid Windforge save: status invariant failed");

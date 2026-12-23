@@ -1,10 +1,19 @@
-# Windforge: Legacy Pulse (Godot 4.8)
+# Windforge: Legacy Pulse — Godot Prototype (NOT legacy parity)
 
-A self-contained Godot 4.8 3D action-defense remake of the Windforge legacy profile.
+A self-contained Godot 4.8 3D action-defense prototype inspired by Windforge.
 Every mesh, material, light, HUD element, and entity is constructed in GDScript at
 runtime; there are no imported art assets or external dependencies.
 
-## Legacy gameplay preserved
+## R6 audit: this is not the CNPGP Windforge Expedition legacy remake
+
+The R6 source-reverse audit found this bench does **not** preserve the CNPGP
+`games/windforge-expedition` baseline (three zones, `scrap/aether/gear`,
+three workshop repair levels, gate/combat/upgrade loop, `Storm Edge` /
+`Ember Heart` / `Gale Step`, `mire_colossus`, extraction/END, legacy save v2
+and old/new paired art review). It remains a local Godot prototype only.
+See `evidence/loop/r6/benchmark-b-audit.json` and `AMBP/r6/FINDINGS.tsv`.
+
+## Prototype mechanics
 
 - **Gather ore**: move near a glowing ore node and press `E` (or call `gather_nearest_ore()`).
   Each node has 3 charges and yields 2 ore per gather.

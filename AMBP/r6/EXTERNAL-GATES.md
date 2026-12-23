@@ -1,0 +1,25 @@
+# R6 External / Owner Gates Still Open
+
+These gates cannot be manufactured by APGGE's local verifier. R5's
+`OPTIONAL_NONBLOCKING` table must not be read as a substitute for the original
+full-scope acceptance obligations. R6 keeps them explicit and never reports them
+as PASS.
+
+| Gate | Original obligation | R6 status | Required authority |
+|---|---|---|---|
+| EXT-01 | Independent blind visual/semantic review and calibrated judge (HG08-HG10, O3/O4, WP14) | OPEN_EXTERNAL | Qualified independent reviewer/judge; Owner art target approval |
+| EXT-02 | Reference/Target/Golden separation with external immutable anchor | OPEN_EXTERNAL | Owner reference rights + external anchor |
+| EXT-03 | Authentic AES full-scope FSAR, trusted runner registration, same-digest Mission Gate (HG15, WP22, REQ-024) | OPEN_EXTERNAL | AES external trust authority / host signature |
+| EXT-04 | External independent Benchmark C custodian and unseen package | OPEN_EXTERNAL | Independent custodian outside candidate repo |
+| EXT-05 | Benchmark B CNPGP Windforge legacy baseline, save compatibility and paired art review | OPEN_OWNER | Owner scope/rights decision + legacy baseline suite |
+| EXT-06 | Benchmark A 600-1200 second complete journey incl. lose/retry/save/replay | OPEN_LOCAL_SCOPE | Owner-approved scenario scope; local game content expansion |
+| EXT-07 | 207 exact-case raw evidence and full evidence-index closure | OPEN_LOCAL_EVIDENCE | Rebuild raw evidence/index; do not fabricate |
+| EXT-08 | Remote GitHub ruleset/branch protection/required-check administration | OPEN_EXTERNAL_ADMIN | Repository admin |
+| EXT-09 | Online OSV vulnerability lookup / real REUSE-equivalent receipt | OPEN_EXTERNAL_NETWORK | Network or approved offline DB + REUSE tool |
+| EXT-10 | Owner GDD required/N/A triage for PG capability scope and External-First provider budget | OPEN_OWNER | Owner CR / GDD decision |
+| EXT-11 | Production QA/debug API split and full listener/resource disposal | OPEN_LOCAL_HARDENING | Local follow-up implementation |
+| EXT-12 | Legal opinion / store submission | OPTIONAL_NONBLOCKING_NOT_CLAIMED | Owner / legal / store |
+
+R6 local receipts demonstrate local engineering remediation only:
+`TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; `formal_qualification=false`,
+`host_authenticity_verified=false`, `can_accept_mission=false`.

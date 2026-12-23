@@ -1,0 +1,435 @@
+{
+  "schema_version": 1,
+  "kind": "APGGE_R6_VERIFIER_RESULT",
+  "loop_revision": "APGGE-LOOP-R6-FULLSTACK-AUDIT-REMEDIATION",
+  "verdict": "STRUCTURAL_PASS_ONLY",
+  "checks_total": 84,
+  "checks_passed": 84,
+  "errors": [],
+  "checks": [
+    {
+      "name": "control.orchestration/loop-r6/GOAL-CARD.json.exists",
+      "ok": true,
+      "detail": "orchestration/loop-r6/GOAL-CARD.json"
+    },
+    {
+      "name": "control.orchestration/loop-r6/PLAN.md.exists",
+      "ok": true,
+      "detail": "orchestration/loop-r6/PLAN.md"
+    },
+    {
+      "name": "control.orchestration/loop-r6/task-list.tsv.exists",
+      "ok": true,
+      "detail": "orchestration/loop-r6/task-list.tsv"
+    },
+    {
+      "name": "control.orchestration/loop-r6/DAG.tsv.exists",
+      "ok": true,
+      "detail": "orchestration/loop-r6/DAG.tsv"
+    },
+    {
+      "name": "control.orchestration/loop-r6/harness-contract.json.exists",
+      "ok": true,
+      "detail": "orchestration/loop-r6/harness-contract.json"
+    },
+    {
+      "name": "control.orchestration/loop-r6/jit-routing.json.exists",
+      "ok": true,
+      "detail": "orchestration/loop-r6/jit-routing.json"
+    },
+    {
+      "name": "control.workstreams/loop-r6/A1-product-runtime-audit.md.exists",
+      "ok": true,
+      "detail": "workstreams/loop-r6/A1-product-runtime-audit.md"
+    },
+    {
+      "name": "control.workstreams/loop-r6/A2-toolchain-governance-audit.md.exists",
+      "ok": true,
+      "detail": "workstreams/loop-r6/A2-toolchain-governance-audit.md"
+    },
+    {
+      "name": "control.workstreams/loop-r6/A3-acceptance-oracle-audit.md.exists",
+      "ok": true,
+      "detail": "workstreams/loop-r6/A3-acceptance-oracle-audit.md"
+    },
+    {
+      "name": "control.workstreams/loop-r6/A4-source-drift-audit.md.exists",
+      "ok": true,
+      "detail": "workstreams/loop-r6/A4-source-drift-audit.md"
+    },
+    {
+      "name": "control.workstreams/loop-r6/CONSOLIDATED.md.exists",
+      "ok": true,
+      "detail": "workstreams/loop-r6/CONSOLIDATED.md"
+    },
+    {
+      "name": "control.AMBP/r6/FINDINGS.tsv.exists",
+      "ok": true,
+      "detail": "AMBP/r6/FINDINGS.tsv"
+    },
+    {
+      "name": "control.AMBP/r6/EXTERNAL-GATES.md.exists",
+      "ok": true,
+      "detail": "AMBP/r6/EXTERNAL-GATES.md"
+    },
+    {
+      "name": "control.AMBP/r6/R6-AUDIT-RCA.md.exists",
+      "ok": true,
+      "detail": "AMBP/r6/R6-AUDIT-RCA.md"
+    },
+    {
+      "name": "control.dag.ids",
+      "ok": true,
+      "detail": "11"
+    },
+    {
+      "name": "control.dag.deps",
+      "ok": true,
+      "detail": "bad dependency"
+    },
+    {
+      "name": "control.dag.acyclic",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "findings.header",
+      "ok": true,
+      "detail": "['id', 'lane', 'severity', 'theme', 'evidence', 'disposition', 'r6_action', 'remaining_state']"
+    },
+    {
+      "name": "findings.columns",
+      "ok": true,
+      "detail": "bad_rows=[]"
+    },
+    {
+      "name": "findings.count",
+      "ok": true,
+      "detail": "25"
+    },
+    {
+      "name": "findings.fields",
+      "ok": true,
+      "detail": "empty finding field"
+    },
+    {
+      "name": "findings.open_explicit",
+      "ok": true,
+      "detail": "no disposition separation"
+    },
+    {
+      "name": "r6.pg.exists",
+      "ok": true,
+      "detail": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r6\\pg-consumption.json"
+    },
+    {
+      "name": "r6.pg.status",
+      "ok": true,
+      "detail": "PASS_LOCAL"
+    },
+    {
+      "name": "r6.pg.counts",
+      "ok": true,
+      "detail": "total=60 consumed=60 world=60 entries=60"
+    },
+    {
+      "name": "r6.pg.ids",
+      "ok": true,
+      "detail": "PG IDs mismatch"
+    },
+    {
+      "name": "r6.pg.all_live",
+      "ok": true,
+      "detail": "non-live PG entry"
+    },
+    {
+      "name": "r6.pg.unique_digests",
+      "ok": true,
+      "detail": "duplicate PG digest"
+    },
+    {
+      "name": "r6.pg.no_anchor_only",
+      "ok": true,
+      "detail": "anchor-only PG remains"
+    },
+    {
+      "name": "r6.pg.groups_10",
+      "ok": true,
+      "detail": "{'Geometry': 10, 'Material': 10, 'Environment': 10, 'Lighting': 10, 'Animation': 10, 'Production': 10}"
+    },
+    {
+      "name": "r6.pg.material_production_live",
+      "ok": true,
+      "detail": "mat=10 prod=10"
+    },
+    {
+      "name": "r6.determinism.no_math_random",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "r6.determinism.test_present",
+      "ok": true,
+      "detail": "determinism test missing"
+    },
+    {
+      "name": "r6.target_oracle.exists",
+      "ok": true,
+      "detail": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r6\\target-oracle.json"
+    },
+    {
+      "name": "r6.target.status",
+      "ok": true,
+      "detail": "FROZEN_LOCAL_BEFORE_R6_CAPTURE"
+    },
+    {
+      "name": "r6.target.boundary",
+      "ok": true,
+      "detail": "{'candidate_can_create_independent_acceptance_golden': False, 'r6_candidate_capture_directory': 'evidence/loop/r6/captures/', 'r6_golden_directory_role': 'SEPARATE_POST_FIX_REFERENCE_CAPTURE_NOT_INDEPENDENT_ACCEPTANCE', 'r5_golden_directory_role': 'R5_CANDIDATE_CAPTURE_HISTORICAL_NOT_INDEPENDENT_ACCEPTANCE'}"
+    },
+    {
+      "name": "r6.gpu_profile.exists",
+      "ok": true,
+      "detail": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r6\\gpu-profile.json"
+    },
+    {
+      "name": "r6.gpu.renderer",
+      "ok": true,
+      "detail": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1080 (0x00001B80) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "name": "r6.gpu.no_errors",
+      "ok": true,
+      "detail": "gpu errors/requests"
+    },
+    {
+      "name": "r6.gpu.breakwater.pg60",
+      "ok": true,
+      "detail": "{'consumed': 60, 'total': 60, 'version': '1.0.0', 'digest': '071a4de90de8944e', 'groups': {'Geometry': 10, 'Material': 10, 'Environment': 10, 'Lighting': 10, 'Animation': 10, 'Production': 10}, 'worldObjects': 60}"
+    },
+    {
+      "name": "r6.gpu.breakwater.frametime",
+      "ok": true,
+      "detail": "{'frames': 180, 'frame_ms_mean': 16.596, 'frame_ms_p50': 16.7, 'frame_ms_p95': 16.8, 'frame_ms_p99': 16.8, 'fps_p50': 59.88, 'fps_from_mean': 60.26}"
+    },
+    {
+      "name": "r6.gpu.windforge.pg60",
+      "ok": true,
+      "detail": "{'consumed': 60, 'total': 60, 'version': '1.0.0', 'digest': '226b9c1724510f2e', 'groups': {'Geometry': 10, 'Material': 10, 'Environment': 10, 'Lighting': 10, 'Animation': 10, 'Production': 10}, 'worldObjects': 60}"
+    },
+    {
+      "name": "r6.gpu.windforge.frametime",
+      "ok": true,
+      "detail": "{'frames': 180, 'frame_ms_mean': 35.684, 'frame_ms_p50': 16.7, 'frame_ms_p95': 16.8, 'frame_ms_p99': 16.8, 'fps_p50': 59.88, 'fps_from_mean': 28.02}"
+    },
+    {
+      "name": "r6.gpu.holdout.pg60",
+      "ok": true,
+      "detail": "{'consumed': 60, 'total': 60, 'version': '1.0.0', 'digest': '0add20bdc9bd5a6f', 'groups': {'Geometry': 10, 'Material': 10, 'Environment': 10, 'Lighting': 10, 'Animation': 10, 'Production': 10}, 'worldObjects': 60}"
+    },
+    {
+      "name": "r6.gpu.holdout.frametime",
+      "ok": true,
+      "detail": "{'frames': 180, 'frame_ms_mean': 16.619, 'frame_ms_p50': 16.7, 'frame_ms_p95': 16.8, 'frame_ms_p99': 16.8, 'fps_p50': 59.88, 'fps_from_mean': 60.17}"
+    },
+    {
+      "name": "r6.gpu.sealed-holdout.pg60",
+      "ok": true,
+      "detail": "{'consumed': 60, 'total': 60, 'version': '1.0.0', 'digest': '24b058f25164ddd2', 'groups': {'Geometry': 10, 'Material': 10, 'Environment': 10, 'Lighting': 10, 'Animation': 10, 'Production': 10}, 'worldObjects': 60}"
+    },
+    {
+      "name": "r6.gpu.sealed-holdout.frametime",
+      "ok": true,
+      "detail": "{'frames': 180, 'frame_ms_mean': 16.619, 'frame_ms_p50': 16.7, 'frame_ms_p95': 16.7, 'frame_ms_p99': 16.8, 'fps_p50': 59.88, 'fps_from_mean': 60.17}"
+    },
+    {
+      "name": "r6.gpu.shots_hash",
+      "ok": true,
+      "detail": "shots=5"
+    },
+    {
+      "name": "r6.visual_oracle.exists",
+      "ok": true,
+      "detail": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r6\\visual-oracle.json"
+    },
+    {
+      "name": "r6.visual.status",
+      "ok": true,
+      "detail": "74/74"
+    },
+    {
+      "name": "r6.visual.no_independent_claim",
+      "ok": true,
+      "detail": "EXTERNAL_GATE_OPEN_NOT_CLAIMED"
+    },
+    {
+      "name": "r6.candidate_capture_index.exists",
+      "ok": true,
+      "detail": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r6\\candidate-captures\\index.json"
+    },
+    {
+      "name": "r6.visual.candidate_role",
+      "ok": true,
+      "detail": "SEPARATE_REFERENCE_CAPTURE_NOT_INDEPENDENT_ACCEPTANCE"
+    },
+    {
+      "name": "r6.visual.candidate_entries",
+      "ok": true,
+      "detail": "candidate capture hash mismatch"
+    },
+    {
+      "name": "r6.benchmark_a.exists",
+      "ok": true,
+      "detail": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r6\\benchmark-a.json"
+    },
+    {
+      "name": "r6.benchmark_a.status",
+      "ok": true,
+      "detail": "PASS_LOCAL"
+    },
+    {
+      "name": "r6.benchmark_a.input",
+      "ok": true,
+      "detail": "shortcut claim"
+    },
+    {
+      "name": "r6.benchmark_a.mutators_zero",
+      "ok": true,
+      "detail": "{'teleport': 0, 'interact': 0, 'move': 0, 'act': 0, 'collect': 0, 'pulse': 0, 'repair': 0, 'load': 0, 'restart': 0}"
+    },
+    {
+      "name": "r6.benchmark_a.win",
+      "ok": true,
+      "detail": "won"
+    },
+    {
+      "name": "r6.benchmark_a.restart",
+      "ok": true,
+      "detail": "{'status': 'playing', 'cells': 0, 'breakers': [False, False, False], 'timeRemaining': 300}"
+    },
+    {
+      "name": "r6.benchmark_a.trace",
+      "ok": true,
+      "detail": "keys=307 wp=15"
+    },
+    {
+      "name": "r6.benchmark_a.script_no_shortcut",
+      "ok": true,
+      "detail": "shortcut call found in R6 runner"
+    },
+    {
+      "name": "r6.benchmark_b_audit.exists",
+      "ok": true,
+      "detail": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r6\\benchmark-b-audit.json"
+    },
+    {
+      "name": "r6.benchmark_b.honest",
+      "ok": true,
+      "detail": "LOCAL_PROTOTYPE_NOT_LEGACY_PARITY"
+    },
+    {
+      "name": "r6.benchmark_b.readme_no_false_claim",
+      "ok": true,
+      "detail": "Benchmark B README still claims legacy parity"
+    },
+    {
+      "name": "r6.benchmark_c_audit.exists",
+      "ok": true,
+      "detail": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r6\\benchmark-c-audit.json"
+    },
+    {
+      "name": "r6.benchmark_c.honest",
+      "ok": true,
+      "detail": "LOCAL_SIMULATION_ONLY_NOT_SEALED_ACCEPTANCE"
+    },
+    {
+      "name": "r6.benchmark_c.current_tree_clean",
+      "ok": true,
+      "detail": "key/spec still in current tree"
+    },
+    {
+      "name": "r6.benchmark_c.tests",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "r6.benchmark_c.key_absent",
+      "ok": true,
+      "detail": "custodian key still present"
+    },
+    {
+      "name": "r6.benchmark_c.builder_no_plaintext_spec",
+      "ok": true,
+      "detail": "builder still contains plaintext spec or repo key default"
+    },
+    {
+      "name": "r6.secret_scan.exists",
+      "ok": true,
+      "detail": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r6\\secret-scan-history.json"
+    },
+    {
+      "name": "r6.secret.history",
+      "ok": true,
+      "detail": "{'deny_file_requested': True, 'deny_file_used': True, 'scanned': 628, 'skipped_too_large': 0, 'skipped_unreadable': 0, 'token_rules': ['aws_access_key', 'github_classic_pat', 'github_fine_grained_pat', 'google_api_key_like', 'jwt_like', 'openai_key_like', 'private_key_block', 'slack_token_like'], 'suffixes': ['.cfg', '.cjs', '.css', '.gitattributes', '.gitignore', '.html', '.js', '.json', '.md', '.mjs', '.ps1', '.py', '.toml', '.ts', '.tsv', '.tsx', '.txt', '.yaml', '.yml'], 'history_scan_performed': True, 'history_commits_scanned': 24}"
+    },
+    {
+      "name": "r6.product_mutations.exists",
+      "ok": true,
+      "detail": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r6\\product-mutations.json"
+    },
+    {
+      "name": "r6.mutations.product",
+      "ok": true,
+      "detail": "8/8"
+    },
+    {
+      "name": "r6.mutations.exists",
+      "ok": true,
+      "detail": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r6\\r6-mutations.json"
+    },
+    {
+      "name": "r6.mutations.verifier",
+      "ok": true,
+      "detail": "7/7"
+    },
+    {
+      "name": "r6.log.unit-r6.txt",
+      "ok": true,
+      "detail": "missing success marker"
+    },
+    {
+      "name": "r6.log.build-r6.txt",
+      "ok": true,
+      "detail": "missing success marker"
+    },
+    {
+      "name": "r6.log.e2e-r6.txt",
+      "ok": true,
+      "detail": "missing success marker"
+    },
+    {
+      "name": "r6.doc.README.md.boundary",
+      "ok": true,
+      "detail": "claim boundary missing"
+    },
+    {
+      "name": "r6.doc.AGENTS.md.boundary",
+      "ok": true,
+      "detail": "claim boundary missing"
+    },
+    {
+      "name": "r6.doc.HANDOFF.md.boundary",
+      "ok": true,
+      "detail": "claim boundary missing"
+    },
+    {
+      "name": "r6.doc.CLOSEOUT.md.boundary",
+      "ok": true,
+      "detail": "claim boundary missing"
+    }
+  ],
+  "claim_scope": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY",
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "can_accept_mission": false
+}

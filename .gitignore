@@ -5,3 +5,6 @@ __pycache__/
 *.tmp
 node_modules/
 .vite/
+benchmarks/sealed-holdout/custodian/
+.custodian-local/
+.secrets/

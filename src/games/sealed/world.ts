@@ -24,6 +24,7 @@ export function createSealedApp(canvas: HTMLCanvasElement, hudRoot: HTMLElement)
   const scene = new THREE.Scene();
   scene.fog = new THREE.FogExp2(0x06131f, 0.028);
   const camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 0.1, 200);
+  runtime.trackCamera(camera);
   camera.position.set(6.6, 9.2, 9.8);
   camera.lookAt(0, 0.3, 0);
   const input = new InputController(canvas);
@@ -31,7 +32,7 @@ export function createSealedApp(canvas: HTMLCanvasElement, hudRoot: HTMLElement)
   const hud = new Hud(hudRoot, {
     gameTitle: "Tideglass Foundry",
     subtitle: "Benchmark C · Sealed Holdout Revealed",
-    controls: ["WASD / Arrows Move", "E Collect / Channel", "Space End Turn", "R Restart", "M Mute"],
+    controls: ["WASD / Arrows Move", "E Collect / Channel", "X Rest +4 stability", "Space End Turn", "R Restart", "M Mute"],
     accent: "#58e0c1",
   });
   scene.add(createSkyDome("#030811", "#0b1d2a", "#2e6d7b"));
@@ -221,7 +222,7 @@ export function createSealedApp(canvas: HTMLCanvasElement, hudRoot: HTMLElement)
     getState: () => state,
     getMetrics: () => runtime.metrics(),
     getAssets: () => ({ requested: assets.requested, loaded: assets.loaded, failed: [...assets.failed], names: [...assets.names], triangles: assets.triangles, bytes: assets.bytes, errors: [...assets.errors] }),
-    getPgRuntime: () => ({ consumed: pgRuntime.consumed, total: pgRuntime.total, version: pgRuntime.version, digest: pgRuntime.digest, groups: { ...pgRuntime.groups } }),
+    getPgRuntime: () => ({ consumed: pgRuntime.consumed, total: pgRuntime.total, version: pgRuntime.version, digest: pgRuntime.digest, groups: { ...pgRuntime.groups }, worldObjects: pgRuntime.worldObjects }),
     save: () => serializeSealedState(state),
     load: (payload: string) => {
       const loaded = deserializeSealedState(payload);
@@ -242,18 +243,19 @@ export function createSealedApp(canvas: HTMLCanvasElement, hudRoot: HTMLElement)
       readySet = true;
       if (window.__APGGE__) window.__APGGE__.ready = true;
     }
+    if (input.consumePressed("KeyR")) reset();
+    if (input.consumePressed("KeyM")) {
+      audio.setMuted(!audio.isMuted());
+      hud.toast(audio.isMuted() ? "AUDIO MUTED" : "AUDIO ONLINE");
+    }
     if (state.status === "playing") {
       if (input.consumePressed("KeyE", "KeyF")) tryAct();
+      if (input.consumePressed("KeyX")) doAction({ type: "rest" });
       if (input.consumePressed("Space")) doAction({ type: "endTurn" });
       if (input.consumePressed("KeyW", "ArrowUp")) doAction({ type: "move", dx: 0, dy: -1 });
       if (input.consumePressed("KeyS", "ArrowDown")) doAction({ type: "move", dx: 0, dy: 1 });
       if (input.consumePressed("KeyA", "ArrowLeft")) doAction({ type: "move", dx: -1, dy: 0 });
       if (input.consumePressed("KeyD", "ArrowRight")) doAction({ type: "move", dx: 1, dy: 0 });
-      if (input.consumePressed("KeyR")) reset();
-      if (input.consumePressed("KeyM")) {
-        audio.setMuted(!audio.isMuted());
-        hud.toast(audio.isMuted() ? "AUDIO MUTED" : "AUDIO ONLINE");
-      }
     }
     syncVisuals(elapsed);
     const channeled = state.relays.filter((r) => r.channeled).length;

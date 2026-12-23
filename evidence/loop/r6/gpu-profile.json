@@ -1,0 +1,351 @@
+{
+  "schema_version": 1,
+  "kind": "APGGE_R6_GPU_PROFILE",
+  "loop_revision": "APGGE-LOOP-R6-FULLSTACK-AUDIT-REMEDIATION",
+  "captured_at": "2026-12-23T13:09:41.931Z",
+  "base_commit_audited": "5f90fddd561b590337a98416b5b993147fcf0fb6",
+  "hardware_profile": {
+    "requested_renderer": "ANGLE D3D11 hardware GPU",
+    "chrome_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "launch_args": [
+      "--use-gl=angle",
+      "--use-angle=d3d11",
+      "--enable-gpu",
+      "--ignore-gpu-blocklist",
+      "--enable-webgl",
+      "--no-sandbox",
+      "--disable-dev-shm-usage"
+    ]
+  },
+  "webgl": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1080 (0x00001B80) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vendor": "Google Inc. (NVIDIA)",
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "shading_language": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)"
+  },
+  "games": {
+    "menu": {
+      "state": {
+        "games": [
+          "breakwater",
+          "windforge",
+          "holdout",
+          "sealed-holdout"
+        ],
+        "recipes": 60,
+        "recipeStatus": "CONSUMED_BY_RUNTIME",
+        "pgConsumed": 60,
+        "catalogHash": "300d2cc2a4a4913b"
+      },
+      "ready_ms_local": 342,
+      "metrics": {
+        "fps": 0,
+        "frames": 1,
+        "elapsed": 0,
+        "triangles": 0,
+        "calls": 0,
+        "points": 0,
+        "lines": 0,
+        "width": 1440,
+        "height": 900
+      }
+    },
+    "breakwater": {
+      "ready_ms": 4733,
+      "state_summary": {
+        "status": "playing",
+        "game": "breakwater"
+      },
+      "metrics": {
+        "fps": 48.4,
+        "frames": 53,
+        "elapsed": 1.07,
+        "triangles": 74166,
+        "calls": 881,
+        "points": 1305,
+        "lines": 192,
+        "width": 1440,
+        "height": 900
+      },
+      "assets": {
+        "requested": 2,
+        "loaded": 2,
+        "failed": [],
+        "names": [
+          "gate_arch",
+          "blender_hero_tower"
+        ],
+        "triangles": 4396,
+        "bytes": 314624,
+        "errors": []
+      },
+      "pg": {
+        "consumed": 60,
+        "total": 60,
+        "version": "1.0.0",
+        "digest": "071a4de90de8944e",
+        "groups": {
+          "Geometry": 10,
+          "Material": 10,
+          "Environment": 10,
+          "Lighting": 10,
+          "Animation": 10,
+          "Production": 10
+        },
+        "worldObjects": 60
+      },
+      "frame": {
+        "frames": 180,
+        "frame_ms_mean": 16.596,
+        "frame_ms_p50": 16.7,
+        "frame_ms_p95": 16.8,
+        "frame_ms_p99": 16.8,
+        "fps_p50": 59.88,
+        "fps_from_mean": 60.26
+      }
+    },
+    "windforge": {
+      "ready_ms": 4465,
+      "state_summary": {
+        "status": "playing",
+        "game": "windforge"
+      },
+      "metrics": {
+        "fps": 60.8,
+        "frames": 50,
+        "elapsed": 0.92,
+        "triangles": 37058,
+        "calls": 417,
+        "points": 868,
+        "lines": 489,
+        "width": 1440,
+        "height": 900
+      },
+      "assets": {
+        "requested": 2,
+        "loaded": 2,
+        "failed": [],
+        "names": [
+          "wind_turbine",
+          "forge_core"
+        ],
+        "triangles": 2744,
+        "bytes": 236184,
+        "errors": []
+      },
+      "pg": {
+        "consumed": 60,
+        "total": 60,
+        "version": "1.0.0",
+        "digest": "226b9c1724510f2e",
+        "groups": {
+          "Geometry": 10,
+          "Material": 10,
+          "Environment": 10,
+          "Lighting": 10,
+          "Animation": 10,
+          "Production": 10
+        },
+        "worldObjects": 60
+      },
+      "frame": {
+        "frames": 180,
+        "frame_ms_mean": 35.684,
+        "frame_ms_p50": 16.7,
+        "frame_ms_p95": 16.8,
+        "frame_ms_p99": 16.8,
+        "fps_p50": 59.88,
+        "fps_from_mean": 28.02
+      }
+    },
+    "holdout": {
+      "ready_ms": 3910,
+      "state_summary": {
+        "status": "playing",
+        "game": "holdout"
+      },
+      "metrics": {
+        "fps": 61.7,
+        "frames": 51,
+        "elapsed": 0.94,
+        "triangles": 52792,
+        "calls": 327,
+        "points": 933,
+        "lines": 411,
+        "width": 1440,
+        "height": 900
+      },
+      "assets": {
+        "requested": 2,
+        "loaded": 2,
+        "failed": [],
+        "names": [
+          "relay_beacon",
+          "mech"
+        ],
+        "triangles": 3112,
+        "bytes": 269572,
+        "errors": []
+      },
+      "pg": {
+        "consumed": 60,
+        "total": 60,
+        "version": "1.0.0",
+        "digest": "0add20bdc9bd5a6f",
+        "groups": {
+          "Geometry": 10,
+          "Material": 10,
+          "Environment": 10,
+          "Lighting": 10,
+          "Animation": 10,
+          "Production": 10
+        },
+        "worldObjects": 60
+      },
+      "frame": {
+        "frames": 180,
+        "frame_ms_mean": 16.619,
+        "frame_ms_p50": 16.7,
+        "frame_ms_p95": 16.8,
+        "frame_ms_p99": 16.8,
+        "fps_p50": 59.88,
+        "fps_from_mean": 60.17
+      }
+    },
+    "sealed-holdout": {
+      "ready_ms": 2481,
+      "state_summary": {
+        "status": "playing",
+        "game": "sealed-holdout"
+      },
+      "metrics": {
+        "fps": 39,
+        "frames": 51,
+        "elapsed": 1.04,
+        "triangles": 40828,
+        "calls": 180,
+        "points": 29,
+        "lines": 23,
+        "width": 1440,
+        "height": 900
+      },
+      "assets": {
+        "requested": 2,
+        "loaded": 2,
+        "failed": [],
+        "names": [
+          "blender_hero_tower",
+          "relay_beacon"
+        ],
+        "triangles": 4864,
+        "bytes": 354676,
+        "errors": []
+      },
+      "pg": {
+        "consumed": 60,
+        "total": 60,
+        "version": "1.0.0",
+        "digest": "24b058f25164ddd2",
+        "groups": {
+          "Geometry": 10,
+          "Material": 10,
+          "Environment": 10,
+          "Lighting": 10,
+          "Animation": 10,
+          "Production": 10
+        },
+        "worldObjects": 60
+      },
+      "frame": {
+        "frames": 180,
+        "frame_ms_mean": 16.619,
+        "frame_ms_p50": 16.7,
+        "frame_ms_p95": 16.7,
+        "frame_ms_p99": 16.8,
+        "fps_p50": 59.88,
+        "fps_from_mean": 60.17
+      }
+    }
+  },
+  "screenshots": [
+    {
+      "name": "01-menu.png",
+      "path": "evidence/loop/r6/captures/01-menu.png",
+      "bytes": 497786,
+      "sha256": "c8c87257cbe3bf05c65828d92e526454457c827f4b8d13633012c0e70bbf814d",
+      "visual": {
+        "distinct_colors_12bit": 271,
+        "mean_luma": 31.96,
+        "std_luma": 44.72,
+        "edge_energy": 1766.31,
+        "saturation_mean": 0.55,
+        "bright_fraction": 0.034
+      }
+    },
+    {
+      "name": "02-breakwater.png",
+      "path": "evidence/loop/r6/captures/02-breakwater.png",
+      "bytes": 868725,
+      "sha256": "79f061f7d6ed3a06197a6a08db38486d963cf1dbc965f40eb3b6a66c829f3f1b",
+      "visual": {
+        "distinct_colors_12bit": 439,
+        "mean_luma": 114.98,
+        "std_luma": 63.12,
+        "edge_energy": 1187,
+        "saturation_mean": 0.259,
+        "bright_fraction": 0.148
+      }
+    },
+    {
+      "name": "03-windforge.png",
+      "path": "evidence/loop/r6/captures/03-windforge.png",
+      "bytes": 649712,
+      "sha256": "2428a49d7e2a42a7eea5dd891458ab91dd8d8f3495b4c1cbc8e9f93667c00f7d",
+      "visual": {
+        "distinct_colors_12bit": 461,
+        "mean_luma": 171.12,
+        "std_luma": 52.06,
+        "edge_energy": 1016.11,
+        "saturation_mean": 0.272,
+        "bright_fraction": 0.577
+      }
+    },
+    {
+      "name": "04-holdout.png",
+      "path": "evidence/loop/r6/captures/04-holdout.png",
+      "bytes": 310992,
+      "sha256": "66944643d665e086eb00edd6d3e808a5ded55a98c12fdc16bfb8ea242350c0dc",
+      "visual": {
+        "distinct_colors_12bit": 276,
+        "mean_luma": 147.69,
+        "std_luma": 36.2,
+        "edge_energy": 725.7,
+        "saturation_mean": 0.182,
+        "bright_fraction": 0.004
+      }
+    },
+    {
+      "name": "05-sealed-holdout.png",
+      "path": "evidence/loop/r6/captures/05-sealed-holdout.png",
+      "bytes": 180272,
+      "sha256": "3089f230179a24055eea28a379f4b78ce4a53fc98b6a045948364277d38f89c4",
+      "visual": {
+        "distinct_colors_12bit": 151,
+        "mean_luma": 173.12,
+        "std_luma": 33.07,
+        "edge_energy": 575.19,
+        "saturation_mean": 0.191,
+        "bright_fraction": 0.414
+      }
+    }
+  ],
+  "external_requests": [],
+  "console_errors": [],
+  "page_errors": [],
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_HARDWARE_GPU",
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "can_accept_mission": false,
+  "verdict": "PASS",
+  "completed_at": "2026-12-23T13:10:15.909Z"
+}

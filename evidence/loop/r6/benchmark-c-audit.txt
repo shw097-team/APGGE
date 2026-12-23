@@ -1,0 +1,1 @@
+{"status": "LOCAL_SIMULATION_ONLY_NOT_SEALED_ACCEPTANCE", "sealed": false, "sealed_claim_supported": false, "freeze_before_reveal_established_strict": false, "leakage_detected_in_current_tree": false, "tests_passed": 5, "tests_total": 5}

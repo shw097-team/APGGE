@@ -1,4 +1,4 @@
-# Third-Party Notices (APGGE R5 Local SBOM Projection)
+# Third-Party Notices (APGGE R6 Local SBOM Projection)
 
 Generated from `package-lock.json` by `scripts/generate_sbom.py`; records license metadata only, not a legal opinion.
 APGGE repository-authored code and generated assets are MIT licensed (`LICENSE`); source reference documents remain Owner-controlled inputs.

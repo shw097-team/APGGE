@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "kind": "APGGE_R6_BENCHMARK_B_LEGACY_GAP_AUDIT",
+  "loop_revision": "APGGE-LOOP-R6-FULLSTACK-AUDIT-REMEDIATION",
+  "status": "LOCAL_PROTOTYPE_NOT_LEGACY_PARITY",
+  "legacy_parity_established": false,
+  "local_godot_headless_checks": "evidence/loop/r5/benchmark-b.json (historical 10/10 prototype checks only)",
+  "legacy_baseline": "CNPGP_Workspace/games/windforge-expedition/contracts/slice.json",
+  "missing_legacy_obligations": [
+    "three-zone exploration progression",
+    "scrap/aether/gear three-resource economy",
+    "workshop repair levels 1-3 and costs",
+    "gate/combat/upgrade loop with Storm Edge, Ember Heart, Gale Step",
+    "cinder_hound, slag_sentry and mire_colossus enemy baseline",
+    "extraction pad and END state",
+    "legacy save schema v2 compatibility and old-save corpus",
+    "old/new paired art review with painted-frontier and inked-myth profiles"
+  ],
+  "r5_closure_r3_f03_overclaim": "R5 CLOSED_LOCAL/PASS_LOCAL for R3-F03 is not supported by legacy parity; R6 records the gap.",
+  "owner_external_decision": "Owner must authorize CNPGP Windforge scope/assets or formally revise Benchmark B scope via CR; the local bench cannot self-approve a substitute.",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_AUDIT"
+}

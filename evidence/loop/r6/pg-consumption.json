@@ -1,0 +1,1434 @@
+{
+  "schema_version": 1,
+  "kind": "APGGE_R6_PG_RUNTIME_CONSUMPTION",
+  "loop_revision": "APGGE-LOOP-R6-FULLSTACK-AUDIT-REMEDIATION",
+  "ambp_revision": "2026.12.23-r5-apgge-ambp",
+  "status": "PASS_LOCAL",
+  "generated_at": "2026-12-23T13:05:59.511Z",
+  "seed": 42,
+  "total": 60,
+  "consumed": 60,
+  "runtime_world_objects": 60,
+  "group_counts": {
+    "Geometry": 10,
+    "Material": 10,
+    "Environment": 10,
+    "Lighting": 10,
+    "Animation": 10,
+    "Production": 10
+  },
+  "material_live_meshes": 10,
+  "production_live_objects": 10,
+  "validation": {
+    "ok": true,
+    "version": "1.0.0",
+    "seed": 42,
+    "total": 60,
+    "consumed": 60,
+    "uniqueIds": 60,
+    "uniqueDigests": 60,
+    "groupCounts": {
+      "Geometry": 10,
+      "Material": 10,
+      "Environment": 10,
+      "Lighting": 10,
+      "Animation": 10,
+      "Production": 10
+    },
+    "deterministic": true,
+    "seedSensitive": true,
+    "allArtifactsNonEmpty": true,
+    "geometryArtifactsValid": true,
+    "failures": []
+  },
+  "consumers": [
+    "src/engine/pg-runtime.ts",
+    "src/engine/pg-kit.ts",
+    "src/games/breakwater/world.ts",
+    "src/games/windforge/world.ts",
+    "src/games/holdout/world.ts",
+    "src/games/sealed/world.ts"
+  ],
+  "entries": [
+    {
+      "id": "PG01",
+      "name": "Parametric Primitive Modeling",
+      "group": "Geometry",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "f66a8c23e3b4e036",
+      "summary": "parametric primitive body 1.765x2.968x1.21, 1044v/348t",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg01",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG01"
+    },
+    {
+      "id": "PG02",
+      "name": "Bevel & Chamfer",
+      "group": "Geometry",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "57ba573a6f86fbba",
+      "summary": "beveled extrusion size 1.061x1.784x0.248, bevel 0.029",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg02",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG02"
+    },
+    {
+      "id": "PG03",
+      "name": "Extrusion & Inset",
+      "group": "Geometry",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "2a4b724d64cd610e",
+      "summary": "inset extrusion 9 sides, depth 0.739, inset 0.196",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg03",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG03"
+    },
+    {
+      "id": "PG04",
+      "name": "Lathe & Revolve",
+      "group": "Geometry",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "cc4566ddf2177d38",
+      "summary": "lathed profile 7 points over 26 segments, sweep 3.1rad",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg04",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG04"
+    },
+    {
+      "id": "PG05",
+      "name": "Sweep & Loft",
+      "group": "Geometry",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "8271eaef5b5fd60f",
+      "summary": "lofted sweep 13 sections x 10, length 6.31",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg05",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG05"
+    },
+    {
+      "id": "PG06",
+      "name": "Boolean & CSG",
+      "group": "Geometry",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "15f75e157ef9b62d",
+      "summary": "voxel CSG intersect on 10^3 grid, 52 exposed faces",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg06",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG06"
+    },
+    {
+      "id": "PG07",
+      "name": "SDF & Implicit Modeling",
+      "group": "Geometry",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "5874669f3ff5c106",
+      "summary": "SDF marching tetrahedra 12^3 cells, 1132 triangles",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg07",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG07"
+    },
+    {
+      "id": "PG08",
+      "name": "Surface Deformation",
+      "group": "Geometry",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "380775b288f0ec34",
+      "summary": "deformed sphere amp 0.134, twist -0.16, 704t",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg08",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG08"
+    },
+    {
+      "id": "PG09",
+      "name": "UV Generation & Projection",
+      "group": "Geometry",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "d75994f8655992af",
+      "summary": "planar UV projection on torus, tiling 2.865x3.077, 8 islands",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg09",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG09"
+    },
+    {
+      "id": "PG10",
+      "name": "Topology & Mesh Optimization",
+      "group": "Geometry",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "d3cb5f14ee5af85d",
+      "summary": "vertex-cluster optimization 532t -> 512t (258v)",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg10",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG10"
+    },
+    {
+      "id": "PG11",
+      "name": "PBR Material Construction",
+      "group": "Material",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "fe58b4774b4bc851",
+      "summary": "PBR spec metallic 0.8345, roughness 0.8041, ior 2.089",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg11",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": true,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG11"
+    },
+    {
+      "id": "PG12",
+      "name": "Noise & Fractal Patterns",
+      "group": "Material",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "3ba192e62077214a",
+      "summary": "fBm value noise 4 octaves, lacunarity 1.661, gain 0.444",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg12",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": true,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG12"
+    },
+    {
+      "id": "PG13",
+      "name": "Albedo Generation",
+      "group": "Material",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "9406587930395645",
+      "summary": "albedo palette #242ecd / #b72be4 / #4c7eaf",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg13",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": true,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG13"
+    },
+    {
+      "id": "PG14",
+      "name": "Normal & Height Generation",
+      "group": "Material",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "48e3ce74b5dc08d4",
+      "summary": "heightfield 6x6 with 4 tangent normals, strength 2.161",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg14",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": true,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG14"
+    },
+    {
+      "id": "PG15",
+      "name": "Roughness／Metallic／AO",
+      "group": "Material",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "eb483b7c421cdf4f",
+      "summary": "ORM 8x8 maps: avg roughness 0.2297, metal 0.0629, ao 0.4991",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg15",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": true,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG15"
+    },
+    {
+      "id": "PG16",
+      "name": "Wear & Weathering",
+      "group": "Material",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "ead7203cdefc6c8a",
+      "summary": "wear mask coverage 0.7395, edge 0.7809, oxidation 0.6934, 4 scratches",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg16",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": true,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG16"
+    },
+    {
+      "id": "PG17",
+      "name": "Rust／Dirt／Wetness",
+      "group": "Material",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "1f0dbd923afeb256",
+      "summary": "rust 0.1962, dirt 0.4745, wetness 0.1164 layered masks",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg17",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": true,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG17"
+    },
+    {
+      "id": "PG18",
+      "name": "Decal & Label Generation",
+      "group": "Material",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "7b7b64181e6f58bf",
+      "summary": "decal 788x257 with 14 vector primitives and 5 labels",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg18",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshBasicMaterial"
+      ],
+      "material_bound": true,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG18"
+    },
+    {
+      "id": "PG19",
+      "name": "Texture Atlas & Tiling",
+      "group": "Material",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "b514ea577d6633a1",
+      "summary": "atlas 2048px 2 cols, 4 tiles, efficiency 0.954",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg19",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": true,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG19"
+    },
+    {
+      "id": "PG20",
+      "name": "NPR & Painterly Materials",
+      "group": "Material",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "2c156aba4ee97a6f",
+      "summary": "NPR gouache palette 6 colors, 13 brush strokes",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg20",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": true,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG20"
+    },
+    {
+      "id": "PG21",
+      "name": "Terrain Generation",
+      "group": "Environment",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "7ae9a2350eb794f0",
+      "summary": "terrain 13x13, size 88.13, height -5.32..11.32",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg21",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG21"
+    },
+    {
+      "id": "PG22",
+      "name": "Biome Generation",
+      "group": "Environment",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "2eb3bb688de0f9f5",
+      "summary": "biome map 10x16, dominant forest, 13 transitions",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg22",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG22"
+    },
+    {
+      "id": "PG23",
+      "name": "Modular Architecture",
+      "group": "Environment",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "6736fda70c790ac4",
+      "summary": "modular kit 10 modules on 2.8m grid, 10 placements",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg23",
+      "world_object_children": 6,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG23"
+    },
+    {
+      "id": "PG24",
+      "name": "Industrial Asset Families",
+      "group": "Environment",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "1818410ad8485b60",
+      "summary": "industrial families 6, variants 20, pipeline launch-site",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg24",
+      "world_object_children": 4,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG24"
+    },
+    {
+      "id": "PG25",
+      "name": "Vegetation Generation",
+      "group": "Environment",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "b114359db6f26ca7",
+      "summary": "vegetation 5 species, affinity tropical, density 189/ha",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg25",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG25"
+    },
+    {
+      "id": "PG26",
+      "name": "Scatter & Distribution",
+      "group": "Environment",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "e3744fa1e8292209",
+      "summary": "scatter 63 points over 65.56x20.96, density 4.585/100m2",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg26",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Points"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG26"
+    },
+    {
+      "id": "PG27",
+      "name": "Road & Path Generation",
+      "group": "Environment",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "7fcb1ce41c3b8b72",
+      "summary": "road path 89.9m long, width 6.89m, 16 samples",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg27",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Line"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG27"
+    },
+    {
+      "id": "PG28",
+      "name": "Level Layout",
+      "group": "Environment",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "5943bf5d6de2ed99",
+      "summary": "level graph 4 rooms, 3 corridors, tile 5.6m",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg28",
+      "world_object_children": 4,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG28"
+    },
+    {
+      "id": "PG29",
+      "name": "Environmental Storytelling",
+      "group": "Environment",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "828ff73e6d9b79b2",
+      "summary": "storytelling 14 props, 3 beats, mood chaotic",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg29",
+      "world_object_children": 8,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG29"
+    },
+    {
+      "id": "PG30",
+      "name": "Collision & Navigation Geometry",
+      "group": "Environment",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "af74ef8fb9726599",
+      "summary": "collision/nav 13x13 cells (111 walkable), 7 AABBs",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg30",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshBasicMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG30"
+    },
+    {
+      "id": "PG31",
+      "name": "Direct & Indirect Lighting",
+      "group": "Lighting",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "d3503af7be0b69e5",
+      "summary": "lighting rig 4 lights, preset overcast, exposure 0.805",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg31",
+      "world_object_children": 6,
+      "runtime_kinds": [
+        "AmbientLight",
+        "DirectionalLight",
+        "Group",
+        "HemisphereLight",
+        "Object3D",
+        "PointLight"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG31"
+    },
+    {
+      "id": "PG32",
+      "name": "Environment Lighting",
+      "group": "Lighting",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "e29ffc6314ed713e",
+      "summary": "PMREM environment 256px, intensity 1.16, 6 probes",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg32",
+      "world_object_children": 2,
+      "runtime_kinds": [
+        "DirectionalLight",
+        "Group",
+        "HemisphereLight"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG32"
+    },
+    {
+      "id": "PG33",
+      "name": "Shadow Rendering",
+      "group": "Lighting",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "e9ea2de3e02adfce",
+      "summary": "shadow map 1024px, 3 cascade(s), 10 casters",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg33",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "DirectionalLight",
+        "Group"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG33"
+    },
+    {
+      "id": "PG34",
+      "name": "Ambient Occlusion",
+      "group": "Lighting",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "62768633be3143f0",
+      "summary": "HBAO AO radius 2.493, 64 samples, intensity 2.12",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg34",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG34"
+    },
+    {
+      "id": "PG35",
+      "name": "Atmospheric Sky",
+      "group": "Lighting",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "c253f2086d789965",
+      "summary": "atmospheric sky elevation 43.29deg, turbidity 3.986, clouds 0.54",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg35",
+      "world_object_children": 2,
+      "runtime_kinds": [
+        "DirectionalLight",
+        "Group",
+        "Mesh",
+        "MeshBasicMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG35"
+    },
+    {
+      "id": "PG36",
+      "name": "Fog & Volumetric Effects",
+      "group": "Lighting",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "1875f4d8e368022d",
+      "summary": "exponential fog density 0.04449, 2 light shafts, 24 steps",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg36",
+      "world_object_children": 2,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshBasicMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG36"
+    },
+    {
+      "id": "PG37",
+      "name": "Water & Reflections",
+      "group": "Lighting",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "1e24d132a507bd26",
+      "summary": "water 119.6m, wave height 0.393, reflection 0.629",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg37",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG37"
+    },
+    {
+      "id": "PG38",
+      "name": "Tone Mapping & Color Grading",
+      "group": "Lighting",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "139064b2c7c1d4d2",
+      "summary": "Neutral tonemap, exposure 0.692, contrast 1.279",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg38",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshBasicMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG38"
+    },
+    {
+      "id": "PG39",
+      "name": "Bloom & Post-processing",
+      "group": "Lighting",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "23b2003c23db741d",
+      "summary": "postprocess chain 6 passes, bloom 0.611",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg39",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshBasicMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG39"
+    },
+    {
+      "id": "PG40",
+      "name": "Camera & Visual Composition",
+      "group": "Lighting",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "e8cc93f117e67c71",
+      "summary": "camera fov 71.69deg, aspect 1.479, composition centered",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg40",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "PerspectiveCamera"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG40"
+    },
+    {
+      "id": "PG41",
+      "name": "Parametric Character Modeling",
+      "group": "Animation",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "a8ca2272105b0e83",
+      "summary": "parametric character height 1.714m, 15 body parts, silhouette 0.7841",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg41",
+      "world_object_children": 15,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG41"
+    },
+    {
+      "id": "PG42",
+      "name": "Skeleton & Rigging",
+      "group": "Animation",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "f2d10336116b4ebe",
+      "summary": "humanoid rig 16 bones, 4.711m total length, bind error 0.00079",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg42",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Bone",
+        "Group"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG42"
+    },
+    {
+      "id": "PG43",
+      "name": "Skinning & Weighting",
+      "group": "Animation",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "215de39166c41388",
+      "summary": "skinning 8 bones, 3 influences, 1507 vertices normalized",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg43",
+      "world_object_children": 2,
+      "runtime_kinds": [
+        "Bone",
+        "Group",
+        "MeshStandardMaterial",
+        "SkinnedMesh"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG43"
+    },
+    {
+      "id": "PG44",
+      "name": "Animation Clips",
+      "group": "Animation",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "2d28ac127778128b",
+      "summary": "animation clips 4 (attack, cast, jump, walk), fps 60, total 9.724s",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg44",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG44"
+    },
+    {
+      "id": "PG45",
+      "name": "Animation Blending",
+      "group": "Animation",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "71133993f64ee1c5",
+      "summary": "3 blend layers, 5 transitions, crossfade 0.628s",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg45",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG45"
+    },
+    {
+      "id": "PG46",
+      "name": "IK & Attachment",
+      "group": "Animation",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "6029027ccbe2bb1f",
+      "summary": "CCD IK with 2 chains and 3 attachments",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg46",
+      "world_object_children": 5,
+      "runtime_kinds": [
+        "Group",
+        "Line",
+        "Mesh",
+        "MeshStandardMaterial",
+        "Object3D"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG46"
+    },
+    {
+      "id": "PG47",
+      "name": "Procedural Motion",
+      "group": "Animation",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "93bca80828321e0a",
+      "summary": "procedural motion 3 curves, gait 0.737, 12 samples each",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg47",
+      "world_object_children": 3,
+      "runtime_kinds": [
+        "Group",
+        "Line"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG47"
+    },
+    {
+      "id": "PG48",
+      "name": "Particle Effects",
+      "group": "Animation",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "e618043ac038e6e5",
+      "summary": "particle effects 4 emitters, 4117 max particles",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg48",
+      "world_object_children": 4,
+      "runtime_kinds": [
+        "Group",
+        "Points"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG48"
+    },
+    {
+      "id": "PG49",
+      "name": "Dynamic Weather",
+      "group": "Animation",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "07acbfad712cb90f",
+      "summary": "weather sandstorm, wind 6.79m/s, precipitation 0.6585, 8 timeline steps",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg49",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Points"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG49"
+    },
+    {
+      "id": "PG50",
+      "name": "Interaction Feedback VFX",
+      "group": "Animation",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "69dda22742cf2157",
+      "summary": "interaction VFX 4 event recipes, pool 27, hit-stop 0.28",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg50",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshBasicMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": null,
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG50"
+    },
+    {
+      "id": "PG51",
+      "name": "Instancing & Batching",
+      "group": "Production",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "3fd4895da4b33165",
+      "summary": "instancing 3288 instances in 26 batches of 128, saves 0.9921",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg51",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "InstancedMesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": {
+        "culling": null,
+        "assetCache": null,
+        "deterministicLock": null,
+        "multiViewReview": null,
+        "capturePlan": null,
+        "visualRegression": null,
+        "gpuProfile": null
+      },
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG51"
+    },
+    {
+      "id": "PG52",
+      "name": "Level of Detail",
+      "group": "Production",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "efb2c86b410dcc15",
+      "summary": "LOD 2 levels, 80331t base -> 37113t final",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg52",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "LOD",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": {
+        "culling": null,
+        "assetCache": null,
+        "deterministicLock": null,
+        "multiViewReview": null,
+        "capturePlan": null,
+        "visualRegression": null,
+        "gpuProfile": null
+      },
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG52"
+    },
+    {
+      "id": "PG53",
+      "name": "Culling & Spatial Queries",
+      "group": "Production",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "59f640362bf97a69",
+      "summary": "BVH 23 nodes depth 5; culled 13/20, 0 ray hits, 1 overlaps",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg53",
+      "world_object_children": 2,
+      "runtime_kinds": [
+        "Group",
+        "LineSegments",
+        "OrthographicCamera"
+      ],
+      "material_bound": null,
+      "production_payload": {
+        "culling": {
+          "frustumVisible": 12,
+          "boxes": 20,
+          "matchesSpec": true
+        },
+        "assetCache": null,
+        "deterministicLock": null,
+        "multiViewReview": null,
+        "capturePlan": null,
+        "visualRegression": null,
+        "gpuProfile": null
+      },
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG53"
+    },
+    {
+      "id": "PG54",
+      "name": "Texture Compression",
+      "group": "Production",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "ef048d793144121c",
+      "summary": "KTX2 ASTC4x4 512x2048, 12 mips, 23.99x compression",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg54",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": {
+        "culling": null,
+        "assetCache": null,
+        "deterministicLock": null,
+        "multiViewReview": null,
+        "capturePlan": null,
+        "visualRegression": null,
+        "gpuProfile": null
+      },
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG54"
+    },
+    {
+      "id": "PG55",
+      "name": "Asset Caching",
+      "group": "Production",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "5a1090d52389625a",
+      "summary": "cache procedural-geometry key 7467f299f897..., 2326 entries, hit rate 0.6324",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg55",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": {
+        "culling": null,
+        "assetCache": {
+          "key": "7467f299f897184e",
+          "normalizedKey": "procedural-geometry:v7:7467f299f897184e",
+          "hits": 1,
+          "entries": 1,
+          "storageTier": "memory"
+        },
+        "deterministicLock": null,
+        "multiViewReview": null,
+        "capturePlan": null,
+        "visualRegression": null,
+        "gpuProfile": null
+      },
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG55"
+    },
+    {
+      "id": "PG56",
+      "name": "Deterministic Generation",
+      "group": "Production",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "7f7b1ee6f89af9d7",
+      "summary": "deterministic lock 3d92426cadfd..., 6 streams, drift 0",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg56",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Points"
+      ],
+      "material_bound": null,
+      "production_payload": {
+        "culling": null,
+        "assetCache": null,
+        "deterministicLock": {
+          "lockHash": "3d92426cadfdb8bf",
+          "streams": 6,
+          "drift": 0,
+          "repeatability": 1,
+          "verified": true
+        },
+        "multiViewReview": null,
+        "capturePlan": null,
+        "visualRegression": null,
+        "gpuProfile": null
+      },
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG56"
+    },
+    {
+      "id": "PG57",
+      "name": "Multi-view Asset Review",
+      "group": "Production",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "e157799edbf6e8bd",
+      "summary": "multi-view review 8 views, composite 74.12, 24 defects",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg57",
+      "world_object_children": 7,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshStandardMaterial",
+        "PerspectiveCamera"
+      ],
+      "material_bound": null,
+      "production_payload": {
+        "culling": null,
+        "assetCache": null,
+        "deterministicLock": null,
+        "multiViewReview": {
+          "viewCount": 8,
+          "compositeScore": 74.12,
+          "passed": false
+        },
+        "capturePlan": null,
+        "visualRegression": null,
+        "gpuProfile": null
+      },
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG57"
+    },
+    {
+      "id": "PG58",
+      "name": "Runtime Visual Capture",
+      "group": "Production",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "f80c637922364b07",
+      "summary": "capture plan 640x900 @1.15x, 14 frames, 2097.4ms",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg58",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshBasicMaterial",
+        "WebGLRenderTarget"
+      ],
+      "material_bound": null,
+      "production_payload": {
+        "culling": null,
+        "assetCache": null,
+        "deterministicLock": null,
+        "multiViewReview": null,
+        "capturePlan": {
+          "frameCount": 14,
+          "format": "png",
+          "hashAlgorithm": "sha256",
+          "renderTarget": true
+        },
+        "visualRegression": null,
+        "gpuProfile": null
+      },
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG58"
+    },
+    {
+      "id": "PG59",
+      "name": "Visual Regression",
+      "group": "Production",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "70354eafa8955b41",
+      "summary": "visual regression diff 0.02239, threshold 0.0508, verdict pass",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg59",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Mesh",
+        "MeshBasicMaterial"
+      ],
+      "material_bound": null,
+      "production_payload": {
+        "culling": null,
+        "assetCache": null,
+        "deterministicLock": null,
+        "multiViewReview": null,
+        "capturePlan": null,
+        "visualRegression": {
+          "meanAbsDelta": 0.009951201374487722,
+          "threshold": 0.0508,
+          "passed": true,
+          "baselineId": "baseline-8fc5607b"
+        },
+        "gpuProfile": null
+      },
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG59"
+    },
+    {
+      "id": "PG60",
+      "name": "GPU Performance Profiling",
+      "group": "Production",
+      "status": "CONSUMED",
+      "runtime_loaded": true,
+      "call_count": 1,
+      "output_digest": "b4b024a82667d72b",
+      "summary": "GPU profile WebGL2 32.07ms/31.18fps, 411 draws, bottleneck GPU",
+      "consumer_module": "src/engine/pg-runtime.ts::createPgRuntimeWorld -> src/engine/pg-kit.ts::attachPgRuntime",
+      "world_object_name": "pg-runtime-pg60",
+      "world_object_children": 1,
+      "runtime_kinds": [
+        "Group",
+        "Line"
+      ],
+      "material_bound": null,
+      "production_payload": {
+        "culling": null,
+        "assetCache": null,
+        "deterministicLock": null,
+        "multiViewReview": null,
+        "capturePlan": null,
+        "visualRegression": null,
+        "gpuProfile": {
+          "frameTimeMs": 32.07,
+          "p95FrameTimeMs": 43.77,
+          "bottleneck": "GPU",
+          "targetFps": 60,
+          "withinBudget": false
+        }
+      },
+      "evidence_ref": "evidence/loop/r6/pg-consumption.json#PG60"
+    }
+  ],
+  "claim_scope": "TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY",
+  "formal_qualification": false,
+  "host_authenticity_verified": false,
+  "note": "Generated by loading the actual TypeScript module through Vite SSR and inspecting returned THREE objects; R6 replaces R5's 40-object world where Material and Production PG specs were computed but not runtime-consumed."
+}

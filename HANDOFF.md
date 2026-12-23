@@ -1,42 +1,59 @@
-# HANDOFF — APGGE 0.2.0 / AMBP R5 to a Fresh Session
+# HANDOFF — APGGE 0.2.1 / R6 Audit & Remediation over AMBP R5
 
-## Start here
+## Fresh-session start
 
 1. Open `C:\Projects\Agent_Workspace\APGGE_Workspace`.
-2. Read `README.md`, `AGENTS.md`, `CLOSEOUT.md`, `AMBP/README.md`, `AMBP/MASTER-BLUEPRINT.md`, `AMBP/r5/SELF-CHECK-REPORT.md`, `orchestration/loop-r5/RESULTS.md`, `docs/R5-IMPLEMENTATION-REPORT.md`.
-3. Check repo/release state:
-
-```powershell
-git status --short --branch
-git log --oneline --decorate -8
-git tag -n
-git remote -v
-```
-
-4. Read release readback: `evidence/release/v0.2.0/readback.json`, `github-release.json`, `package-receipt.json`, and `evidence/loop/r5/remote-readback.json`.
+2. Read `README.md`, `AGENTS.md`, `CLOSEOUT.md`, `AMBP/r6/R6-AUDIT-RCA.md`,
+   `AMBP/r6/FINDINGS.tsv`, `AMBP/r6/EXTERNAL-GATES.md`.
+3. Read `evidence/loop/r6/verify-r6.json`, `evidence/loop/r6/pg-consumption.json`,
+   `evidence/loop/r6/visual-oracle.json`, `evidence/loop/r6/benchmark-a.json`.
+4. Check `git status --short --branch`, `git log --oneline -8`, tags/remotes.
 
 ## Current truth
 
-- Product: **APGGE 0.2.0**, `MAIN_PRIMARY_RELEASED_V0_2_0`; current release tag `v0.2.0`.
-- Canonical branch: `main`; remote: `https://github.com/shw097-team/APGGE`.
-- Previous immutable releases: `v0.1.0`, `v0.1.1` (never move/delete/overwrite).
-- AMBP revision: `2026.12.23-r5-apgge-ambp`; promotion `MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION`; R5 bundle digest `cd6e599615315e72ef9937130ca94eea56b590104327ea963db0cd3da4d040fd`; R4 archive `AMBP/r4/` (`ARCHIVE-MANIFEST.json`).
-- Owner-authorized release: `AMBP/r5/OWNER-AUTHORITY-RELEASE-v0.2.0.md`.
-- 57 requirements / 207 exact cases all `PASS_LOCAL`; 28 closure obligations `CLOSED_LOCAL`; 60/60 PG consumed; Benchmarks A/B/C implemented; frozen target/golden/GPU oracle 48/48; 38 unit tests; 68 Chrome E2E assertions; verify_ambp 1986/1986; structural mutations 85/85; product mutations 7/7.
+- Product version: **APGGE 0.2.1** (R6 audit/remediation hardening).
+- AMBP base contract: `2026.12.23-r5-apgge-ambp`; R6 audit overlay under
+  `AMBP/r6/`. AMBP R5 tables are retained as historical contract; R6 findings
+  record where R5 `PASS_LOCAL` / `CLOSED_LOCAL` claims were unsupported.
+- Control plane: AES `0.11.0` / AMBP `2026.12.22-r12`; CKRS `0.6.0` explicit
+  readback; local FDE/compiler contracts remain local only.
+- Canonical repo/branch: `https://github.com/shw097-team/APGGE`, `main`.
+- Immutable prior releases: `v0.2.0`, `v0.1.1`, `v0.1.0` tags/releases/assets
+  and archived `AMBP/r1..r4` must never be moved or overwritten.
+- Boundary: local `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
+  `formal_qualification=false`, `host_authenticity_verified=false`,
+  `can_accept_mission=false`.
 
-## Main entry points
+## R6 verdict in one paragraph
 
-| Area | Paths |
-|---|---|
-| Playable build | `index.html`, `breakwater.html`, `windforge.html`, `holdout.html`, `sealed-holdout.html`, `dist/` |
-| Source | `src/engine/` (incl. `pg-runtime.ts`, `pg-kit.ts`, `assets.ts`), `src/games/` (breakwater/windforge/holdout/sealed), `src/ui/` |
-| Benchmarks | `benches/windforge-godot/` (B), `benchmarks/sealed-holdout/` + `src/games/sealed/` (C), `breakwater.html` (A) |
-| Assets/rights | `assets/generated/`, `public/assets/generated/`, `ASSET-MANIFEST.json`, `LICENSE`, `docs/RIGHTS.md`, `sbom.json`, `THIRD_PARTY_NOTICES.md` |
-| AMBP R5 | `AMBP/acceptance/`, `AMBP/r5/`, `AMBP/bundle/`, `AMBP/MASTER-BLUEPRINT.md`, `AMBP/sources.json` |
-| Evidence | `evidence/loop/r5/` (benchmarks, pg-consumption, procedural-assets, gpu-profile, visual-oracle, golden-art, rights, closure, mutations, verify-raw), `evidence/loop/r5/{baseline,history}/`, `evidence/release/v0.2.0/` |
-| Control pack | `orchestration/loop-r5/`, `workstreams/loop-r5/` (non-canonical audit provenance) |
-| Release assets | `deliverables/apgge-0.2.0-{web,source,evidence}.zip`, `deliverables/SHA256SUMS.txt`; historical `apgge-0.1.*` preserved |
-| Docs | `README.md`, `AGENTS.md`, `RELEASE-v0.2.0.md`, `docs/releases/v0.2.0.md`, `docs/reproduction.md`, `docs/R5-IMPLEMENTATION-REPORT.md` |
+R5 delivered real playable Web games and useful local tests, but the R6 four-lane
+audit proved that its full-scope/formal acceptance claim was not supported:
+Benchmark B was a new action-defense prototype rather than the CNPGP Windforge
+legacy remake; Benchmark C was a self-simulated holdout with a tracked key and
+plaintext spec; R5 created only 40 PG runtime world objects and ignored
+Material/Production PG specs; engine audio used `Math.random()`; and R5's
+verifier trusted self-reported JSON. R6 repairs the locally-fixable defects and
+does **not** conceal the remaining Owner/external gates.
+
+## R6 locally-fixed items
+
+- True 60/60 PG runtime consumption: 60 live THREE objects, 10 per group, zero
+  anchor-only; Material meshes bind real materials/maps; Production creates
+  InstancedMesh/LOD/frustum/DataTexture/cache/deterministic/review/capture/
+  regression/profile objects.
+- Determinism: seeded audio noise, engine+games lint, determinism test, P08
+  product mutation.
+- Save invariants: Holdout/Sealed/Windforge fail-closed semantic validation and
+  invalid corpora; 43 unit tests pass.
+- Lifecycle: camera resize aspect tracking; Sealed R/M after end; Sealed rest
+  action (+4 stability, 1 AP).
+- Evidence/oracle: R6 pre-capture target freeze; raw PNG decode/metric
+  recomputation; candidate captures separated and marked non-independent.
+- Secret/CI: secret scan `--history`, deny-file negative fixture, CI diff drift
+  check.
+- Benchmark truth: A instrumented real-keyboard journey with all mutator counts
+  zero; B explicit legacy-gap audit; C key removed/quarantined, builder requires
+  external custodian inputs, audit says `sealed=false`.
 
 ## Reproduce / verify
 
@@ -45,42 +62,35 @@ npm ci
 npm run build
 npm run test:unit
 npm run test:e2e
-python -B scripts\verify_ambp.py --root . --out evidence\loop\r5\verify-raw.json
-python -B scripts\test_mutations.py --root . --out evidence\loop\r5\destructive-gap-tests.json
-python -B scripts\test_product_mutations.py --root . --out evidence\loop\r5\product-mutations.json
-python -B scripts\check_ambp_parity.py
+node scripts\build_pg_consumption_r6.mjs
+python -B scripts\verify_ambp.py --root . --out evidence\loop\r6\verify-ambp-r5.json
+python -B scripts\verify_r6.py --root . --out evidence\loop\r6\verify-r6.json
+python -B scripts\test_product_mutations.py --root . --out evidence\loop\r6\product-mutations.json
 python -B scripts\verify_claims.py
 python -B scripts\verify_rights.py
-python -B scripts\secret_scan.py --root . --out evidence\loop\r5\secret-scan.json
+python -B scripts\secret_scan.py --root . --history --out evidence\loop\r6\secret-scan-history.json
+python -B scripts\build_visual_oracle_r6.py
 python -B scripts\build_manifest.py --root . --out DELIVERY-MANIFEST.json --verify
 ```
 
-Expected: `STRUCTURAL_PASS_ONLY` 1986/1986, 85/85 + 7/7 mutation rejections, 38 tests, 68 E2E assertions, claims PASS_LOCAL, rights PASS_LOCAL_STRUCTURAL_NOT_LEGAL_CERT, secret scan CLEAN, manifest verify 0 errors. GitHub Actions workflow `.github/workflows/validate.yml` runs the same gates on Ubuntu with canonical LF hashing.
+Hardware GTX 1080 ANGLE/D3D11 local capture/journey:
 
-## What remains for a future session
+```powershell
+node scripts\run_r6_capture.mjs
+python -B scripts\build_visual_oracle_r6.py
+node scripts\run_r6_journey.mjs
+```
 
-No core APGGE R5 implementation gap remains in the local scope. The following are explicitly **OPTIONAL_NONBLOCKING** Owner/external todos (not HOLD, not blockers; never report as PASS):
-- External independent evaluation / third-party audit.
-- J5 / host signature / host attestation.
-- OSS license legal opinion (local MIT code/assets + SBOM rights register already complete).
-- GitHub ruleset / branch protection / required-check administration.
-- Store submission / store review (no Steam AppID claimed).
-- Online OSV vulnerability lookup (re-run when network/DNS permits; local static audit passed).
+## Remaining open gates (not PASS, not HOLD-hidden)
 
-If a future session performs any core change, repeat the full local gates, update AMBP/evidence with fresh digests, bump to a **new** version/tag (`v0.2.1` or later, never rewrite `v0.2.0`), package new deliverables, create a new GitHub Release, and record remote readback under `evidence/release/<version>/`.
+See `AMBP/r6/EXTERNAL-GATES.md`: independent blind visual/semantic review;
+external oracle anchor; authentic AES FSAR/trusted-runner/Mission Gate;
+external Benchmark C custodian; CNPGP legacy Benchmark B remake; 600-1200s
+Benchmark A journey; 207 raw exact-case coverage/evidence-index rebuild; Owner
+GDD 60-PG required/N-A and provider triage; remote GitHub ruleset admin; online
+OSV/REUSE; QA/debug API gating and listener/resource disposal; Breakwater wrapper
+cell provenance.
 
-## Boundaries and authority
+## Remote readback
 
-- Single Owner: user; single canonical writer: Main; child lanes write disjoint scopes only.
-- AES 0.11.0 / AMBP 2026.12.22-r12 sole control plane; CKRS 0.6.0 explicit (0.7.0 drift recorded, not consumed); Compiler 5.0 skill contract + local `pa-ases 0.1.0` runtime; FDE 4.0 skill contract.
-- Local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`; `formal_qualification=false`, `host_authenticity_verified=false`, `can_accept_mission=false`.
-- Credentials: only process memory/environment from `C:\Projects\Agent_Workspace\API KEY\GITHUB-REPO_SHW097-4.txt`; never in repo, argv, logs or manifests.
-- Never move/delete tags `v0.1.0`, `v0.1.1`, `v0.2.0` or their release assets; never rewrite historical `AMBP/r1..r4` archives.
-
-
-## Release Readback Snapshot
-
-- APGGE 0.2.0 GitHub Release id `494537493` — https://github.com/shw097-team/APGGE/releases/tag/v0.2.0; tag `v0.2.0` targets release commit `d983a8afeb014d09f32650c70a0dd092e98e3d98`.
-- All four release assets match local SHA-256 (`evidence/release/v0.2.0/assets-readback.json`); CI runs on main `51330471841` and tag `51330478320` both completed `success`.
-- `main` advanced after the tag with post-release readback/closeout evidence only; the tag and release assets remain immutable.
-- Full readback: `evidence/release/v0.2.0/readback.json`; release promotion: `AMBP/r5/RELEASE-PROMOTION-v0.2.0.json`.
+To be updated after push: see `evidence/loop/r6/remote-readback.json`.

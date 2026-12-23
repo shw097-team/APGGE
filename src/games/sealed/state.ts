@@ -86,6 +86,7 @@ export type SealedAction =
   | { type: "move"; dx: number; dy: number }
   | { type: "collect" }
   | { type: "channel" }
+  | { type: "rest" }
   | { type: "endTurn" };
 
 function clone(state: SealedState): SealedState {
@@ -140,6 +141,12 @@ export function applySealedAction(state: SealedState, action: SealedAction): Sea
     next.score += 25;
     return next;
   }
+  if (action.type === "rest") {
+    if (next.actionPoints <= 0 || next.stability >= 100) return state;
+    next.actionPoints -= 1;
+    next.stability = Math.min(100, next.stability + 4);
+    return next;
+  }
   // endTurn
   next.turn += 1;
   next.actionPoints = next.maxActionPoints;
@@ -169,7 +176,8 @@ export function deserializeSealedState(raw: string): SealedState | null {
     const s = parsed.state as Partial<SealedState>;
     if (s.gameId !== "Tideglass Foundry" || s.seed !== 7331) return null;
     if (!["playing", "won", "lost"].includes(String(s.status))) return null;
-    if (!Number.isInteger(s.turn) || (s.turn as number) < 1 || (s.turn as number) > 26) return null;
+    if (s.turnLimit !== 26 || s.maxActionPoints !== 3 || s.cols !== 6 || s.rows !== 6) return null;
+    if (!Number.isInteger(s.turn) || (s.turn as number) < 1 || (s.turn as number) > 27) return null;
     if (!Number.isInteger(s.actionPoints) || (s.actionPoints as number) < 0 || (s.actionPoints as number) > 3) return null;
     if (!Number.isFinite(s.stability) || (s.stability as number) < 0 || (s.stability as number) > 100) return null;
     if (!Number.isInteger(s.shardsHeld) || (s.shardsHeld as number) < 0 || (s.shardsHeld as number) > 4) return null;
@@ -177,16 +185,23 @@ export function deserializeSealedState(raw: string): SealedState | null {
     if (!Array.isArray(s.shards) || s.shards.length !== 4 || !Array.isArray(s.relays) || s.relays.length !== 3) return null;
     if (!Array.isArray(s.hazards) || s.hazards.length !== 4) return null;
     if (!s.exit || s.exit.x !== 5 || s.exit.y !== 5) return null;
+    const canonical = createSealedState(7331);
     const shards = s.shards as SealedShard[];
-    if (shards.some((x) => !Number.isInteger(x.x) || !Number.isInteger(x.y) || x.x < 0 || x.x >= 6 || x.y < 0 || x.y >= 6 || typeof x.collected !== "boolean")) return null;
+    if (shards.some((x, i) => !Number.isInteger(x.x) || !Number.isInteger(x.y) || x.x < 0 || x.x >= 6 || x.y < 0 || x.y >= 6 || typeof x.collected !== "boolean" || x.x !== canonical.shards[i].x || x.y !== canonical.shards[i].y)) return null;
     const collected = shards.filter((x) => x.collected).length;
     const relays = s.relays as SealedRelay[];
-    if (relays.some((x) => !Number.isInteger(x.x) || !Number.isInteger(x.y) || typeof x.channeled !== "boolean")) return null;
+    if (relays.some((x, i) => !Number.isInteger(x.x) || !Number.isInteger(x.y) || x.x < 0 || x.x >= 6 || x.y < 0 || x.y >= 6 || typeof x.channeled !== "boolean" || x.x !== canonical.relays[i].x || x.y !== canonical.relays[i].y)) return null;
     const channeled = relays.filter((x) => x.channeled).length;
+    if (channeled > collected) return null;
     if (collected - channeled !== s.shardsHeld) return null;
     const hazards = s.hazards as SealedPoint[];
-    if (hazards.some((x) => !Number.isInteger(x.x) || !Number.isInteger(x.y))) return null;
+    if (hazards.some((x, i) => !Number.isInteger(x.x) || !Number.isInteger(x.y) || x.x < 0 || x.x >= 6 || x.y < 0 || x.y >= 6 || x.x !== canonical.hazards[i].x || x.y !== canonical.hazards[i].y)) return null;
     if (!Number.isInteger(s.score) || (s.score as number) < 0) return null;
+    const atExit = s.player.x === 5 && s.player.y === 5;
+    const allRelays = channeled === 3;
+    if (s.status === "won" && (!allRelays || !atExit || (s.stability as number) <= 0 || (s.turn as number) > 26)) return null;
+    if (s.status === "lost" && !((s.stability as number) <= 0 || (s.turn as number) > 26)) return null;
+    if (s.status === "playing" && ((s.stability as number) <= 0 || (s.turn as number) > 26 || (allRelays && atExit))) return null;
     return s as SealedState;
   } catch {
     return null;

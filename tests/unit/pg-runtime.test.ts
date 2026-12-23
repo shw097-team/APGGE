@@ -234,7 +234,7 @@ describe("60-PG runtime consumption", () => {
 
   it("assembles a runtime world of real THREE objects and descriptors", () => {
     const world = createPgRuntimeWorld(42);
-    expect(world).toHaveLength(40);
+    expect(world).toHaveLength(60);
     expect(world.every((piece) => piece instanceof THREE.Object3D)).toBe(true);
 
     const consumed = new Map(consumeAllPg(42).map((result) => [result.id, result] as const));
@@ -266,8 +266,77 @@ describe("60-PG runtime consumption", () => {
     expect(bones.length).toBeGreaterThan(0);
     expect(cameras.length).toBeGreaterThan(0);
     expect(world.filter((piece) => piece.userData.pgGroup === "Geometry")).toHaveLength(10);
+    expect(world.filter((piece) => piece.userData.pgGroup === "Material")).toHaveLength(10);
     expect(world.filter((piece) => piece.userData.pgGroup === "Environment")).toHaveLength(10);
     expect(world.filter((piece) => piece.userData.pgGroup === "Lighting")).toHaveLength(10);
     expect(world.filter((piece) => piece.userData.pgGroup === "Animation")).toHaveLength(10);
+    expect(world.filter((piece) => piece.userData.pgGroup === "Production")).toHaveLength(10);
+
+    // Material PGs must be live-consumed as real shaded meshes, not ignored specs.
+    const materialPieces = world.filter((piece) => piece.userData.pgGroup === "Material");
+    for (const piece of materialPieces) {
+      let shaded = false;
+      piece.traverse((node) => {
+        if (node instanceof THREE.Mesh && node.material instanceof THREE.Material) {
+          if (node.material.userData.pgId === piece.userData.pgId) shaded = true;
+        }
+      });
+      expect(shaded, `${piece.userData.pgId} must bind its material spec to a real Mesh`).toBe(true);
+    }
+
+    // Production PGs must create real engine objects with their feature payloads.
+    const productionPieces = world.filter((piece) => piece.userData.pgGroup === "Production");
+    const byId = new Map(productionPieces.map((piece) => [piece.userData.pgId as string, piece]));
+    let instanced: THREE.InstancedMesh | null = null;
+    const lods: THREE.LOD[] = [];
+    const renderTargets: THREE.WebGLRenderTarget[] = [];
+    for (const piece of productionPieces) {
+      piece.traverse((node) => {
+        if (node instanceof THREE.InstancedMesh) instanced = node;
+        if (node instanceof THREE.LOD) lods.push(node);
+        if (node instanceof THREE.PerspectiveCamera) cameras.push(node);
+      });
+      const rt = piece.userData.capturePlan?.target;
+      if (rt instanceof THREE.WebGLRenderTarget) renderTargets.push(rt);
+    }
+    expect(instanced).toBeTruthy();
+    expect((instanced as THREE.InstancedMesh | null)?.count).toBeGreaterThan(0);
+    expect(lods.length).toBeGreaterThan(0);
+    expect(lods[0].levels.length).toBeGreaterThanOrEqual(2);
+    expect(renderTargets.length).toBe(1);
+    expect(byId.get("PG53")?.userData.culling?.matchesSpec).toBe(true);
+    expect(byId.get("PG55")?.userData.assetCache?.hits).toBe(1);
+    expect(byId.get("PG56")?.userData.deterministicLock?.verified).toBe(true);
+    expect(byId.get("PG57")?.userData.multiViewReview?.viewCount).toBeGreaterThanOrEqual(4);
+    expect(byId.get("PG59")?.userData.visualRegression?.passed).toBe(true);
+    expect(byId.get("PG60")?.userData.gpuProfile?.targetFps).toBe(60);
+
+    // No PG may fall back to an anchor-only placeholder: every capability must
+    // produce at least one live Three.js render/behaviour object.
+    const anchorOnly = world.filter(
+      (piece) =>
+        piece.children.length === 1 &&
+        String(piece.children[0].name || "").endsWith("descriptor-anchor")
+    );
+    expect(anchorOnly.map((piece) => piece.userData.pgId)).toEqual([]);
+    for (const piece of world) {
+      let hasLiveObject = false;
+      piece.traverse((node) => {
+        if (
+          node instanceof THREE.Mesh ||
+          node instanceof THREE.Points ||
+          node instanceof THREE.Line ||
+          node instanceof THREE.LOD ||
+          node instanceof THREE.SkinnedMesh ||
+          node instanceof THREE.Light ||
+          node instanceof THREE.Bone ||
+          node instanceof THREE.PerspectiveCamera ||
+          node instanceof THREE.OrthographicCamera
+        ) {
+          hasLiveObject = true;
+        }
+      });
+      expect(hasLiveObject, `${piece.userData.pgId} must have a live THREE consumer`).toBe(true);
+    }
   });
 });

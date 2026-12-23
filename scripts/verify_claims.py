@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fail-closed R5 claim/status consistency lint for APGGE."""
 from __future__ import annotations
-import csv, json
+import csv, json, re
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 FORBIDDEN_CLAIMS = ["60 FPS RENDER LOOP", "six-oracle formal acceptance", "complete, buildable, playable reference implementation of the blueprint", "no pending product gate", "formal Mission acceptance PASS", "host_authenticity_verified=true", "can_accept_mission=true"]
@@ -53,8 +53,13 @@ def main() -> int:
         mt = menu.read_text(encoding="utf-8")
         if "CONSUMED_BY_RUNTIME" not in mt or "NOT_CONSUMED" in mt or "NOT CONSUMED" in mt: errors.append("MENU_PG_CONSUMPTION_DISCLOSURE_INVALID")
         if "not yet consumed" in mt.lower(): errors.append("MENU_STALE_UNCONSUMED_TEXT")
-    for p in sorted((ROOT/"src/games").rglob("*.ts")):
-        if "Math.random" in p.read_text(encoding="utf-8", errors="ignore"): errors.append(f"NONDETERMINISTIC_WORLD:{p.relative_to(ROOT).as_posix()}")
+    # Runtime determinism applies to the whole engine and game code, not just
+    # src/games. Match actual calls so explanatory comments are not false hits.
+    math_random_call = re.compile(r"Math\s*\.\s*random\s*\(")
+    for base in ("src/engine", "src/games"):
+        for p in sorted((ROOT/base).rglob("*.ts")):
+            if math_random_call.search(p.read_text(encoding="utf-8", errors="ignore")):
+                errors.append(f"NONDETERMINISTIC_RUNTIME:{p.relative_to(ROOT).as_posix()}")
     # Historical R4 archive remains labeled R4; current AMBP must be R5.
     src = json.loads((ROOT/"AMBP/sources.json").read_text(encoding="utf-8"))
     if src.get("revision") != "2026.12.23-r5-apgge-ambp": errors.append("SOURCES_REVISION_NOT_R5")

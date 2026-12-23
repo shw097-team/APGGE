@@ -1,5 +1,29 @@
 export type AmbientMode = "harbor" | "desert" | "vault";
 
+/**
+ * Deterministic white-noise sample generator used by procedural audio buffers.
+ * Game/engine code must never use the nondeterministic random API; the same
+ * seed and index must produce the same sample on every replay.
+ */
+export function deterministicNoiseSample(seed: number, index: number): number {
+  let x = (Math.imul(seed | 0, 0x9e3779b1) ^ Math.imul(index | 0, 0x85ebca6b)) | 0;
+  x ^= x >>> 16;
+  x = Math.imul(x, 0x7feb352d);
+  x ^= x >>> 15;
+  x = Math.imul(x, 0x846ca68b);
+  x ^= x >>> 16;
+  return (x >>> 0) / 2147483648 - 1;
+}
+
+export function fillDeterministicNoise(data: Float32Array, seed: number): Float32Array {
+  for (let i = 0; i < data.length; i++) data[i] = deterministicNoiseSample(seed, i);
+  return data;
+}
+
+function ambientSeed(mode: AmbientMode): number {
+  return mode === "harbor" ? 0x51a7 : mode === "desert" ? 0xd35e : 0x7a17;
+}
+
 export class ProceduralAudio {
   private ctx: AudioContext | null = null;
   private master: GainNode | null = null;
@@ -63,7 +87,7 @@ export class ProceduralAudio {
     const total = Math.max(1, Math.floor(rate * duration));
     const buffer = this.ctx.createBuffer(1, total, rate);
     const data = buffer.getChannelData(0);
-    for (let i = 0; i < total; i++) data[i] = Math.random() * 2 - 1;
+    fillDeterministicNoise(data, Math.round(filterFreq) ^ Math.round(duration * 1000));
     const source = this.ctx.createBufferSource();
     source.buffer = buffer;
     const filter = this.ctx.createBiquadFilter();
@@ -97,7 +121,7 @@ export class ProceduralAudio {
     const rate = this.ctx.sampleRate;
     const buffer = this.ctx.createBuffer(1, rate * 2, rate);
     const ch = buffer.getChannelData(0);
-    for (let i = 0; i < ch.length; i++) ch[i] = Math.random() * 2 - 1;
+    fillDeterministicNoise(ch, ambientSeed(mode));
     const noise = this.ctx.createBufferSource();
     noise.buffer = buffer;
     noise.loop = true;

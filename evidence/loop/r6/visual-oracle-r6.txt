@@ -1,0 +1,1 @@
+{"verdict": "PASS_LOCAL_STRUCTURAL_ONLY", "passed": true, "checks_total": 74, "checks_passed": 74, "independent_visual_acceptance": false}

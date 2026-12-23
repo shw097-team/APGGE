@@ -1,0 +1,1 @@
+{"status":"PASS_LOCAL","total":60,"consumed":60,"runtime_world_objects":60,"material_live_meshes":10,"production_live_objects":10,"group_counts":{"Geometry":10,"Material":10,"Environment":10,"Lighting":10,"Animation":10,"Production":10}}

@@ -1,0 +1,3 @@
+{"verdict": "STRUCTURAL_PASS_ONLY", "checks_total": 1986, "checks_passed": 1986, "errors": [], "can_accept_mission": false}
+
+EXIT_CODE=0

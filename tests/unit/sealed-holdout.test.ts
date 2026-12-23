@@ -89,5 +89,30 @@ describe("Benchmark C revealed sealed holdout: Tideglass Foundry", () => {
     const bad2 = JSON.parse(raw);
     bad2.state.shardsHeld = 4;
     expect(deserializeSealedState(JSON.stringify(bad2))).toBeNull();
+    const bad3 = JSON.parse(raw);
+    bad3.state.maxActionPoints = 999;
+    bad3.state.cols = 1;
+    bad3.state.turnLimit = -5;
+    expect(deserializeSealedState(JSON.stringify(bad3))).toBeNull();
+    const bad4 = JSON.parse(raw);
+    bad4.state.relays[0].x = 999;
+    expect(deserializeSealedState(JSON.stringify(bad4))).toBeNull();
+    const bad5 = JSON.parse(raw);
+    bad5.state.status = "won";
+    expect(deserializeSealedState(JSON.stringify(bad5))).toBeNull();
+    const bad6 = JSON.parse(raw);
+    bad6.state.shards[0].x = (bad6.state.shards[0].x + 1) % 6;
+    expect(deserializeSealedState(JSON.stringify(bad6))).toBeNull();
+  });
+
+  it("rest action consumes one AP and restores four stability", () => {
+    const base = { ...createSealedState(7331), stability: 50 };
+    const rested = applySealedAction(base, { type: "rest" });
+    expect(rested.stability).toBe(54);
+    expect(rested.actionPoints).toBe(2);
+    const capped = applySealedAction({ ...base, stability: 98 }, { type: "rest" });
+    expect(capped.stability).toBe(100);
+    const noAp = { ...base, actionPoints: 0 };
+    expect(applySealedAction(noAp, { type: "rest" })).toEqual(noAp);
   });
 });

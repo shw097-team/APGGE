@@ -415,36 +415,42 @@ export function deserializeHoldout(serialized: string): HoldoutState {
   }
 
   const turn = parsed.turn;
-  if (typeof turn !== "number" || !Number.isInteger(turn) || turn < 1) {
-    invalid("turn", "expected an integer >= 1");
-  }
-
   const maxTurns = parsed.maxTurns;
+  if (maxTurns !== HOLDOUT_MAX_TURNS) {
+    invalid("maxTurns", `expected fixed ${HOLDOUT_MAX_TURNS}`);
+  }
   if (
-    typeof maxTurns !== "number" ||
-    !Number.isInteger(maxTurns) ||
-    maxTurns < 1
+    typeof turn !== "number" ||
+    !Number.isInteger(turn) ||
+    turn < 1 ||
+    turn > HOLDOUT_MAX_TURNS + 1
   ) {
-    invalid("maxTurns", "expected an integer >= 1");
+    invalid("turn", `expected an integer in 1..${HOLDOUT_MAX_TURNS + 1}`);
   }
 
   const health = parsed.health;
-  if (typeof health !== "number" || !Number.isFinite(health) || health < 0) {
-    invalid("health", "expected a finite number >= 0");
+  if (
+    typeof health !== "number" ||
+    !Number.isFinite(health) ||
+    health < 0 ||
+    health > HOLDOUT_START_HEALTH
+  ) {
+    invalid("health", `expected a finite number in 0..${HOLDOUT_START_HEALTH}`);
   }
 
   const actionPoints = parsed.actionPoints;
   if (
     typeof actionPoints !== "number" ||
     !Number.isInteger(actionPoints) ||
-    actionPoints < 0
+    actionPoints < 0 ||
+    actionPoints > HOLDOUT_START_ACTION_POINTS
   ) {
-    invalid("actionPoints", "expected an integer >= 0");
+    invalid("actionPoints", `expected an integer in 0..${HOLDOUT_START_ACTION_POINTS}`);
   }
 
   const score = parsed.score;
-  if (typeof score !== "number" || !Number.isFinite(score)) {
-    invalid("score", "expected a finite number");
+  if (typeof score !== "number" || !Number.isFinite(score) || score < 0) {
+    invalid("score", "expected a non-negative finite number");
   }
 
   const rawPlayer = parsed.player;
@@ -476,6 +482,12 @@ export function deserializeHoldout(serialized: string): HoldoutState {
       captured: rawRelay.captured,
     };
   });
+  if (new Set(relays.map((relay) => relay.id)).size !== HOLDOUT_RELAY_COUNT) {
+    invalid("relays", "relay ids must be unique");
+  }
+  if (new Set(relays.map((relay) => `${relay.x},${relay.y}`)).size !== HOLDOUT_RELAY_COUNT) {
+    invalid("relays", "relay positions must be unique");
+  }
 
   const rawEnemies = parsed.enemies;
   if (!Array.isArray(rawEnemies) || rawEnemies.length !== HOLDOUT_ENEMY_COUNT) {
@@ -500,6 +512,12 @@ export function deserializeHoldout(serialized: string): HoldoutState {
     if (typeof rawEnemy.active !== "boolean") {
       invalid(`${path}.active`, "expected a boolean");
     }
+    if (rawEnemy.active && rawEnemy.hp <= 0) {
+      invalid(`${path}.hp`, "an active enemy must have positive hp");
+    }
+    if (!rawEnemy.active && rawEnemy.hp !== 0) {
+      invalid(`${path}.hp`, "an inactive enemy must have zero hp");
+    }
     return {
       id: rawEnemy.id,
       x: rawEnemy.x,
@@ -508,6 +526,15 @@ export function deserializeHoldout(serialized: string): HoldoutState {
       active: rawEnemy.active,
     };
   });
+  if (new Set(enemies.map((enemy) => enemy.id)).size !== HOLDOUT_ENEMY_COUNT) {
+    invalid("enemies", "enemy ids must be unique");
+  }
+  const activeEnemyCells = enemies
+    .filter((enemy) => enemy.active)
+    .map((enemy) => `${enemy.x},${enemy.y}`);
+  if (new Set(activeEnemyCells).size !== activeEnemyCells.length) {
+    invalid("enemies", "active enemy positions must be unique");
+  }
 
   const rawEvents = parsed.events;
   if (
@@ -515,6 +542,31 @@ export function deserializeHoldout(serialized: string): HoldoutState {
     !rawEvents.every((event): event is string => typeof event === "string")
   ) {
     invalid("events", "expected an array of strings");
+  }
+
+  const capturedCount = relays.filter((relay) => relay.captured).length;
+  const lostByHealth = health <= 0;
+  const lostByTurns = turn > maxTurns;
+  if (status === "won") {
+    if (capturedCount !== HOLDOUT_RELAY_COUNT || lostByHealth || lostByTurns) {
+      invalid("status", "won requires all relays captured while alive within the turn limit");
+    }
+  } else if (status === "lost") {
+    if (!lostByHealth && !lostByTurns) {
+      invalid("status", "lost requires health <= 0 or turn > maxTurns");
+    }
+  } else if (
+    capturedCount === HOLDOUT_RELAY_COUNT ||
+    lostByHealth ||
+    lostByTurns
+  ) {
+    invalid("status", "playing state is inconsistent with capture/health/turn invariants");
+  }
+  const expectedScore =
+    capturedCount * HOLDOUT_CAPTURE_SCORE +
+    (HOLDOUT_ENEMY_COUNT - enemies.filter((enemy) => enemy.active).length) * HOLDOUT_KILL_SCORE;
+  if (score !== expectedScore) {
+    invalid("score", `expected deterministic score ${expectedScore}`);
   }
 
   return {
