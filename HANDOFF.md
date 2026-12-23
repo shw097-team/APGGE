@@ -93,4 +93,18 @@ cell provenance.
 
 ## Remote readback
 
-To be updated after push: see `evidence/loop/r6/remote-readback.json`.
+- Current release: **v0.2.4** at release commit
+  `5490323e006c5fa1adbf70b958a34a3f531e3916`; GitHub Release id `494641623`
+  (`https://github.com/shw097-team/APGGE/releases/tag/v0.2.4`).
+- Assets uploaded and SHA-256 matched local deliverables:
+  `apgge-0.2.4-web.zip`, `apgge-0.2.4-source.zip`, `apgge-0.2.4-evidence.zip`,
+  `SHA256SUMS.txt`.
+- GitHub Actions on release commit: main run `51345452779` success; tag run
+  `51345446307` success.
+- Remote branch protection remains `protected=false` — ruleset administration
+  is an open external admin gate (see `AMBP/r6/EXTERNAL-GATES.md`).
+- Full readback: `evidence/loop/r6/remote-readback.json` and
+  `evidence/release/v0.2.4/readback.json`; an evidence-only commit may advance
+  `main` without moving tag `v0.2.4`.
+- Historical CI drift-fix iterations: `v0.2.1`/`v0.2.2`/`v0.2.3` remain as
+  immutable historical tags/releases; `v0.2.4` is the final R6 release.

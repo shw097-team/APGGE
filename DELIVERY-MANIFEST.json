@@ -2,8 +2,8 @@
   "schema_version": 1,
   "root_label": "APGGE",
   "hash_policy": "text_lf_binary_raw",
-  "file_count": 772,
-  "total_bytes": 157662274,
+  "file_count": 776,
+  "total_bytes": 157683037,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
@@ -1033,8 +1033,8 @@
     },
     {
       "path": "CLOSEOUT.md",
-      "bytes": 2812,
-      "sha256": "6d33d5ed75c1669cdb3926878b2e07e84b91e29376f4fb9c84bb4a5719f28179",
+      "bytes": 3444,
+      "sha256": "25e2f066467ab9e16c654f37375a0aa9a88c732a738d299a150126f105aa9f0a",
       "hash_mode": "text_lf"
     },
     {
@@ -3276,6 +3276,12 @@
       "hash_mode": "text_lf"
     },
     {
+      "path": "evidence/loop/r6/remote-readback.json",
+      "bytes": 3214,
+      "sha256": "031ea6cbf10d9558772ac6e6e2eb224697d6a71cbe9d8910ad87a27b1cee0631",
+      "hash_mode": "text_lf"
+    },
+    {
       "path": "evidence/loop/r6/rights.txt",
       "bytes": 419,
       "sha256": "1e3b9b9c9ce4165feb2c17630a54fcd98928a2f581ab0a03d1480961de5a1e9e",
@@ -3290,13 +3296,13 @@
     {
       "path": "evidence/loop/r6/secret-scan-history.json",
       "bytes": 867,
-      "sha256": "2df48d0be92e7fe81ed3451dd49ed00e3f6a8f4cfcf424209c580149cad8e116",
+      "sha256": "d49e38715639bb07b804c054830f27ca466ba6a87b61c3655f35442dda6156e7",
       "hash_mode": "text_lf"
     },
     {
       "path": "evidence/loop/r6/secret-scan-history.txt",
       "bytes": 641,
-      "sha256": "491f3df24d1f9b995c9542c7d6c274c1e503c465a4f8c206b5b86fbb543f556b",
+      "sha256": "7cd59fca5d93798013949c623330962d6c48859939edef2732209269e725a375",
       "hash_mode": "text_lf"
     },
     {
@@ -3332,7 +3338,7 @@
     {
       "path": "evidence/loop/r6/verify-r6.json",
       "bytes": 13490,
-      "sha256": "76e86a2a9f6aaf5b423ceadc7dc8c6660d3fb1a697edb7356f0d0d67d744e9f6",
+      "sha256": "a4745800d38827e7e162f3b9b01ded883b4f068d4d22d101b2d06e8b21a1cbf8",
       "hash_mode": "text_lf"
     },
     {
@@ -3432,9 +3438,27 @@
       "hash_mode": "text_lf"
     },
     {
+      "path": "evidence/release/v0.2.4/assets-readback.json",
+      "bytes": 1444,
+      "sha256": "70b5b1f4fd0386b71e093cda900f35ab16c223a6457207e0f1dadf0ae8f57937",
+      "hash_mode": "text_lf"
+    },
+    {
+      "path": "evidence/release/v0.2.4/github-release.json",
+      "bytes": 11421,
+      "sha256": "0eb8e27639ba330685b6b850b4a2f53b1f14cdd5cf8dc69a83ceec35598b5d54",
+      "hash_mode": "text_lf"
+    },
+    {
       "path": "evidence/release/v0.2.4/package-receipt.json",
       "bytes": 1515,
       "sha256": "4033a7b421aef5298f0ed7ff5831d166cd93ef902debed6595405049efe735ec",
+      "hash_mode": "text_lf"
+    },
+    {
+      "path": "evidence/release/v0.2.4/readback.json",
+      "bytes": 3214,
+      "sha256": "031ea6cbf10d9558772ac6e6e2eb224697d6a71cbe9d8910ad87a27b1cee0631",
       "hash_mode": "text_lf"
     },
     {
@@ -3547,8 +3571,8 @@
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 4668,
-      "sha256": "b9393e37e3bd0984096cc2795f7f4929976ea0cf6bb726789153529973e98737",
+      "bytes": 5516,
+      "sha256": "0d9f2d00fbc236ce325a90f3442f8b7185af4558d203775b6a572491f4ace522",
       "hash_mode": "text_lf"
     },
     {
@@ -3812,7 +3836,7 @@
     {
       "path": "orchestration/loop-r6/jit-routing.json",
       "bytes": 1461,
-      "sha256": "2f8418a841c0d7081188559a273c681934083ad412310f955162a0782daf0e41",
+      "sha256": "615d9be6e8a65da30dedf2969ffd68dcf5aa4a087602638173219c0800031fff",
       "hash_mode": "text_lf"
     },
     {
@@ -3829,8 +3853,8 @@
     },
     {
       "path": "orchestration/loop-r6/task-list.tsv",
-      "bytes": 2641,
-      "sha256": "1ee805a86eccdce4b0e8374ca2003c3c0ce7aabedb67609548027bfeb59e20b4",
+      "bytes": 2631,
+      "sha256": "79c9786af5176e1dff5c1fdf7c8b7e73d17e9e3dbd2c49b0253a6a340d644707",
       "hash_mode": "text_lf"
     },
     {
@@ -4638,5 +4662,5 @@
       "hash_mode": "text_lf"
     }
   ],
-  "manifest_digest": "32ea404072f06be636c05eb51726e37ae12c1d79b784d9a2ea316d2c232ea26a"
+  "manifest_digest": "e9d58838c7ae7e6cf1ec4bd826c83f8666ef79f92f35952103ebbc4098d7a26f"
 }

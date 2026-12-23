@@ -54,3 +54,16 @@ QA/debug API gating and full resource disposal; Breakwater wrapper provenance.
 All local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
 `formal_qualification=false`, `host_authenticity_verified=false`,
 `can_accept_mission=false`. Prior tags/releases/assets remain immutable.
+
+## Remote release readback
+
+- Final release: **v0.2.4**; release commit
+  `5490323e006c5fa1adbf70b958a34a3f531e3916`; GitHub Release id `494641623`
+  at `https://github.com/shw097-team/APGGE/releases/tag/v0.2.4`.
+- Assets uploaded: `apgge-0.2.4-web.zip`, `apgge-0.2.4-source.zip`,
+  `apgge-0.2.4-evidence.zip`, `SHA256SUMS.txt`; remote digests match local files.
+- CI on release commit: main run `51345452779` success; tag run `51345446307`
+  success.
+- Branch protection remains `protected=false` (open external admin gate).
+- Readback evidence: `evidence/loop/r6/remote-readback.json`,
+  `evidence/release/v0.2.4/readback.json`.
