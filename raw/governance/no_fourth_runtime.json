@@ -8,13 +8,13 @@
   ],
   "expected": "No additional scheduler, daemon, task store or mission state machine exists.",
   "gate": "HG14",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "governance",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "93f9f9db3df17b24822a0238da046b28d6cf0ebd4754dd5a84ec31fa87be6870",
+  "record_sha256": "7babac17209dfdf50e0273b21c6f08877ae97627b3e1cad4adb4f62abc004933",
   "requirement_ids": [
     "REQ-APGGE-030"
   ],

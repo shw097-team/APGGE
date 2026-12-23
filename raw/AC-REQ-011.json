@@ -9,13 +9,13 @@
   ],
   "expected": "Material Maker/LYGIA/engine-native PBR and shader capabilities are qualified before use; material families must differentiate surfaces, not share one flat color shader.",
   "gate": "HG08",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "visual",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "EXTERNAL_GATE_OPEN",
-  "record_sha256": "5d6896dccad0595511304f35b1e62882581e0ff1a0d5c68af00ffe3f7fedb3ef",
+  "record_sha256": "1739499e9e8053acc4d68b6a243bdc737c923d87ab2e9863d8cfcf3071eca553",
   "requirement_ids": [
     "REQ-APGGE-011"
   ],

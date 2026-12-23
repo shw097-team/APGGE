@@ -8,13 +8,13 @@
   ],
   "expected": "Scoped candidate patch runs under same Oracle/fixture and turns green.",
   "gate": "HG13",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "edl",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "f5564d0700e6b9c0988542c0b430e17acc21119af70b4a0aebb933a0ec4bdbe9",
+  "record_sha256": "5b2d3995cc63316076178c1eaee1fa3d1199aec89b77e9fce9d6416d8fed2624",
   "requirement_ids": [
     "REQ-APGGE-021"
   ],

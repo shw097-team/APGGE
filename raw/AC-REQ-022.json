@@ -8,13 +8,13 @@
   ],
   "expected": "A/B/C benchmarks: original industrial demo, authorized Windforge art remake, and sealed unseen original game revealed after freeze; cross-game reuse requires at least two real consumers.",
   "gate": "HG01",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "structural",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "239e42eea071a86eeeb7ae9d95b57b8bff7eb6bc4d6847de5af524d8c8de0c2a",
+  "record_sha256": "28d5b07c049d83b4671d1dc834f32bd61df46fca26a93298bb2e8c15d4752798",
   "requirement_ids": [
     "REQ-APGGE-022"
   ],

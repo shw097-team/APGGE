@@ -8,13 +8,13 @@
   ],
   "expected": "Godot is an independent legacy profile only for authorized Windforge preservation; it is not a second concurrent main runtime.",
   "gate": "HG03",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "functional",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "c6468717bf1b17d63156caa2cd397b08f6079b0d2787fd6d85dc77d16722dd2b",
+  "record_sha256": "34130ef9316b189f9cb754ee00e35bf365cbf28f6e780660b5c1ddc719784606",
   "requirement_ids": [
     "REQ-APGGE-009"
   ],

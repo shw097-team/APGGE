@@ -8,13 +8,13 @@
   ],
   "expected": "HG03 Full gameplay loop passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.",
   "gate": "HG03",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "multi-oracle",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "c359d2ab7a97d829f756ae2009473538df569e2d5488218f406e3152880f664d",
+  "record_sha256": "ef026b8e3b127bf8e15367890346ed887732a6426336f065a5b2513219d677f0",
   "requirement_ids": [
     "REQ-APGGE-015"
   ],

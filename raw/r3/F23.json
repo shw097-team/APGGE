@@ -8,13 +8,13 @@
   ],
   "expected": "AES doctor context records scope and repo-vs-profile bundle digests; it must not claim repo bundle binding without matching digest.",
   "gate": "HG14",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "28885c49118a8513b0f6d723912accd57a00ba594c8e959ccc9d6729c07a31fc",
+  "record_sha256": "7dbb32bdb9c3a8548a2c175c73ec379a74990d2956f4defdded8f0ba9b413f86",
   "requirement_ids": [
     "REQ-APGGE-036"
   ],

@@ -8,13 +8,13 @@
   ],
   "expected": "Domain contracts for game brief, art direction, recipe, visual defect and evidence use JSON Schema 2020-12 and reference AES authority fields without creating a parallel authority schema.",
   "gate": "HG06",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "structural",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "dcc88e5e9f207873472b117b6800b916ff9431c10870e34f5492e8ad6bf34541",
+  "record_sha256": "0c6e7d847af14d15c8302919caa28f1766f49997857294f73f7df3ee2f5bfbd7",
   "requirement_ids": [
     "REQ-APGGE-027"
   ],

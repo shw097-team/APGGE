@@ -8,13 +8,13 @@
   ],
   "expected": "Every LIGHTING capability is either required and consumed into actual scene/evidence, or explicitly N/A with frozen approval; vacuous collection fails.",
   "gate": "HG05",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "structural+visual",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "47b6a8dfa32836e10d788ce42a1e7f4792d4dfcd0d78c8dae5d17e0b85004802",
+  "record_sha256": "14aa165ee3880890d5626dad00d5c7a3d3bb3ab392d5083ebb3b480ee330f682",
   "requirement_ids": [
     "REQ-APGGE-012"
   ],

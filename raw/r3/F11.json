@@ -9,13 +9,13 @@
   ],
   "expected": "Benchmark A delivers the frozen 10-20 minute industrial journey, content map, progression and visual gates without teleport.",
   "gate": "HG02",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_PARTIAL",
-  "record_sha256": "07e7614f4ac30f814dc9564bfff066b23f2238018b34e72aad8341988ed6f99c",
+  "record_sha256": "71de39cdb319eb203d479a21b7cd7c8ce2e45f276fcbb5b22e091bf9c16ed701",
   "requirement_ids": [
     "REQ-APGGE-002",
     "REQ-APGGE-022"

@@ -7,7 +7,8 @@ Claim ceiling: `TEST_ENV_ONLY / STRUCTURAL_PASS_ONLY`.
 Execution method: **多子代理並行協作** — A1 product/runtime, A2 toolchain/
 governance, A3 acceptance/oracle and A4 source drift were launched concurrently
 by Main with disjoint read-only lane reports; Main consolidated findings and
-is the sole canonical writer. Release revision R6-6 = APGGE 0.2.8.
+is the sole canonical writer. Release revisions: R6-6 = APGGE 0.2.8, R6-7 =
+APGGE 0.2.9 (current).
 
 ## 1. Verdict
 
@@ -94,6 +95,20 @@ records the remaining source/owner/external gaps explicitly in
    `evidence/release/v0.2.7/ci-failure.json`; v0.2.8 is the replacement
    release. Multi-subagent parallel execution is explicitly stated in the R6
    GOAL-CARD, PLAN, task list, DAG and JIT routing.
+13. **Benchmark C browser route & remote protection (R6-7 / v0.2.9)** —
+   `scripts/run_r6_sealed_journey.mjs` executes the built production
+   `sealed-holdout.html` page without QA mode using real keyboard/HUD controls:
+   47 key events, 4 shards collected, 3 relays channeled, extraction win on
+   turn 12/26 (score 375), deliberate hazard hit (-8 stability) then X rest
+   +4 twice restoring 100, HUD save → restart → load round-trip, keyboard R
+   replay, zero exposed production mutators and zero console/page errors.
+   The report keeps `sealed=false` and `external_custody_required=true`;
+   EXT-04 external custody/unseen evaluation remains open. Remote `main`
+   branch protection was enabled with required verify + aggregate CI checks,
+   strict status checks, force-push/deletion disabled and admin bypass kept;
+   readback records `protection_enabled=true` and EXT-08 is closed as remote
+   protection active. Raw custody cases cite the journey while remaining
+   `EXTERNAL_CUSTODY_OPEN`.
 
 ## 4. Remaining gaps (not silently closed)
 
@@ -104,7 +119,7 @@ review for Benchmark B, 600-1200s Benchmark A content, formal closure of the
 externally gated/partial raw cases (207 raw records + exact gate union/index
 are locally rebuilt and digest-bound, with 28 external gate open, 3 external
 custody open and 3 local partial statuses preserved), owner GDD/provider
-triage, remote GitHub ruleset admin and online OSV/REUSE. Locally fixed items
+triage and online OSV/REUSE. Locally fixed items
 are tracked in `FINDINGS.tsv` with `FIXED_LOCAL` disposition.
 
 ## 5. Boundary
@@ -113,6 +128,6 @@ All R6 outputs are local engineering evidence. They do not claim formal AES
 Mission acceptance, host attestation, independent blind art acceptance,
 external legal certification, or safe-to-release status beyond an
 Owner-authorized new version. Historical tags/releases `v0.1.0`, `v0.1.1`,
-`v0.2.0` and all published `v0.2.1`-`v0.2.8` iterations, plus archived AMBP
+`v0.2.0` and all published `v0.2.1`-`v0.2.9` iterations, plus archived AMBP
 r1-r4, remain immutable; `v0.2.7` remains published with its Linux CI failure
-recorded and fixed in `v0.2.8`.
+recorded and fixed in `v0.2.8`; `v0.2.9` is the current release.

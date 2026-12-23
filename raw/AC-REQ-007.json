@@ -8,13 +8,13 @@
   ],
   "expected": "TRC is the single tool-status authority: every used tool is named, pinned, probed, consumed, evidenced and has rollback; Selected is never treated as Installed or Qualified.",
   "gate": "HG06",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "toolchain",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "7761c35bc5ef7d2fe98c90c6762e7879b1f5106c81ed8dec785b4b5786592a5a",
+  "record_sha256": "d6fd74290e25b07705e5bbdab03dc2c2b40fd21b4025d9338c54afc732df642d",
   "requirement_ids": [
     "REQ-APGGE-007"
   ],

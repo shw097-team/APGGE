@@ -8,13 +8,13 @@
   ],
   "expected": "Every MATERIAL capability is either required and consumed into actual scene/evidence, or explicitly N/A with frozen approval; vacuous collection fails.",
   "gate": "HG05",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "structural+visual",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "001bd10c3d7fc941343d992d1ccc81b888a5ec67096ade5d3f669c7aaec55859",
+  "record_sha256": "50ebe89d7b3fd9322a187afcbec0dbe607639e3423c39052ca7f22fa8ba05162",
   "requirement_ids": [
     "REQ-APGGE-012"
   ],

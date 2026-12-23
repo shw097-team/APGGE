@@ -8,13 +8,13 @@
   ],
   "expected": "Status projections derive from auditable input records, cite evidence locators and keep unexecuted cases NOT_RUN; no hand-coded truth without provenance.",
   "gate": "HG14",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "a515e5358afd7b96020f1f2efcae31ea673d78a5f048346a5e0e8ecd5dd7b07c",
+  "record_sha256": "f21df72301295b183607ccd69fbe9b15dd9c53d4ab91e81f8f76ffbb0964a1a3",
   "requirement_ids": [
     "REQ-APGGE-037"
   ],

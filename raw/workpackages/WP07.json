@@ -8,13 +8,13 @@
   ],
   "expected": "WP07 exit gate passes with exact raw evidence, no stale or self-signed receipt.",
   "gate": "HG14",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "multi-oracle",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "63d2e75569dd2c3ce5ea92c96db9484060135169ea852c0e58597756f3ae28c1",
+  "record_sha256": "c5126cd54ac6ee455700ba485bcfca473f6e98a327a011d31d8fc46433ed2e7e",
   "requirement_ids": [
     "REQ-APGGE-012"
   ],

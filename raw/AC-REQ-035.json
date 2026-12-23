@@ -8,13 +8,13 @@
   ],
   "expected": "Delivery pack contains playable build, complete source, recipes, provenance, GDD/art direction, controls/user guide, quality evidence, reproduction instructions and LKG.",
   "gate": "HG02",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "structural",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "efff78e54b794f84044cf51cc714ad7d861d9f9bff7918d4f0dc28cbfdc15ff5",
+  "record_sha256": "68257863c02ab5cf37d35cddd2a536fa0ea69404a6f34ff7965ee441b44a84bd",
   "requirement_ids": [
     "REQ-APGGE-035"
   ],

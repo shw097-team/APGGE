@@ -8,13 +8,13 @@
   ],
   "expected": "Stage M3 exits only with required exact raw cases; completion does not authorize final full-scope acceptance or remove remaining obligations.",
   "gate": "HG14",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "stage-convergence",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "0372339bf06b8795a5593cf14f68ef042a1f975a72e845e8b153314513f59358",
+  "record_sha256": "c2d251a5171611d2c03c6f1784e4f75770f51b219e406b970baccc5180957ee2",
   "requirement_ids": [
     "REQ-APGGE-042"
   ],

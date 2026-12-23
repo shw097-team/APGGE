@@ -8,13 +8,13 @@
   ],
   "expected": "HG06 Strict code-native rebuild and provenance passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.",
   "gate": "HG06",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "multi-oracle",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "b42bb52baa185aadd5a7eb7df49244fd63549c7da2c8c698e3b73a7a3264ae88",
+  "record_sha256": "db5493c0cfe26141859f2d6c11aa8304a7ea9525c3aad24d554df4779afe73ac",
   "requirement_ids": [
     "REQ-APGGE-015"
   ],

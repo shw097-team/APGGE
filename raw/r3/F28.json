@@ -8,13 +8,13 @@
   ],
   "expected": "Current vs historical controls are unambiguous, stale numeric claims fail lint, package/manifest exact-set is synchronized and bundle-size budget is tracked.",
   "gate": "HG12",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "58f8c86c0a17b92413e37b8f9885839c9400dd7ba53cd4272af060d789a5301d",
+  "record_sha256": "baca32b0ae331f2a2f9e54d51c78f7809bb1c8ba5f02a595254626afd345c412",
   "requirement_ids": [
     "REQ-APGGE-036",
     "REQ-APGGE-037"

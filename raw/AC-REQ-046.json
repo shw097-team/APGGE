@@ -8,13 +8,13 @@
   ],
   "expected": "External-First toolchain qualification SHALL probe, pin, consume and roll back locally available Blender, Godot and FFmpeg, and SHALL record a same-oracle code-native adapter when a local executable is absent; named, installed or selected-only tools SHALL never be reported as consumed, and adapter fallback SHALL preserve equivalent output/oracle evidence.",
   "gate": "HG06",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "toolchain",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "1ea9bdb9b67b180e25915449eb006643cb73d55c5b6f17c43975ee53ca471b64",
+  "record_sha256": "627c376348581e56f6b3c675baaf4854e9e89426946415890ba4f46d2e5fb849",
   "requirement_ids": [
     "REQ-APGGE-046"
   ],

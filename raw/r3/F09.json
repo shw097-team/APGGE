@@ -8,13 +8,13 @@
   ],
   "expected": "Authentic AES FSAR, trusted-runner registration, same-digest Mission binding and tested LKG rollback exist.",
   "gate": "HG14",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "EXTERNAL_GATE_OPEN",
-  "record_sha256": "344fb4a0609e0a3818b87654fcae761d14291ea16d6ca05fe4c7278b9cd6e7af",
+  "record_sha256": "6d08635569137cd4cd8e25883ddac418712a90253da61c5d497e99e227421707",
   "requirement_ids": [
     "REQ-APGGE-024"
   ],

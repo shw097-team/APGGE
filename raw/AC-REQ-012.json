@@ -8,13 +8,13 @@
   ],
   "expected": "All 60 PG capabilities are mapped; JIT marks required/not-applicable/deferred with justification before oracle freeze; no silently dropped or vacuous capability is allowed.",
   "gate": "HG05",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "structural",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "41bb62f231c056974370c018fc3f4d2655563669caf541abc098956c27259801",
+  "record_sha256": "276f43cda35a419b8a083cabfc2ffbc307fd776dd151a99cb72dacde3416bd5a",
   "requirement_ids": [
     "REQ-APGGE-012"
   ],

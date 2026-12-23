@@ -1,5 +1,5 @@
 
-> apgge@0.2.8 test:e2e
+> apgge@0.2.9 test:e2e
 > node tests/qa/e2e.mjs
 
 {
@@ -10,9 +10,9 @@
     "breakwater": {
       "status": "won",
       "metrics": {
-        "fps": 3.3,
-        "frames": 59,
-        "elapsed": 6.52,
+        "fps": 3.9,
+        "frames": 60,
+        "elapsed": 6.11,
         "triangles": 15430,
         "calls": 12,
         "points": 1200,
@@ -26,7 +26,7 @@
       "metrics": {
         "fps": 2.3,
         "frames": 77,
-        "elapsed": 8.14,
+        "elapsed": 7.96,
         "triangles": 18070,
         "calls": 152,
         "points": 988,
@@ -38,9 +38,9 @@
     "holdout": {
       "status": "won",
       "metrics": {
-        "fps": 2.5,
-        "frames": 28,
-        "elapsed": 2.93,
+        "fps": 2.4,
+        "frames": 32,
+        "elapsed": 3.26,
         "triangles": 25048,
         "calls": 141,
         "points": 933,

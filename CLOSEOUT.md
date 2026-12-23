@@ -1,11 +1,12 @@
-# CLOSEOUT — APGGE 0.2.8 R6 Full-Stack Audit & Remediation
+# CLOSEOUT — APGGE 0.2.9 R6 Full-Stack Audit & Remediation
 
 Date: 2026-12-23
 Repository: `https://github.com/shw097-team/APGGE`
 Workspace: `C:\Projects\Agent_Workspace\APGGE_Workspace`
-Product: **APGGE 0.2.8** (R6 hardening over APGGE 0.2.0 / AMBP
+Product: **APGGE 0.2.9** (R6 hardening over APGGE 0.2.0 / AMBP
 `2026.12.23-r5-apgge-ambp`)
-Prior immutable releases: `v0.2.0`, `v0.1.1`, `v0.1.0`
+Prior immutable releases: `v0.2.0`, `v0.1.1`, `v0.1.0`, and all published
+`v0.2.1`-`v0.2.9` iteration tags/releases/assets
 
 ## Session result
 
@@ -37,16 +38,23 @@ R6 also rebuilt Benchmark B as a Godot 4.8 legacy-parity implementation with
   remains external.
 - Benchmark C audit: `LOCAL_SIMULATION_ONLY_NOT_SEALED_ACCEPTANCE`; tracked key
   removed/quarantined; builder requires external custodian inputs; 5 Sealed
-  unit tests pass.
+  unit tests pass; real-keyboard production browser journey wins turn 12/26
+  (4 shards, 3 relays, hazard -8 then X rest +4 x2 → stability 100, HUD
+  save/restart/load, R replay, 47 key events, 0 production mutators/errors)
+  while `sealed=false` and external custody remains open.
 - Product mutations **8/8** rejected; R5 structural gate remains historical;
   R6 verifier result in `evidence/loop/r6/verify-r6.json`.
 - Secret scan with history + deny-file input: CLEAN; SBOM/assets regenerated
-  for v0.2.8; claims/rights lints pass local structural checks.
+  for v0.2.9; claims/rights lints pass local structural checks.
 - v0.2.7 Linux CI failure RCA (R6-R1): `EVIDENCE-INDEX.tsv` hashed CRLF
   working-tree bytes; builder and verifier now hash canonical LF bytes and the
   index was rebuilt (207 cases / 57 requirements). v0.2.7 tag/release is
-  preserved immutable with failed CI recorded; v0.2.8 is the replacement
+  preserved immutable with failed CI recorded; v0.2.8 was the replacement
   release and must pass Linux CI before closeout readback is final.
+- v0.2.9 local gap closure: Benchmark C real-keyboard browser journey evidence
+  `evidence/loop/r6/benchmark-c-browser-journey.json`; R6 verifier extended to
+  **102/102** checks; remote `main` branch protection enabled (required verify
+  + aggregate CI checks, strict, no force-push/deletion, admin bypass kept).
 
 ## Remaining gaps
 
@@ -55,8 +63,9 @@ visual/semantic review; external oracle anchor; authentic AES FSAR/Mission
 Gate; external Benchmark C custodian; paired old/new human art review for
 Benchmark B; 600-1200s Benchmark A complete journey; formal closure of
 externally gated/partial raw cases (local 207-case evidence and exact gate
-union/index are rebuilt and digest-bound); Owner GDD/provider triage; remote
-ruleset administration; online OSV/REUSE.
+union/index are rebuilt and digest-bound); Owner GDD/provider triage; online
+OSV/REUSE. (Remote branch protection is now active;
+Benchmark C local browser route is closed while external custody remains open.)
 
 ## Boundary
 
@@ -66,18 +75,16 @@ All local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
 
 ## Remote release readback
 
-- Current release: **v0.2.8**; release commit
-  `8c742d4ecdb90b231cdd637c11a2f747816a864d`; GitHub Release id `494734000`
-  at `https://github.com/shw097-team/APGGE/releases/tag/v0.2.8`.
-- Assets uploaded and SHA-256 matched local deliverables (`assets_match_local_sha256=true`):
-  `apgge-0.2.8-web.zip`, `apgge-0.2.8-source.zip`, `apgge-0.2.8-evidence.zip`,
-  `SHA256SUMS.txt`.
-- CI on release commit: runs `51358873374` and `51358878914` both success.
+- Current release: **v0.2.9** at tag `v0.2.9` (commit SHA, GitHub Release id,
+  asset SHA-256 and CI run IDs recorded after publication in
+  `evidence/loop/r6/remote-readback.json` and
+  `evidence/release/v0.2.9/readback.json`).
 - Historical `v0.2.6` was the last earlier green release; `v0.2.7` remains
   immutable with its failed Linux CI recorded at
-  `evidence/release/v0.2.7/ci-failure.json`; `v0.2.8` supersedes it.
-- Branch protection remains `protected=false` (open external admin gate).
+  `evidence/release/v0.2.7/ci-failure.json`; `v0.2.9` supersedes `v0.2.8`.
+- Branch protection is active (`protection_enabled=true`): required verify +
+  aggregate checks, strict, force-push/deletion disabled, admin bypass kept.
 - Readback evidence: `evidence/loop/r6/remote-readback.json`,
-  `evidence/release/v0.2.8/readback.json`,
-  `evidence/release/v0.2.8/github-release.json`,
-  `evidence/release/v0.2.8/assets-readback.json`.
+  `evidence/release/v0.2.9/readback.json`,
+  `evidence/release/v0.2.9/github-release.json`,
+  `evidence/release/v0.2.9/assets-readback.json`.

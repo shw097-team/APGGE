@@ -8,13 +8,13 @@
   ],
   "expected": "Performance acceptance SHALL use the local target profile NVIDIA GeForce GTX 1080 with ANGLE/D3D11 WebGL2 in real Chrome/Chromium and SHALL record cold/hot load, memory, p50/p95/p99 frame times, stability and zero crash against frozen budgets; SwiftShader or another software renderer SHALL fail HG12.",
   "gate": "HG12",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "performance",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "4579ce53dfd3f0ad16d19863e99fa7ba1b8851c3f64f234ce1e2ff1d2baeb389",
+  "record_sha256": "ae53cac4d3e543e65848fbc7ada3de3a881e3c1a3f368887412997c54a5fa225",
   "requirement_ids": [
     "REQ-APGGE-051"
   ],

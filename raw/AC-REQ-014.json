@@ -9,13 +9,13 @@
   ],
   "expected": "Reference Art, Target Art and Golden Art are distinct; Target/Oracle freeze occurs before candidate implementation; a candidate cannot create or mutate its own Golden/quality baseline.",
   "gate": "HG10",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "visual",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "EXTERNAL_GATE_OPEN",
-  "record_sha256": "29aa269130a1d29b0961c765ad9ea50f062920da7dcb8e33ccaecfc3753b0cd7",
+  "record_sha256": "ff77470f88e9d079b65d228d10a1601dc0bfa7a88c53f775d609108569fec41c",
   "requirement_ids": [
     "REQ-APGGE-014"
   ],

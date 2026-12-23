@@ -8,13 +8,13 @@
   ],
   "expected": "All documentation, launcher, HUD, labels and build metadata MUST agree on scope: prototypes cannot be labelled Benchmark B/C or formal acceptance when they are not; claims lint MUST scan runtime UI strings and reject contradictions before acceptance.",
   "gate": "HG01",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "claims",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "5702c833b42ce57b1af1c1d43af41f8176e8a0915a4f3ae5d2d215bb15353cd4",
+  "record_sha256": "61cb980bfc25bd91875619b5bb03f550b4a01ed99d5af86ddca6350ab6d07f7c",
   "requirement_ids": [
     "REQ-APGGE-038"
   ],

@@ -8,13 +8,13 @@
   ],
   "expected": "Reverse source audit maps every Owner intent/decision to requirements/cases and records locale, SHA-256, conflicts, rejected proposals and unresolved external claims.",
   "gate": "HG01",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "research",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "314455626978c941303af2d292b051edcc692fd57b7a252f133903718e16363b",
+  "record_sha256": "82b66f481ea47ca16bb526e3d00de987ec245ba7432dc0765e2dda4a8fdbab33",
   "requirement_ids": [
     "REQ-APGGE-033"
   ],

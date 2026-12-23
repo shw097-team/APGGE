@@ -8,13 +8,13 @@
   ],
   "expected": "pin/probe/version/hash match",
   "gate": "HG07",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "toolchain",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "799911b1d274d3664d0790b795d7083f91c3794fa1ebc17803358e91897a383b",
+  "record_sha256": "4985cbb49da9e9e8ad7b4b4fbaf95620bf6ca3a172e9322ab68b2c381ade949e",
   "requirement_ids": [
     "REQ-APGGE-007"
   ],

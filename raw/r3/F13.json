@@ -8,13 +8,13 @@
   ],
   "expected": "All game state deserializers enforce complete semantic invariants; invalid corpus returns load=false and leaves state/visuals unchanged.",
   "gate": "HG03",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "df37d7615f6d8959e30a0b9484339a3893cdd5306070cb27dfaa1a5ce985b332",
+  "record_sha256": "0371fec3c4fd7e4f785c18be82586234c3b4de9d343dac340313ca0829a22cbb",
   "requirement_ids": [
     "REQ-APGGE-020"
   ],

@@ -8,13 +8,13 @@
   ],
   "expected": "Canonical engineering truth MUST resolve from actual probes: AES/CKRS/compiler/profile/pin/manifest/generator/status projections remain mutually consistent; no document may claim unbound, bound, installed, qualified or reproducible contrary to observed state; an isolated rebuild MUST reproduce canonical AMBP tables without regression.",
   "gate": "HG14",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "governance",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "5d65ee6af3610f4483133197083862225e489d08a9148fe0888b8c70e109e444",
+  "record_sha256": "f0ee83464b396f1d5254613b1f043ad30946a7b8b8da3906eaa012e302748865",
   "requirement_ids": [
     "REQ-APGGE-036"
   ],

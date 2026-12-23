@@ -1,6 +1,6 @@
 # APGGE R6 Self-Check Report
 
-> Product: APGGE 0.2.8 (R6 audit/remediation hardening)  
+> Product: APGGE 0.2.9 (R6 audit/remediation hardening)  
 > AMBP base: `2026.12.23-r5-apgge-ambp`  
 > Claim ceiling: `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
 > `formal_qualification=false`, `host_authenticity_verified=false`,
@@ -14,7 +14,7 @@
 | `npm run test:unit` | 44 passed / 8 files |
 | `npm run test:e2e` | 68 assertions / 9 screenshots / 0 console-page errors |
 | `node scripts/build_pg_consumption_r6.mjs` | 60/60 live runtime world objects; 10 per group; 0 anchor-only |
-| `python scripts/verify_r6.py` | **99/99** checks, `STRUCTURAL_PASS_ONLY`, errors 0 |
+| `python scripts/verify_r6.py` | **102/102** checks, `STRUCTURAL_PASS_ONLY`, errors 0 |
 | `python scripts/verify_ambp.py` | historical R5 structural contract: **1986/1986**, errors 0 |
 | `python scripts/test_r6_mutations.py` | **8/8** R6 evidence tamper mutations rejected |
 | `python scripts/test_product_mutations.py` | **8/8** product mutations rejected |
@@ -27,6 +27,7 @@
 | R6 Benchmark A journey | won + keyboard restart; 307 key events; mutator audit all 0 |
 | R6 Benchmark A failure/retry/save | hazard loss → KeyR retry → F5/F9 checkpoint; production exposed mutators=[] |
 | R6 Benchmark B legacy parity | Godot 4.8 40/40 WF cases + scene boot; both art profiles |
+| R6 Benchmark C browser journey | PASS_LOCAL: production page no QA; 47 key events; won turn 12/26, score 375; 4 shards, 3 relays; hazard -8 then X rest +4 x2 → stability 100; HUD save/restart/load; R replay; exposed mutators=[]; `sealed=false`, external custody open |
 | R6 honest raw cases | 207 digest-bound records in `raw/` (173 local structural, 3 local partial, 28 external gate open, 3 external custody open) |
 | R6 exact coverage | `AMBP/r6/GATE-UNION.tsv` 15 gates/207 cases exact; `AMBP/r6/EVIDENCE-INDEX.tsv` 207 cases/57 requirements digest-bound |
 | v0.2.7 Linux CI RCA → v0.2.8 | `r6.evidence_index.exact` failed on CRLF-vs-LF raw byte hashes; builder/verifier now hash canonical LF bytes; 207/57 index rebuilt; Windows and LF-archive checks pass; v0.2.8 Linux CI runs 51358873374 and 51358878914 success; `v0.2.7` immutable, `v0.2.8` replacement release |
@@ -48,7 +49,15 @@
 - QA debug mutators gated behind explicit QA mode; named listeners removed on
   unload; scene geometries/materials/textures disposed; Breakwater collected-cell
   provenance validated against indexed events and save wrapper.
-- SBOM/assets regenerated for version 0.2.8; v0.2.1-v0.2.3 were superseded while closing CRLF/LF, absolute-path, and cross-OS bundle/zip metadata differences exposed by the CI drift gate; v0.2.7 was superseded by v0.2.8 after Linux CI exposed CRLF/LF raw-byte digest differences in `EVIDENCE-INDEX.tsv` (v0.2.7 remains immutable and its failed CI is recorded in `evidence/release/v0.2.7/ci-failure.json`).
+- Benchmark C local browser route closed: `scripts/run_r6_sealed_journey.mjs`
+  drives production `sealed-holdout.html` via real keyboard/HUD controls
+  (win/rest/save-load/replay) with zero mutators; `sealed=false` and external
+  custody remain explicit; raw custody cases cite the journey while preserving
+  `EXTERNAL_CUSTODY_OPEN`.
+- Remote `main` branch protection enabled with required verify + aggregate CI
+  checks, strict status checks, force-push/deletion disabled, admin bypass kept
+  (`enforce_admins=false`); readback records `protection_enabled=true`.
+- SBOM/assets regenerated for version 0.2.9; v0.2.1-v0.2.3 were superseded while closing CRLF/LF, absolute-path, and cross-OS bundle/zip metadata differences exposed by the CI drift gate; v0.2.7 was superseded by v0.2.8 after Linux CI exposed CRLF/LF raw-byte digest differences in `EVIDENCE-INDEX.tsv` (v0.2.7 remains immutable and its failed CI is recorded in `evidence/release/v0.2.7/ci-failure.json`); v0.2.9 adds the Benchmark C browser journey and active remote protection.
 - Execution method: **多子代理並行協作** — A1 (product/runtime), A2
   (toolchain/governance), A3 (acceptance/oracle) and A4 (source drift) were
   launched concurrently by Main; their disjoint reports are integrated in
@@ -62,7 +71,7 @@ custodian; paired old/new human art review for Benchmark B; 600-1200s
 Benchmark A journey; formal closure of externally gated/partial raw cases
 (local 207-case raw records and exact index/gate union rebuilt; 28 external
 gate open, 3 external custody open, 3 partial remain open); Owner GDD/provider triage;
-remote ruleset; online OSV/REUSE.
+online OSV/REUSE.
 
 ## Boundary
 

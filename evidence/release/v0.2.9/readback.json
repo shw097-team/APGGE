@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "kind": "APGGE_R6_REMOTE_READBACK",
+  "status": "PENDING_REMOTE_PUBLICATION",
+  "note": "This placeholder is replaced by the actual remote readback in the evidence-only follow-up commit after the v0.2.9 release push, asset upload and CI completion.",
+  "claim_scope": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "formal_qualification": false,
+  "host_authenticity_verified": false
+}

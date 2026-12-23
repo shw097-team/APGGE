@@ -9,13 +9,13 @@
   ],
   "expected": "Regression negative T20 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.",
   "gate": "HG10",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "negative/adversarial",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "EXTERNAL_GATE_OPEN",
-  "record_sha256": "b835ae2b764315b5f8e2fdb2b9e6a8fa0ee633975c486ba23fe3e6fc2120ba9c",
+  "record_sha256": "2a2a7d3b3fa572c70c2621b7f636a524f3a006bd96ce108f53a2e1e1fa2db0d8",
   "requirement_ids": [
     "REQ-APGGE-032"
   ],

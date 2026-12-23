@@ -8,13 +8,13 @@
   ],
   "expected": "HG12 Target GPU performance passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.",
   "gate": "HG12",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "multi-oracle",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "36a1ff9b6cb8251c0aae3dd5223287dd648b336dba1fb2ee0044f719e6ccb028",
+  "record_sha256": "cd7b2f9bd652ff415798ba1c74d43800f67c2ca654b93fcb49210306624eaa31",
   "requirement_ids": [
     "REQ-APGGE-015"
   ],

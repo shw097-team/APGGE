@@ -8,13 +8,13 @@
   ],
   "expected": "No duplicate scheduler, daemon, task store, mission state machine, canonical writer or fourth AES runtime is introduced by APGGE.",
   "gate": "HG14",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "governance",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "7d0feb79ba73d50eadc1f54b340532ee38d5fa6832247a941b41827ca21b9d27",
+  "record_sha256": "794ed3ed63794e8985bcc7e446689d69cbe5ebeb3986985592adc1464e6c4e68",
   "requirement_ids": [
     "REQ-APGGE-030"
   ],

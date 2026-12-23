@@ -8,13 +8,13 @@
   ],
   "expected": "Every ENVIRONMENT capability is either required and consumed into actual scene/evidence, or explicitly N/A with frozen approval; vacuous collection fails.",
   "gate": "HG05",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "structural+visual",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "767e2e8ed629544cb61eda97ad8d586beb1d105fd0de0312c1a2df658e00c56e",
+  "record_sha256": "51a3a0be0a6563e0cc7a230c21ccfda1b68a736aa0d302cbd5fa78864018eca4",
   "requirement_ids": [
     "REQ-APGGE-012"
   ],

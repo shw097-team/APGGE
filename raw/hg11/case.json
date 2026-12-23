@@ -8,13 +8,13 @@
   ],
   "expected": "HG11 Audio/motion synchronization passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.",
   "gate": "HG11",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "multi-oracle",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "02b8b876a6b95cf2dc903430288ce34dc8b81d4620bff06a3f2df87f387e234d",
+  "record_sha256": "8f0a0a9eefbc6c54137aeede488ca079a5eb0756bdcc472c7a3ed1fed4830ce9",
   "requirement_ids": [
     "REQ-APGGE-015"
   ],

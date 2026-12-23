@@ -8,13 +8,13 @@
   ],
   "expected": "Runtime HUD/menu/docs never mislabel prototypes as Benchmark B/C or formal acceptance; claims lint rejects runtime UI contradictions.",
   "gate": "HG01",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "7e128432cd5c769178b61dd3ea41d12a605fa536729c7667ea2d1c4bb0252ec4",
+  "record_sha256": "e825fa0223cd93299222732023a7528007573f257d500fdf5109a880a0f91055",
   "requirement_ids": [
     "REQ-APGGE-038"
   ],

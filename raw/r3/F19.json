@@ -8,13 +8,13 @@
   ],
   "expected": "AES profile binding, product pin and docs truthfully record CKRS 0.6.0 explicit vs 0.7.0 default drift; no false unbound or consumed claim.",
   "gate": "HG14",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "ef0a1f8792e7e3d3a975d6fbb90d22059dcc531d71d91d9fbe91950b7be8312d",
+  "record_sha256": "5d705a2e4e8ddc4f9d9afadbede372986e13cef8e77f0dac6d2a11b80a726d5b",
   "requirement_ids": [
     "REQ-APGGE-036"
   ],

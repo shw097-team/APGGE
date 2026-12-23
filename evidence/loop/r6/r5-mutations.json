@@ -88,7 +88,7 @@
       "observed_errors": [
         "bundle.file.discovery.json.exists: missing file",
         "bundle.actual_exact: unexpected=[]",
-        "r5.discovery.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{b2bdacca-f048-4361-ba45-5962e36824b7}\\Temp\\apgge-M05-4dn1bw3a\\repo\\AMBP\\bundle\\discovery.json"
+        "r5.discovery.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{50985805-5047-4601-a6cb-ab443f3e0feb}\\Temp\\apgge-M05-dprq8k_8\\repo\\AMBP\\bundle\\discovery.json"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -423,7 +423,7 @@
       "expected_reason": "contract.evidence.schema.json.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "contract.evidence.schema.json.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{b2bdacca-f048-4361-ba45-5962e36824b7}\\Temp\\apgge-M26-ue817m31\\repo\\AMBP\\contracts\\evidence.schema.json"
+        "contract.evidence.schema.json.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{50985805-5047-4601-a6cb-ab443f3e0feb}\\Temp\\apgge-M26-4ppgl531\\repo\\AMBP\\contracts\\evidence.schema.json"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -453,7 +453,7 @@
       "expected_reason": "openspec.specs/apgge/spec.md.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "openspec.specs/apgge/spec.md.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{b2bdacca-f048-4361-ba45-5962e36824b7}\\Temp\\apgge-M28-tvy5wq7p\\repo\\AMBP\\openspec\\changes\\build-apgge\\specs\\apgge\\spec.md"
+        "openspec.specs/apgge/spec.md.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{50985805-5047-4601-a6cb-ab443f3e0feb}\\Temp\\apgge-M28-29o1nbf_\\repo\\AMBP\\openspec\\changes\\build-apgge\\specs\\apgge\\spec.md"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -546,7 +546,7 @@
       "expected_reason": "ci.workflow.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "ci.workflow.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{b2bdacca-f048-4361-ba45-5962e36824b7}\\Temp\\apgge-M34-edwtqf5q\\repo\\.github\\workflows\\validate.yml"
+        "ci.workflow.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{50985805-5047-4601-a6cb-ab443f3e0feb}\\Temp\\apgge-M34-5tms0_mm\\repo\\.github\\workflows\\validate.yml"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -685,7 +685,7 @@
       "expected_reason": "loopr2.r2.ACCEPTANCE-RECONCILIATION.md.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "loopr2.r2.ACCEPTANCE-RECONCILIATION.md.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{b2bdacca-f048-4361-ba45-5962e36824b7}\\Temp\\apgge-M44-seuhs502\\repo\\AMBP\\r2\\ACCEPTANCE-RECONCILIATION.md"
+        "loopr2.r2.ACCEPTANCE-RECONCILIATION.md.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{50985805-5047-4601-a6cb-ab443f3e0feb}\\Temp\\apgge-M44-rr030mvl\\repo\\AMBP\\r2\\ACCEPTANCE-RECONCILIATION.md"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -742,12 +742,12 @@
       "mutation_id": "M48",
       "name": "delete SBOM artifact",
       "target": "sbom.json",
-      "before_sha256": "d96588719d8c10be2b1fc18add73e143e0f3b8b459cb5b7aa214953d3fb3b57b",
+      "before_sha256": "3611a6684a16ac6614e10b09faf6ea8961cd11c10f199841b561a386d8ddb823",
       "after_sha256": "MISSING",
       "expected_reason": "loopr2.deliverable.sbom.json.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "loopr2.deliverable.sbom.json.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{b2bdacca-f048-4361-ba45-5962e36824b7}\\Temp\\apgge-M48-06mwyq7m\\repo\\sbom.json"
+        "loopr2.deliverable.sbom.json.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{50985805-5047-4601-a6cb-ab443f3e0feb}\\Temp\\apgge-M48-hc51iqcr\\repo\\sbom.json"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -777,7 +777,7 @@
       "expected_reason": "loopr2.product_mutations.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "loopr2.product_mutations.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{b2bdacca-f048-4361-ba45-5962e36824b7}\\Temp\\apgge-M50-y3xbfkal\\repo\\evidence\\loop\\r2\\product-mutations.json"
+        "loopr2.product_mutations.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{50985805-5047-4601-a6cb-ab443f3e0feb}\\Temp\\apgge-M50-uchjlc_6\\repo\\evidence\\loop\\r2\\product-mutations.json"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -1031,7 +1031,7 @@
       "expected_reason": "r5.promotion.exists",
       "observed_exit": 1,
       "observed_errors": [
-        "r5.promotion.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{b2bdacca-f048-4361-ba45-5962e36824b7}\\Temp\\apgge-M66-v_pg32nt\\repo\\AMBP\\r5\\OWNER-AUTHORITY-PROMOTION.json"
+        "r5.promotion.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{50985805-5047-4601-a6cb-ab443f3e0feb}\\Temp\\apgge-M66-yhk2_r86\\repo\\AMBP\\r5\\OWNER-AUTHORITY-PROMOTION.json"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -1067,7 +1067,7 @@
         "r5.closure.R3-F22.fields: closure receipt invalid",
         "r5.closure.R3-F26.fields: closure receipt invalid",
         "r5.closure.R3-F28.fields: closure receipt invalid",
-        "r5.generator_parity.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{b2bdacca-f048-4361-ba45-5962e36824b7}\\Temp\\apgge-M68-j4b2a9iu\\repo\\evidence\\loop\\r5\\generator-parity.json"
+        "r5.generator_parity.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{50985805-5047-4601-a6cb-ab443f3e0feb}\\Temp\\apgge-M68-q_1rwx0c\\repo\\evidence\\loop\\r5\\generator-parity.json"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -1128,7 +1128,7 @@
       "observed_exit": 1,
       "observed_errors": [
         "r5.closure.R3-F02.fields: closure receipt invalid",
-        "r5.evidence.pg_consumption.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{b2bdacca-f048-4361-ba45-5962e36824b7}\\Temp\\apgge-M72-swfvds2g\\repo\\evidence\\loop\\r5\\pg-consumption.json"
+        "r5.evidence.pg_consumption.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{50985805-5047-4601-a6cb-ab443f3e0feb}\\Temp\\apgge-M72-gni80mmk\\repo\\evidence\\loop\\r5\\pg-consumption.json"
       ],
       "observed_reason_match": true,
       "rejected": true,
@@ -1228,8 +1228,8 @@
       "mutation_id": "M79",
       "name": "claim imported third-party asset",
       "target": "ASSET-MANIFEST.json",
-      "before_sha256": "d211266feeb286d81a30026cc2bddf006405aa67dad95546d8ed973735681ccf",
-      "after_sha256": "a22cd701dec7aff5af51fc40df9a6af3f1fb39ab33d798bb7ef9dfd44146ed42",
+      "before_sha256": "23fbc3ba6acbb51c16e48e7396825c6162f3ccc216c1c1c8892954ff610e418a",
+      "after_sha256": "acc1cac9a7029ff379c7601ea2d25eb862ecb8f74dfaa154dabb431abcfb29a6",
       "expected_reason": "r5.manifest.imported_empty",
       "observed_exit": 1,
       "observed_errors": [
@@ -1326,7 +1326,7 @@
         "r5.closure.R3-F03.fields: closure receipt invalid",
         "r5.trc.evidence_paths: missing TRC evidence path",
         "r5.trc.adapter_paths: missing adapter evidence",
-        "r5.evidence.benchmark_b.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{b2bdacca-f048-4361-ba45-5962e36824b7}\\Temp\\apgge-M85-fbs93o9z\\repo\\evidence\\loop\\r5\\benchmark-b.json"
+        "r5.evidence.benchmark_b.exists: C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{50985805-5047-4601-a6cb-ab443f3e0feb}\\Temp\\apgge-M85-fr17achp\\repo\\evidence\\loop\\r5\\benchmark-b.json"
       ],
       "observed_reason_match": true,
       "rejected": true,

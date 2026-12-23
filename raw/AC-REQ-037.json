@@ -8,13 +8,13 @@
   ],
   "expected": "Evidence integrity MUST bind every material receipt to commit, run or local run id, command, input digest and output digest; text manifests MUST normalize LF/CRLF consistently and verify the committed manifest in CI; remote readback MUST cover the exact main, tag, release, CI and protection state rather than a stale commit.",
   "gate": "HG14",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "governance",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "7e0a2cf4f0abc36e58112a2c3e2542b0f6138e105a02c032ac9ad02777367d40",
+  "record_sha256": "453125a3e71eb31ce7245a5826e6da91509b60ad0e91cc43e12405989f1acf1d",
   "requirement_ids": [
     "REQ-APGGE-037"
   ],

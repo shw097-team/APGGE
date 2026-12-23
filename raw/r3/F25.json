@@ -8,13 +8,13 @@
   ],
   "expected": "Documented controls, mute/aria/toast/blur and replay determinism pass; fixed-step/unified seed streams yield identical state trajectory.",
   "gate": "HG02",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "771a54cfa3abc7cdb9456784de39fe1ac8de1690fcfb6fbe8eac9e6b9e5c059c",
+  "record_sha256": "1c0716ad2db61cd557add8218fcdeeade3f8479be9ac982bec5a52c24140ef02",
   "requirement_ids": [
     "REQ-APGGE-039"
   ],

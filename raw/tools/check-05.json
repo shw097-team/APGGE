@@ -8,13 +8,13 @@
   ],
   "expected": "unqualified/selected-only defect rejected",
   "gate": "HG07",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "toolchain",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "e07a0f9cf267aeaadf1e05c0975b4f1315791531616cb28b45c576375490cd4b",
+  "record_sha256": "ccd0a32f1f55b00e8c18e6d7a15c27e9279f49f7bf0f2f4894401da8dc2cc0d9",
   "requirement_ids": [
     "REQ-APGGE-007"
   ],

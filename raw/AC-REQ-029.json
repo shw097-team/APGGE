@@ -8,13 +8,13 @@
   ],
   "expected": "Risk register CR01-CR20 records owner role, trigger, closure evidence and fail-closed degradation; no CR closes from prose alone.",
   "gate": "HG14",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "governance",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "f92d4d4f6a81048cd930b78f2fffda6474eab5e87fa809eaf6eb9583925024f0",
+  "record_sha256": "c5b3bf661053449b276430ab3ef09df9e300b5bfc74480151fcd8575f2528c1f",
   "requirement_ids": [
     "REQ-APGGE-029"
   ],

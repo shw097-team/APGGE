@@ -8,13 +8,13 @@
   ],
   "expected": "Every R4 obligation R3-F01..R3-F28 and every gap from both APGGE x AES reports SHALL have an R5 closure row, exact AC-R5 case, requirement/gate/WP mapping and verifier-checked evidence under evidence/loop/r5/; no obligation may be dropped, deferred, N/A or closed by prose, and R1-R4 tables/bundles/receipts SHALL remain archived immutable.",
   "gate": "HG01",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "978a815c8fa4633d4fbb5e7495263da3c177509525272f6bb623fd8304a9429f",
+  "record_sha256": "f21bdc92ccfae97d82faf0d65b383fe6c76dbf0040a5d9b667399ab124155962",
   "requirement_ids": [
     "REQ-APGGE-054"
   ],

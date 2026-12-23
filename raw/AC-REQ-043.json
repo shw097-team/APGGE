@@ -8,13 +8,13 @@
   ],
   "expected": "After Owner-authorized adversarial self-check, the new AMBP revision MAY be promoted to MAIN_PRIMARY_EXECUTABLE_CONSTRUCTION; promotion MUST record the Owner authority, canonical revision, compiled bundle digest, active self-check and claim boundary, and SHALL NOT imply game product acceptance, AES Mission acceptance, host attestation or permission to move release tags.",
   "gate": "HG14",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "governance",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "f8854d2f70afceca5d9e547d1f8eb849bf4f7240fc6783905e7ec0557fa52a30",
+  "record_sha256": "0d5c9a227459e5211c0269ca2ade84937efcd8754b310032b962743617717aa4",
   "requirement_ids": [
     "REQ-APGGE-043"
   ],

@@ -280,6 +280,39 @@ def verify(run_dir: Path) -> Audit:
     a.check("r6.benchmark_c.key_absent", not (root / "benchmarks/sealed-holdout/custodian/key.txt").exists(), "custodian key still present")
     builder = (root / "scripts/build_sealed_holdout.py").read_text(encoding="utf-8", errors="ignore") if (root / "scripts/build_sealed_holdout.py").is_file() else ""
     a.check("r6.benchmark_c.builder_no_plaintext_spec", "Tideglass Foundry" not in builder and "custodian/key.txt" not in builder, "builder still contains plaintext spec or repo key default")
+    bj = load(a, r6 / "benchmark-c-browser-journey.json", "r6.benchmark_c.browser_journey")
+    if isinstance(bj, dict):
+        fin = bj.get("final_state") or {}
+        surf = bj.get("production_surface") or {}
+        rest = bj.get("rest_actions") or {}
+        replay = bj.get("replay_state") or {}
+        sl = bj.get("save_load_restart") or {}
+        a.check(
+            "r6.benchmark_c.browser_journey.pass",
+            bj.get("status") == "PASS_LOCAL"
+            and bj.get("input_mode") == "real-keyboard-and-hud-buttons-production-page-no-qa-mode"
+            and surf.get("exposedMutators") == []
+            and surf.get("loadIsStub") is True
+            and fin.get("status") == "won"
+            and fin.get("shardsCollected") == 4
+            and fin.get("relaysChanneled") == 3
+            and int(fin.get("turn") or 999) <= int(fin.get("turnLimit") or 0)
+            and (rest.get("afterSecond") or {}).get("stability") == 100
+            and (sl.get("loaded") or {}).get("relaysChanneled") == 3
+            and replay.get("status") == "playing"
+            and int(bj.get("key_events") or 0) >= 20
+            and not bj.get("console_errors")
+            and not bj.get("page_errors"),
+            f"{bj.get('status')} final={fin.get('status')} keys={bj.get('key_events')}",
+        )
+        a.check(
+            "r6.benchmark_c.browser_journey.boundary",
+            bj.get("sealed") is False
+            and bj.get("sealed_claim_supported") is False
+            and bj.get("external_custody_required") is True
+            and "NOT_SEALED_ACCEPTANCE" in str(bj.get("claim_scope")),
+            str(bj.get("claim_scope")),
+        )
     # Secret scan history, product mutations and unit/E2E summary artifacts.
     sec = load(a, r6 / "secret-scan-history.json", "r6.secret_scan")
     if isinstance(sec, dict):

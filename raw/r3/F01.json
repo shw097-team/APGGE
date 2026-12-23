@@ -8,13 +8,13 @@
   ],
   "expected": "Full blueprint scope is enforced without slice substitution; closed only when all 24 WPs, dependency splits, applicable PG dispositions, A/B/C and HG01-HG15 have exact final evidence.",
   "gate": "HG01",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "5075f90ceda70c5d59df7cb670b703da501ecc41dccfd18daf630f54d0be957a",
+  "record_sha256": "f1e8bfdf4167a2844740a810d901ee2a0bf8ee453f980dbdb5d52740c0936e74",
   "requirement_ids": [
     "REQ-APGGE-034"
   ],

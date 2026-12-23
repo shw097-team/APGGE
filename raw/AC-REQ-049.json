@@ -1,20 +1,21 @@
 {
   "case_id": "AC-REQ-049",
-  "claim_boundary": "Benchmark C is a local simulated fixture only (sealed=false); external custodian/unseen evaluation remains open.",
+  "claim_boundary": "Benchmark C is a local simulated fixture only (sealed=false); local real-keyboard browser journey (win/rest/save-load/replay) passes, but external custodian/unseen evaluation remains open.",
   "evidence_refs": [
     "evidence/loop/r6/benchmark-c-audit.json",
+    "evidence/loop/r6/benchmark-c-browser-journey.json",
     "AMBP/r6/EXTERNAL-GATES.md",
     "evidence/loop/r6/verify-r6.json"
   ],
   "expected": "Benchmark C SHALL be a sealed unseen original game package committed before reveal and evaluated unmodified against the frozen six-oracle harness with zero repository leakage or tuning; local sealed custody with external evaluation OPTIONAL_NONBLOCKING is permitted, but an in-repo pre-known prototype SHALL not substitute.",
   "gate": "HG01",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "functional",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "EXTERNAL_CUSTODY_OPEN",
-  "record_sha256": "57016eef1a34c5ea0f8a4acecc05b10f7c0a62ddd9f0f5b9243d80a561c1bccc",
+  "record_sha256": "d0e69cf3199f741ec3baed597a8796cf60684029d9dcc261b53df6bb13acf845",
   "requirement_ids": [
     "REQ-APGGE-049"
   ],

@@ -8,13 +8,13 @@
   ],
   "expected": "Secret scan fails closed on missing deny-file, covers .env/extensionless/history/high-signal secrets, records coverage and rejects fake-secret fixtures; deeper adapter/UI tests exist.",
   "gate": "HG12",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "4d9f49cba63ed84a21e1341eb0b7c97748d7d7340dfc48d1ebd56ecbe8be8688",
+  "record_sha256": "2426cc02e08c5ee1e055fee6a7338d70b55ee42f4e17f3310eee3d4f63aca82c",
   "requirement_ids": [
     "REQ-APGGE-041"
   ],

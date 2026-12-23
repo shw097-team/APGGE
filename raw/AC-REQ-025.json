@@ -8,13 +8,13 @@
   ],
   "expected": "CI is least privilege with pinned actions, no secrets on untrusted PRs, aggregate no-skip/no-neutral gate, same-SHA merge_group coverage and protected required checks.",
   "gate": "HG14",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "ci",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "68b9b3a86a95dc30361b8b35fb14a2539619d9f8800c2dc9382e7be46e6f53c3",
+  "record_sha256": "46e72e3e4f0099b44099c79e0f9fad0721c62b584a34f60c1059c1d0ad47ba3e",
   "requirement_ids": [
     "REQ-APGGE-025"
   ],

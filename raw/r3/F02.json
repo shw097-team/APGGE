@@ -8,13 +8,13 @@
   ],
   "expected": "All 60 PG coverage IDs have required or approved-N/A triage and every required ID has real recipe-to-asset-to-runtime consumption evidence.",
   "gate": "HG05",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "35e285c83204edeaf8a318bce6d155d4339aea4d4649e27ecbd3f1dd31bdc68d",
+  "record_sha256": "f8a433886a0391a78abb6fc67a6b53293bf0db67ee1770f907885595adb7d37c",
   "requirement_ids": [
     "REQ-APGGE-012"
   ],

@@ -1,4 +1,4 @@
-# HANDOFF — APGGE 0.2.8 / R6 Audit & Remediation over AMBP R5
+# HANDOFF — APGGE 0.2.9 / R6 Audit & Remediation over AMBP R5
 
 ## Fresh-session start
 
@@ -11,15 +11,16 @@
 
 ## Current truth
 
-- Product version: **APGGE 0.2.8** (adds canonical-LF cross-OS R6 evidence-index digests so Linux CI verifies the same 207-case/57-requirement index as Windows, explicit **多子代理並行協作** GOAL/PLAN/task-list/JIT routing with A1-A4 parallel lanes, plus carried 0.2.5-0.2.7 work: Benchmark B Godot 4.8 legacy-parity remake 40/40 WF cases + both art profiles, real-keyboard hazard-loss/retry/F5-F9 save journey, 207 honest digest-bound raw case records, exact R6 gate-union/TRC delta overlays, QA debug-mutator gating, named-listener/scene resource disposal and Breakwater collected-cell provenance).
+- Product version: **APGGE 0.2.9** (adds Benchmark C real-keyboard production browser journey — win turn 12/26, 4 shards, 3 relays, rest after hazard, HUD save/restart/load, R replay, 0 production mutators — plus active remote `main` branch protection with required verify/aggregate CI checks, strict checks, no force-push/deletion; carries 0.2.5-0.2.8 work: canonical-LF cross-OS evidence index, explicit **多子代理並行協作** A1-A4 lanes, Benchmark B Godot 4.8 legacy-parity remake 40/40 WF cases + both art profiles, Benchmark A real-keyboard success and hazard-loss/retry/F5-F9 save journeys, 207 honest digest-bound raw case records, exact R6 gate-union/TRC delta overlays, QA debug-mutator gating, named-listener/scene resource disposal and Breakwater collected-cell provenance).
 - AMBP base contract: `2026.12.23-r5-apgge-ambp`; R6 audit overlay under
   `AMBP/r6/`. AMBP R5 tables are retained as historical contract; R6 findings
   record where R5 `PASS_LOCAL` / `CLOSED_LOCAL` claims were unsupported.
 - Control plane: AES `0.11.0` / AMBP `2026.12.22-r12`; CKRS `0.6.0` explicit
   readback; local FDE/compiler contracts remain local only.
 - Canonical repo/branch: `https://github.com/shw097-team/APGGE`, `main`.
-- Immutable prior releases: `v0.2.0`, `v0.1.1`, `v0.1.0` tags/releases/assets
-  and archived `AMBP/r1..r4` must never be moved or overwritten.
+- Immutable prior releases: `v0.2.0`, `v0.1.1`, `v0.1.0` and all published
+  `v0.2.1`-`v0.2.9` iteration tags/releases/assets plus archived `AMBP/r1..r4`
+  must never be moved or overwritten.
 - Boundary: local `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
   `formal_qualification=false`, `host_authenticity_verified=false`,
   `can_accept_mission=false`.
@@ -58,7 +59,14 @@ does **not** conceal the remaining Owner/external gates.
 - Benchmark truth: A instrumented real-keyboard journey with all mutator counts
   zero; B legacy-parity Godot scene with 40/40 WF cases + scene boot for both
   art profiles; C key removed/quarantined, builder requires external custodian
-  inputs, audit says `sealed=false`.
+  inputs, audit says `sealed=false`; C production browser route now passes with
+  real keyboard/HUD input (win turn 12/26, 47 key events, rest +4 x2 restoring
+  stability 100 after -8 hazard, HUD save/restart/load, R replay, 0 exposed
+  mutators) while external custody stays open.
+- Remote governance: GitHub branch protection on `main` is active with required
+  status checks `APGGE local structural validation (R6 hardening)` and
+  `APGGE local structural gate`, `strict=true`, force pushes/deletions disabled,
+  admin bypass retained (`enforce_admins=false`).
 
 ## Reproduce / verify
 
@@ -84,6 +92,7 @@ Hardware GTX 1080 ANGLE/D3D11 local capture/journey:
 node scripts\run_r6_capture.mjs
 python -B scripts\build_visual_oracle_r6.py
 node scripts\run_r6_journey.mjs
+node scripts\run_r6_sealed_journey.mjs
 ```
 
 ## Remaining open gates (not PASS, not HOLD-hidden)
@@ -95,7 +104,7 @@ external Benchmark C custodian; paired old/new human art review for Benchmark B;
 raw cases (local 207-case records + exact gate union/evidence index are already
 rebuilt and digest-bound: 173 local structural pass, 3 local partial, 28
 external gate open, 3 external custody open); Owner GDD 60-PG required/N-A and
-provider triage; remote GitHub ruleset admin; online OSV/REUSE.
+provider triage; online OSV/REUSE.
 
 ## Multi-subagent parallel execution
 
@@ -114,25 +123,23 @@ the single canonical writer.
 
 ## Remote readback
 
-- Current release: **v0.2.8** at release commit
-  `8c742d4ecdb90b231cdd637c11a2f747816a864d`; GitHub Release id `494734000`
-  at `https://github.com/shw097-team/APGGE/releases/tag/v0.2.8`.
-- Assets uploaded and SHA-256 matched local deliverables:
-  `apgge-0.2.8-web.zip`, `apgge-0.2.8-source.zip`, `apgge-0.2.8-evidence.zip`,
-  `SHA256SUMS.txt` (`assets_match_local_sha256=true`).
-- GitHub Actions on release commit: runs `51358873374` and `51358878914`
-  both success. Remote `main` matched the release commit at readback.
+- Current release: **v0.2.9** at tag `v0.2.9` (exact commit SHA, GitHub
+  Release id, uploaded asset SHA-256 and CI run IDs are recorded after
+  publication in `evidence/loop/r6/remote-readback.json` and
+  `evidence/release/v0.2.9/readback.json` by the evidence-only follow-up commit).
 - Historical releases `v0.2.1`-`v0.2.7` are immutable; `v0.2.6` was the last
   earlier green release and `v0.2.7` remains published with its Linux CI
   failure explicitly recorded in `evidence/release/v0.2.7/ci-failure.json`
   (tag object `170150f2a7ca267aa196574ae76db2224e8958b9`, peeled commit
   `8483735d848cd772f2c32b8aa0bd2aaaef2f5971`, release id `494708508`;
   historical tag refs preserved, fixed in `v0.2.8`).
-- Remote branch protection remains `protected=false` — ruleset administration
-  is an open external admin gate (see `AMBP/r6/EXTERNAL-GATES.md`).
+- Remote branch protection is **active** (`protection_enabled=true`): required
+  checks `APGGE local structural validation (R6 hardening)` and
+  `APGGE local structural gate`, strict=true, force pushes/deletions disabled,
+  admin bypass kept (EXT-08 closed as remote protection active).
 - Full readback: `evidence/loop/r6/remote-readback.json` and
-  `evidence/release/v0.2.8/readback.json`; an evidence-only commit may advance
-  `main` without moving tag `v0.2.8`.
+  `evidence/release/v0.2.9/readback.json`; an evidence-only commit may advance
+  `main` without moving tag `v0.2.9`.
 - Historical CI drift-fix iterations: `v0.2.1`/`v0.2.2`/`v0.2.3` and the
   `v0.2.7` Linux-CI failure remain immutable historical tags/releases;
-  `v0.2.8` is the current R6 release.
+  `v0.2.9` is the current R6 release.

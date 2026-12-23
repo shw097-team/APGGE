@@ -8,13 +8,13 @@
   ],
   "expected": "Compiler runtime/tree/argv and bundle source refs are bound and traceable; non-empty discovery refs and source-specific AC-T fixtures exist.",
   "gate": "HG06",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "05e22880637e6bd398926d2b44acf7923fae7b9a590fb7c9422443723a90ee1a",
+  "record_sha256": "7fb81dffa390b6eac2566da6b0d67f3828e0f58db171f7cc0a4a02e9e644e9c9",
   "requirement_ids": [
     "REQ-APGGE-007",
     "REQ-APGGE-033"

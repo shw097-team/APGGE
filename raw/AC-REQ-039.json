@@ -8,13 +8,13 @@
   ],
   "expected": "Every game state deserializer MUST enforce complete semantic invariants and reject invalid payloads with load=false without mutating state or visuals; documented controls, focus/blur, HUD mute/aria/toast/restart and replay MUST be tested; deterministic replay MUST use fixed-step simulation and unified seeded streams.",
   "gate": "HG02",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "functional",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "22cdedbd24c77b5e9e2f81af5055c6c34f326215af407387f679dd1d19fdf3aa",
+  "record_sha256": "4f6a1e402da60eaa22e405924912f104a5669c4bee45f3597f41f22844a0d6aa",
   "requirement_ids": [
     "REQ-APGGE-039"
   ],

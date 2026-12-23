@@ -3,8 +3,8 @@
   "kind": "APGGE_R6_VERIFIER_RESULT",
   "loop_revision": "APGGE-LOOP-R6-FULLSTACK-AUDIT-REMEDIATION",
   "verdict": "STRUCTURAL_PASS_ONLY",
-  "checks_total": 99,
-  "checks_passed": 99,
+  "checks_total": 102,
+  "checks_passed": 102,
   "errors": [],
   "checks": [
     {
@@ -100,7 +100,7 @@
     {
       "name": "control.dag.ids",
       "ok": true,
-      "detail": "12"
+      "detail": "13"
     },
     {
       "name": "control.dag.deps",
@@ -438,6 +438,21 @@
       "detail": "builder still contains plaintext spec or repo key default"
     },
     {
+      "name": "r6.benchmark_c.browser_journey.exists",
+      "ok": true,
+      "detail": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r6\\benchmark-c-browser-journey.json"
+    },
+    {
+      "name": "r6.benchmark_c.browser_journey.pass",
+      "ok": true,
+      "detail": "PASS_LOCAL final=won keys=47"
+    },
+    {
+      "name": "r6.benchmark_c.browser_journey.boundary",
+      "ok": true,
+      "detail": "TEST_ENV_ONLY_LOCAL_BROWSER_ROUTE_NOT_SEALED_ACCEPTANCE"
+    },
+    {
       "name": "r6.secret_scan.exists",
       "ok": true,
       "detail": "C:\\Projects\\Agent_Workspace\\APGGE_Workspace\\evidence\\loop\\r6\\secret-scan-history.json"
@@ -445,7 +460,7 @@
     {
       "name": "r6.secret.history",
       "ok": true,
-      "detail": "{'deny_file_requested': True, 'deny_file_used': True, 'scanned': 891, 'skipped_too_large': 1, 'skipped_unreadable': 0, 'token_rules': ['aws_access_key', 'github_classic_pat', 'github_fine_grained_pat', 'google_api_key_like', 'jwt_like', 'openai_key_like', 'private_key_block', 'slack_token_like'], 'suffixes': ['.cfg', '.cjs', '.css', '.gitattributes', '.gitignore', '.html', '.js', '.json', '.md', '.mjs', '.ps1', '.py', '.toml', '.ts', '.tsv', '.tsx', '.txt', '.yaml', '.yml'], 'history_scan_performed': True, 'history_commits_scanned': 34}"
+      "detail": "{'deny_file_requested': True, 'deny_file_used': True, 'scanned': 901, 'skipped_too_large': 1, 'skipped_unreadable': 0, 'token_rules': ['aws_access_key', 'github_classic_pat', 'github_fine_grained_pat', 'google_api_key_like', 'jwt_like', 'openai_key_like', 'private_key_block', 'slack_token_like'], 'suffixes': ['.cfg', '.cjs', '.css', '.gitattributes', '.gitignore', '.html', '.js', '.json', '.md', '.mjs', '.ps1', '.py', '.toml', '.ts', '.tsv', '.tsx', '.txt', '.yaml', '.yml'], 'history_scan_performed': True, 'history_commits_scanned': 36}"
     },
     {
       "name": "r6.product_mutations.exists",

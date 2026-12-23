@@ -8,13 +8,13 @@
   ],
   "expected": "Structural verifiers return STRUCTURAL_PASS_ONLY and cannot manufacture Mission acceptance, host attestation, product release or semantic visual PASS.",
   "gate": "HG14",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "governance",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "ca535b02bdbd9e4b20212bc56e92ace6d5c8fe38df3ea1e7a2817bc0a7cdb798",
+  "record_sha256": "142a36ce614c2d8e9ca263ef033a6a437926f067d6b40ff45724e706dd5c4fd9",
   "requirement_ids": [
     "REQ-APGGE-032"
   ],

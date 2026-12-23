@@ -9,13 +9,13 @@
   ],
   "expected": "Blind semantic recognition and adversarial negative cases are mandatory; colorful primitive blocks, empty sets and proxy metrics must fail visual/placeholder gates.",
   "gate": "HG08",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "visual",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "EXTERNAL_GATE_OPEN",
-  "record_sha256": "0c5f4eecd0b04a76d0a65dc2ddcc21376e02a7e788fe0cdd729c4c30899eb09d",
+  "record_sha256": "0bb8e9c79746d68df156a9d1d725397ee8caf2e2ba414004758bcf8e5be616e3",
   "requirement_ids": [
     "REQ-APGGE-016"
   ],

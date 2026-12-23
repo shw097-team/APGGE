@@ -8,13 +8,13 @@
   ],
   "expected": "Actual input, controls, HUD/UI, audio, animation and feedback are synchronized and verified through a complete observed game journey, not decorative strings or static screenshots.",
   "gate": "HG02",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "structural",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "2648b2692bbfb26574c52a4f0b74407ff1ae041432fdaa3a9a303b650e0808c8",
+  "record_sha256": "93c79912d49df2995c5a2a80ec5989ace203d2b11090de1a57f6efe9b8aef006",
   "requirement_ids": [
     "REQ-APGGE-018"
   ],

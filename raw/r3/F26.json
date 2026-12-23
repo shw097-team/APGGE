@@ -8,13 +8,13 @@
   ],
   "expected": "Structural and product mutation suites use isolated temp roots and pass concurrently with no leftover workspace directories.",
   "gate": "HG14",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "2e8490d7590f6fd1dabdb3a9fe93c68effedc2e947d2d75e816972753d8e9353",
+  "record_sha256": "be98f17752490610a80b9cbcd2d55d4ac627e761f14c850db48ef58e3a66952e",
   "requirement_ids": [
     "REQ-APGGE-041"
   ],

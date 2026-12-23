@@ -8,13 +8,13 @@
   ],
   "expected": "Canonical generator reproduces 60-row tool table and R4 AMBP tables exactly in isolated rebuild; no regression to stale 50-row/0.7-only state.",
   "gate": "HG14",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "81d6d3c0faa3298fedc4fa4d43f751a4bbf78d3224092a5824a8091d0e8f5dea",
+  "record_sha256": "77deb1fa761b98952d754c300bc4f83d6337229d00b59fc7ce5a752e45daec15",
   "requirement_ids": [
     "REQ-APGGE-036"
   ],

@@ -9,13 +9,13 @@
   ],
   "expected": "HG08 No placeholder/semantic recognition passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.",
   "gate": "HG08",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "multi-oracle",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "EXTERNAL_GATE_OPEN",
-  "record_sha256": "0c8776865fbffd260a49448be2ff2675a0c6b862f62f11a684c9ca417a5f6649",
+  "record_sha256": "436537363994c210e3ef3aaaec20c7897973df8759efdc63b4f32b9496c1fc6a",
   "requirement_ids": [
     "REQ-APGGE-015"
   ],

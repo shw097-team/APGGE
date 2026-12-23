@@ -8,13 +8,13 @@
   ],
   "expected": "Defect red receipt and minimized input are preserved before patching.",
   "gate": "HG13",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "edl",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "b57d46a23046b6600380403fa6666084b99f85ee5287c2657f23946b5e3425fc",
+  "record_sha256": "978ddf1daa05588eb7bc6723a0fdae76150b3e93ca3b530272d4431ca5760ff7",
   "requirement_ids": [
     "REQ-APGGE-021"
   ],

@@ -8,13 +8,13 @@
   ],
   "expected": "AES is the sole engineering control plane; retain native Goal/Plan/subagent/worktree/resume; no fourth runtime, scheduler or mission state machine.",
   "gate": "HG14",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "governance",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "02bd10da63cbedc0f13d5f92543f3de56757ed2b5e4c99e936360fd6b51b8bfc",
+  "record_sha256": "9a09daf2d010d19ab8825c8edb75de44b866e7c02e9b5c5e45699c4f1b7febd7",
   "requirement_ids": [
     "REQ-APGGE-003"
   ],

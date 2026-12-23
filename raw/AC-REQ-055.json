@@ -8,13 +8,13 @@
   ],
   "expected": "Current docs, HUD, README, AGENTS, handoff, build metadata, status tables and claim-boundary records SHALL identify R5 as current, R1-R4 as historical, all 60 PG consumed and all R5 cases PASS_LOCAL while preserving can_accept_mission=false and host_authenticity_verified=false; stale R2/R4 current-state claims or false release/Mission claims SHALL fail claims lint.",
   "gate": "HG01",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "governance",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "f20bc6c4859751d965d018a654bb49edbd0c8e98065cc0999d488bb05d652ec1",
+  "record_sha256": "62e1b50282a4512ef93ea91a678d26a10ad40d8adb2fac497b64a75d3323c714",
   "requirement_ids": [
     "REQ-APGGE-055"
   ],

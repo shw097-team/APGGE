@@ -8,13 +8,13 @@
   ],
   "expected": "Benchmark B SHALL be the authorized Godot 4.8 legacy Windforge art remake that preserves the legacy gameplay/save baseline, passes a real headless project test and old/new paired art review, and satisfies all shared gates; the Three.js Windforge extra prototype or any non-Godot substitute SHALL fail.",
   "gate": "HG01",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "functional+visual",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "704bf80bfaddb08cbd1162330a6d6245f28a780c784322c50595316321fd679a",
+  "record_sha256": "c46b2f5e01d325c731ba6a4cf6888df0345f4c39f3abfba430200187ecbc2e79",
   "requirement_ids": [
     "REQ-APGGE-048"
   ],

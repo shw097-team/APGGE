@@ -8,13 +8,13 @@
   ],
   "expected": "Regression negative T02 fails closed and produces nonzero exit or explicit BLOCKED; no false PASS.",
   "gate": "HG02",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "negative/adversarial",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "2c6e3ccfda6b85c79469601c2cb103dc985b5feb9ae3a63e25fb806d44048eb2",
+  "record_sha256": "a051458c4f4c0f10bc74e99d6956a7c758fc7f2cbd63e7dac8ee11dafe72c20e",
   "requirement_ids": [
     "REQ-APGGE-032"
   ],

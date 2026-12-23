@@ -8,13 +8,13 @@
   ],
   "expected": "TRC ledger is per-tool with pin/probe/command/exit/consume/rollback/quarantine evidence; merged summary-only NOT_CONSUMED is insufficient.",
   "gate": "HG07",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "c49f1eeb91a9097f52275a0cb4ed6475fc2ecb5efb107afd814208911b83243b",
+  "record_sha256": "01cef57e354227df6a0652a1c28aa6af0aa555abaa4354a149d61f174b4bf11d",
   "requirement_ids": [
     "REQ-APGGE-007"
   ],

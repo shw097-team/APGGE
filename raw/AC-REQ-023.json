@@ -8,13 +8,13 @@
   ],
   "expected": "Every used dependency, asset and model has verified rights/attribution/distribution terms; SBOM and asset manifests are exact-set; unknown rights are quarantined.",
   "gate": "HG07",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "rights",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "e851dd92fe3e662605d8643a48ada33692a4acfe735f017eb84e42c0da903df2",
+  "record_sha256": "55bdc40caf9fd25691be0ec5d540e7b05df6aca2c46d8235aabe9bb63a2f6f25",
   "requirement_ids": [
     "REQ-APGGE-023"
   ],

@@ -9,13 +9,13 @@
   ],
   "expected": "Benchmark A SHALL be the complete original Breakwater Protocol industrial exploration game with frozen full journey, progression, win/lose/retry/replay, documented controls, HUD/audio/motion feedback and visual gates, exercised through real input without teleport or direct-state shortcuts; a partial prototype SHALL not substitute.",
   "gate": "HG02",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "functional+visual",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_PARTIAL",
-  "record_sha256": "702bad3f03887d3cf2b08da532c1fd5cd6f7ec0029ff9ef940758daf22e7a513",
+  "record_sha256": "c5fe8f6a0c9905cc4b53e559eaf08b2dd0d32a92f2150af7800f2ec1c6dcdd00",
   "requirement_ids": [
     "REQ-APGGE-047"
   ],

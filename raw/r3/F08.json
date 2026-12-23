@@ -8,13 +8,13 @@
   ],
   "expected": "Owner-aligned target GPU/browser profile passes p50/p95/p99, cold/hot load, memory and stability; SwiftShader is smoke-only.",
   "gate": "HG12",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "1fb6d7ba394efd5be82857ddfc85190eb6ef0d6cf63dfe69df8357f47705f93c",
+  "record_sha256": "2a1946199746ef1e537e2bb8c99ab3470d6adccf21317c1a67f441f64ec0710c",
   "requirement_ids": [
     "REQ-APGGE-019"
   ],

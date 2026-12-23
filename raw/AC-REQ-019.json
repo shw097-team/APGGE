@@ -8,13 +8,13 @@
   ],
   "expected": "Performance is measured on an Owner-aligned target hardware/browser/renderer profile with cold/hot load, memory and p50/p95/p99; software capture cannot substitute for target GPU.",
   "gate": "HG12",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "performance",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "901a9b7c1586f05c32351f94fdde3b635d2c32cdbcb9a16addf595dc5655c27a",
+  "record_sha256": "701764d8620e7624784f2990a3d6cc0d5046a36a91cd2af9617475ad25351428",
   "requirement_ids": [
     "REQ-APGGE-019"
   ],

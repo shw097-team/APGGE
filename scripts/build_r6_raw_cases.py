@@ -49,10 +49,11 @@ def classify(row: dict[str, str]) -> tuple[str, list[str], str]:
             "EXTERNAL_CUSTODY_OPEN",
             [
                 "evidence/loop/r6/benchmark-c-audit.json",
+                "evidence/loop/r6/benchmark-c-browser-journey.json",
                 "AMBP/r6/EXTERNAL-GATES.md",
                 "evidence/loop/r6/verify-r6.json",
             ],
-            "Benchmark C is a local simulated fixture only (sealed=false); external custodian/unseen evaluation remains open.",
+            "Benchmark C is a local simulated fixture only (sealed=false); local real-keyboard browser journey (win/rest/save-load/replay) passes, but external custodian/unseen evaluation remains open.",
         )
     if gate in EXTERNAL_VISUAL_GATES or reqs & EXTERNAL_VISUAL_REQS:
         return (

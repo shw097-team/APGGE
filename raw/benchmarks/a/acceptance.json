@@ -8,13 +8,13 @@
   ],
   "expected": "Benchmark A passes all shared Hard Gates and its frozen scope; B/C cannot be substituted by A.",
   "gate": "HG03",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "end-to-end",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "c91f446aa9c196694d374122f6bcbb455ae410f6cb75694e48818b309bbc0b05",
+  "record_sha256": "32ad49e5b8347c3533cb6bea5de63ea429d58401e86dc8a500e360482393502a",
   "requirement_ids": [
     "REQ-APGGE-022"
   ],

@@ -8,13 +8,13 @@
   ],
   "expected": "Benchmark B preserves the authorized legacy gameplay/save baseline and passes old/new art review; a web prototype cannot substitute.",
   "gate": "HG03",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "c4b50b99f0d23280acc64320d7ccc3aa112aa67edeece65fabd02ed60ad82e80",
+  "record_sha256": "6a0233130b9ec9d58323e20193f556ef68dc32897f96d25345d4f78325fbfda3",
   "requirement_ids": [
     "REQ-APGGE-009",
     "REQ-APGGE-022"

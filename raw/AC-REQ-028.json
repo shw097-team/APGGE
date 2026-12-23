@@ -8,13 +8,13 @@
   ],
   "expected": "Clean repository build/install/run is reproducible and offline for normal play; the shipped game does not require Codex/AES/CKRS/DeepSeek API at runtime.",
   "gate": "HG02",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "functional",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "92aba4b60165d5039a79e895343a52cd98feb7b6901f4cfaa48621871d3da7df",
+  "record_sha256": "ccacb38011c51666f6a1364181a719f519d5405cbee859c2e8de3e0bcb02c6c1",
   "requirement_ids": [
     "REQ-APGGE-028"
   ],

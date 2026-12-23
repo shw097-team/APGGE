@@ -9,13 +9,13 @@
   ],
   "expected": "HG09 No severe visual defects passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.",
   "gate": "HG09",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "multi-oracle",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "EXTERNAL_GATE_OPEN",
-  "record_sha256": "eae8808f868d8eda907e99dcde271c4587a35e5f5b93649e5290eacf67cdb1c3",
+  "record_sha256": "8182c98e1b2c6ad4f27de201442aff7f0d18f91c8a5483304c57ef9ed5911a7d",
   "requirement_ids": [
     "REQ-APGGE-015"
   ],

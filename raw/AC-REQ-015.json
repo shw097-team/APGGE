@@ -8,13 +8,13 @@
   ],
   "expected": "Use six Oracles and 15 non-compensatory Hard Gates; weighted quality scores are diagnostic only and can never offset a failed Hard Gate.",
   "gate": "HG01",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "structural",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "d236f9c4b57b8000fc7fb93251a0bf5e42d96b89048cdd31d163dac0de37677a",
+  "record_sha256": "ad40f60b123258460381f5a56e399df7a871bf809cb5427e54e4e592d64ff16b",
   "requirement_ids": [
     "REQ-APGGE-015"
   ],

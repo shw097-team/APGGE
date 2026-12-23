@@ -13,6 +13,7 @@ Method: JIT orchestration + HARNESS + LOOP + dynamic DAG, executed with mandator
 | R6-4 | R6-07, R6-08 | Governance/claims/CI/rights corrections; R6 review, acceptance and remediation reports | verifier/claims/mutations/regression green; external gates explicit |
 | R6-5 | R6-09, R6-10 | Full regression, version bump, package, manifest, secret scan, commit/push, remote readback | clean tree + remote SHA/CI readback |
 | R6-6 | R6-11 | Post-release Linux CI failure RCA: canonical-LF EVIDENCE-INDEX digests; preserve v0.2.7 immutable; publish v0.2.8 and verify CI success on Windows checkout and Linux CI | v0.2.8 CI success + readback |
+| R6-7 | R6-12 | Close local Benchmark C browser route gap; enable remote main branch protection; rebuild raw/evidence-index; publish v0.2.9 | real-keyboard Sealed journey PASS_LOCAL (sealed=false); protection active; CI/readback |
 
 Stages are sequencing only. They never reduce the final mandatory union. If a
 local gap is found in a later stage, Main reopens the owning task and appends a
@@ -43,3 +44,17 @@ bytes while the Linux checkout contains LF blobs. `scripts/build_r6_gate_union_i
 and `scripts/verify_r6.py` now hash canonical LF bytes; the index was rebuilt
 and `v0.2.8` is the replacement release. The failure and remediation are
 recorded in `AMBP/r6/FINDINGS.tsv` and `AMBP/r6/R6-AUDIT-RCA.md`.
+
+## Revision R6-7 (v0.2.9)
+
+`scripts/run_r6_sealed_journey.mjs` executes the built production Tideglass
+Foundry page with real keyboard/HUD input and no QA mode: 4 shards, 3 relays,
+exit win on turn 12/26 (score 375), deliberate hazard hit then two X rests
+restoring stability 100, HUD save/restart/load, keyboard R replay, zero exposed
+production mutators and zero console/page errors. The report keeps `sealed=false`
+and `external_custody_required=true`; external Benchmark C custody stays open.
+
+Main branch protection on `shw097-team/APGGE` is enabled via Owner-authorized
+admin credential: required status checks `APGGE local structural validation (R6
+hardening)` and `APGGE local structural gate`, strict=true, force pushes and
+deletions disabled, admin bypass kept (`enforce_admins=false`).

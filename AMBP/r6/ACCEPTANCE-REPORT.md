@@ -1,6 +1,6 @@
 # APGGE R6 Acceptance Report
 
-Product: APGGE 0.2.8 (R6 remediation revision R6-6)
+Product: APGGE 0.2.9 (R6 remediation revision R6-7)
 
 ## Disposition
 
@@ -16,7 +16,7 @@ explicitly open in
 
 ## Acceptance basis
 
-- R6 verifier: 99/99 `STRUCTURAL_PASS_ONLY` (see `evidence/loop/r6/verify-r6.json`).
+- R6 verifier: 102/102 `STRUCTURAL_PASS_ONLY` (see `evidence/loop/r6/verify-r6.json`).
 - R6 destructive mutations: 8/8 rejected (`evidence/loop/r6/r6-mutations.json`).
 - Product mutations: 8/8 rejected (`evidence/loop/r6/product-mutations.json`).
 - Unit 44 passed; E2E 68 assertions / 9 screenshots; build PASS.
@@ -35,6 +35,15 @@ explicitly open in
 - Benchmark B legacy parity: Godot 4.8 40/40 WF cases + scene boot for both
   art profiles; paired human art review remains external. Benchmark C sealed
   claim not supported (`sealed=false`).
+- Benchmark C local browser route: real-keyboard production-page journey wins
+  Tideglass Foundry on turn 12/26 (4 shards, 3 relays, exit; hazard -8 then
+  X rest +4 x2 restoring stability 100; HUD save/restart/load; R replay; 47
+  key events; exposed production mutators=[]; 0 console/page errors);
+  `sealed=false` and external custody/unseen evaluation remain open.
+- Remote `main` branch protection is active (`protection_enabled=true`):
+  required status checks `APGGE local structural validation (R6 hardening)` and
+  `APGGE local structural gate`, strict=true, force pushes/deletions disabled,
+  admin bypass kept (`enforce_admins=false`).
 - Secret scan with history: CLEAN; rights/SBOM local structural pass.
 
 ## Not accepted locally
@@ -45,8 +54,7 @@ paired old/new human art review for Benchmark B; 600-1200s Benchmark A complete
 journey; formal closure of the externally gated/partial raw cases (local
 207-case raw records and exact evidence-index/gate-union rebuild are complete,
 but 28 external gate + 3 external custody + 3 partial statuses remain open);
-Owner GDD/provider triage; remote GitHub ruleset administration; online
-OSV/REUSE.
+Owner GDD/provider triage; online OSV/REUSE.
 
 ## Claim boundary
 

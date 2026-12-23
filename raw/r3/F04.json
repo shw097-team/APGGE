@@ -8,13 +8,13 @@
   ],
   "expected": "Benchmark C is externally frozen before reveal, evaluated without leakage or retuning, and passes the same full HG harness.",
   "gate": "HG01",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "6dcc2b2dbbebb2753b55d65e9806188069da286329b9ef5d63c64276cbaf6bee",
+  "record_sha256": "8872400f813d41d9242d7e2299a7b48cbb434d31fbaac918a09a5f557f1f7c59",
   "requirement_ids": [
     "REQ-APGGE-022"
   ],

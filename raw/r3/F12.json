@@ -8,13 +8,13 @@
   ],
   "expected": "Acceptance uses an unassisted real-input journey with trace/video, full documented control matrix and zero debug teleport or direct-state shortcuts.",
   "gate": "HG02",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "c8dba2588ea71d0c2f975c8832bf50f3d87e51a0977587c5d1fd015b95c6bfb0",
+  "record_sha256": "16698de3c1560e2a7d3f23384fbd73024bedc240a5a6a0fcd1ca2f37474c2179",
   "requirement_ids": [
     "REQ-APGGE-018"
   ],

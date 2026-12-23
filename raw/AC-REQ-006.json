@@ -8,13 +8,13 @@
   ],
   "expected": "External-First discovery via CKRS/SBB-LI; material external claims require two independent supports or remain UNVERIFIED, with Build-Minimum and Reuse-with-Exit.",
   "gate": "HG07",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "research",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "aa1d7a821f00d4e8b711089a52116cb1cb2dec7db0256c40f88c78334e072af1",
+  "record_sha256": "d342a5a82a7c0b764a1abd9839132002f67bb0180fe5e1d184d57849fe4dca87",
   "requirement_ids": [
     "REQ-APGGE-006"
   ],

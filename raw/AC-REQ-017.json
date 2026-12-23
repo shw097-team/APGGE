@@ -9,13 +9,13 @@
   ],
   "expected": "Maker and reviewer operate in isolated contexts; same-model repeated scoring is not independent truth; visual judge calibration covers blindness, order swap, A/A and severe-defect recall.",
   "gate": "HG09",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "structural",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "EXTERNAL_GATE_OPEN",
-  "record_sha256": "179cc5992212a372536c0f78efaa4113af1f34f3c9643e51b7f63caaf364aa08",
+  "record_sha256": "98307fa6ba52878f1714fe8756718dc485d8d726134124b3ed0102fc01235b88",
   "requirement_ids": [
     "REQ-APGGE-017"
   ],

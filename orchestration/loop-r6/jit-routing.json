@@ -11,6 +11,8 @@
     {"id": "blender-godot-ffmpeg-chrome", "trigger": "Benchmark/asset/performance verification", "status": "INVOKED", "owner": "Main", "evidence": "evidence/loop/r6/"},
     {"id": "github-push-readback", "trigger": "Owner-authorized publication", "status": "INVOKED", "owner": "Main", "evidence": "evidence/loop/r6/remote-readback.json"},
     {"id": "cross-os-evidence-digest", "trigger": "v0.2.7 Linux CI failure RCA", "status": "INVOKED", "owner": "Main", "evidence": "evidence/release/v0.2.7/ci-failure.json"},
+    {"id": "browser-sealed-journey", "trigger": "Benchmark C local browser route gap (R6-F23)", "status": "INVOKED", "owner": "Main", "evidence": "evidence/loop/r6/benchmark-c-browser-journey.json"},
+    {"id": "github-branch-protection", "trigger": "EXT-08 remote protection admin (Owner-authorized credential)", "status": "INVOKED", "owner": "Main", "evidence": "evidence/release/v0.2.9/readback.json"},
     {"id": "external-independent-visual-legal-host-acceptance", "trigger": "formal external gates", "status": "BLOCKED_EXTERNAL_NOT_CLAIMED", "owner": "Owner/external", "evidence": "AMBP/r6/EXTERNAL-GATES.md"}
   ]
 }

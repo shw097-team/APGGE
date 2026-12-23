@@ -8,13 +8,13 @@
   ],
   "expected": "HG04 Controls and UI target passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.",
   "gate": "HG04",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "multi-oracle",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "ddf1f9823511d9b32ecfa2dc8a00ce901007b3ed12f3eac485cf8e4c77ede8f5",
+  "record_sha256": "b0258fb400ea36d651713d7bb812191f147fa30ae82b0fbc5386897fe9ce9e38",
   "requirement_ids": [
     "REQ-APGGE-015"
   ],

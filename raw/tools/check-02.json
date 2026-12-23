@@ -8,13 +8,13 @@
   ],
   "expected": "actual consumer receipt and input digest",
   "gate": "HG07",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "toolchain",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "34c1be3f822a1aaa015431b37474e32be70a72dab906d75b7242d7c65d8ad2da",
+  "record_sha256": "3a524ac82e8700ad8661e808cd069f2b7d63577b10390dc45cc23f4d5f2fddd8",
   "requirement_ids": [
     "REQ-APGGE-007"
   ],

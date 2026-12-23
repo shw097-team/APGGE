@@ -9,13 +9,13 @@
   ],
   "expected": "HG10 Art direction blind calibrated review passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.",
   "gate": "HG10",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "multi-oracle",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "EXTERNAL_GATE_OPEN",
-  "record_sha256": "f11461729db099b8941e88002d80833486eb45c32c95c69a845b3d06caaee1d6",
+  "record_sha256": "d22dc4dea51b610057587f2bb94fc1201fd2f0fccd1a8993b362550d57b48d8c",
   "requirement_ids": [
     "REQ-APGGE-015"
   ],

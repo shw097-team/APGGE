@@ -8,13 +8,13 @@
   ],
   "expected": "Formal delivery requires authentic AES full-scope FSAR/trusted-runner registration, same-digest acceptance binding, Mission Gate receipt and tested LKG/rollback.",
   "gate": "HG14",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "governance",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "EXTERNAL_GATE_OPEN",
-  "record_sha256": "7e4fd84a976115895c21b9fe7c00ec13ccc5d82d8d20e024ea3d8a1414e5bcc0",
+  "record_sha256": "7e0f1020498201a9de33192df560ca8a01f303fb0167388c7534f789f90ee121",
   "requirement_ids": [
     "REQ-APGGE-024"
   ],

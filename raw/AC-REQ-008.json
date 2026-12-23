@@ -8,13 +8,13 @@
   ],
   "expected": "Main web profile uses stock Three.js + TypeScript + Vite + WebGL2; WebGPU/TSL is conditional, not a mandatory simultaneous runtime.",
   "gate": "HG02",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "performance",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "52768000d8e4ce27fa7c03fc780aaa97742776bdad898fb13bce585d6320e7ab",
+  "record_sha256": "03d2168d12f648cda74f47c27eff979b05ae2bed4f94836fe7c33ea8351b0118",
   "requirement_ids": [
     "REQ-APGGE-008"
   ],

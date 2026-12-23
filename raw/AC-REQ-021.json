@@ -8,13 +8,13 @@
   ],
   "expected": "Double LOOP uses AES EDL: preserve red evidence, isolate a scoped patch, rerun the same Oracle, reject regression, reconcile UNKNOWN effects, and retain LKG rollback.",
   "gate": "HG13",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "governance",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "2d1806c2122bb88f477c1308149f98b0818a9f487f81e3737a7d0a024ef8297e",
+  "record_sha256": "551fca5d406ec0328be82082bc5d68a476ea7c906723e2a90329ac318bb38f56",
   "requirement_ids": [
     "REQ-APGGE-021"
   ],

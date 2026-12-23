@@ -8,13 +8,13 @@
   ],
   "expected": "Impacted plus full required regression passes with zero regression failures.",
   "gate": "HG13",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "edl",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "916ff5f26d7f575e43be9f307f8f03489c19244439602e9593716f776c06aad6",
+  "record_sha256": "70f411b6080bf54fcfa842933ab358cbedce66049f4621a61a8ed1dfce119021",
   "requirement_ids": [
     "REQ-APGGE-021"
   ],

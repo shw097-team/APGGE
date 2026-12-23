@@ -8,13 +8,13 @@
   ],
   "expected": "Greenware is P0 candidate for agentic procedural assets; Blender/Geometry Nodes/Python bake+GLB is the qualified fallback path with the same oracle.",
   "gate": "HG05",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "structural",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "0d8cda4914f168edbb2de2bcd5e01a91f5b0dc4790d12dbdfad02af9ae14acd5",
+  "record_sha256": "5ebb1b335b0e8efb30d1980e3781fec06165f01a13cf0e7c2aaff34a64d5a94a",
   "requirement_ids": [
     "REQ-APGGE-010"
   ],

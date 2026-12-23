@@ -8,13 +8,13 @@
   ],
   "expected": "All 60 PG capability IDs SHALL be required and consumed at runtime: every PG01..PG60 SHALL have a deterministic recipe implementation, an actual game geometry/material/lighting/animation/audio/UX consumer call and per-ID trace evidence; catalog-only, test-only, preview-only or vacuous collection SHALL fail.",
   "gate": "HG05",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "structural+visual",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "e57af32f032596c3b730b353b5203105ef6f9f8bf71c746125b530490880ebc5",
+  "record_sha256": "e5523a9ae693b9dda97eb719a77a95640b70cf690eaeabb248328049260c7d2a",
   "requirement_ids": [
     "REQ-APGGE-044"
   ],

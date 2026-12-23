@@ -8,13 +8,13 @@
   ],
   "expected": "Fresh remote readback binds exact main/tag/release/CI SHA and assets; stale receipt cannot close a newer commit.",
   "gate": "HG14",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "53b3b4f069d6d9a056aa3bac20688f24c6483e7ce981d93ef67d63d4115d02da",
+  "record_sha256": "fee898bf9b177b4092dfeff67a741fe2a56611f5eabe01575ae9507fdfebc07a",
   "requirement_ids": [
     "REQ-APGGE-037"
   ],

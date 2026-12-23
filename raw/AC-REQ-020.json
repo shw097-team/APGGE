@@ -8,13 +8,13 @@
   ],
   "expected": "Save/load/schema compatibility and required legacy active behavior are regression-tested; added and removed requirements use exact updated suites and an immutable oracle.",
   "gate": "HG03",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "structural",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "53a4e4f28ff8349470db36397cef2d34178f8b6152071a8055b8d76cface0316",
+  "record_sha256": "2a47f98f716fa5df3c0f3c2bc7c7449868848ced03b582f19d3c488d4491fafe",
   "requirement_ids": [
     "REQ-APGGE-020"
   ],

@@ -8,13 +8,13 @@
   ],
   "expected": "HG13 Regression and compatibility passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.",
   "gate": "HG13",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "multi-oracle",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "ae813dd519db782e5b26cbb1d1abce7c5ad1c870e562b9d9a9fabc520de78148",
+  "record_sha256": "5f01ec3cc281e0502a1213389030714ab2251789505e4953cf0debe109d505c3",
   "requirement_ids": [
     "REQ-APGGE-015"
   ],

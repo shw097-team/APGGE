@@ -9,13 +9,13 @@
   ],
   "expected": "Reference Art, Target Art, Golden Art, visual/temporal calibration fixtures, six-Oracle calibration and performance budgets SHALL be frozen digest-bound before candidate implementation; the candidate SHALL not create or mutate its own Golden/oracle, and blind semantic/visual, temporal trace/video/audio and performance evidence SHALL be recorded.",
   "gate": "HG08",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "visual+temporal+performance",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "EXTERNAL_GATE_OPEN",
-  "record_sha256": "6e50bd3e4168695772785083f58090869ac50b6d6adab7821d202047f76e05d1",
+  "record_sha256": "1dbbf39566c49d365f8de394179b20b36f6f5f854334d46578ec9fa0e00aaf8f",
   "requirement_ids": [
     "REQ-APGGE-050"
   ],

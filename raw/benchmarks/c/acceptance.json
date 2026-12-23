@@ -1,20 +1,21 @@
 {
   "case_id": "AC-BENCH-C",
-  "claim_boundary": "Benchmark C is a local simulated fixture only (sealed=false); external custodian/unseen evaluation remains open.",
+  "claim_boundary": "Benchmark C is a local simulated fixture only (sealed=false); local real-keyboard browser journey (win/rest/save-load/replay) passes, but external custodian/unseen evaluation remains open.",
   "evidence_refs": [
     "evidence/loop/r6/benchmark-c-audit.json",
+    "evidence/loop/r6/benchmark-c-browser-journey.json",
     "AMBP/r6/EXTERNAL-GATES.md",
     "evidence/loop/r6/verify-r6.json"
   ],
   "expected": "Benchmark C passes all shared Hard Gates and its frozen scope; B/C cannot be substituted by A.",
   "gate": "HG03",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "end-to-end",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "EXTERNAL_CUSTODY_OPEN",
-  "record_sha256": "c433e770b3e4379d20411f6666708617dc66f3c13d67b9e591c15e3f3cde02c4",
+  "record_sha256": "cfcdb292d3ea35e9f19f7ca56f29c7c39d4919a65982a9beb2c98fb51b4a13e1",
   "requirement_ids": [
     "REQ-APGGE-022"
   ],

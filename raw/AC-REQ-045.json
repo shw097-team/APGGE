@@ -8,13 +8,13 @@
   ],
   "expected": "The procedural asset pipeline SHALL deterministically rebuild valid glTF 2.0 GLB assets from checked-in recipes, seeds and tool locks, validate GLB magic/version/hash plus UV/PBR/LOD/rig/animation/collision provenance, and import those GLBs into the playable runtime; asset existence or screenshots SHALL not substitute for runtime import and consumption.",
   "gate": "HG05",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "structural",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "7dcc98ad0eeb2322ed9331c453e085420d7aa7b7e7f35e19adf0617a8d92c6f1",
+  "record_sha256": "70e76ec3cba75aff0e615de1692cf5ed78c43672f8dbcae75af3529645fd0d50",
   "requirement_ids": [
     "REQ-APGGE-045"
   ],

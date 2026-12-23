@@ -8,13 +8,13 @@
   ],
   "expected": "HG14 Evidence integrity and no equivocation passes exact raw evidence; any NOT_RUN/MISSING/FAIL/SKIPPED/STALE blocks.",
   "gate": "HG14",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "multi-oracle",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "80424f3b17dae7d6e9dd0b7ebd371f2df4c0de4334f1773d92ae4fc32343fba6",
+  "record_sha256": "7eca2cb22836e6fcbc721ce6e7204520c1121b464023a734b91f0bc7737aa9b9",
   "requirement_ids": [
     "REQ-APGGE-015"
   ],

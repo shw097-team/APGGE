@@ -8,13 +8,13 @@
   ],
   "expected": "WP22 exit gate passes with exact raw evidence, no stale or self-signed receipt.",
   "gate": "HG15",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "multi-oracle",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "EXTERNAL_GATE_OPEN",
-  "record_sha256": "2d661df7d1e730112e3e8f6c139a3411515791d59200f908f8e86fd7c7cb0e1e",
+  "record_sha256": "a7b1ea3577515f595e4ce34b5670a37ae16e075e4b7b4f31d4f75fb8b3034366",
   "requirement_ids": [
     "REQ-APGGE-024"
   ],

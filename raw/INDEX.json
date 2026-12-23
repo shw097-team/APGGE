@@ -10,7 +10,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-001.json",
-      "record_sha256": "b7a1e3259265b9e4d3d909cdc6cdb4dddf922ca5403b5f596811b421c5b59f49"
+      "record_sha256": "a138f7e420ace07ad42d010f8acf18a7d6d7626e72d8331e4c043a844b0116a4"
     },
     {
       "case_id": "AC-REQ-002",
@@ -21,7 +21,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-002.json",
-      "record_sha256": "ff0f88a45d568e42dfa5c8a20dce54d7f369cef34b5f079c8a4695404f052c4e"
+      "record_sha256": "ad3a4882bdbbf4626249b6b39139fe527b8d071853d8c02634d5b51e9350c387"
     },
     {
       "case_id": "AC-REQ-003",
@@ -32,7 +32,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-003.json",
-      "record_sha256": "02bd10da63cbedc0f13d5f92543f3de56757ed2b5e4c99e936360fd6b51b8bfc"
+      "record_sha256": "9a09daf2d010d19ab8825c8edb75de44b866e7c02e9b5c5e45699c4f1b7febd7"
     },
     {
       "case_id": "AC-REQ-004",
@@ -43,7 +43,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-004.json",
-      "record_sha256": "54dd7733c70accbb5b123d488c3121bdcd35384342c8cac19098234e6eed5cb7"
+      "record_sha256": "2ec28fc8f5383d0887c1e58d932aed5178a3e5a172c0eaa198834e93f57868ad"
     },
     {
       "case_id": "AC-REQ-005",
@@ -54,7 +54,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-005.json",
-      "record_sha256": "614bcf5c35c036c94451cbb103a71fa8fab6f1bfa45e2916c12d2785ea6c317f"
+      "record_sha256": "ff1d56cea2f4f88c6f4449cb679030509c212829fba8510de9b1e10019f4cc0c"
     },
     {
       "case_id": "AC-REQ-006",
@@ -65,7 +65,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-006.json",
-      "record_sha256": "aa1d7a821f00d4e8b711089a52116cb1cb2dec7db0256c40f88c78334e072af1"
+      "record_sha256": "d342a5a82a7c0b764a1abd9839132002f67bb0180fe5e1d184d57849fe4dca87"
     },
     {
       "case_id": "AC-REQ-007",
@@ -76,7 +76,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-007.json",
-      "record_sha256": "7761c35bc5ef7d2fe98c90c6762e7879b1f5106c81ed8dec785b4b5786592a5a"
+      "record_sha256": "d6fd74290e25b07705e5bbdab03dc2c2b40fd21b4025d9338c54afc732df642d"
     },
     {
       "case_id": "AC-REQ-008",
@@ -87,7 +87,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-008.json",
-      "record_sha256": "52768000d8e4ce27fa7c03fc780aaa97742776bdad898fb13bce585d6320e7ab"
+      "record_sha256": "03d2168d12f648cda74f47c27eff979b05ae2bed4f94836fe7c33ea8351b0118"
     },
     {
       "case_id": "AC-REQ-009",
@@ -98,7 +98,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-009.json",
-      "record_sha256": "c6468717bf1b17d63156caa2cd397b08f6079b0d2787fd6d85dc77d16722dd2b"
+      "record_sha256": "34130ef9316b189f9cb754ee00e35bf365cbf28f6e780660b5c1ddc719784606"
     },
     {
       "case_id": "AC-REQ-010",
@@ -109,7 +109,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-010.json",
-      "record_sha256": "0d8cda4914f168edbb2de2bcd5e01a91f5b0dc4790d12dbdfad02af9ae14acd5"
+      "record_sha256": "5ebb1b335b0e8efb30d1980e3781fec06165f01a13cf0e7c2aaff34a64d5a94a"
     },
     {
       "case_id": "AC-REQ-011",
@@ -121,7 +121,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/AC-REQ-011.json",
-      "record_sha256": "5d6896dccad0595511304f35b1e62882581e0ff1a0d5c68af00ffe3f7fedb3ef"
+      "record_sha256": "1739499e9e8053acc4d68b6a243bdc737c923d87ab2e9863d8cfcf3071eca553"
     },
     {
       "case_id": "AC-REQ-012",
@@ -132,7 +132,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-012.json",
-      "record_sha256": "41bb62f231c056974370c018fc3f4d2655563669caf541abc098956c27259801"
+      "record_sha256": "276f43cda35a419b8a083cabfc2ffbc307fd776dd151a99cb72dacde3416bd5a"
     },
     {
       "case_id": "AC-REQ-013",
@@ -143,7 +143,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-013.json",
-      "record_sha256": "27076568de809db9896c22ddfa40f6796dad96f01a7bc6364225c905e7812de0"
+      "record_sha256": "f8f4f6fb8ee2ce011fbcb52e24422aab566e56f564ebcbb2f8698220f8a3deb8"
     },
     {
       "case_id": "AC-REQ-014",
@@ -155,7 +155,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/AC-REQ-014.json",
-      "record_sha256": "29aa269130a1d29b0961c765ad9ea50f062920da7dcb8e33ccaecfc3753b0cd7"
+      "record_sha256": "ff77470f88e9d079b65d228d10a1601dc0bfa7a88c53f775d609108569fec41c"
     },
     {
       "case_id": "AC-REQ-015",
@@ -166,7 +166,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-015.json",
-      "record_sha256": "d236f9c4b57b8000fc7fb93251a0bf5e42d96b89048cdd31d163dac0de37677a"
+      "record_sha256": "ad40f60b123258460381f5a56e399df7a871bf809cb5427e54e4e592d64ff16b"
     },
     {
       "case_id": "AC-REQ-016",
@@ -178,7 +178,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/AC-REQ-016.json",
-      "record_sha256": "0c5f4eecd0b04a76d0a65dc2ddcc21376e02a7e788fe0cdd729c4c30899eb09d"
+      "record_sha256": "0bb8e9c79746d68df156a9d1d725397ee8caf2e2ba414004758bcf8e5be616e3"
     },
     {
       "case_id": "AC-REQ-017",
@@ -190,7 +190,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/AC-REQ-017.json",
-      "record_sha256": "179cc5992212a372536c0f78efaa4113af1f34f3c9643e51b7f63caaf364aa08"
+      "record_sha256": "98307fa6ba52878f1714fe8756718dc485d8d726134124b3ed0102fc01235b88"
     },
     {
       "case_id": "AC-REQ-018",
@@ -201,7 +201,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-018.json",
-      "record_sha256": "2648b2692bbfb26574c52a4f0b74407ff1ae041432fdaa3a9a303b650e0808c8"
+      "record_sha256": "93c79912d49df2995c5a2a80ec5989ace203d2b11090de1a57f6efe9b8aef006"
     },
     {
       "case_id": "AC-REQ-019",
@@ -212,7 +212,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-019.json",
-      "record_sha256": "901a9b7c1586f05c32351f94fdde3b635d2c32cdbcb9a16addf595dc5655c27a"
+      "record_sha256": "701764d8620e7624784f2990a3d6cc0d5046a36a91cd2af9617475ad25351428"
     },
     {
       "case_id": "AC-REQ-020",
@@ -223,7 +223,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-020.json",
-      "record_sha256": "53a4e4f28ff8349470db36397cef2d34178f8b6152071a8055b8d76cface0316"
+      "record_sha256": "2a47f98f716fa5df3c0f3c2bc7c7449868848ced03b582f19d3c488d4491fafe"
     },
     {
       "case_id": "AC-REQ-021",
@@ -234,7 +234,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-021.json",
-      "record_sha256": "2d1806c2122bb88f477c1308149f98b0818a9f487f81e3737a7d0a024ef8297e"
+      "record_sha256": "551fca5d406ec0328be82082bc5d68a476ea7c906723e2a90329ac318bb38f56"
     },
     {
       "case_id": "AC-REQ-022",
@@ -245,7 +245,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-022.json",
-      "record_sha256": "239e42eea071a86eeeb7ae9d95b57b8bff7eb6bc4d6847de5af524d8c8de0c2a"
+      "record_sha256": "28d5b07c049d83b4671d1dc834f32bd61df46fca26a93298bb2e8c15d4752798"
     },
     {
       "case_id": "AC-REQ-023",
@@ -256,7 +256,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-023.json",
-      "record_sha256": "e851dd92fe3e662605d8643a48ada33692a4acfe735f017eb84e42c0da903df2"
+      "record_sha256": "55bdc40caf9fd25691be0ec5d540e7b05df6aca2c46d8235aabe9bb63a2f6f25"
     },
     {
       "case_id": "AC-REQ-024",
@@ -267,7 +267,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/AC-REQ-024.json",
-      "record_sha256": "7e4fd84a976115895c21b9fe7c00ec13ccc5d82d8d20e024ea3d8a1414e5bcc0"
+      "record_sha256": "7e0f1020498201a9de33192df560ca8a01f303fb0167388c7534f789f90ee121"
     },
     {
       "case_id": "AC-REQ-025",
@@ -278,7 +278,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-025.json",
-      "record_sha256": "68b9b3a86a95dc30361b8b35fb14a2539619d9f8800c2dc9382e7be46e6f53c3"
+      "record_sha256": "46e72e3e4f0099b44099c79e0f9fad0721c62b584a34f60c1059c1d0ad47ba3e"
     },
     {
       "case_id": "AC-REQ-026",
@@ -289,7 +289,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-026.json",
-      "record_sha256": "a23287af2f38f72ff626bb15ff6c4011570dba5bc30ba97cc0a04dc3c82b1b59"
+      "record_sha256": "f70d1d8e19055e9e2d00e2136a7f9f84e16a06046afa0bc9a361120f268dc984"
     },
     {
       "case_id": "AC-REQ-027",
@@ -300,7 +300,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-027.json",
-      "record_sha256": "dcc88e5e9f207873472b117b6800b916ff9431c10870e34f5492e8ad6bf34541"
+      "record_sha256": "0c6e7d847af14d15c8302919caa28f1766f49997857294f73f7df3ee2f5bfbd7"
     },
     {
       "case_id": "AC-REQ-028",
@@ -311,7 +311,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-028.json",
-      "record_sha256": "92aba4b60165d5039a79e895343a52cd98feb7b6901f4cfaa48621871d3da7df"
+      "record_sha256": "ccacb38011c51666f6a1364181a719f519d5405cbee859c2e8de3e0bcb02c6c1"
     },
     {
       "case_id": "AC-REQ-029",
@@ -322,7 +322,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-029.json",
-      "record_sha256": "f92d4d4f6a81048cd930b78f2fffda6474eab5e87fa809eaf6eb9583925024f0"
+      "record_sha256": "c5b3bf661053449b276430ab3ef09df9e300b5bfc74480151fcd8575f2528c1f"
     },
     {
       "case_id": "AC-REQ-030",
@@ -333,7 +333,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-030.json",
-      "record_sha256": "7d0feb79ba73d50eadc1f54b340532ee38d5fa6832247a941b41827ca21b9d27"
+      "record_sha256": "794ed3ed63794e8985bcc7e446689d69cbe5ebeb3986985592adc1464e6c4e68"
     },
     {
       "case_id": "AC-REQ-031",
@@ -344,7 +344,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-031.json",
-      "record_sha256": "900aaa41d495281ed327ab62aa4a8eadba3b757c2433d2f42b675390f2a42343"
+      "record_sha256": "47fde721b7e442a329749e94c6b9d0a3207b27f410ab493668a2b1aeaabc7b5e"
     },
     {
       "case_id": "AC-REQ-032",
@@ -355,7 +355,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-032.json",
-      "record_sha256": "ca535b02bdbd9e4b20212bc56e92ace6d5c8fe38df3ea1e7a2817bc0a7cdb798"
+      "record_sha256": "142a36ce614c2d8e9ca263ef033a6a437926f067d6b40ff45724e706dd5c4fd9"
     },
     {
       "case_id": "AC-REQ-033",
@@ -366,7 +366,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-033.json",
-      "record_sha256": "314455626978c941303af2d292b051edcc692fd57b7a252f133903718e16363b"
+      "record_sha256": "82b66f481ea47ca16bb526e3d00de987ec245ba7432dc0765e2dda4a8fdbab33"
     },
     {
       "case_id": "AC-REQ-034",
@@ -377,7 +377,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-034.json",
-      "record_sha256": "c8f7029df04361df582220ef7b94463f4b6863a7dfed96dd39311d1b38221f7c"
+      "record_sha256": "8298d337bade0c6a809f4784fbec40f8fc23054fc4c59ae72b645567954cbf8e"
     },
     {
       "case_id": "AC-REQ-035",
@@ -388,7 +388,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-035.json",
-      "record_sha256": "efff78e54b794f84044cf51cc714ad7d861d9f9bff7918d4f0dc28cbfdc15ff5"
+      "record_sha256": "68257863c02ab5cf37d35cddd2a536fa0ea69404a6f34ff7965ee441b44a84bd"
     },
     {
       "case_id": "AC-REQ-036",
@@ -399,7 +399,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-036.json",
-      "record_sha256": "5d65ee6af3610f4483133197083862225e489d08a9148fe0888b8c70e109e444"
+      "record_sha256": "f0ee83464b396f1d5254613b1f043ad30946a7b8b8da3906eaa012e302748865"
     },
     {
       "case_id": "AC-REQ-037",
@@ -410,7 +410,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-037.json",
-      "record_sha256": "7e0a2cf4f0abc36e58112a2c3e2542b0f6138e105a02c032ac9ad02777367d40"
+      "record_sha256": "453125a3e71eb31ce7245a5826e6da91509b60ad0e91cc43e12405989f1acf1d"
     },
     {
       "case_id": "AC-REQ-038",
@@ -421,7 +421,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-038.json",
-      "record_sha256": "5702c833b42ce57b1af1c1d43af41f8176e8a0915a4f3ae5d2d215bb15353cd4"
+      "record_sha256": "61cb980bfc25bd91875619b5bb03f550b4a01ed99d5af86ddca6350ab6d07f7c"
     },
     {
       "case_id": "AC-REQ-039",
@@ -432,7 +432,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-039.json",
-      "record_sha256": "22cdedbd24c77b5e9e2f81af5055c6c34f326215af407387f679dd1d19fdf3aa"
+      "record_sha256": "4f6a1e402da60eaa22e405924912f104a5669c4bee45f3597f41f22844a0d6aa"
     },
     {
       "case_id": "AC-REQ-040",
@@ -443,7 +443,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-040.json",
-      "record_sha256": "b393bf08d7c4e2992ea2842e914bb325760ece9545de2f16a27d7300958b9a0e"
+      "record_sha256": "2eae203e676910b5584cf8544431dab490ba8585fec27d36463761ee11286d13"
     },
     {
       "case_id": "AC-REQ-041",
@@ -454,7 +454,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-041.json",
-      "record_sha256": "4e66e692cbfa861f53124b7cfe0ac2f32c0774b919f22228e24bcc2f26d0faaf"
+      "record_sha256": "1fb487f8a238ab531432569d2493b1e1095a16dc4ded62dd02e3bc2ec5f3e5da"
     },
     {
       "case_id": "AC-REQ-042",
@@ -465,7 +465,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-042.json",
-      "record_sha256": "db61ef4ca2bcff44e128cc57abdb713ee57496d4f1ce2cc21d119fc308a93997"
+      "record_sha256": "fb63d133256786f1d60acedcd2a41eff1d02e8e16c3abedaf30c81bcd0c38623"
     },
     {
       "case_id": "AC-REQ-043",
@@ -476,7 +476,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-043.json",
-      "record_sha256": "f8854d2f70afceca5d9e547d1f8eb849bf4f7240fc6783905e7ec0557fa52a30"
+      "record_sha256": "0d5c9a227459e5211c0269ca2ade84937efcd8754b310032b962743617717aa4"
     },
     {
       "case_id": "AC-REQ-044",
@@ -487,7 +487,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-044.json",
-      "record_sha256": "e57af32f032596c3b730b353b5203105ef6f9f8bf71c746125b530490880ebc5"
+      "record_sha256": "e5523a9ae693b9dda97eb719a77a95640b70cf690eaeabb248328049260c7d2a"
     },
     {
       "case_id": "AC-REQ-045",
@@ -498,7 +498,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-045.json",
-      "record_sha256": "7dcc98ad0eeb2322ed9331c453e085420d7aa7b7e7f35e19adf0617a8d92c6f1"
+      "record_sha256": "70e76ec3cba75aff0e615de1692cf5ed78c43672f8dbcae75af3529645fd0d50"
     },
     {
       "case_id": "AC-REQ-046",
@@ -509,7 +509,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-046.json",
-      "record_sha256": "1ea9bdb9b67b180e25915449eb006643cb73d55c5b6f17c43975ee53ca471b64"
+      "record_sha256": "627c376348581e56f6b3c675baaf4854e9e89426946415890ba4f46d2e5fb849"
     },
     {
       "case_id": "AC-REQ-047",
@@ -521,7 +521,7 @@
       ],
       "r6_status": "LOCAL_PARTIAL",
       "raw_path": "raw/AC-REQ-047.json",
-      "record_sha256": "702bad3f03887d3cf2b08da532c1fd5cd6f7ec0029ff9ef940758daf22e7a513"
+      "record_sha256": "c5fe8f6a0c9905cc4b53e559eaf08b2dd0d32a92f2150af7800f2ec1c6dcdd00"
     },
     {
       "case_id": "AC-REQ-048",
@@ -532,18 +532,19 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-048.json",
-      "record_sha256": "704bf80bfaddb08cbd1162330a6d6245f28a780c784322c50595316321fd679a"
+      "record_sha256": "c46b2f5e01d325c731ba6a4cf6888df0345f4c39f3abfba430200187ecbc2e79"
     },
     {
       "case_id": "AC-REQ-049",
       "evidence_refs": [
         "evidence/loop/r6/benchmark-c-audit.json",
+        "evidence/loop/r6/benchmark-c-browser-journey.json",
         "AMBP/r6/EXTERNAL-GATES.md",
         "evidence/loop/r6/verify-r6.json"
       ],
       "r6_status": "EXTERNAL_CUSTODY_OPEN",
       "raw_path": "raw/AC-REQ-049.json",
-      "record_sha256": "57016eef1a34c5ea0f8a4acecc05b10f7c0a62ddd9f0f5b9243d80a561c1bccc"
+      "record_sha256": "d0e69cf3199f741ec3baed597a8796cf60684029d9dcc261b53df6bb13acf845"
     },
     {
       "case_id": "AC-REQ-050",
@@ -555,7 +556,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/AC-REQ-050.json",
-      "record_sha256": "6e50bd3e4168695772785083f58090869ac50b6d6adab7821d202047f76e05d1"
+      "record_sha256": "1dbbf39566c49d365f8de394179b20b36f6f5f854334d46578ec9fa0e00aaf8f"
     },
     {
       "case_id": "AC-REQ-051",
@@ -566,7 +567,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-051.json",
-      "record_sha256": "4579ce53dfd3f0ad16d19863e99fa7ba1b8851c3f64f234ce1e2ff1d2baeb389"
+      "record_sha256": "ae53cac4d3e543e65848fbc7ada3de3a881e3c1a3f368887412997c54a5fa225"
     },
     {
       "case_id": "AC-REQ-052",
@@ -577,7 +578,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-052.json",
-      "record_sha256": "8681d4bdad55154314f4ff5f020210d8f0e05c996880c4ce6686a69a0411a26b"
+      "record_sha256": "cd94790e4546ccc9c1984a45e7e2e24bcca2ae50e4b4784a3decf6f2c931794a"
     },
     {
       "case_id": "AC-REQ-053",
@@ -588,7 +589,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-053.json",
-      "record_sha256": "32608ff3247121973692813b645be3d24ab9394da927999331365924c32ac1a0"
+      "record_sha256": "a98ec5da5f23b7d15ac5d3e49fc024e71330ba0623afa1735801c0e8f41802bb"
     },
     {
       "case_id": "AC-REQ-054",
@@ -599,7 +600,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-054.json",
-      "record_sha256": "978a815c8fa4633d4fbb5e7495263da3c177509525272f6bb623fd8304a9429f"
+      "record_sha256": "f21bdc92ccfae97d82faf0d65b383fe6c76dbf0040a5d9b667399ab124155962"
     },
     {
       "case_id": "AC-REQ-055",
@@ -610,7 +611,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-055.json",
-      "record_sha256": "f20bc6c4859751d965d018a654bb49edbd0c8e98065cc0999d488bb05d652ec1"
+      "record_sha256": "62e1b50282a4512ef93ea91a678d26a10ad40d8adb2fac497b64a75d3323c714"
     },
     {
       "case_id": "AC-REQ-056",
@@ -621,7 +622,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-056.json",
-      "record_sha256": "dc7ecbd2a338e1ac02d6213b0740af32a98967c3e766b0a5c34e62467eedddc8"
+      "record_sha256": "f6fdafc81d51440e9ffcbfc50cfe9660728903800f9f8b7759f857fc990e9179"
     },
     {
       "case_id": "AC-REQ-057",
@@ -632,7 +633,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/AC-REQ-057.json",
-      "record_sha256": "d748b15c561007e87db9ed1ab5a515bbedbb63288d5d1870eb3269eb18ed425e"
+      "record_sha256": "944f6d6dc79aeeca20c46b50c614023e59500879d10149238306fda20b025b41"
     },
     {
       "case_id": "AC-HG-01",
@@ -643,7 +644,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/hg01/case.json",
-      "record_sha256": "72af6fa62dce15502dc65d5d6db0e49cef2778a9178c1ac5b44ca93db1b3d9f0"
+      "record_sha256": "35b900e7da6d329e5bcee23d0e6d087f4c89a6dfd8fe37625f41d674417b96b1"
     },
     {
       "case_id": "AC-HG-02",
@@ -654,7 +655,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/hg02/case.json",
-      "record_sha256": "a85935afe0bf514eb47885d55228b4c66bd8458c1f5f1d55f78f3061dc05b615"
+      "record_sha256": "dcdc11e8aa0f217162abca61334cfa13c539d1708ba08df285d541ff969df082"
     },
     {
       "case_id": "AC-HG-03",
@@ -665,7 +666,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/hg03/case.json",
-      "record_sha256": "c359d2ab7a97d829f756ae2009473538df569e2d5488218f406e3152880f664d"
+      "record_sha256": "ef026b8e3b127bf8e15367890346ed887732a6426336f065a5b2513219d677f0"
     },
     {
       "case_id": "AC-HG-04",
@@ -676,7 +677,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/hg04/case.json",
-      "record_sha256": "ddf1f9823511d9b32ecfa2dc8a00ce901007b3ed12f3eac485cf8e4c77ede8f5"
+      "record_sha256": "b0258fb400ea36d651713d7bb812191f147fa30ae82b0fbc5386897fe9ce9e38"
     },
     {
       "case_id": "AC-HG-05",
@@ -687,7 +688,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/hg05/case.json",
-      "record_sha256": "ac8c5145c00c80656831335debb6887f5dce818c47a3c7088308aee953f035a4"
+      "record_sha256": "1056f86ee079e9093b69b14b152ae5dea555df0083797cc8eddb0c161319c872"
     },
     {
       "case_id": "AC-HG-06",
@@ -698,7 +699,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/hg06/case.json",
-      "record_sha256": "b42bb52baa185aadd5a7eb7df49244fd63549c7da2c8c698e3b73a7a3264ae88"
+      "record_sha256": "db5493c0cfe26141859f2d6c11aa8304a7ea9525c3aad24d554df4779afe73ac"
     },
     {
       "case_id": "AC-HG-07",
@@ -709,7 +710,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/hg07/case.json",
-      "record_sha256": "2d27f91b212152f9949f5bcf732bc0056dbb61d4a82860369fdbf3a16139942b"
+      "record_sha256": "b8c962bd8a6d91c9733526085ab8c27d65615e0795e250c6125f853cb0f5db2a"
     },
     {
       "case_id": "AC-HG-08",
@@ -721,7 +722,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/hg08/case.json",
-      "record_sha256": "0c8776865fbffd260a49448be2ff2675a0c6b862f62f11a684c9ca417a5f6649"
+      "record_sha256": "436537363994c210e3ef3aaaec20c7897973df8759efdc63b4f32b9496c1fc6a"
     },
     {
       "case_id": "AC-HG-09",
@@ -733,7 +734,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/hg09/case.json",
-      "record_sha256": "eae8808f868d8eda907e99dcde271c4587a35e5f5b93649e5290eacf67cdb1c3"
+      "record_sha256": "8182c98e1b2c6ad4f27de201442aff7f0d18f91c8a5483304c57ef9ed5911a7d"
     },
     {
       "case_id": "AC-HG-10",
@@ -745,7 +746,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/hg10/case.json",
-      "record_sha256": "f11461729db099b8941e88002d80833486eb45c32c95c69a845b3d06caaee1d6"
+      "record_sha256": "d22dc4dea51b610057587f2bb94fc1201fd2f0fccd1a8993b362550d57b48d8c"
     },
     {
       "case_id": "AC-HG-11",
@@ -756,7 +757,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/hg11/case.json",
-      "record_sha256": "02b8b876a6b95cf2dc903430288ce34dc8b81d4620bff06a3f2df87f387e234d"
+      "record_sha256": "8f0a0a9eefbc6c54137aeede488ca079a5eb0756bdcc472c7a3ed1fed4830ce9"
     },
     {
       "case_id": "AC-HG-12",
@@ -767,7 +768,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/hg12/case.json",
-      "record_sha256": "36a1ff9b6cb8251c0aae3dd5223287dd648b336dba1fb2ee0044f719e6ccb028"
+      "record_sha256": "cd7b2f9bd652ff415798ba1c74d43800f67c2ca654b93fcb49210306624eaa31"
     },
     {
       "case_id": "AC-HG-13",
@@ -778,7 +779,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/hg13/case.json",
-      "record_sha256": "ae813dd519db782e5b26cbb1d1abce7c5ad1c870e562b9d9a9fabc520de78148"
+      "record_sha256": "5f01ec3cc281e0502a1213389030714ab2251789505e4953cf0debe109d505c3"
     },
     {
       "case_id": "AC-HG-14",
@@ -789,7 +790,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/hg14/case.json",
-      "record_sha256": "80424f3b17dae7d6e9dd0b7ebd371f2df4c0de4334f1773d92ae4fc32343fba6"
+      "record_sha256": "7eca2cb22836e6fcbc721ce6e7204520c1121b464023a734b91f0bc7737aa9b9"
     },
     {
       "case_id": "AC-HG-15",
@@ -800,7 +801,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/hg15/case.json",
-      "record_sha256": "2cc0a13ee4216ebd4326c782a2d9dffed40a2001d9063135f74feaf7d5b7b299"
+      "record_sha256": "a0e4580d23476ed9dc5374a759e0d0904c8d18388f5c157b37eebbc0ce7f1cbd"
     },
     {
       "case_id": "AC-WP00",
@@ -811,7 +812,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/workpackages/WP00.json",
-      "record_sha256": "d50df05466e83404d858e33b81841fe22a3c21af00b2f470ae72dd117df7bc38"
+      "record_sha256": "6530cf3b1276e8401fccfe34136a47b121c658f6af675815c5745000411283c5"
     },
     {
       "case_id": "AC-WP01",
@@ -822,7 +823,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/workpackages/WP01.json",
-      "record_sha256": "cc267e03fc65d184ffe222d5be5cd15b9b653e787a42b051d28d672a5592eef9"
+      "record_sha256": "a04d3321b4755e8e68d3d14c71d2a14a6de9bf745fedf2ad500cd276f2e143f4"
     },
     {
       "case_id": "AC-WP02",
@@ -833,7 +834,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/workpackages/WP02.json",
-      "record_sha256": "5615bc7f19b29697ccb90ee26b51822a43bd1d3a079749d6c5e2f7f8ee8bfd03"
+      "record_sha256": "8b29d81463f33fa6f9905ab9136c26ffd5e9508b583f07a01564377cf59d14ed"
     },
     {
       "case_id": "AC-WP03",
@@ -844,7 +845,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/workpackages/WP03.json",
-      "record_sha256": "f4f37c29faa3b77b06898493699f5c3233eff55cae292b74b0e09b5500723240"
+      "record_sha256": "83bdf337a8e0e07ba3f7321639f7f2d1d16ab623959e3f2e8f68749e8233acec"
     },
     {
       "case_id": "AC-WP04",
@@ -855,7 +856,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/workpackages/WP04.json",
-      "record_sha256": "a9731cf790d0e5fcef5d086912f6142f5f048c3c9b7acff17107720d5fbe1732"
+      "record_sha256": "9860c6be5679b402083895058ad9e970e444ae76cd6494af505460fac5af3a72"
     },
     {
       "case_id": "AC-WP05",
@@ -866,7 +867,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/workpackages/WP05.json",
-      "record_sha256": "abad140f2dddc2aaa4de7e1997030f3f03e76555137bcf9aef16c291679dda75"
+      "record_sha256": "278f681b37b756d10e3a6398d1f1078f0189f7b165deea6ac43ef33fcec30b60"
     },
     {
       "case_id": "AC-WP06",
@@ -877,7 +878,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/workpackages/WP06.json",
-      "record_sha256": "c9c5901371554ef094146bf14520b5c88cf815da45218449cb993154c36b0de2"
+      "record_sha256": "439fd5eefe7b446ab4548a7e8e016ec20d22190212e9309887bdc9af35f14404"
     },
     {
       "case_id": "AC-WP07",
@@ -888,7 +889,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/workpackages/WP07.json",
-      "record_sha256": "63d2e75569dd2c3ce5ea92c96db9484060135169ea852c0e58597756f3ae28c1"
+      "record_sha256": "c5126cd54ac6ee455700ba485bcfca473f6e98a327a011d31d8fc46433ed2e7e"
     },
     {
       "case_id": "AC-WP08",
@@ -899,7 +900,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/workpackages/WP08.json",
-      "record_sha256": "674c8be20ffe402d1359f57d6ac584e9ec54e3a8467c67e778b3779ce044cef6"
+      "record_sha256": "a40af13c76c10ebf6d1976c7242ba96d8389585bdd45e8b0398f30dce296c07e"
     },
     {
       "case_id": "AC-WP09",
@@ -910,7 +911,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/workpackages/WP09.json",
-      "record_sha256": "7ee7310b133ae6b42823a80943b8179cd9b8518a232e2c72b808c564e8dd6d1c"
+      "record_sha256": "252aad0e2c7cf09164a9ab8c729b3a194324d625e7220ed675a7a29b360ff684"
     },
     {
       "case_id": "AC-WP10",
@@ -921,7 +922,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/workpackages/WP10.json",
-      "record_sha256": "d6613eb76c03fa8404a11bf16706e05c9dae113a01a3bd5e914939414be2c530"
+      "record_sha256": "8d600038f55fa77cd72fb865eef8c44af92ea8b04c8ff439cd264828abbcb133"
     },
     {
       "case_id": "AC-WP11",
@@ -932,7 +933,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/workpackages/WP11.json",
-      "record_sha256": "e011c8cb6960bd11e5d6e3df110c197926bac82ed393f71a89ab1da030c20180"
+      "record_sha256": "42e64a2cc1cbe845c8cb349bacd0b8023203cc86f7988a07edec0e7d843581b8"
     },
     {
       "case_id": "AC-WP12",
@@ -943,7 +944,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/workpackages/WP12.json",
-      "record_sha256": "4740c5e41c7728862881d8f94dc8a44ae0fe14c12a38846f4f3571522bac742e"
+      "record_sha256": "a8ca5e303e732629911940925bd7f62c416140307f3ce485fc7a4986ccd1cc9d"
     },
     {
       "case_id": "AC-WP13",
@@ -955,7 +956,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/workpackages/WP13.json",
-      "record_sha256": "bd7a49ae6e4184ed49aab0c55b5f128c09fb2c2e8fff6173404ef7e13f4b5332"
+      "record_sha256": "04f3a18053d1dcec34f8f295bd57925eb9d9581524216915bac47533f3e8f6db"
     },
     {
       "case_id": "AC-WP14",
@@ -967,7 +968,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/workpackages/WP14.json",
-      "record_sha256": "f3ce60e1f2c51bf02743da0f403dda97ea4f0ec354936e16fc185ba387a96f0a"
+      "record_sha256": "3ab92c7c122be5d0655a2e8c167247b382321b04e38a828f7d9bb87a99dec881"
     },
     {
       "case_id": "AC-WP15",
@@ -978,7 +979,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/workpackages/WP15.json",
-      "record_sha256": "47ba1f04175da12c70c02366e9200143cd57a87dfabf8dc09a084d7b62fa88f5"
+      "record_sha256": "1c8ddaa3c2958759df0ec7cca18c40cbccc15e242880ba76daf342e4df24c0ef"
     },
     {
       "case_id": "AC-WP16",
@@ -989,7 +990,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/workpackages/WP16.json",
-      "record_sha256": "ac57f00a5166a2cc70c79611ffc4a6f5bd748d8548da98dda58efef9f862a9ff"
+      "record_sha256": "5935e18cd96bc72fa2f3a0ba75cdf8ab75efbd19263cc1ca1d522df2d4083b07"
     },
     {
       "case_id": "AC-WP17",
@@ -1000,7 +1001,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/workpackages/WP17.json",
-      "record_sha256": "6b3ee73d9402e000e6240d37391f4d99f6d3803da4786af6039f378ec3f95f54"
+      "record_sha256": "d31d3f3f4412684adcf4f15fe558d04f4d80c32701dc8d6e39067b51796f1f55"
     },
     {
       "case_id": "AC-WP18",
@@ -1011,7 +1012,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/workpackages/WP18.json",
-      "record_sha256": "641fd1679e317e3bc05b53f4c182918cb4a99f59e075383f154edb88de09ae2b"
+      "record_sha256": "1d58832865894bd4c6f3f40e062ac814729ccb490ef17d84450b2782c5777241"
     },
     {
       "case_id": "AC-WP19",
@@ -1022,7 +1023,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/workpackages/WP19.json",
-      "record_sha256": "223018085b3043fb96ae7d8d5dfd92d7d4e471ff4861cb79dfdac4d0e59ecafb"
+      "record_sha256": "dcee5f861abfdcf9aa818d8f1a0e0e5e60c449ae2913d954b598ddf08724bbe9"
     },
     {
       "case_id": "AC-WP20",
@@ -1033,7 +1034,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/workpackages/WP20.json",
-      "record_sha256": "863498d8f0c401797a7665362f204856129f4de4871ed6ea4d39867acb0c6b3c"
+      "record_sha256": "533b49ef31760e5607677c8abfd4a2d3b70b220e6ecaed77fd3d55a20f6d5582"
     },
     {
       "case_id": "AC-WP21",
@@ -1044,7 +1045,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/workpackages/WP21.json",
-      "record_sha256": "fc3e937adbc8bf9ba008e5c489cf2ea1921b09826277a2554834446aa7971434"
+      "record_sha256": "4e39d6b95ec7050b10064359493cb66f420fee68b922ccaa903c1c7e5c1a5cf0"
     },
     {
       "case_id": "AC-WP22",
@@ -1055,7 +1056,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/workpackages/WP22.json",
-      "record_sha256": "2d661df7d1e730112e3e8f6c139a3411515791d59200f908f8e86fd7c7cb0e1e"
+      "record_sha256": "a7b1ea3577515f595e4ce34b5670a37ae16e075e4b7b4f31d4f75fb8b3034366"
     },
     {
       "case_id": "AC-WP23",
@@ -1066,7 +1067,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/workpackages/WP23.json",
-      "record_sha256": "0a99e3b4b134387f8525b83676786d2f79193c45c9e4771c0d11bb8e512292b8"
+      "record_sha256": "06307fedc8e1b1056e12ccf44bc3cf85d576f284ff245586d9d93f881c2205fa"
     },
     {
       "case_id": "AC-WP08a",
@@ -1078,7 +1079,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/workpackages/WP08a.json",
-      "record_sha256": "46ed63d3d510922c83a087ab1c4704c1abbb384bb5212ee700e8fa5e0af9e4f9"
+      "record_sha256": "ef19c985502b704969cc8811004d4b4e73ccbe59cb36e663389f63a59e11bcbe"
     },
     {
       "case_id": "AC-WP13a",
@@ -1089,7 +1090,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/workpackages/WP13a.json",
-      "record_sha256": "564e33f560a54d7bf58e9782706bf1b6b5a47d2288bef4e33be2ac94e16c3962"
+      "record_sha256": "613d2b2f2f1eb8628ee8382c9b556b7c7233b99832a35dc2b6c8e7427418bf72"
     },
     {
       "case_id": "AC-PG-GEOMETRY",
@@ -1100,7 +1101,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/pg/geometry.json",
-      "record_sha256": "2f229cfc806d001c4e8872f8b91ffee0185c01916a7ec834e4f2b61ae3910855"
+      "record_sha256": "2ec765c7ea8ac7f68d218c94d5f3229db7e13e02534ee062473db0cbaf2b25c7"
     },
     {
       "case_id": "AC-PG-MATERIAL",
@@ -1111,7 +1112,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/pg/material.json",
-      "record_sha256": "001bd10c3d7fc941343d992d1ccc81b888a5ec67096ade5d3f669c7aaec55859"
+      "record_sha256": "50ebe89d7b3fd9322a187afcbec0dbe607639e3423c39052ca7f22fa8ba05162"
     },
     {
       "case_id": "AC-PG-ENVIRONMENT",
@@ -1122,7 +1123,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/pg/environment.json",
-      "record_sha256": "767e2e8ed629544cb61eda97ad8d586beb1d105fd0de0312c1a2df658e00c56e"
+      "record_sha256": "51a3a0be0a6563e0cc7a230c21ccfda1b68a736aa0d302cbd5fa78864018eca4"
     },
     {
       "case_id": "AC-PG-LIGHTING",
@@ -1133,7 +1134,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/pg/lighting.json",
-      "record_sha256": "47b6a8dfa32836e10d788ce42a1e7f4792d4dfcd0d78c8dae5d17e0b85004802"
+      "record_sha256": "14aa165ee3880890d5626dad00d5c7a3d3bb3ab392d5083ebb3b480ee330f682"
     },
     {
       "case_id": "AC-PG-ANIMATION",
@@ -1144,7 +1145,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/pg/animation.json",
-      "record_sha256": "9a2d156ab7aba5709d517b2720e72b5a49f0bf71e0c156c689ebec29ad2eedc9"
+      "record_sha256": "625ce6ceed473b5027074e265f3e936214526a42e879b8306c7aff1ce9bbc099"
     },
     {
       "case_id": "AC-PG-PRODUCTION",
@@ -1155,7 +1156,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/pg/production.json",
-      "record_sha256": "13fce79a0eac01c6bc8f40d8e6bab0c6725427415704689aab3acf1dbb39bb66"
+      "record_sha256": "7a1f42d88e47d9c37802d3dcad66f69495461e0a58eb9fb7d8ef2cf954892463"
     },
     {
       "case_id": "AC-BENCH-A",
@@ -1166,7 +1167,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/benchmarks/a/acceptance.json",
-      "record_sha256": "c91f446aa9c196694d374122f6bcbb455ae410f6cb75694e48818b309bbc0b05"
+      "record_sha256": "32ad49e5b8347c3533cb6bea5de63ea429d58401e86dc8a500e360482393502a"
     },
     {
       "case_id": "AC-BENCH-B",
@@ -1177,18 +1178,19 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/benchmarks/b/acceptance.json",
-      "record_sha256": "8c918efd7e36bc3e86c7717731d9bd4cc11caf7354881e0ce9abd94036765c5e"
+      "record_sha256": "55b9e5ecb7ce591b8f85e48858ff32750c12c4cb4df9babf1487abde3e98f72d"
     },
     {
       "case_id": "AC-BENCH-C",
       "evidence_refs": [
         "evidence/loop/r6/benchmark-c-audit.json",
+        "evidence/loop/r6/benchmark-c-browser-journey.json",
         "AMBP/r6/EXTERNAL-GATES.md",
         "evidence/loop/r6/verify-r6.json"
       ],
       "r6_status": "EXTERNAL_CUSTODY_OPEN",
       "raw_path": "raw/benchmarks/c/acceptance.json",
-      "record_sha256": "c433e770b3e4379d20411f6666708617dc66f3c13d67b9e591c15e3f3cde02c4"
+      "record_sha256": "cfcdb292d3ea35e9f19f7ca56f29c7c39d4919a65982a9beb2c98fb51b4a13e1"
     },
     {
       "case_id": "AC-T01",
@@ -1199,7 +1201,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/regression/T01.json",
-      "record_sha256": "a702a2282101770b075f17eedb817809498a41e9c3822f116370818d0d58c918"
+      "record_sha256": "627b0c387b2aa1e8a00c9262f9069e609dd247a1fd3ab627c943a5cce0adcd47"
     },
     {
       "case_id": "AC-T02",
@@ -1210,7 +1212,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/regression/T02.json",
-      "record_sha256": "2c6e3ccfda6b85c79469601c2cb103dc985b5feb9ae3a63e25fb806d44048eb2"
+      "record_sha256": "a051458c4f4c0f10bc74e99d6956a7c758fc7f2cbd63e7dac8ee11dafe72c20e"
     },
     {
       "case_id": "AC-T03",
@@ -1221,7 +1223,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/regression/T03.json",
-      "record_sha256": "2213661d08f9c1232748e50d09d96a028e2dffced990267d2800f2df51309f96"
+      "record_sha256": "1501692e48a4853749ec7280cf25fa30f9f7e906c10bbe39d97add4874780386"
     },
     {
       "case_id": "AC-T04",
@@ -1232,7 +1234,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/regression/T04.json",
-      "record_sha256": "f4465bef7677d5d276095557923547f59293a957d549539737fe36be5da0aae8"
+      "record_sha256": "c6383755275e5e3250dafbfca97cc4a737057afb690c6717ecd49bd377d491a4"
     },
     {
       "case_id": "AC-T05",
@@ -1243,7 +1245,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/regression/T05.json",
-      "record_sha256": "392afab5f0fd7b5b40ba9dcffada6c17b1982f347777f22566162134541601eb"
+      "record_sha256": "1b3ae1604d93624c1dd70aa8020ab82aaac778279b2434fb8127dfd80d3b0979"
     },
     {
       "case_id": "AC-T06",
@@ -1254,7 +1256,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/regression/T06.json",
-      "record_sha256": "4a0f5300c384478a06722d3535796d505cc953bb92c08727c9960a7fbb5214ec"
+      "record_sha256": "44a905600412f6d2788e3f316fda9bc5820b48a667017aeb2318da6e4a89a21e"
     },
     {
       "case_id": "AC-T07",
@@ -1265,7 +1267,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/regression/T07.json",
-      "record_sha256": "ddf6f61a3669f080712fc94950c4a21705bd060afd40c0bd8f8bea107e2fcca7"
+      "record_sha256": "f7347567bd90e75203decc59d3b3759f22aa4f497ec130c53093ba08fcada1c8"
     },
     {
       "case_id": "AC-T08",
@@ -1277,7 +1279,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/regression/T08.json",
-      "record_sha256": "b7013fc06a48d0cff79f550943d3dec1ecc092a23d79c69c3b942cb4b80a682f"
+      "record_sha256": "0b9eca55684ff5ba05767f5eb8b18489862d2eb8d7ce402446f65fd0f92024aa"
     },
     {
       "case_id": "AC-T09",
@@ -1289,7 +1291,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/regression/T09.json",
-      "record_sha256": "013a02b857be27531c4a9a9324218fd2c18419c7f59cb8dfa86b3fb4f67456d1"
+      "record_sha256": "082f8a2b398d5bfe5e4012946f93bef07a56802f25eccaab33093942abf84f21"
     },
     {
       "case_id": "AC-T10",
@@ -1300,7 +1302,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/regression/T10.json",
-      "record_sha256": "75cea40cdbb58da1ebb74bb74e3eb9e0ac6f907e7c7667d817bbdccc1770dce5"
+      "record_sha256": "5b9e26fe66cc6410c607eccc8bdfc84a0ade02a8bc2f6898ca28a2102fc899e7"
     },
     {
       "case_id": "AC-T11",
@@ -1311,7 +1313,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/regression/T11.json",
-      "record_sha256": "ba34293834c61633a2d6337bdcd9acccbb84896f914e9579dc4e203446b50664"
+      "record_sha256": "93f5d67e25919ff444ffb271a4252504398ecd37dc8648a33ef98eed645dc246"
     },
     {
       "case_id": "AC-T12",
@@ -1323,7 +1325,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/regression/T12.json",
-      "record_sha256": "9ddcdc79ccbe4e1333489fb6c9b814c98d604cfef55de82362bc1413e56aad7d"
+      "record_sha256": "d7306369597f3d4eef935c9aec7fdfdf1636f38ae76b05fbd04452ee3f4c27ff"
     },
     {
       "case_id": "AC-T13",
@@ -1334,7 +1336,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/regression/T13.json",
-      "record_sha256": "c81f9f53406a3d85344d0ec9144370704466a9c11f51458de95986c2e2646689"
+      "record_sha256": "bfd1eae5ebb1475f5a30500e57c0a70ea8f4ffbbc4388a2a6894b05c98cdf55a"
     },
     {
       "case_id": "AC-T14",
@@ -1345,7 +1347,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/regression/T14.json",
-      "record_sha256": "8684d1223e7cb9e491aa20fd9c6bbd5bcba981b4ad32dcc8da96ec32f4cde95b"
+      "record_sha256": "6dc5d171e7d1839d642731c0bd17d04d797bc0e5294b27f9a65047f71dcb50d4"
     },
     {
       "case_id": "AC-T15",
@@ -1356,7 +1358,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/regression/T15.json",
-      "record_sha256": "ae4675506ac6942e962ce3512de805e31ee01f5a5f87b40bf21ed18acef3127b"
+      "record_sha256": "d1a6e35419359620338f531ff7b8c601240775fef2728b54569195e71c07b59b"
     },
     {
       "case_id": "AC-T16",
@@ -1367,7 +1369,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/regression/T16.json",
-      "record_sha256": "0e38e0e7eeb925e38685f71155fb8c0f9a7a798fede669093955d8707d2533a1"
+      "record_sha256": "ed7826a6fca56bae14d6e9ee6b7208e28d30f340b4d2367b7a5e60ac058bcbfa"
     },
     {
       "case_id": "AC-T17",
@@ -1378,7 +1380,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/regression/T17.json",
-      "record_sha256": "454a0b8997a491fea77e38ad3a57f434cd34cd005a9d4626e27c2e2e2348314c"
+      "record_sha256": "3e96b5480645c20358a27d41ed0536b3c6e556cad8a95c7f5b7f98faaa5d5246"
     },
     {
       "case_id": "AC-T18",
@@ -1389,7 +1391,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/regression/T18.json",
-      "record_sha256": "ce4618fb628d67891357ba0fbbac74bec838dd745f0b0ad808edb6d88bbe7872"
+      "record_sha256": "a0b2530c5ef40f345bc1ebe484b44991d918c693f9e866db1cf92aaecc20d419"
     },
     {
       "case_id": "AC-T19",
@@ -1400,7 +1402,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/regression/T19.json",
-      "record_sha256": "2e479d91b36a42f472713e7e5b18d83590ee80048ebe9e14b56176581fb8727a"
+      "record_sha256": "e53dcd582e78636626cac4ff441751b583fbbc17e4625fc5bb99a066ceed1556"
     },
     {
       "case_id": "AC-T20",
@@ -1412,7 +1414,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/regression/T20.json",
-      "record_sha256": "b835ae2b764315b5f8e2fdb2b9e6a8fa0ee633975c486ba23fe3e6fc2120ba9c"
+      "record_sha256": "2a2a7d3b3fa572c70c2621b7f636a524f3a006bd96ce108f53a2e1e1fa2db0d8"
     },
     {
       "case_id": "AC-T21",
@@ -1423,7 +1425,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/regression/T21.json",
-      "record_sha256": "bf9915ec9b85dde95073cc4ac0fb3a774fb90b0c6904e4771694c9c5b819799e"
+      "record_sha256": "6299436fa474ceb02cf6ac449bb7b086db2f23028c96e385861b563c52f37555"
     },
     {
       "case_id": "AC-T22",
@@ -1434,7 +1436,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/regression/T22.json",
-      "record_sha256": "154581efe9b702c3b37df852763ccac316f9ee39a6d3e03c8c130ebb4234f2b0"
+      "record_sha256": "804d2ebe9ac0dc3ae1eb879dfbd9b553c4ce1fe45b7492fcf016351d148799f3"
     },
     {
       "case_id": "AC-T23",
@@ -1445,7 +1447,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/regression/T23.json",
-      "record_sha256": "a12cfac7e29df1ef870fb98c9bdca8f5533315f6bdcdba7fd364534e9a5403e1"
+      "record_sha256": "4600da5afc11ea6944336b7cf09481032e739ad2e8020a63e2ea79ac6df3a052"
     },
     {
       "case_id": "AC-T24",
@@ -1456,7 +1458,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/regression/T24.json",
-      "record_sha256": "efa1369dc0d561ee66f3f693ca8db61f097b255304dd031fe8de4b18d3fc3baa"
+      "record_sha256": "1a260aa8577c31e37c1c54f85510520a868e020f91e106d1ca04a1c612fc4664"
     },
     {
       "case_id": "AC-TOOL-01",
@@ -1467,7 +1469,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/tools/check-01.json",
-      "record_sha256": "799911b1d274d3664d0790b795d7083f91c3794fa1ebc17803358e91897a383b"
+      "record_sha256": "4985cbb49da9e9e8ad7b4b4fbaf95620bf6ca3a172e9322ab68b2c381ade949e"
     },
     {
       "case_id": "AC-TOOL-02",
@@ -1478,7 +1480,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/tools/check-02.json",
-      "record_sha256": "34c1be3f822a1aaa015431b37474e32be70a72dab906d75b7242d7c65d8ad2da"
+      "record_sha256": "3a524ac82e8700ad8661e808cd069f2b7d63577b10390dc45cc23f4d5f2fddd8"
     },
     {
       "case_id": "AC-TOOL-03",
@@ -1489,7 +1491,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/tools/check-03.json",
-      "record_sha256": "23cc0683e7d38b6c4e89f33703055ddd3b26372e898f33337e1cd97bf7385315"
+      "record_sha256": "ad80e79921b0fd59787fa842318c2c6ef319e23eb8fe650d898c118315eb42e3"
     },
     {
       "case_id": "AC-TOOL-04",
@@ -1500,7 +1502,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/tools/check-04.json",
-      "record_sha256": "20b2373468d54b79fe286339e0077259bea70f9814030ccee894c4f078d39f14"
+      "record_sha256": "f24827800269c69246b9ff665bbc81c90bcdcfb44de2b8fbcc1ada35f923ef6b"
     },
     {
       "case_id": "AC-TOOL-05",
@@ -1511,7 +1513,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/tools/check-05.json",
-      "record_sha256": "e07a0f9cf267aeaadf1e05c0975b4f1315791531616cb28b45c576375490cd4b"
+      "record_sha256": "ccd0a32f1f55b00e8c18e6d7a15c27e9279f49f7bf0f2f4894401da8dc2cc0d9"
     },
     {
       "case_id": "AC-GOV-01",
@@ -1522,7 +1524,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/governance/single_writer.json",
-      "record_sha256": "277d1c82df5f2cdc38e7388bc13769c27f6901a2ea88a2cd591c9e3b6f6c8ed4"
+      "record_sha256": "8bacede2f1f73ab3a00848eec6de85c4b92c2fc2c8a67793ee5eca5b15dd0199"
     },
     {
       "case_id": "AC-GOV-02",
@@ -1533,7 +1535,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/governance/no_fourth_runtime.json",
-      "record_sha256": "93f9f9db3df17b24822a0238da046b28d6cf0ebd4754dd5a84ec31fa87be6870"
+      "record_sha256": "7babac17209dfdf50e0273b21c6f08877ae97627b3e1cad4adb4f62abc004933"
     },
     {
       "case_id": "AC-GOV-03",
@@ -1544,7 +1546,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/governance/independent_review.json",
-      "record_sha256": "cfeed4f5b747670424798902d79cf51d1003650787da35cfa13c84581749c6bd"
+      "record_sha256": "78e17349780e1586bf24799d1ad815e6a1516da934de11945882d6c287bf4676"
     },
     {
       "case_id": "AC-GOV-04",
@@ -1555,7 +1557,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/governance/unattended_recovery.json",
-      "record_sha256": "dc2b7ae4cfce1cf4f130a4a2d57291f468ce814e38f8f800ef4df9fa2f431552"
+      "record_sha256": "71f326f8f7c72c5b197f33ebe1cecb4230f9a3d0223bcab338a6f7e126234163"
     },
     {
       "case_id": "AC-EDL-01",
@@ -1566,7 +1568,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/edl/step-01.json",
-      "record_sha256": "b57d46a23046b6600380403fa6666084b99f85ee5287c2657f23946b5e3425fc"
+      "record_sha256": "978ddf1daa05588eb7bc6723a0fdae76150b3e93ca3b530272d4431ca5760ff7"
     },
     {
       "case_id": "AC-EDL-02",
@@ -1577,7 +1579,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/edl/step-02.json",
-      "record_sha256": "f5564d0700e6b9c0988542c0b430e17acc21119af70b4a0aebb933a0ec4bdbe9"
+      "record_sha256": "5b2d3995cc63316076178c1eaee1fa3d1199aec89b77e9fce9d6416d8fed2624"
     },
     {
       "case_id": "AC-EDL-03",
@@ -1588,7 +1590,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/edl/step-03.json",
-      "record_sha256": "916ff5f26d7f575e43be9f307f8f03489c19244439602e9593716f776c06aad6"
+      "record_sha256": "70f411b6080bf54fcfa842933ab358cbedce66049f4621a61a8ed1dfce119021"
     },
     {
       "case_id": "AC-EDL-04",
@@ -1599,7 +1601,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/edl/step-04.json",
-      "record_sha256": "aff7b4bb40b7e5e5e4d9c1af12578bb83eb0c48d6e7ac89007f7e0bc133f378f"
+      "record_sha256": "e0c10ded973f6761c316d4c6037c0eaece7bbfcd7bd185fc0a733ea22f2cab55"
     },
     {
       "case_id": "AC-R3-F01",
@@ -1610,7 +1612,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F01.json",
-      "record_sha256": "5075f90ceda70c5d59df7cb670b703da501ecc41dccfd18daf630f54d0be957a"
+      "record_sha256": "f1e8bfdf4167a2844740a810d901ee2a0bf8ee453f980dbdb5d52740c0936e74"
     },
     {
       "case_id": "AC-R3-F02",
@@ -1621,7 +1623,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F02.json",
-      "record_sha256": "35e285c83204edeaf8a318bce6d155d4339aea4d4649e27ecbd3f1dd31bdc68d"
+      "record_sha256": "f8a433886a0391a78abb6fc67a6b53293bf0db67ee1770f907885595adb7d37c"
     },
     {
       "case_id": "AC-R3-F03",
@@ -1632,7 +1634,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F03.json",
-      "record_sha256": "c4b50b99f0d23280acc64320d7ccc3aa112aa67edeece65fabd02ed60ad82e80"
+      "record_sha256": "6a0233130b9ec9d58323e20193f556ef68dc32897f96d25345d4f78325fbfda3"
     },
     {
       "case_id": "AC-R3-F04",
@@ -1643,7 +1645,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F04.json",
-      "record_sha256": "6dcc2b2dbbebb2753b55d65e9806188069da286329b9ef5d63c64276cbaf6bee"
+      "record_sha256": "8872400f813d41d9242d7e2299a7b48cbb434d31fbaac918a09a5f557f1f7c59"
     },
     {
       "case_id": "AC-R3-F05",
@@ -1655,7 +1657,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/r3/F05.json",
-      "record_sha256": "ab792bf8a8280ccb1f1193caae4602736f7f4171a7657457e305a38977cc880e"
+      "record_sha256": "52157acc8b0a01a7b9911256b8bfb5ad584a9142d42b077c199994ca03844104"
     },
     {
       "case_id": "AC-R3-F06",
@@ -1666,7 +1668,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F06.json",
-      "record_sha256": "df06639af6e1342d42bd70256fee660ecaa10ce232e0516dc3ad9c05a0511c51"
+      "record_sha256": "32bb264d519e754ca71213142212510b9520ed278b96ad6bfea9b40891b411cd"
     },
     {
       "case_id": "AC-R3-F07",
@@ -1677,7 +1679,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F07.json",
-      "record_sha256": "6e84324be68e2a930debaadbf0a2a8181235d2800fdd96b44b2e30a13285ab06"
+      "record_sha256": "cba0ab73ba66eb16acdbfa9bdb59799a6ae0034968261e9c7cfa1e3b572eb81b"
     },
     {
       "case_id": "AC-R3-F08",
@@ -1688,7 +1690,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F08.json",
-      "record_sha256": "1fb6d7ba394efd5be82857ddfc85190eb6ef0d6cf63dfe69df8357f47705f93c"
+      "record_sha256": "2a1946199746ef1e537e2bb8c99ab3470d6adccf21317c1a67f441f64ec0710c"
     },
     {
       "case_id": "AC-R3-F09",
@@ -1699,7 +1701,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/r3/F09.json",
-      "record_sha256": "344fb4a0609e0a3818b87654fcae761d14291ea16d6ca05fe4c7278b9cd6e7af"
+      "record_sha256": "6d08635569137cd4cd8e25883ddac418712a90253da61c5d497e99e227421707"
     },
     {
       "case_id": "AC-R3-F10",
@@ -1710,7 +1712,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F10.json",
-      "record_sha256": "d952d23c0ac273682d535a9ab6f830064b094522c8fc4183e938de442201506e"
+      "record_sha256": "22ba06f72c08a0ba077cc1520e789fa6bde304aa45960388c6bbcb5125c350d4"
     },
     {
       "case_id": "AC-R3-F11",
@@ -1722,7 +1724,7 @@
       ],
       "r6_status": "LOCAL_PARTIAL",
       "raw_path": "raw/r3/F11.json",
-      "record_sha256": "07e7614f4ac30f814dc9564bfff066b23f2238018b34e72aad8341988ed6f99c"
+      "record_sha256": "71de39cdb319eb203d479a21b7cd7c8ce2e45f276fcbb5b22e091bf9c16ed701"
     },
     {
       "case_id": "AC-R3-F12",
@@ -1733,7 +1735,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F12.json",
-      "record_sha256": "c8dba2588ea71d0c2f975c8832bf50f3d87e51a0977587c5d1fd015b95c6bfb0"
+      "record_sha256": "16698de3c1560e2a7d3f23384fbd73024bedc240a5a6a0fcd1ca2f37474c2179"
     },
     {
       "case_id": "AC-R3-F13",
@@ -1744,7 +1746,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F13.json",
-      "record_sha256": "df37d7615f6d8959e30a0b9484339a3893cdd5306070cb27dfaa1a5ce985b332"
+      "record_sha256": "0371fec3c4fd7e4f785c18be82586234c3b4de9d343dac340313ca0829a22cbb"
     },
     {
       "case_id": "AC-R3-F14",
@@ -1755,7 +1757,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F14.json",
-      "record_sha256": "2e7f7dbb24a82389d49bbd6951ba23e0aadf552d5e1e5c83796b0f838907f5a0"
+      "record_sha256": "9e889673e1c513ebb842fd8204fa8ff5f5cb8f75fed97f1c2b32d5596a140059"
     },
     {
       "case_id": "AC-R3-F15",
@@ -1766,7 +1768,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F15.json",
-      "record_sha256": "7e128432cd5c769178b61dd3ea41d12a605fa536729c7667ea2d1c4bb0252ec4"
+      "record_sha256": "e825fa0223cd93299222732023a7528007573f257d500fdf5109a880a0f91055"
     },
     {
       "case_id": "AC-R3-F16",
@@ -1777,7 +1779,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F16.json",
-      "record_sha256": "05e22880637e6bd398926d2b44acf7923fae7b9a590fb7c9422443723a90ee1a"
+      "record_sha256": "7fb81dffa390b6eac2566da6b0d67f3828e0f58db171f7cc0a4a02e9e644e9c9"
     },
     {
       "case_id": "AC-R3-F17",
@@ -1788,7 +1790,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F17.json",
-      "record_sha256": "8b72e7e816852782685592cdac4b53f71245ea0caf6c017ed5fa8ef1d6ce66be"
+      "record_sha256": "f1e212bc159ff00a75d8be636e8eac0d0643147ff00ec841b4a07be6c8894da6"
     },
     {
       "case_id": "AC-R3-F18",
@@ -1799,7 +1801,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F18.json",
-      "record_sha256": "81d6d3c0faa3298fedc4fa4d43f751a4bbf78d3224092a5824a8091d0e8f5dea"
+      "record_sha256": "77deb1fa761b98952d754c300bc4f83d6337229d00b59fc7ce5a752e45daec15"
     },
     {
       "case_id": "AC-R3-F19",
@@ -1810,7 +1812,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F19.json",
-      "record_sha256": "ef0a1f8792e7e3d3a975d6fbb90d22059dcc531d71d91d9fbe91950b7be8312d"
+      "record_sha256": "5d705a2e4e8ddc4f9d9afadbede372986e13cef8e77f0dac6d2a11b80a726d5b"
     },
     {
       "case_id": "AC-R3-F20",
@@ -1821,7 +1823,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F20.json",
-      "record_sha256": "a515e5358afd7b96020f1f2efcae31ea673d78a5f048346a5e0e8ecd5dd7b07c"
+      "record_sha256": "f21df72301295b183607ccd69fbe9b15dd9c53d4ab91e81f8f76ffbb0964a1a3"
     },
     {
       "case_id": "AC-R3-F21",
@@ -1832,7 +1834,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F21.json",
-      "record_sha256": "53b3b4f069d6d9a056aa3bac20688f24c6483e7ce981d93ef67d63d4115d02da"
+      "record_sha256": "fee898bf9b177b4092dfeff67a741fe2a56611f5eabe01575ae9507fdfebc07a"
     },
     {
       "case_id": "AC-R3-F22",
@@ -1843,7 +1845,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F22.json",
-      "record_sha256": "f8663d3e3d48b483150ec8102fc0358f3b4350ff5d80f71581ac538a926c7dd6"
+      "record_sha256": "9ff9c9c573df6dd0a9517d5f86d312a5ea83e40f08d8348d33b51ec080801f38"
     },
     {
       "case_id": "AC-R3-F23",
@@ -1854,7 +1856,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F23.json",
-      "record_sha256": "28885c49118a8513b0f6d723912accd57a00ba594c8e959ccc9d6729c07a31fc"
+      "record_sha256": "7dbb32bdb9c3a8548a2c175c73ec379a74990d2956f4defdded8f0ba9b413f86"
     },
     {
       "case_id": "AC-R3-F24",
@@ -1865,7 +1867,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F24.json",
-      "record_sha256": "c49f1eeb91a9097f52275a0cb4ed6475fc2ecb5efb107afd814208911b83243b"
+      "record_sha256": "01cef57e354227df6a0652a1c28aa6af0aa555abaa4354a149d61f174b4bf11d"
     },
     {
       "case_id": "AC-R3-F25",
@@ -1876,7 +1878,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F25.json",
-      "record_sha256": "771a54cfa3abc7cdb9456784de39fe1ac8de1690fcfb6fbe8eac9e6b9e5c059c"
+      "record_sha256": "1c0716ad2db61cd557add8218fcdeeade3f8479be9ac982bec5a52c24140ef02"
     },
     {
       "case_id": "AC-R3-F26",
@@ -1887,7 +1889,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F26.json",
-      "record_sha256": "2e8490d7590f6fd1dabdb3a9fe93c68effedc2e947d2d75e816972753d8e9353"
+      "record_sha256": "be98f17752490610a80b9cbcd2d55d4ac627e761f14c850db48ef58e3a66952e"
     },
     {
       "case_id": "AC-R3-F27",
@@ -1898,7 +1900,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F27.json",
-      "record_sha256": "4d9f49cba63ed84a21e1341eb0b7c97748d7d7340dfc48d1ebd56ecbe8be8688"
+      "record_sha256": "2426cc02e08c5ee1e055fee6a7338d70b55ee42f4e17f3310eee3d4f63aca82c"
     },
     {
       "case_id": "AC-R3-F28",
@@ -1909,7 +1911,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r3/F28.json",
-      "record_sha256": "58f8c86c0a17b92413e37b8f9885839c9400dd7ba53cd4272af060d789a5301d"
+      "record_sha256": "baca32b0ae331f2a2f9e54d51c78f7809bb1c8ba5f02a595254626afd345c412"
     },
     {
       "case_id": "AC-STAGE-M0",
@@ -1920,7 +1922,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/stage/m0.json",
-      "record_sha256": "dc0358dda198fa939854708e63edbd9fa182e83f2c3ffed880db08fe8e4e76de"
+      "record_sha256": "e305410b444e5bca7e4e0b8703a13df2fa80ec5b91770e1e710a8afb29cc6dde"
     },
     {
       "case_id": "AC-STAGE-M1",
@@ -1931,7 +1933,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/stage/m1.json",
-      "record_sha256": "9d359b72e35fa06ec148a0797d32be337c047cc6000b9b42719f689461464810"
+      "record_sha256": "1c721a45ea34cf75635854a2c5a0810b8744b2c08da2201ef39181fcf98ef786"
     },
     {
       "case_id": "AC-STAGE-M2",
@@ -1942,7 +1944,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/stage/m2.json",
-      "record_sha256": "8cd4c80da80650fd4e3d5cc08e46ff93f95766ad743d3dc3dd0ff35c93791769"
+      "record_sha256": "54af11d0f59b2cb737c8a7362a576a6bca1a5f1b2147e712004ae517abddf2ca"
     },
     {
       "case_id": "AC-STAGE-M3",
@@ -1953,7 +1955,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/stage/m3.json",
-      "record_sha256": "0372339bf06b8795a5593cf14f68ef042a1f975a72e845e8b153314513f59358"
+      "record_sha256": "c2d251a5171611d2c03c6f1784e4f75770f51b219e406b970baccc5180957ee2"
     },
     {
       "case_id": "AC-STAGE-M4",
@@ -1964,7 +1966,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/stage/m4.json",
-      "record_sha256": "9d723ae28a898ce9536abb23b5845f5d0a951613b8ff18393fa1b1b7b9602f50"
+      "record_sha256": "2b2602cd8182e63f74f2abba70cb33516d5259a6044b76f60ce9a6f7649dbe5f"
     },
     {
       "case_id": "AC-STAGE-M5",
@@ -1975,7 +1977,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/stage/m5.json",
-      "record_sha256": "0a2e8be05dc7d359eef431d7959a46827a8556ba4b435ec1512c1d9dd844522f"
+      "record_sha256": "868c04a49e48da0cf4683f6b23d6f4bce2fc4f7454bee9ad31723ba7aec7d271"
     },
     {
       "case_id": "AC-STAGE-FINAL",
@@ -1986,7 +1988,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/stage/final.json",
-      "record_sha256": "0ae00e64b31a5f53a60b37d32e6003df5e2b734e8038ae112d02d4c97d210b23"
+      "record_sha256": "32814e01e8c9ceea7c33493e33db9c88f9e313ad676cb11e66247823978c9888"
     },
     {
       "case_id": "AC-R5-F01",
@@ -1997,7 +1999,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r5/F01.json",
-      "record_sha256": "27f2e020aea40cba819490ac0d37fe220b52723d935fef2e03ea59e2ae4ee87b"
+      "record_sha256": "1c38c031b44002b37b8648da02c8801dc3e270d3f5c8f874fca839959459c4b1"
     },
     {
       "case_id": "AC-R5-F02",
@@ -2008,7 +2010,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r5/F02.json",
-      "record_sha256": "a34efbcf0a3673fe7d587fb07ea2a5687112414162c503c6ff0d268ceb6e3100"
+      "record_sha256": "c09f64b95735e647bc6fa555b44723a9c6da36900f6202da7d4312bf6458f7e7"
     },
     {
       "case_id": "AC-R5-F03",
@@ -2019,18 +2021,19 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r5/F03.json",
-      "record_sha256": "35afaae54b02ada92f46f1e08eb50b78698e60f96f65823351945c5b8099078c"
+      "record_sha256": "f4ee98d83dff8744d8f0d8f0e4e042674ed9200f112c114658dcfa30d71022c4"
     },
     {
       "case_id": "AC-R5-F04",
       "evidence_refs": [
         "evidence/loop/r6/benchmark-c-audit.json",
+        "evidence/loop/r6/benchmark-c-browser-journey.json",
         "AMBP/r6/EXTERNAL-GATES.md",
         "evidence/loop/r6/verify-r6.json"
       ],
       "r6_status": "EXTERNAL_CUSTODY_OPEN",
       "raw_path": "raw/r5/F04.json",
-      "record_sha256": "0d002c2bb0c728ec725b354d43cd8d89bb3338a34ee80cc6fdc976fb0aaa61a1"
+      "record_sha256": "0562cc307911a6bf1f87e85aeb5ec8b8a8d7e095e134f9c419703e08058dec2d"
     },
     {
       "case_id": "AC-R5-F05",
@@ -2042,7 +2045,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/r5/F05.json",
-      "record_sha256": "cea55293ccd77767abccfad340b10192f4aed0de44f1d24c6d3dd2821d279baf"
+      "record_sha256": "4f3658d6d24e332e70421f8685487a95b64631b71e619d097ddbf936f71575e2"
     },
     {
       "case_id": "AC-R5-F06",
@@ -2053,7 +2056,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r5/F06.json",
-      "record_sha256": "59ba5461246f68d2128eb43c78980cc48405a38725a80c91abf7ba6f5d59bcf5"
+      "record_sha256": "c317e8b1c527c84dc663a1465e6b5d938642c75cce1a7d5ecca3eff579b8eae1"
     },
     {
       "case_id": "AC-R5-F07",
@@ -2064,7 +2067,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r5/F07.json",
-      "record_sha256": "58a270dfdf2efe1d0453e75a7f56eba9f4b28c29600aa6c875627deba5b89ba6"
+      "record_sha256": "07876ace93a4d21ef5622ffce8e229fa943fc6024cb670a6b5df26fe4af8be41"
     },
     {
       "case_id": "AC-R5-F08",
@@ -2075,7 +2078,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r5/F08.json",
-      "record_sha256": "4a04d8ad6250acf8d260b225f0cf0a520d0bebc2ab8c3bfc9932411cc13de82d"
+      "record_sha256": "5e18631fe7b4c6f71141fce4a32ceb452a5fd334080be5f6f35a9034b3428309"
     },
     {
       "case_id": "AC-R5-F09",
@@ -2086,7 +2089,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/r5/F09.json",
-      "record_sha256": "dd8b6045ade57131736e3fbe1568edf4eabe515a66377ceb66c0af7bb59352c4"
+      "record_sha256": "1d216e7b396901c75e27babb22cf9864910a5edf6cd3db14cb0be6473750cd44"
     },
     {
       "case_id": "AC-R5-F10",
@@ -2097,7 +2100,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r5/F10.json",
-      "record_sha256": "8cc9f73decc944fcd48969c964ea0cd4fefd1f7e8363830ff1ad4b6fb9f754e2"
+      "record_sha256": "a1ee91b38516d1514195469531a8f4c2dcce4d82b79e132a1e6b6236c1f90abe"
     },
     {
       "case_id": "AC-R5-F11",
@@ -2109,7 +2112,7 @@
       ],
       "r6_status": "LOCAL_PARTIAL",
       "raw_path": "raw/r5/F11.json",
-      "record_sha256": "1760c170f582d22fbe0765f6a50c616698c4fc8f27d22430e9edd5f632248a4f"
+      "record_sha256": "206bc57b58ddbee8b5721bddaf5699636b3a5e91a85f75aa496463e20692d4d8"
     },
     {
       "case_id": "AC-R5-F12",
@@ -2121,7 +2124,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/r5/F12.json",
-      "record_sha256": "61552a901bd75f55f57a44fd7abc23a6ae0ec8332cc3eb021e9d54cc946102e9"
+      "record_sha256": "4da90263754bb2c2b5e6051413e117ceb350395e52b7de41fb21fa241b80952b"
     },
     {
       "case_id": "AC-R5-F13",
@@ -2132,7 +2135,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r5/F13.json",
-      "record_sha256": "48e15e3a1d121f94b12f36f130ec05ac5dba89d03a4ae8227165d02a43dc91f8"
+      "record_sha256": "79dfb78a1cf05b67988fa02f33a0bd2e349cd827bd05046e2edda1993a0aa655"
     },
     {
       "case_id": "AC-R5-F14",
@@ -2144,7 +2147,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/r5/F14.json",
-      "record_sha256": "5ab2c55017c2425ae0345a0db9f780f6ce256f6e268f5145d11848b027d5e217"
+      "record_sha256": "221562a6c8d6e1343fe84f231db7d58cbd2e21828be628dae19b0ca1e3379cd6"
     },
     {
       "case_id": "AC-R5-F15",
@@ -2155,7 +2158,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r5/F15.json",
-      "record_sha256": "956eb9eccba243bf5a6d9541eb34870ac6e51343ea009561ff11b57b84d1c2b0"
+      "record_sha256": "4814afe4ac7756c6881bce4e8937d4a8e184c56fdf200a8c8eb7753839244dbb"
     },
     {
       "case_id": "AC-R5-F16",
@@ -2166,7 +2169,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r5/F16.json",
-      "record_sha256": "24b707237d0998283cd4412c01804e6529baab9e90cd46a12f52ca287d2a483f"
+      "record_sha256": "00a65ba2f131ade64e682d686ec487cc5d663779e30a79c75625fe6de786fc4c"
     },
     {
       "case_id": "AC-R5-F17",
@@ -2177,7 +2180,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r5/F17.json",
-      "record_sha256": "2d3e3d48a444674455e35aea0ba718cd40083e84a37dea781ef74243e63aa3e9"
+      "record_sha256": "632d7b6529bba2eff42dc5992862c857e4391901dd8157be9520a05880570ab4"
     },
     {
       "case_id": "AC-R5-F18",
@@ -2188,7 +2191,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r5/F18.json",
-      "record_sha256": "fccbb2beec3a6af32192b100a9dd24d4fba6585a5f10e6345c854f045fa5f29f"
+      "record_sha256": "0fb7679b14ba0c8445e8ccba696e10445422594b21049191307753cc3964c373"
     },
     {
       "case_id": "AC-R5-F19",
@@ -2199,7 +2202,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r5/F19.json",
-      "record_sha256": "5041b0873eed9406bab2407d5c78e5fe8be206335536c8c7b71b72d0d3095a47"
+      "record_sha256": "7910e018e23f3f1d17d30e56c84729569f1a2cf2c573c23b432ed6a925f4d170"
     },
     {
       "case_id": "AC-R5-F20",
@@ -2210,7 +2213,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r5/F20.json",
-      "record_sha256": "034f8232c30ca9e00eec69f14fdd467287c2e4b325eb2cfee91f556e06dfbcac"
+      "record_sha256": "cb045384686bcbffb6f97bd1b82b45115fb82f027a41f1d1eb2cf731d202c09e"
     },
     {
       "case_id": "AC-R5-F21",
@@ -2221,7 +2224,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r5/F21.json",
-      "record_sha256": "714463d04e53d9503287a5debd2eeef191ddc31f9b9622b7cba9632a5689882d"
+      "record_sha256": "0c9fba30795e610420e98a10926861f99629ac6c1a0a1e49df24f4a304aeedb7"
     },
     {
       "case_id": "AC-R5-F22",
@@ -2232,7 +2235,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r5/F22.json",
-      "record_sha256": "652fb951029c7d8c2926ea0220d7f2ecf5b514f103638a4b7210a3a43b466320"
+      "record_sha256": "5c88d2a57f01307558d65a77ae78d0b9b26baa872933a87194198e52b4f4b017"
     },
     {
       "case_id": "AC-R5-F23",
@@ -2243,7 +2246,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r5/F23.json",
-      "record_sha256": "b189a24f77bf99ff8f01d0630282a3a1e335092fbd08b153d4745cae74206200"
+      "record_sha256": "1a015f27740f8233ebd6102e78b3b2018c20454361ac0c78a5e84eb5c448f5ea"
     },
     {
       "case_id": "AC-R5-F24",
@@ -2254,7 +2257,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r5/F24.json",
-      "record_sha256": "472844431438453554226064b15a986e0373a630c947e64a8b2933d47a50cbbf"
+      "record_sha256": "900910b344f343d20e1f667a91b970a75941e169aa7c97bf79149e6d9ea99e39"
     },
     {
       "case_id": "AC-R5-F25",
@@ -2266,7 +2269,7 @@
       ],
       "r6_status": "EXTERNAL_GATE_OPEN",
       "raw_path": "raw/r5/F25.json",
-      "record_sha256": "3adf90ee8f42f7201d10ac97671925098e1984b1d861674af31c6afdeff39814"
+      "record_sha256": "566da13e99c033223340b40dacf826c83a0263e60acd3eff9c157823f1fbef09"
     },
     {
       "case_id": "AC-R5-F26",
@@ -2277,7 +2280,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r5/F26.json",
-      "record_sha256": "2e4c926404e1031b4a639986c9d26a0e132c6fd249eb830ef4b63a6683e4e0bb"
+      "record_sha256": "00391b278c30c38b18e1601b1325296a852437f349f554f77059f867df23d98e"
     },
     {
       "case_id": "AC-R5-F27",
@@ -2288,7 +2291,7 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r5/F27.json",
-      "record_sha256": "ec00d0bb08dbc9d3e3cba17f143fa1fbfcc1586f201d787869900b1cda7b9a4a"
+      "record_sha256": "f50508a016ae2eade058c2e88917a108dcc157031e4f5a11d082691a3ff45db8"
     },
     {
       "case_id": "AC-R5-F28",
@@ -2299,11 +2302,11 @@
       ],
       "r6_status": "LOCAL_STRUCTURAL_PASS",
       "raw_path": "raw/r5/F28.json",
-      "record_sha256": "402cf99f8914015b0526b3e8632d4eca84a81d99c35bf97f50fb750ce732b680"
+      "record_sha256": "75ef034425b6f89a91ea1a29f91964d6c33ce4965468fe3fc4a905f9837ae104"
     }
   ],
   "claim_boundary": "Honest R6 per-case evidence records; external/partial obligations are not marked PASS.",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_INDEX",
   "schema_version": 1,
   "status_counts": {

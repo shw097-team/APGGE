@@ -8,13 +8,13 @@
   ],
   "expected": "Ruleset, branch protection, required checks, expected app and release immutability are raw-readback verified; skipped/neutral/stale checks fail.",
   "gate": "HG14",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "8b72e7e816852782685592cdac4b53f71245ea0caf6c017ed5fa8ef1d6ce66be",
+  "record_sha256": "f1e212bc159ff00a75d8be636e8eac0d0643147ff00ec841b4a07be6c8894da6",
   "requirement_ids": [
     "REQ-APGGE-025"
   ],

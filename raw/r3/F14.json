@@ -8,13 +8,13 @@
   ],
   "expected": "Essential lights survive software fallback, resize updates camera aspect, resources stay bounded, and production debug mutators are gated.",
   "gate": "HG02",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "2e7f7dbb24a82389d49bbd6951ba23e0aadf552d5e1e5c83796b0f838907f5a0",
+  "record_sha256": "9e889673e1c513ebb842fd8204fa8ff5f5cb8f75fed97f1c2b32d5596a140059",
   "requirement_ids": [
     "REQ-APGGE-040"
   ],

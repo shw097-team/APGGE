@@ -8,13 +8,13 @@
   ],
   "expected": "Runtime lifecycle and visual correctness MUST be verified: essential functional lights survive software fallback or priority budgeting, camera aspect updates on resize, materials/textures/geometries are cached and disposed, resource counts remain bounded, and mutating debug APIs are QA-only rather than exposed in production.",
   "gate": "HG02",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "performance",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "b393bf08d7c4e2992ea2842e914bb325760ece9545de2f16a27d7300958b9a0e",
+  "record_sha256": "2eae203e676910b5584cf8544431dab490ba8585fec27d36463761ee11286d13",
   "requirement_ids": [
     "REQ-APGGE-040"
   ],

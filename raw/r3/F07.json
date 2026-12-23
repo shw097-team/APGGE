@@ -8,13 +8,13 @@
   ],
   "expected": "Owner license, dependency/asset exact-set, OSV/REUSE and legal dispositions are complete; unknown rights remain quarantined.",
   "gate": "HG07",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "adversarial-remediation",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "6e84324be68e2a930debaadbf0a2a8181235d2800fdd96b44b2e30a13285ab06",
+  "record_sha256": "cba0ab73ba66eb16acdbfa9bdb59799a6ae0034968261e9c7cfa1e3b572eb81b",
   "requirement_ids": [
     "REQ-APGGE-023"
   ],

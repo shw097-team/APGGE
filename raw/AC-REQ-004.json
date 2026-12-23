@@ -8,13 +8,13 @@
   ],
   "expected": "Create a Greenfield APGGE repository with no mandatory CNPGP runtime dependency; migrate only licensed, verified, actually consumed fragments.",
   "gate": "HG01",
-  "generated_at": "2026-12-23T14:10:18Z",
+  "generated_at": "2026-12-23T14:54:33Z",
   "kind": "APGGE_R6_RAW_CASE_RECORD",
   "missing_evidence_refs": [],
   "oracle": "structural",
   "r5_declared_state": "PASS_LOCAL",
   "r6_status": "LOCAL_STRUCTURAL_PASS",
-  "record_sha256": "54dd7733c70accbb5b123d488c3121bdcd35384342c8cac19098234e6eed5cb7",
+  "record_sha256": "2ec28fc8f5383d0887c1e58d932aed5178a3e5a172c0eaa198834e93f57868ad",
   "requirement_ids": [
     "REQ-APGGE-004"
   ],
