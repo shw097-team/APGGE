@@ -71,7 +71,10 @@ def main() -> int:
             proc = subprocess.run(cmd, cwd=temp, text=True, capture_output=True, timeout=120)
             out = (proc.stdout or "")[-2000:].replace(str(temp), "<TEMP>").replace(str(ROOT), "<ROOT>")
             err = (proc.stderr or "")[-2000:].replace(str(temp), "<TEMP>").replace(str(ROOT), "<ROOT>")
-            logs.append({"command": " ".join(cmd), "exit": proc.returncode, "stdout": out, "stderr": err})
+            # Normalize the interpreter path so parity evidence is identical on
+            # Windows and Linux (the CI drift gate compares this tracked file).
+            normalized_cmd = ["python"] + [str(part) for part in cmd[1:]]
+            logs.append({"command": " ".join(normalized_cmd), "exit": proc.returncode, "stdout": out, "stderr": err})
             if proc.returncode != 0:
                 exit_code = proc.returncode
                 break

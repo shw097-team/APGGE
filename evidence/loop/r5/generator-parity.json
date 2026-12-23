@@ -9,27 +9,27 @@
   "rebuilt_manifest_digest": "dcfec98acbaf7768aa9f5109e0319a88a242979d4a2079d92ae8b2577a6a7561",
   "commands": [
     {
-      "command": "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe -B scripts/extract_source_tables.py",
+      "command": "python -B scripts/extract_source_tables.py",
       "exit": 0,
       "stdout": "{\"source\": \"source/APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md\", \"pg_count\": 60, \"legacy_q_count\": 60, \"historical_tool_count\": 305, \"hard_gate_count\": 15, \"work_package_count\": 26, \"risk_count\": 25}\n",
       "stderr": ""
     },
     {
-      "command": "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe -B scripts/build_source_inventory.py",
+      "command": "python -B scripts/build_source_inventory.py",
       "exit": 0,
       "stdout": "{\"rows\": 3, \"paths\": [\"source/APGGE × AES_代理式程序化圖形遊戲引擎_藍圖.md\", \"source/APGGE × AES_討論.md\", \"source/CNPGP_PGF & AVD_重構升級_討論-1.md\"]}\n",
       "stderr": ""
     },
     {
-      "command": "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe -B scripts/build_ambp_artifacts.py",
+      "command": "python -B scripts/build_ambp_artifacts.py",
       "exit": 0,
       "stdout": "{\"revision\": \"2026.12.23-r5-apgge-ambp\", \"intents\": 16, \"requirements\": 57, \"cases\": 207, \"dag_rows\": 26, \"oracles\": 6, \"tools_curated\": 63, \"workflows\": 19, \"raci_roles\": 8, \"r4_obligations\": 28, \"r5_obligations\": 28, \"stage_rows\": 7, \"gate_reinforcement\": 15, \"receipt_contracts\": 7, \"trc_rows\": 19, \"optional_nonblocking\": 6, \"sources_sha256\": \"58320cc205243792f567fb10e4639e0d39d4f2202fcc1b84c67b3f9b2011a31b\"}\n",
       "stderr": ""
     },
     {
-      "command": "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python311\\python.exe -B scripts/build_openspec_spec.py",
+      "command": "python -B scripts/build_openspec_spec.py",
       "exit": 0,
-      "stdout": "wrote C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{3af7b0c0-a356-4808-8b95-f1d4766cec3b}\\Temp\\apgge-r5-parity-re1val64\\repo\\AMBP\\openspec\\changes\\build-apgge\\specs\\apgge\\spec.md (57 requirements, 207 cases)\n",
+      "stdout": "wrote C:\\Users\\user\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{661fc898-f8a0-46e9-80d3-05f15e0da280}\\Temp\\apgge-r5-parity-fkd6csgk\\repo\\AMBP\\openspec\\changes\\build-apgge\\specs\\apgge\\spec.md (57 requirements, 207 cases)\n",
       "stderr": ""
     }
   ],

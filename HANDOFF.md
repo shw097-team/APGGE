@@ -1,4 +1,4 @@
-# HANDOFF — APGGE 0.2.1 / R6 Audit & Remediation over AMBP R5
+# HANDOFF — APGGE 0.2.2 / R6 Audit & Remediation over AMBP R5
 
 ## Fresh-session start
 
@@ -11,7 +11,7 @@
 
 ## Current truth
 
-- Product version: **APGGE 0.2.1** (R6 audit/remediation hardening).
+- Product version: **APGGE 0.2.2** (R6 audit/remediation hardening; 0.2.2 fixes cross-OS deterministic package/parity so the CI drift gate passes).
 - AMBP base contract: `2026.12.23-r5-apgge-ambp`; R6 audit overlay under
   `AMBP/r6/`. AMBP R5 tables are retained as historical contract; R6 findings
   record where R5 `PASS_LOCAL` / `CLOSED_LOCAL` claims were unsupported.

@@ -1,6 +1,6 @@
 # APGGE R6 Self-Check Report
 
-> Product: APGGE 0.2.1 (R6 audit/remediation hardening)  
+> Product: APGGE 0.2.2 (R6 audit/remediation hardening)  
 > AMBP base: `2026.12.23-r5-apgge-ambp`  
 > Claim ceiling: `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
 > `formal_qualification=false`, `host_authenticity_verified=false`,
@@ -39,7 +39,7 @@
 - Secret history scanning; CI tracked-drift check.
 - Benchmark A instrumentation/KeyR; Benchmark B/C honest audits; Benchmark C
   custodian key removed from tree and builder requires external inputs.
-- SBOM/assets regenerated for version 0.2.1.
+- SBOM/assets regenerated for version 0.2.2; v0.2.1 release was superseded because its CI drift check exposed CRLF/LF non-determinism in deterministic ZIP/parity generation.
 
 ## Open gates (not claimed as PASS)
 

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "root_label": "APGGE",
   "hash_policy": "text_lf_binary_raw",
-  "file_count": 751,
-  "total_bytes": 94111254,
+  "file_count": 758,
+  "total_bytes": 115289754,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
@@ -19,8 +19,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 5818,
-      "sha256": "d57383ded96e514ea28dbc57d866b974506a9d3b288453768d9ae23ba80cb8fc",
+      "bytes": 5856,
+      "sha256": "25605692f6424d7e67d19d835a8be1502151c001b2fb4e4ce2d36f0264d6355c",
       "hash_mode": "text_lf"
     },
     {
@@ -859,8 +859,8 @@
     },
     {
       "path": "AMBP/r6/SELF-CHECK-REPORT.md",
-      "bytes": 3029,
-      "sha256": "63fdd7ba37088b12e0250e4608a45c3b1ae7991a19168dd0ee460b083be5cc3f",
+      "bytes": 3158,
+      "sha256": "7ebec3c1721673b70fe3b24a1eb5b3b81510a85df140cda86eaff28e4e7a8ab0",
       "hash_mode": "text_lf"
     },
     {
@@ -878,7 +878,7 @@
     {
       "path": "ASSET-MANIFEST.json",
       "bytes": 7132,
-      "sha256": "51dd79f83c7645166a527ecd6f17f52aa3f4d5d1b4fe20562de822bf50c8ac92",
+      "sha256": "61e190029a94bda7008d9d32267cfbf9fbac9362e5086c7d96ec965c7b206e45",
       "hash_mode": "text_lf"
     },
     {
@@ -1034,7 +1034,7 @@
     {
       "path": "CLOSEOUT.md",
       "bytes": 2812,
-      "sha256": "6a843f763f0bed9f75b47b98ae2d460b62d4eba401e96b0e2549e15acc7a2983",
+      "sha256": "b8f56b26fdbd46bc0abf2b33e85c19ad9e4df509e1a4f6d14da50e29313ed707",
       "hash_mode": "text_lf"
     },
     {
@@ -1116,15 +1116,39 @@
       "hash_mode": "raw_binary"
     },
     {
+      "path": "deliverables/apgge-0.2.2-evidence.zip",
+      "bytes": 18273062,
+      "sha256": "419c23a526f45eb5273010a43c4776fe4561ffc6c24c1c4220319dec8d6b0cc5",
+      "hash_mode": "raw_binary"
+    },
+    {
+      "path": "deliverables/apgge-0.2.2-source.zip",
+      "bytes": 1487184,
+      "sha256": "11d808f5fc5d18e7d1239bf5134199db55807f82d13312b38c9186bd620c3700",
+      "hash_mode": "raw_binary"
+    },
+    {
+      "path": "deliverables/apgge-0.2.2-web.zip",
+      "bytes": 1413238,
+      "sha256": "5318a5b398baac33b7ecb479e1eb0adf63c7eb39458ab5c9a55ef8266dfd8023",
+      "hash_mode": "raw_binary"
+    },
+    {
       "path": "deliverables/SHA256SUMS-v0.2.0.txt",
       "bytes": 266,
       "sha256": "d2d680d8adc8f771433607325127bc7e6cae7f3418474f77330691eb589a5591",
       "hash_mode": "text_lf"
     },
     {
-      "path": "deliverables/SHA256SUMS.txt",
+      "path": "deliverables/SHA256SUMS-v0.2.1.txt",
       "bytes": 266,
       "sha256": "15e4b124456c0e9da38533122599b0c6f9ea7f036084ac52014915a040d342f0",
+      "hash_mode": "text_lf"
+    },
+    {
+      "path": "deliverables/SHA256SUMS.txt",
+      "bytes": 266,
+      "sha256": "a84b8139711a4ba15b4301b46e79e2a05f0469253c98a3bfad613918c929b809",
       "hash_mode": "text_lf"
     },
     {
@@ -1413,6 +1437,12 @@
       "path": "docs/releases/v0.2.1.md",
       "bytes": 604,
       "sha256": "b9b6edd100fd35f1e891de0b2441fc0dfb1e8907fc0aca2b52c40fbe0cb635e1",
+      "hash_mode": "text_lf"
+    },
+    {
+      "path": "docs/releases/v0.2.2.md",
+      "bytes": 358,
+      "sha256": "066837dbdf744c303629aa102bf165ecadc9681fe72c77ec4c2d874290fa69b2",
       "hash_mode": "text_lf"
     },
     {
@@ -2689,8 +2719,8 @@
     },
     {
       "path": "evidence/loop/r5/generator-parity.json",
-      "bytes": 2417,
-      "sha256": "5a8a32dbaeb579a6d68806895a5e091358022512e59663e1bdf7022f61810489",
+      "bytes": 2153,
+      "sha256": "764c6efe5f27151fca44071235c16af4ad03270596683b07f9de717e5fdad4be",
       "hash_mode": "text_lf"
     },
     {
@@ -3008,7 +3038,7 @@
     {
       "path": "evidence/loop/r6/build-r6.txt",
       "bytes": 1792,
-      "sha256": "7d772d8d1593330fd01a7926ec594a19fcc256a2827b60614e3f6da3686ec9c6",
+      "sha256": "b85326bffe4ca4c1c18ef32a52c52841a34a8152608d2853f66cdb3739e9953d",
       "hash_mode": "text_lf"
     },
     {
@@ -3140,7 +3170,7 @@
     {
       "path": "evidence/loop/r6/package-r6.txt",
       "bytes": 1329,
-      "sha256": "d99c969f3798b1126a2b4036fc426f86cda29b01b0e72d4551310a960df44c35",
+      "sha256": "3685af06b8e4f4e7ef6d11f0f04b84259cfa2e2f7254f17d03926bf59ff7b01c",
       "hash_mode": "text_lf"
     },
     {
@@ -3200,13 +3230,13 @@
     {
       "path": "evidence/loop/r6/secret-scan-history.json",
       "bytes": 867,
-      "sha256": "95903a7ac56614b2908d2e859629b4e66a55a9143d161f8ea8012379351bf5c2",
+      "sha256": "9474520b0581df3d0a97e32e444debe05b1566a635f17b0802adc1b345e17b4f",
       "hash_mode": "text_lf"
     },
     {
       "path": "evidence/loop/r6/secret-scan-history.txt",
       "bytes": 641,
-      "sha256": "8d8bc0801955858055209dc1a1ae0ee041c698547c5099652100a448f6a4c68c",
+      "sha256": "8bcfcf6bc04b025c578462e25d1469f265944bd55e599df4afe076b552b78d12",
       "hash_mode": "text_lf"
     },
     {
@@ -3242,7 +3272,7 @@
     {
       "path": "evidence/loop/r6/verify-r6.json",
       "bytes": 13490,
-      "sha256": "d3b34954e0834636d6bd72a1348af1ad3d0ab4164b69d56c3ac007179bf848b9",
+      "sha256": "89914f8c24316401dc0fd2f721e535fe826ec23cf83dfcd3ae4ddf2a78e4fcb0",
       "hash_mode": "text_lf"
     },
     {
@@ -3327,6 +3357,12 @@
       "path": "evidence/release/v0.2.1/package-receipt.json",
       "bytes": 1515,
       "sha256": "91acbb6ab93fb49a5ba19361772b8b9d9f5ccaeee7ed5816bcdec6718ffa1fd7",
+      "hash_mode": "text_lf"
+    },
+    {
+      "path": "evidence/release/v0.2.2/package-receipt.json",
+      "bytes": 1515,
+      "sha256": "09a052f82a6f6012acf613b86b2281c892c0786e3e3a22bcb3611a5fcb5f63c5",
       "hash_mode": "text_lf"
     },
     {
@@ -3439,8 +3475,8 @@
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 4540,
-      "sha256": "de258bb7370d6e5eca18548b8d100cc7336d4ffd1aafba31f12ed0f1cec3895a",
+      "bytes": 4619,
+      "sha256": "54b14cdbcd5ebfcafb7ef9d22492ae6187faaab55b6f537757f0f39aa182d151",
       "hash_mode": "text_lf"
     },
     {
@@ -3746,13 +3782,13 @@
     {
       "path": "package-lock.json",
       "bytes": 53475,
-      "sha256": "f43796dae889ec9e27ff88d605dd7979b390399e88856bd65ca5f3454f54fce0",
+      "sha256": "9ff47da69e11452e49d8a20d2cb89303c0095c0ffbae0113d02286b69ee341e2",
       "hash_mode": "text_lf"
     },
     {
       "path": "package.json",
-      "bytes": 907,
-      "sha256": "0f8470fb7aa2e5f369c79d91f24949697b6d4bc10fe5ad47b3946e164005137c",
+      "bytes": 916,
+      "sha256": "df0a350b91499661ef1b0f8a21442ea004582bacd4b50a6c79ca3c4c41fd5b06",
       "hash_mode": "text_lf"
     },
     {
@@ -3853,8 +3889,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8427,
-      "sha256": "0682f91c55e1192f52abb8b19f143b6f23fd2f8c9d1a2aed3985325014affd22",
+      "bytes": 8464,
+      "sha256": "f105649a439d71564e8bc053c17124719e61ce93583a056e3bfcbe108007221f",
       "hash_mode": "text_lf"
     },
     {
@@ -3882,9 +3918,15 @@
       "hash_mode": "text_lf"
     },
     {
+      "path": "RELEASE-v0.2.2.md",
+      "bytes": 2219,
+      "sha256": "dfb8e257c7234ddc21a97802eb3d92dcf897c7167066f1eb7341bda4c91d3769",
+      "hash_mode": "text_lf"
+    },
+    {
       "path": "sbom.json",
       "bytes": 33619,
-      "sha256": "acc7d3c57da79344f0188a838582a598b328681a5d7af378c1b22ebce9b4bbca",
+      "sha256": "7428130c3da36da476d2cdd04025ba99b13175069a897d6dd49b85663e1afe38",
       "hash_mode": "text_lf"
     },
     {
@@ -3979,8 +4021,8 @@
     },
     {
       "path": "scripts/check_ambp_parity.py",
-      "bytes": 4404,
-      "sha256": "3b3ccf76c68bc48d583bc50c9ba9546ee880da31d4c5b51e8537394ae5c023ad",
+      "bytes": 4649,
+      "sha256": "fd91f28bd8eb589caeadd13791ac48e0002187e09828d5eadd69e17f7fa6378d",
       "hash_mode": "text_lf"
     },
     {
@@ -4003,8 +4045,8 @@
     },
     {
       "path": "scripts/package_apgge.py",
-      "bytes": 6456,
-      "sha256": "3f66ccd549407c9c72af1e003c3a50f65381664f0d9123da74d991ef0bdbe040",
+      "bytes": 6841,
+      "sha256": "c5ffff24658ae7343a30dbce4bb58f6a5e2e306e565934552381b383a857d9e4",
       "hash_mode": "text_lf"
     },
     {
@@ -4512,5 +4554,5 @@
       "hash_mode": "text_lf"
     }
   ],
-  "manifest_digest": "35023dab17df09da0ce1eaec9e2cc4cc0e1df8cce2e2989e66645fe6f9705d0d"
+  "manifest_digest": "62f431ce866184bfa461bbe4f294c80096900d142fd075a35109c032f456e83e"
 }
