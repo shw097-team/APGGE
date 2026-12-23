@@ -59,6 +59,10 @@ explicitly open in
   `0904c6e504ca729b3bfe16ecbd8530b08a86f440`, Linux CI runs `51364136023` and
   `51364141511` both success, asset SHA-256 match local deliverables,
   `protection_enabled=true`, historical tags preserved.
+- Remote v0.3.0 publication readback: release id `494801755`, release commit
+  `d815803fbdefef80da62ef976fc018e65bd138a2`, Linux CI runs `51368904032` and
+  `51368909250` both success, asset SHA-256 match local deliverables,
+  `protection_enabled=true`, historical tags/releases preserved.
 
 ## Not accepted locally
 

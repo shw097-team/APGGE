@@ -82,10 +82,13 @@ All local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
 
 ## Remote release readback
 
-- Current release: **v0.3.0** at tag `v0.3.0` (commit SHA, GitHub Release id,
-  asset SHA-256 and CI run IDs recorded after publication in
-  `evidence/loop/r6/remote-readback.json` and
-  `evidence/release/v0.3.0/readback.json` by the evidence-only follow-up commit).
+- Current release: **v0.3.0**; release commit
+  `d815803fbdefef80da62ef976fc018e65bd138a2`; GitHub Release id `494801755`
+  at `https://github.com/shw097-team/APGGE/releases/tag/v0.3.0`.
+- Assets uploaded and SHA-256 matched local deliverables
+  (`assets_match_local_sha256=true`): `apgge-0.3.0-web.zip`,
+  `apgge-0.3.0-source.zip`, `apgge-0.3.0-evidence.zip`, `SHA256SUMS.txt`.
+- CI on release commit: runs `51368904032` and `51368909250` both success.
 - Historical `v0.2.6` was the last earlier green release; `v0.2.7` remains
   immutable with its failed Linux CI recorded at
   `evidence/release/v0.2.7/ci-failure.json`; `v0.2.8` remains green/immutable
@@ -94,6 +97,25 @@ All local receipts are `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`;
 - Branch protection is active (`protection_enabled=true`): required verify +
   aggregate checks, strict, force-push/deletion disabled, admin bypass kept.
 - Readback evidence: `evidence/loop/r6/remote-readback.json`,
-  `evidence/release/v0.2.9/readback.json`,
-  `evidence/release/v0.2.9/github-release.json`,
-  `evidence/release/v0.2.9/assets-readback.json`.
+  `evidence/release/v0.3.0/readback.json`,
+  `evidence/release/v0.3.0/github-release.json`,
+  `evidence/release/v0.3.0/assets-readback.json`.
+
+## Promotion, hygiene and continuation notes
+
+- All approved session output is promoted to canonical `main` and local
+  `APGGE_Workspace`; release tag `v0.3.0` and assets are pushed/read back, CI
+  on release commit and closeout main is green. No approved artifact remains
+  only in a candidate/discard layer.
+- Intentionally non-promoted: `evidence/loop/r6/candidate-captures/`
+  (candidate-only captures, not independent acceptance), quarantined Benchmark
+  C custodian material outside repo, and historical superseded audit files
+  retained for provenance. Temporary OSV/REUSE diagnostics were removed.
+- Uncommitted external edit to `APGGE_0.2.5_一鍵啟動.html` is intentionally
+  preserved in the working tree (not committed/released).
+- New-session start: read `HANDOFF.md`, `AMBP/r6/EXTERNAL-GATES.md`,
+  `AMBP/r6/FINDINGS.tsv`, `AMBP/r6/R6-AUDIT-RCA.md`, and
+  `evidence/loop/r6/verify-r6.json`; remaining work is the listed
+  Owner/external gates, not hidden local PASS claims. Claim boundary stays
+  `TEST_ENV_ONLY` / `STRUCTURAL_PASS_ONLY`, `formal_qualification=false`,
+  `host_authenticity_verified=false`, `can_accept_mission=false`.

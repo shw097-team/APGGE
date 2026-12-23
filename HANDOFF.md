@@ -132,10 +132,14 @@ the single canonical writer.
 
 ## Remote readback
 
-- Current release: **v0.3.0** at tag `v0.3.0` (exact commit SHA, GitHub
-  Release id, uploaded asset SHA-256 and CI run IDs are recorded after
-  publication in `evidence/loop/r6/remote-readback.json` and
-  `evidence/release/v0.3.0/readback.json` by the evidence-only follow-up commit).
+- Current release: **v0.3.0** at release commit
+  `d815803fbdefef80da62ef976fc018e65bd138a2`; GitHub Release id `494801755`
+  at `https://github.com/shw097-team/APGGE/releases/tag/v0.3.0`.
+- Assets uploaded and SHA-256 matched local deliverables:
+  `apgge-0.3.0-web.zip`, `apgge-0.3.0-source.zip`, `apgge-0.3.0-evidence.zip`,
+  `SHA256SUMS.txt` (`assets_match_local_sha256=true`).
+- GitHub Actions on release commit: runs `51368904032` and `51368909250`
+  both success. Remote `main` matched the release commit at readback.
 - Historical releases `v0.2.1`-`v0.2.9` are immutable; `v0.2.6` was the last
   earlier green release and `v0.2.7` remains published with its Linux CI
   failure explicitly recorded in `evidence/release/v0.2.7/ci-failure.json`
@@ -143,7 +147,7 @@ the single canonical writer.
   `8483735d848cd772f2c32b8aa0bd2aaaef2f5971`, release id `494708508`;
   historical tag refs preserved, fixed in `v0.2.8`; `v0.2.8` remains green
   and immutable at release id `494734000`; `v0.2.9` remains green/immutable at
-  release id `494770063`).
+  release id `494770063`; `v0.3.0` is the current release).
 - Remote branch protection is **active** (`protection_enabled=true`): required
   checks `APGGE local structural validation (R6 hardening)` and
   `APGGE local structural gate`, strict=true, force pushes/deletions disabled,
@@ -154,3 +158,24 @@ the single canonical writer.
 - Historical CI drift-fix iterations: `v0.2.1`/`v0.2.2`/`v0.2.3` and the
   `v0.2.7` Linux-CI failure remain immutable historical tags/releases;
   `v0.3.0` is the current R6 release.
+
+## Promotion and local hygiene status
+
+- **Promoted to main / designated workspace:** all v0.2.5–v0.3.0 deliverables
+  (`dist/`, `deliverables/apgge-0.3.0-*.zip`, `DELIVERY-MANIFEST.json`,
+  `REUSE.toml`, `LICENSES/`, `evidence/loop/r6/*`, `AMBP/r6/*`,
+  `orchestration/loop-r6/*`, `workstreams/loop-r6/*`) are committed on `main`
+  and published; tags `v0.2.1`–`v0.3.0` and releases are on the remote.
+- **Correctly retained candidate layer (not promoted):**
+  `evidence/loop/r6/candidate-captures/` holds candidate visual captures and is
+  explicitly marked `independent_visual_acceptance=false` / not acceptance
+  golden; `benchmarks/sealed-holdout/custodian/` key material remains absent/
+  quarantined outside the repo; `evidence/loop/r6/benchmark-b-audit.json` is a
+  historical superseded audit kept as evidence, not current truth.
+- **Hygiene completed:** temporary OSV/REUSE diagnostic files
+  (`osv-online-info.txt`, `osv-online-raw.json`, `osv-online-stderr.txt`,
+  `reuse-lint-stderr.txt`) were removed; authoritative raw outputs are
+  `evidence/loop/r6/osv-online-scan.json` and
+  `evidence/loop/r6/reuse-lint-raw.json` with digest-bound summaries.
+  Pre-existing external uncommitted edit to `APGGE_0.2.5_一鍵啟動.html` is
+  preserved untouched and excluded from all release commits.
